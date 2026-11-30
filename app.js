@@ -267,6 +267,17 @@ function rendreClassement() {
     .sort((a, b) => densite(b) - densite(a));
 
   $('nb-produits').textContent = liste.length;
+  if (!liste.length && selectionEnseigne().length) {
+    // Le classement se fait au rendement protéique. Une enseigne qui ne publie
+    // que ses calories n'a rien à y faire, et le dire vaut mieux qu'une liste
+    // vide sans explication.
+    const nom = ou === 'toutes' ? 'Ces produits' : ENSEIGNES[ou].nom;
+    $('classement').innerHTML = `<div class="vide">${nom} ne publie
+      ${ou === 'toutes' ? 'pas' : 'que ses calories, pas'} ses protéines :
+      il n'y a rien à classer au rendement protéique. Ses produits restent
+      visibles sur la carte, avec leurs calories.</div>`;
+    return;
+  }
   $('classement').innerHTML = liste.map((p) => {
     const hors = r && p.kcal > r.kcal;
     return `<div class="ligne ${hors ? 'hors' : ''}" data-id="${p.id}">
@@ -504,15 +515,22 @@ function famille(nom) {
 // D'abord ce qui rentre dans la journée, puis le meilleur rendement protéique.
 function quoiPrendreIci(cle, combien) {
   const r = reste();
-  const classe = (liste) => liste
+  const classe = (liste, parDensite) => liste
     .map((p) => ({ p, rentre: r ? p.kcal <= r.kcal : null }))
-    .sort((x, y) => (y.rentre === true) - (x.rentre === true) || densite(y.p) - densite(x.p));
+    .sort((x, y) => (y.rentre === true) - (x.rentre === true)
+      || (parDensite ? densite(y.p) - densite(x.p) : x.p.kcal - y.p.kcal));
 
-  const carte = PRODUITS.filter(mangeable).filter(complet).filter((p) => p.enseigne === cle);
+  const toute = PRODUITS.filter(mangeable).filter((p) => p.enseigne === cle);
+  const avecProt = toute.filter(complet);
+  // Une enseigne qui ne publie que ses calories ne peut pas être classée au
+  // rendement protéique : il n'y a rien à classer. On montre alors sa carte du
+  // moins cher au plus cher en calories, et chaque ligne dit que les protéines
+  // manquent. Mieux vaut ça qu'un comptoir vide sur la carte.
+  const carte = avecProt.length ? avecProt : toute;
   const repas = carte.filter((p) => !PAS_UN_REPAS.has(p.categorie) && p.kcal >= KCAL_REPAS_MIN);
   // Si l'enseigne ne vend rien d'assez consistant, on ne bloque pas : on reprend
   // sa carte telle qu'elle est, sans rien inventer.
-  const retenus = classe(repas.length ? repas : carte);
+  const retenus = classe(repas.length ? repas : carte, avecProt.length > 0);
 
   const vus = new Set();
   const sortie = [];
@@ -713,7 +731,8 @@ function carteResto(ad) {
       <div class="resto-plats">${picks.map(({ p, rentre: ok }) => `
         <div class="plat ${ok === false ? 'hors' : ''}" data-id="${p.id}">
           <span class="plat-nom">${p.nom}</span>
-          <span class="plat-mac">${Math.round(p.kcal)} kcal · ${fmt(p.prot)} g P</span>
+          <span class="plat-mac">${Math.round(p.kcal)} kcal · ${complet(p)
+            ? `${fmt(p.prot)} g P` : 'protéines non publiées'}</span>
         </div>`).join('')}</div>
       ${r ? `<div class="fit ${rentre ? 'ok' : 'no'}">${rentre
         ? `Le meilleur d'ici rentre dans tes ${Math.max(0, Math.round(r.kcal))} kcal restantes`

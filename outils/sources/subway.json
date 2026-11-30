@@ -1,0 +1,217 @@
+[
+ {
+  "nom": "Brownie",
+  "cat": "dessert",
+  "kcal": 323
+ },
+ {
+  "nom": "Bœuf Pastrami (SUB 15 cm)",
+  "cat": "sandwich",
+  "kcal": 278
+ },
+ {
+  "nom": "Bœuf Pastrami (SUB 30 cm)",
+  "cat": "sandwich",
+  "kcal": 556
+ },
+ {
+  "nom": "Chicken Bella Mozza (SUB 15 cm)",
+  "cat": "sandwich",
+  "kcal": 397
+ },
+ {
+  "nom": "Chicken Bella Mozza (SUB 30 cm)",
+  "cat": "sandwich",
+  "kcal": 794
+ },
+ {
+  "nom": "Cookie",
+  "cat": "dessert",
+  "kcal": 232
+ },
+ {
+  "nom": "Crousti Chicken x4",
+  "cat": "poulet",
+  "kcal": 199
+ },
+ {
+  "nom": "Deli B.M.T. (SUB 15 cm)",
+  "cat": "sandwich",
+  "kcal": 395
+ },
+ {
+  "nom": "Deli B.M.T. (SUB 30 cm)",
+  "cat": "sandwich",
+  "kcal": 790
+ },
+ {
+  "nom": "Deli Melt (SUB 15 cm)",
+  "cat": "sandwich",
+  "kcal": 312
+ },
+ {
+  "nom": "Deli Melt (SUB 30 cm)",
+  "cat": "sandwich",
+  "kcal": 624
+ },
+ {
+  "nom": "Deli Pastrami (SUB 15 cm)",
+  "cat": "sandwich",
+  "kcal": 307
+ },
+ {
+  "nom": "Deli Pastrami (SUB 30 cm)",
+  "cat": "sandwich",
+  "kcal": 614
+ },
+ {
+  "nom": "Dinde (SUB 15 cm)",
+  "cat": "sandwich",
+  "kcal": 229
+ },
+ {
+  "nom": "Dinde (SUB 30 cm)",
+  "cat": "sandwich",
+  "kcal": 458
+ },
+ {
+  "nom": "Donut chocolat",
+  "cat": "dessert",
+  "kcal": 240
+ },
+ {
+  "nom": "Donut sucre",
+  "cat": "dessert",
+  "kcal": 201
+ },
+ {
+  "nom": "Galette de légumes végan (SUB 15 cm)",
+  "cat": "sandwich",
+  "kcal": 259
+ },
+ {
+  "nom": "Galette de légumes végan (SUB 30 cm)",
+  "cat": "sandwich",
+  "kcal": 518
+ },
+ {
+  "nom": "Gauf'fries 100 g",
+  "cat": "accompagnement",
+  "kcal": 184
+ },
+ {
+  "nom": "Jambon (SUB 15 cm)",
+  "cat": "sandwich",
+  "kcal": 262
+ },
+ {
+  "nom": "Jambon (SUB 30 cm)",
+  "cat": "sandwich",
+  "kcal": 524
+ },
+ {
+  "nom": "Poulet Teriyaki (SUB 15 cm)",
+  "cat": "sandwich",
+  "kcal": 258
+ },
+ {
+  "nom": "Poulet Teriyaki (SUB 30 cm)",
+  "cat": "sandwich",
+  "kcal": 516
+ },
+ {
+  "nom": "Poulet Tikka (SUB 15 cm)",
+  "cat": "sandwich",
+  "kcal": 350
+ },
+ {
+  "nom": "Poulet Tikka (SUB 30 cm)",
+  "cat": "sandwich",
+  "kcal": 700
+ },
+ {
+  "nom": "Poulet nature (SUB 15 cm)",
+  "cat": "sandwich",
+  "kcal": 318
+ },
+ {
+  "nom": "Poulet nature (SUB 30 cm)",
+  "cat": "sandwich",
+  "kcal": 636
+ },
+ {
+  "nom": "Röstis x4",
+  "cat": "accompagnement",
+  "kcal": 125
+ },
+ {
+  "nom": "Steakhouse Melt (SUB 15 cm)",
+  "cat": "sandwich",
+  "kcal": 362
+ },
+ {
+  "nom": "Steakhouse Melt (SUB 30 cm)",
+  "cat": "sandwich",
+  "kcal": 724
+ },
+ {
+  "nom": "Subway Steak & Cheese (SUB 15 cm)",
+  "cat": "sandwich",
+  "kcal": 272
+ },
+ {
+  "nom": "Subway Steak & Cheese (SUB 30 cm)",
+  "cat": "sandwich",
+  "kcal": 544
+ },
+ {
+  "nom": "Supreme Steak & Cheese (SUB 15 cm)",
+  "cat": "sandwich",
+  "kcal": 416
+ },
+ {
+  "nom": "Supreme Steak & Cheese (SUB 30 cm)",
+  "cat": "sandwich",
+  "kcal": 832
+ },
+ {
+  "nom": "Texan Steakhouse (SUB 15 cm)",
+  "cat": "sandwich",
+  "kcal": 434
+ },
+ {
+  "nom": "Texan Steakhouse (SUB 30 cm)",
+  "cat": "sandwich",
+  "kcal": 868
+ },
+ {
+  "nom": "Thon (SUB 15 cm)",
+  "cat": "sandwich",
+  "kcal": 407
+ },
+ {
+  "nom": "Thon (SUB 30 cm)",
+  "cat": "sandwich",
+  "kcal": 814
+ },
+ {
+  "nom": "Veggie Delite (SUB 15 cm)",
+  "cat": "sandwich",
+  "kcal": 276
+ },
+ {
+  "nom": "Veggie Delite (SUB 30 cm)",
+  "cat": "sandwich",
+  "kcal": 552
+ },
+ {
+  "nom": "Veggie Quinoa Kale (SUB 15 cm)",
+  "cat": "sandwich",
+  "kcal": 393
+ },
+ {
+  "nom": "Veggie Quinoa Kale (SUB 30 cm)",
+  "cat": "sandwich",
+  "kcal": 786
+ }
+]

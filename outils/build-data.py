@@ -48,6 +48,16 @@ SOURCES = {
         document='Guide nutritionnel Five Guys France (PDF du site), edition 2026-09-22',
         url='https://www.fiveguys.fr/informations-nutritionnelles-et-allergies/', verifie_le=AUJ,
         controle='rapport kJ/kcal a 4,184 et recoupement energie/macros (4-4-9)'),
+    'subway': dict(
+        enseigne='Subway', niveau='partiel',
+        document='Affiche "Informations nutritionnelles et allergenes" Subway France'
+                 ' (PDF du site), edition novembre 2026',
+        url='https://subwayfrance.fr/notre-demarche-qualite-et-nutrition', verifie_le=AUJ,
+        controle="Subway ne publie que les calories : aucune proteine, donc jamais"
+                 " conseille comme alternative. L'affiche est relue par les coordonnees"
+                 " de chaque morceau de texte, et chaque chiffre doit trouver son nom"
+                 " ou rien n'est publie. Les SUB 30 cm viennent de leur propre consigne"
+                 " ecrite sur l'affiche : doubler les kcal du SUB 15 cm"),
     'dominos': dict(
         enseigne="Domino's Pizza", niveau='officiel',
         document="Carte de l'app de commande, volet \"Infos nutritionnelles & allergenes\""
@@ -80,6 +90,7 @@ ENSEIGNES = {
     'fiveguys':   dict(nom='Five Guys',   couleur='#ED1C24'),
     'starbucks':  dict(nom='Starbucks',   couleur='#00704A'),
     'dominos':    dict(nom="Domino's",    couleur='#0078AE'),
+    'subway':     dict(nom='Subway',      couleur='#008C15'),
 }
 
 # ── categories ────────────────────────────────────────────────────────────
@@ -212,6 +223,10 @@ for r in jload('exki.json'):
 for r in jload('fiveguys.json'):
     ajoute('fiveguys', r['nom'], r['kcal'], r['prot'], r['gluc'], r['lip'])
 
+# ── Subway (calories seules : niveau partiel) ─────────────────────────────
+for r in jload('subway.json'):
+    ajoute('subway', r['nom'], r['kcal'], None, None, None, None, r['cat'])
+
 # ── Domino's Pizza (poids non publie par l'enseigne) ──────────────────────
 for r in jload('dominos.json'):
     ajoute('dominos', r['nom'], r['kcal'], r['prot'], r['gluc'], r['lip'],
@@ -252,7 +267,10 @@ for p in produits:
         p['id'] = p['id'] + '-2'
     vus[p['id']] = 1
 
-produits.sort(key=lambda p: (p['enseigne'], -(p['prot'] / p['kcal'])))
+# Les produits sans proteines publiees passent en fin de liste de leur enseigne :
+# il n'y a rien a classer sur un chiffre qui n'existe pas.
+produits.sort(key=lambda p: (p['enseigne'], p['prot'] is None,
+                             -(p['prot'] / p['kcal']) if p['prot'] is not None else 0))
 
 adresses = jload('adresses.json')
 

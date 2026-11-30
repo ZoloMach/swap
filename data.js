@@ -53,6 +53,14 @@ export const SOURCES = {
   "verifie_le": "2026-11-30",
   "controle": "rapport kJ/kcal a 4,184 et recoupement energie/macros (4-4-9)"
  },
+ "subway": {
+  "enseigne": "Subway",
+  "niveau": "partiel",
+  "document": "Affiche \"Informations nutritionnelles et allergenes\" Subway France (PDF du site), edition novembre 2026",
+  "url": "https://subwayfrance.fr/notre-demarche-qualite-et-nutrition",
+  "verifie_le": "2026-11-30",
+  "controle": "Subway ne publie que les calories : aucune proteine, donc jamais conseille comme alternative. L'affiche est relue par les coordonnees de chaque morceau de texte, et chaque chiffre doit trouver son nom ou rien n'est publie. Les SUB 30 cm viennent de leur propre consigne ecrite sur l'affiche : doubler les kcal du SUB 15 cm"
+ },
  "dominos": {
   "enseigne": "Domino's Pizza",
   "niveau": "officiel",
@@ -115,6 +123,10 @@ export const ENSEIGNES = {
  "dominos": {
   "nom": "Domino's",
   "couleur": "#0078AE"
+ },
+ "subway": {
+  "nom": "Subway",
+  "couleur": "#008C15"
  }
 };
 
@@ -2598,6 +2610,368 @@ export const ADRESSES = {
    "ville": "Paris",
    "lat": 33.661026,
    "lng": -95.537415,
+   "source": "osm"
+  }
+ ],
+ "subway": [
+  {
+   "nom": "Subway 15 Boulevard Montmartre",
+   "adresse": "15 Boulevard Montmartre",
+   "cp": "75002",
+   "ville": "Paris",
+   "lat": 48.871618,
+   "lng": 2.341138,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Subway 33 Rue des Petits Carreaux",
+   "adresse": "33 Rue des Petits Carreaux",
+   "cp": "75002",
+   "ville": "Paris",
+   "lat": 48.867542,
+   "lng": 2.347247,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Subway 23 Rue Beaubourg",
+   "adresse": "23 Rue Beaubourg",
+   "cp": "75003",
+   "ville": "Paris",
+   "lat": 48.861437,
+   "lng": 2.353346,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Subway 51 Rue Saint-Paul",
+   "adresse": "51 Rue Saint-Paul",
+   "cp": "75004",
+   "ville": "Paris",
+   "lat": 48.854458,
+   "lng": 2.362445,
+   "source": "osm"
+  },
+  {
+   "nom": "Subway 90 Rue Saint-Martin",
+   "adresse": "90 Rue Saint-Martin",
+   "cp": "75004",
+   "ville": "Paris",
+   "lat": 48.85979,
+   "lng": 2.350818,
+   "source": "osm"
+  },
+  {
+   "nom": "Subway 21 Quai de Montebello",
+   "adresse": "21 Quai de Montebello",
+   "cp": "75005",
+   "ville": "Paris",
+   "lat": 48.852134,
+   "lng": 2.34853,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Subway 15 Rue Vavin",
+   "adresse": "15 Rue Vavin",
+   "cp": "75006",
+   "ville": "Paris",
+   "lat": 48.844061,
+   "lng": 2.330948,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Subway 36 Boulevard Saint-Michel",
+   "adresse": "36 Boulevard Saint-Michel",
+   "cp": "75006",
+   "ville": "Paris",
+   "lat": 48.849879,
+   "lng": 2.342133,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Subway 11 Rue de Ponthieu",
+   "adresse": "11 Rue de Ponthieu",
+   "cp": "75008",
+   "ville": "Paris",
+   "lat": 48.870357,
+   "lng": 2.310374,
+   "source": "osm"
+  },
+  {
+   "nom": "Subway 3 Rue de Castellane",
+   "adresse": "3 Rue de Castellane",
+   "cp": "75008",
+   "ville": "Paris",
+   "lat": 48.87214,
+   "lng": 2.325429,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Subway 6 Rue de Laborde",
+   "adresse": "6 Rue de Laborde",
+   "cp": "75008",
+   "ville": "Paris",
+   "lat": 48.875853,
+   "lng": 2.322073,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Subway 37 Rue Joubert",
+   "adresse": "37 Rue Joubert",
+   "cp": "75009",
+   "ville": "Paris",
+   "lat": 48.874618,
+   "lng": 2.329759,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Subway 7 Boulevard de Denain",
+   "adresse": "7 Boulevard de Denain",
+   "cp": "75010",
+   "ville": "Paris",
+   "lat": 48.879559,
+   "lng": 2.354257,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Subway 17 Rue de la Roquette",
+   "adresse": "17 Rue de la Roquette",
+   "cp": "75011",
+   "ville": "Paris",
+   "lat": 48.854506,
+   "lng": 2.37171,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Subway 47 Rue des Boulets",
+   "adresse": "47 Rue des Boulets",
+   "cp": "75011",
+   "ville": "Paris",
+   "lat": 48.852328,
+   "lng": 2.388813,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Subway 275 Avenue Daumesnil",
+   "adresse": "275 Avenue Daumesnil",
+   "cp": "75012",
+   "ville": "Paris",
+   "lat": 48.835916,
+   "lng": 2.406219,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Subway 7 Rue Michel Chasles",
+   "adresse": "7 Rue Michel Chasles",
+   "cp": "75012",
+   "ville": "Paris",
+   "lat": 48.846496,
+   "lng": 2.373717,
+   "source": "osm"
+  },
+  {
+   "nom": "Subway 85 Rue de Reuilly",
+   "adresse": "85 Rue de Reuilly",
+   "cp": "75012",
+   "ville": "Paris",
+   "lat": 48.844704,
+   "lng": 2.38988,
+   "source": "osm"
+  },
+  {
+   "nom": "Subway 1 Rue Primo Levi",
+   "adresse": "1 Rue Primo Levi",
+   "cp": "75013",
+   "ville": "Paris",
+   "lat": 48.831299,
+   "lng": 2.380598,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Subway 60 Avenue des Gobelins",
+   "adresse": "60 Avenue des Gobelins",
+   "cp": "75013",
+   "ville": "Paris",
+   "lat": 48.833427,
+   "lng": 2.353855,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Subway 81 Rue de Tolbiac",
+   "adresse": "81 Rue de Tolbiac",
+   "cp": "75013",
+   "ville": "Paris",
+   "lat": 48.827084,
+   "lng": 2.367725,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Subway 140 Avenue du Général Leclerc",
+   "adresse": "140 Avenue du Général Leclerc",
+   "cp": "75014",
+   "ville": "Paris",
+   "lat": 48.823558,
+   "lng": 2.325374,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Subway 85 Rue d'Alésia",
+   "adresse": "85 Rue d'Alésia",
+   "cp": "75014",
+   "ville": "Paris",
+   "lat": 48.827722,
+   "lng": 2.327519,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Subway 32 Boulevard de Vaugirard",
+   "adresse": "32 Boulevard de Vaugirard",
+   "cp": "75015",
+   "ville": "Paris",
+   "lat": 48.841447,
+   "lng": 2.317524,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Subway 39 Boulevard Pasteur",
+   "adresse": "39 Boulevard Pasteur",
+   "cp": "75015",
+   "ville": "Paris",
+   "lat": 48.842715,
+   "lng": 2.313221,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Subway 407 Rue de Vaugirard",
+   "adresse": "407 Rue de Vaugirard",
+   "cp": "75015",
+   "ville": "Paris",
+   "lat": 48.832865,
+   "lng": 2.288846,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Subway 5 Boulevard de Grenelle",
+   "adresse": "5 Boulevard de Grenelle",
+   "cp": "75015",
+   "ville": "Paris",
+   "lat": 48.85427,
+   "lng": 2.289359,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Subway 63 Boulevard de Grenelle",
+   "adresse": "63 Boulevard de Grenelle",
+   "cp": "75015",
+   "ville": "Paris",
+   "lat": 48.850801,
+   "lng": 2.293199,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Subway 63 Rue Fondary",
+   "adresse": "63 Rue Fondary",
+   "cp": "75015",
+   "ville": "Paris",
+   "lat": 48.846945,
+   "lng": 2.296375,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Subway 14 Avenue de Villiers",
+   "adresse": "14 Avenue de Villiers",
+   "cp": "75017",
+   "ville": "",
+   "lat": 48.881989,
+   "lng": 2.314129,
+   "source": "osm"
+  },
+  {
+   "nom": "Subway 47 Rue des Acacias",
+   "adresse": "47 Rue des Acacias",
+   "cp": "75017",
+   "ville": "Paris",
+   "lat": 48.878006,
+   "lng": 2.293431,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Subway 70 Avenue de Clichy",
+   "adresse": "70 Avenue de Clichy",
+   "cp": "75017",
+   "ville": "Paris",
+   "lat": 48.887904,
+   "lng": 2.325102,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Subway 2 Rue Houdon",
+   "adresse": "2 Rue Houdon",
+   "cp": "75018",
+   "ville": "Paris",
+   "lat": 48.882603,
+   "lng": 2.33816,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Subway 5 Rue Ordener",
+   "adresse": "5 Rue Ordener",
+   "cp": "75018",
+   "ville": "Paris",
+   "lat": 48.890157,
+   "lng": 2.358994,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Subway 1 Avenue Secrétan",
+   "adresse": "1 Avenue Secrétan",
+   "cp": "75019",
+   "ville": "Paris",
+   "lat": 48.882512,
+   "lng": 2.370628,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Subway 154 Rue de Belleville",
+   "adresse": "154 Rue de Belleville",
+   "cp": "75020",
+   "ville": "Paris",
+   "lat": 48.875369,
+   "lng": 2.390973,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Subway 218B Rue des Pyrénées",
+   "adresse": "218B Rue des Pyrénées",
+   "cp": "75020",
+   "ville": "Paris",
+   "lat": 48.866277,
+   "lng": 2.397596,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Subway 60 Rue de la Pompe",
+   "adresse": "60 Rue de la Pompe",
+   "cp": "75116",
+   "ville": "Paris",
+   "lat": 48.862317,
+   "lng": 2.276182,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Subway 2650 North Main Street",
+   "adresse": "2650 North Main Street",
+   "cp": "75460",
+   "ville": "Paris",
+   "lat": 33.689082,
+   "lng": -95.553674,
+   "source": "osm"
+  },
+  {
+   "nom": "Subway 3720 Bonham Street",
+   "adresse": "3720 Bonham Street",
+   "cp": "75460",
+   "ville": "Paris",
+   "lat": 33.661256,
+   "lng": -95.598167,
    "source": "osm"
   }
  ]
@@ -9410,5 +9784,521 @@ export const PRODUITS = [
   "prot": 0.0,
   "gluc": 13.2,
   "lip": 0.1
+ },
+ {
+  "id": "subw-brownie",
+  "enseigne": "subway",
+  "nom": "Brownie",
+  "categorie": "dessert",
+  "poids_g": null,
+  "kcal": 323.0,
+  "prot": null,
+  "gluc": null,
+  "lip": null,
+  "partiel": true
+ },
+ {
+  "id": "subw-b-uf-pastrami-sub-15-cm",
+  "enseigne": "subway",
+  "nom": "Bœuf Pastrami (SUB 15 cm)",
+  "categorie": "sandwich",
+  "poids_g": null,
+  "kcal": 278.0,
+  "prot": null,
+  "gluc": null,
+  "lip": null,
+  "partiel": true
+ },
+ {
+  "id": "subw-b-uf-pastrami-sub-30-cm",
+  "enseigne": "subway",
+  "nom": "Bœuf Pastrami (SUB 30 cm)",
+  "categorie": "sandwich",
+  "poids_g": null,
+  "kcal": 556.0,
+  "prot": null,
+  "gluc": null,
+  "lip": null,
+  "partiel": true
+ },
+ {
+  "id": "subw-chicken-bella-mozza-sub-15-cm",
+  "enseigne": "subway",
+  "nom": "Chicken Bella Mozza (SUB 15 cm)",
+  "categorie": "sandwich",
+  "poids_g": null,
+  "kcal": 397.0,
+  "prot": null,
+  "gluc": null,
+  "lip": null,
+  "partiel": true
+ },
+ {
+  "id": "subw-chicken-bella-mozza-sub-30-cm",
+  "enseigne": "subway",
+  "nom": "Chicken Bella Mozza (SUB 30 cm)",
+  "categorie": "sandwich",
+  "poids_g": null,
+  "kcal": 794.0,
+  "prot": null,
+  "gluc": null,
+  "lip": null,
+  "partiel": true
+ },
+ {
+  "id": "subw-cookie",
+  "enseigne": "subway",
+  "nom": "Cookie",
+  "categorie": "dessert",
+  "poids_g": null,
+  "kcal": 232.0,
+  "prot": null,
+  "gluc": null,
+  "lip": null,
+  "partiel": true
+ },
+ {
+  "id": "subw-crousti-chicken-x4",
+  "enseigne": "subway",
+  "nom": "Crousti Chicken x4",
+  "categorie": "poulet",
+  "poids_g": null,
+  "kcal": 199.0,
+  "prot": null,
+  "gluc": null,
+  "lip": null,
+  "partiel": true
+ },
+ {
+  "id": "subw-deli-b-m-t-sub-15-cm",
+  "enseigne": "subway",
+  "nom": "Deli B.M.T. (SUB 15 cm)",
+  "categorie": "sandwich",
+  "poids_g": null,
+  "kcal": 395.0,
+  "prot": null,
+  "gluc": null,
+  "lip": null,
+  "partiel": true
+ },
+ {
+  "id": "subw-deli-b-m-t-sub-30-cm",
+  "enseigne": "subway",
+  "nom": "Deli B.M.T. (SUB 30 cm)",
+  "categorie": "sandwich",
+  "poids_g": null,
+  "kcal": 790.0,
+  "prot": null,
+  "gluc": null,
+  "lip": null,
+  "partiel": true
+ },
+ {
+  "id": "subw-deli-melt-sub-15-cm",
+  "enseigne": "subway",
+  "nom": "Deli Melt (SUB 15 cm)",
+  "categorie": "sandwich",
+  "poids_g": null,
+  "kcal": 312.0,
+  "prot": null,
+  "gluc": null,
+  "lip": null,
+  "partiel": true
+ },
+ {
+  "id": "subw-deli-melt-sub-30-cm",
+  "enseigne": "subway",
+  "nom": "Deli Melt (SUB 30 cm)",
+  "categorie": "sandwich",
+  "poids_g": null,
+  "kcal": 624.0,
+  "prot": null,
+  "gluc": null,
+  "lip": null,
+  "partiel": true
+ },
+ {
+  "id": "subw-deli-pastrami-sub-15-cm",
+  "enseigne": "subway",
+  "nom": "Deli Pastrami (SUB 15 cm)",
+  "categorie": "sandwich",
+  "poids_g": null,
+  "kcal": 307.0,
+  "prot": null,
+  "gluc": null,
+  "lip": null,
+  "partiel": true
+ },
+ {
+  "id": "subw-deli-pastrami-sub-30-cm",
+  "enseigne": "subway",
+  "nom": "Deli Pastrami (SUB 30 cm)",
+  "categorie": "sandwich",
+  "poids_g": null,
+  "kcal": 614.0,
+  "prot": null,
+  "gluc": null,
+  "lip": null,
+  "partiel": true
+ },
+ {
+  "id": "subw-dinde-sub-15-cm",
+  "enseigne": "subway",
+  "nom": "Dinde (SUB 15 cm)",
+  "categorie": "sandwich",
+  "poids_g": null,
+  "kcal": 229.0,
+  "prot": null,
+  "gluc": null,
+  "lip": null,
+  "partiel": true
+ },
+ {
+  "id": "subw-dinde-sub-30-cm",
+  "enseigne": "subway",
+  "nom": "Dinde (SUB 30 cm)",
+  "categorie": "sandwich",
+  "poids_g": null,
+  "kcal": 458.0,
+  "prot": null,
+  "gluc": null,
+  "lip": null,
+  "partiel": true
+ },
+ {
+  "id": "subw-donut-chocolat",
+  "enseigne": "subway",
+  "nom": "Donut chocolat",
+  "categorie": "dessert",
+  "poids_g": null,
+  "kcal": 240.0,
+  "prot": null,
+  "gluc": null,
+  "lip": null,
+  "partiel": true
+ },
+ {
+  "id": "subw-donut-sucre",
+  "enseigne": "subway",
+  "nom": "Donut sucre",
+  "categorie": "dessert",
+  "poids_g": null,
+  "kcal": 201.0,
+  "prot": null,
+  "gluc": null,
+  "lip": null,
+  "partiel": true
+ },
+ {
+  "id": "subw-galette-de-legumes-vegan-sub-15-cm",
+  "enseigne": "subway",
+  "nom": "Galette de légumes végan (SUB 15 cm)",
+  "categorie": "sandwich",
+  "poids_g": null,
+  "kcal": 259.0,
+  "prot": null,
+  "gluc": null,
+  "lip": null,
+  "partiel": true
+ },
+ {
+  "id": "subw-galette-de-legumes-vegan-sub-30-cm",
+  "enseigne": "subway",
+  "nom": "Galette de légumes végan (SUB 30 cm)",
+  "categorie": "sandwich",
+  "poids_g": null,
+  "kcal": 518.0,
+  "prot": null,
+  "gluc": null,
+  "lip": null,
+  "partiel": true
+ },
+ {
+  "id": "subw-gauf-fries-100-g",
+  "enseigne": "subway",
+  "nom": "Gauf'fries 100 g",
+  "categorie": "accompagnement",
+  "poids_g": null,
+  "kcal": 184.0,
+  "prot": null,
+  "gluc": null,
+  "lip": null,
+  "partiel": true
+ },
+ {
+  "id": "subw-jambon-sub-15-cm",
+  "enseigne": "subway",
+  "nom": "Jambon (SUB 15 cm)",
+  "categorie": "sandwich",
+  "poids_g": null,
+  "kcal": 262.0,
+  "prot": null,
+  "gluc": null,
+  "lip": null,
+  "partiel": true
+ },
+ {
+  "id": "subw-jambon-sub-30-cm",
+  "enseigne": "subway",
+  "nom": "Jambon (SUB 30 cm)",
+  "categorie": "sandwich",
+  "poids_g": null,
+  "kcal": 524.0,
+  "prot": null,
+  "gluc": null,
+  "lip": null,
+  "partiel": true
+ },
+ {
+  "id": "subw-poulet-teriyaki-sub-15-cm",
+  "enseigne": "subway",
+  "nom": "Poulet Teriyaki (SUB 15 cm)",
+  "categorie": "sandwich",
+  "poids_g": null,
+  "kcal": 258.0,
+  "prot": null,
+  "gluc": null,
+  "lip": null,
+  "partiel": true
+ },
+ {
+  "id": "subw-poulet-teriyaki-sub-30-cm",
+  "enseigne": "subway",
+  "nom": "Poulet Teriyaki (SUB 30 cm)",
+  "categorie": "sandwich",
+  "poids_g": null,
+  "kcal": 516.0,
+  "prot": null,
+  "gluc": null,
+  "lip": null,
+  "partiel": true
+ },
+ {
+  "id": "subw-poulet-tikka-sub-15-cm",
+  "enseigne": "subway",
+  "nom": "Poulet Tikka (SUB 15 cm)",
+  "categorie": "sandwich",
+  "poids_g": null,
+  "kcal": 350.0,
+  "prot": null,
+  "gluc": null,
+  "lip": null,
+  "partiel": true
+ },
+ {
+  "id": "subw-poulet-tikka-sub-30-cm",
+  "enseigne": "subway",
+  "nom": "Poulet Tikka (SUB 30 cm)",
+  "categorie": "sandwich",
+  "poids_g": null,
+  "kcal": 700.0,
+  "prot": null,
+  "gluc": null,
+  "lip": null,
+  "partiel": true
+ },
+ {
+  "id": "subw-poulet-nature-sub-15-cm",
+  "enseigne": "subway",
+  "nom": "Poulet nature (SUB 15 cm)",
+  "categorie": "sandwich",
+  "poids_g": null,
+  "kcal": 318.0,
+  "prot": null,
+  "gluc": null,
+  "lip": null,
+  "partiel": true
+ },
+ {
+  "id": "subw-poulet-nature-sub-30-cm",
+  "enseigne": "subway",
+  "nom": "Poulet nature (SUB 30 cm)",
+  "categorie": "sandwich",
+  "poids_g": null,
+  "kcal": 636.0,
+  "prot": null,
+  "gluc": null,
+  "lip": null,
+  "partiel": true
+ },
+ {
+  "id": "subw-rostis-x4",
+  "enseigne": "subway",
+  "nom": "Röstis x4",
+  "categorie": "accompagnement",
+  "poids_g": null,
+  "kcal": 125.0,
+  "prot": null,
+  "gluc": null,
+  "lip": null,
+  "partiel": true
+ },
+ {
+  "id": "subw-steakhouse-melt-sub-15-cm",
+  "enseigne": "subway",
+  "nom": "Steakhouse Melt (SUB 15 cm)",
+  "categorie": "sandwich",
+  "poids_g": null,
+  "kcal": 362.0,
+  "prot": null,
+  "gluc": null,
+  "lip": null,
+  "partiel": true
+ },
+ {
+  "id": "subw-steakhouse-melt-sub-30-cm",
+  "enseigne": "subway",
+  "nom": "Steakhouse Melt (SUB 30 cm)",
+  "categorie": "sandwich",
+  "poids_g": null,
+  "kcal": 724.0,
+  "prot": null,
+  "gluc": null,
+  "lip": null,
+  "partiel": true
+ },
+ {
+  "id": "subw-subway-steak-cheese-sub-15-cm",
+  "enseigne": "subway",
+  "nom": "Subway Steak & Cheese (SUB 15 cm)",
+  "categorie": "sandwich",
+  "poids_g": null,
+  "kcal": 272.0,
+  "prot": null,
+  "gluc": null,
+  "lip": null,
+  "partiel": true
+ },
+ {
+  "id": "subw-subway-steak-cheese-sub-30-cm",
+  "enseigne": "subway",
+  "nom": "Subway Steak & Cheese (SUB 30 cm)",
+  "categorie": "sandwich",
+  "poids_g": null,
+  "kcal": 544.0,
+  "prot": null,
+  "gluc": null,
+  "lip": null,
+  "partiel": true
+ },
+ {
+  "id": "subw-supreme-steak-cheese-sub-15-cm",
+  "enseigne": "subway",
+  "nom": "Supreme Steak & Cheese (SUB 15 cm)",
+  "categorie": "sandwich",
+  "poids_g": null,
+  "kcal": 416.0,
+  "prot": null,
+  "gluc": null,
+  "lip": null,
+  "partiel": true
+ },
+ {
+  "id": "subw-supreme-steak-cheese-sub-30-cm",
+  "enseigne": "subway",
+  "nom": "Supreme Steak & Cheese (SUB 30 cm)",
+  "categorie": "sandwich",
+  "poids_g": null,
+  "kcal": 832.0,
+  "prot": null,
+  "gluc": null,
+  "lip": null,
+  "partiel": true
+ },
+ {
+  "id": "subw-texan-steakhouse-sub-15-cm",
+  "enseigne": "subway",
+  "nom": "Texan Steakhouse (SUB 15 cm)",
+  "categorie": "sandwich",
+  "poids_g": null,
+  "kcal": 434.0,
+  "prot": null,
+  "gluc": null,
+  "lip": null,
+  "partiel": true
+ },
+ {
+  "id": "subw-texan-steakhouse-sub-30-cm",
+  "enseigne": "subway",
+  "nom": "Texan Steakhouse (SUB 30 cm)",
+  "categorie": "sandwich",
+  "poids_g": null,
+  "kcal": 868.0,
+  "prot": null,
+  "gluc": null,
+  "lip": null,
+  "partiel": true
+ },
+ {
+  "id": "subw-thon-sub-15-cm",
+  "enseigne": "subway",
+  "nom": "Thon (SUB 15 cm)",
+  "categorie": "sandwich",
+  "poids_g": null,
+  "kcal": 407.0,
+  "prot": null,
+  "gluc": null,
+  "lip": null,
+  "partiel": true
+ },
+ {
+  "id": "subw-thon-sub-30-cm",
+  "enseigne": "subway",
+  "nom": "Thon (SUB 30 cm)",
+  "categorie": "sandwich",
+  "poids_g": null,
+  "kcal": 814.0,
+  "prot": null,
+  "gluc": null,
+  "lip": null,
+  "partiel": true
+ },
+ {
+  "id": "subw-veggie-delite-sub-15-cm",
+  "enseigne": "subway",
+  "nom": "Veggie Delite (SUB 15 cm)",
+  "categorie": "sandwich",
+  "poids_g": null,
+  "kcal": 276.0,
+  "prot": null,
+  "gluc": null,
+  "lip": null,
+  "partiel": true
+ },
+ {
+  "id": "subw-veggie-delite-sub-30-cm",
+  "enseigne": "subway",
+  "nom": "Veggie Delite (SUB 30 cm)",
+  "categorie": "sandwich",
+  "poids_g": null,
+  "kcal": 552.0,
+  "prot": null,
+  "gluc": null,
+  "lip": null,
+  "partiel": true
+ },
+ {
+  "id": "subw-veggie-quinoa-kale-sub-15-cm",
+  "enseigne": "subway",
+  "nom": "Veggie Quinoa Kale (SUB 15 cm)",
+  "categorie": "sandwich",
+  "poids_g": null,
+  "kcal": 393.0,
+  "prot": null,
+  "gluc": null,
+  "lip": null,
+  "partiel": true
+ },
+ {
+  "id": "subw-veggie-quinoa-kale-sub-30-cm",
+  "enseigne": "subway",
+  "nom": "Veggie Quinoa Kale (SUB 30 cm)",
+  "categorie": "sandwich",
+  "poids_g": null,
+  "kcal": 786.0,
+  "prot": null,
+  "gluc": null,
+  "lip": null,
+  "partiel": true
  }
 ];

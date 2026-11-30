@@ -95,7 +95,8 @@ rien dire.
 
 ## Ce qu'il y a dedans aujourd'hui
 
-**616 produits, 9 enseignes, niveau `officiel` partout.**
+**659 produits, 10 enseignes.** Niveau `officiel` partout, sauf Subway qui
+ne publie que ses calories et entre donc en `partiel`.
 
 | Enseigne | Produits | Source | Contrôle passé |
 |---|---:|---|---|
@@ -108,8 +109,9 @@ rien dire.
 | McDonald's | 31 | brochure nutritionnelle 2025 (PDF) | kcal produit = kcal/100 g x poids |
 | Five Guys | 25 | guide nutritionnel Five Guys France (PDF) | rapport kJ/kcal à 4,184 et recoupement 4-4-9 |
 | KFC | 9 | fiches produit kfc.fr | chaque ligne du tableau doit donner le même poids |
+| Subway | 43 | affiche nutritionnelle novembre 2026 (PDF) | **calories seules** : chaque chiffre de l'affiche doit retrouver son nom, sinon rien n'est publié |
 
-**286 adresses**, avec leurs coordonnées.
+**326 adresses**, avec leurs coordonnées.
 
 | Enseigne | Adresses | Relevées depuis |
 |---|---:|---|
@@ -121,6 +123,7 @@ rien dire.
 | Starbucks | 54 | OpenStreetMap + Base Adresse Nationale |
 | KFC | 19 | OpenStreetMap + Base Adresse Nationale |
 | Domino's Pizza | 17 | OpenStreetMap + Base Adresse Nationale |
+| Subway | 40 | OpenStreetMap + Base Adresse Nationale |
 | Five Guys | 11 | OpenStreetMap + Base Adresse Nationale |
 
 Le filtre par enseigne agit sur les deux listes en même temps : choisir Pokawa
@@ -132,7 +135,8 @@ Et aussi :
   l'objectif, 1,6 ou 2 g de protéines par kilo).
 - Le moteur de swap, en deux temps : **au même comptoir**, puis **en changeant
   d'enseigne**, avec la distance jusqu'à l'autre enseigne.
-- Filtre par enseigne et par catégorie, recherche sur les 598 produits mangeables.
+- Filtre par enseigne et par catégorie, recherche sur les 641 produits mangeables, classement au rendement
+  protéique sur les 598 dont les protéines sont publiées.
 - Le classement par rendement protéique.
 - Carte Leaflet servie depuis le projet, pas depuis un CDN : l'app ne dépend de
   personne pour s'ouvrir. En mode sombre les tuiles sont inversées plutôt que de
@@ -163,6 +167,33 @@ Le but n'est pas d'avoir beaucoup de produits, c'est de n'en avoir aucun de faux
   à 480 kcal là où 100 g x poids donne 410).
 - **Partout** : un produit sans protéines publiées, ou à zéro calorie, n'entre
   pas dans le classement.
+
+### L'enseigne qui ne publie que ses calories
+
+**Subway** ne publie ni protéines, ni glucides, ni lipides : une affiche avec
+des kcal et une lettre Nutri-Score, et c'est tout. Ses 43 lignes entrent donc
+en `partiel`. Concrètement, dans l'app :
+
+- elles apparaissent sur la carte et au comptoir, avec leurs calories et la
+  mention **« protéines non publiées »** sur chaque ligne ;
+- elles ne sont **jamais** proposées comme alternative dans un swap ;
+- elles ne sont pas dans le classement au rendement protéique, et quand on
+  filtre sur Subway l'app écrit pourquoi au lieu d'afficher une liste vide ;
+- au comptoir, faute de protéines à classer, les plats sont triés du moins
+  cher au plus cher en calories.
+
+Leur affiche est une affiche, pas un tableau : les noms, les valeurs et les
+listes d'ingrédients sont posés à des endroits qui n'ont rien à voir avec
+l'ordre de lecture, et le texte extrait sort mélangé. On lit donc les
+coordonnées de chaque morceau et on recolle par la géométrie. La garantie est
+là : le script compte d'abord tous les « NNN Kcal » de l'affiche, puis
+vérifie qu'il a su donner un nom à chacun. S'il en reste un seul sans nom, ou
+si deux produits se retrouvent avec le même, il s'arrête au lieu de publier un
+chiffre rangé en face du mauvais produit. 25 chiffres relus sur 25.
+
+Les SUB 30 cm viennent de leur propre consigne, écrite sur l'affiche :
+« Doubler les valeurs Kcal pour une portion SUB 30cm ». Ce n'est pas une
+estimation de notre part, c'est la règle que Subway donne.
 
 ### Les chiffres qui n'étaient pas où on les cherchait
 
@@ -346,6 +377,7 @@ outils/parse_pokawa.py     Pokawa
 outils/parse_fiveguys.py   Five Guys, depuis leur PDF
 outils/parse_starbucks.py  Starbucks, depuis leur PDF
 outils/parse_dominos.py    Domino's, depuis la capture de leur app de commande
+outils/parse_subway.py     Subway, depuis les coordonnées de leur affiche PDF
 outils/sources/            les JSON vérifiés, un par enseigne + adresses.json
 outils/sources/brut/       les pages relevées sur les sites, pour pouvoir relancer
 ```

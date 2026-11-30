@@ -27,6 +27,7 @@ MARQUES = {
     'Starbucks Coffee': 'starbucks',
     "Domino's Pizza": 'dominos',
     "Domino's": 'dominos',
+    'Subway': 'subway',
 }
 
 IDF = re.compile(r'^(75|77|78|91|92|93|94|95)')
@@ -99,7 +100,7 @@ def extrait(elements):
         nom = propre(t.get('name')) or propre(t.get('brand'))
         # « McDonald's » tout seul ne distingue pas 82 restaurants : on ajoute
         # la rue, qui est ce qu'on cherche de toute facon.
-        if nom.lower() in ('mcdonald\'s', 'mcdonalds', 'kfc', 'starbucks', "domino's", "domino's pizza",
+        if nom.lower() in ('mcdonald\'s', 'mcdonalds', 'kfc', 'starbucks', "domino's", "domino's pizza", 'subway',
                            'starbucks coffee', 'five guys'):
             nom = '%s %s' % (nom, r)
         sortie.setdefault(cle, []).append(dict(
