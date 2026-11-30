@@ -2,6 +2,9 @@
 
 > Tu es où ? Voilà où manger à côté, et quoi y prendre.
 
+**En ligne : https://zolomach.github.io/swap/**
+Ajoute-la à ton écran d'accueil, elle s'ouvre en plein écran comme une app.
+
 Application pour les gens qui s'entraînent et qui doivent manger dehors sans
 casser leurs macros. L'app te localise, te sort les comptoirs autour de toi dont
 les macros sont connues, et te dit quoi y prendre selon ce qu'il te reste
@@ -223,6 +226,18 @@ Un mail au restaurant marche souvent mieux qu'on croit : un établissement qui
 affiche ses macros le fait pour attirer exactement cette clientèle, donc il
 envoie son tableau volontiers.
 
+## Mise en ligne
+
+GitHub Pages, branche `main`, racine du dépôt, HTTPS forcé. Un `git push` suffit,
+le site se reconstruit tout seul en une minute.
+
+```powershell
+git add -A; git commit -m "ce que j ai change"; git push
+```
+
+L'icône de l'écran d'accueil est dans `icones/`, générée par un script sans
+bibliothèque d'images. Sans elle, iOS colle une capture de la page à la place.
+
 ## Structure
 
 ```
@@ -231,6 +246,7 @@ app.css                    tokens de design (repris d'Assietto)
 app.js                     position, carte, comptoirs autour, objectifs, swap
 data.js                    la base, générée puis vérifiée - ne pas éditer
 manifest.json              PWA
+icones/                    l icone de l ecran d accueil, 180 / 192 / 512
 vendor/leaflet.js          Leaflet 1.9.4, servi depuis le projet
 vendor/leaflet.css         idem
 outils/build-data.py       fusionne les sources en data.js
@@ -253,8 +269,6 @@ douces, mode sombre écrit dès le départ.
 
 ## Ce qui reste à faire
 
-- [ ] **Mettre l'app en ligne en HTTPS**, sans quoi la position ne marchera
-      jamais sur téléphone
 - [ ] Les adresses McDonald's et KFC : leurs sites bloquent la lecture
       automatique, il faudra une autre source ou un relevé à la main
 - [ ] Le reste de la carte KFC : leur site coupe les requêtes, il faut y
