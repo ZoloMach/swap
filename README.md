@@ -124,7 +124,7 @@ Et aussi :
 - Carte Leaflet servie depuis le projet, pas depuis un CDN : l'app ne dépend de
   personne pour s'ouvrir. En mode sombre les tuiles sont inversées plutôt que de
   balancer un écran blanc dans la figure.
-- Thème clair et sombre, PWA installable.
+- Thème clair et sombre, PWA installable, et elle marche sans réseau.
 
 **Ce que la position devient.** Elle ne part sur aucun serveur à nous : les
 distances sont calculées dans la page, il n'y a pas de serveur. Seule nuance
@@ -226,6 +226,32 @@ Un mail au restaurant marche souvent mieux qu'on croit : un établissement qui
 affiche ses macros le fait pour attirer exactement cette clientèle, donc il
 envoie son tableau volontiers.
 
+## Hors ligne
+
+L'app est faite pour servir sans réseau, parce qu'un sous-sol de centre
+commercial n'a pas de 4G et c'est exactement là qu'on cherche quoi manger.
+
+| Sans connexion | Ça marche ? |
+|---|---|
+| Ouvrir l'app | oui, tout est dans le téléphone |
+| Les 336 produits et leurs macros | oui,  est en cache |
+| Les 110 adresses et les distances | oui |
+| Le GPS et le suivi en direct | oui — le GPS parle aux satellites, pas au réseau |
+| Le moteur de swap, les objectifs | oui |
+| Le fond de carte | seulement les quartiers déjà ouverts |
+
+Un service worker () met l'app, les données, Leaflet et les polices dans
+le téléphone à la première visite. Les tuiles de carte déjà vues sont gardées
+aussi, 400 au maximum, les plus anciennes sont jetées. Un quartier jamais ouvert
+restera gris : on ne télécharge pas la carte de Paris en douce, et l'app le dit
+à l'écran au lieu de laisser croire à une panne.
+
+Les polices sont dans , pas chez Google : une app ouverte sans réseau
+qui perd sa typographie, c'est la moitié de son identité en moins.
+
+**En publiant une mise à jour, change  en haut de .** Sinon les
+téléphones continueront de servir les anciens fichiers depuis leur cache.
+
 ## Mise en ligne
 
 GitHub Pages, branche `main`, racine du dépôt, HTTPS forcé. Un `git push` suffit,
@@ -246,6 +272,9 @@ app.css                    tokens de design (repris d'Assietto)
 app.js                     position, carte, comptoirs autour, objectifs, swap
 data.js                    la base, générée puis vérifiée - ne pas éditer
 manifest.json              PWA
+sw.js                      le cache hors ligne - changer VERSION a chaque mise a jour
+polices/                   Plus Jakarta Sans et Sora, servies depuis le projet
+polices.css                les @font-face qui vont avec
 icones/                    l icone de l ecran d accueil, 180 / 192 / 512
 vendor/leaflet.js          Leaflet 1.9.4, servi depuis le projet
 vendor/leaflet.css         idem

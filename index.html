@@ -11,9 +11,8 @@
 <link rel="manifest" href="manifest.json" />
 <link rel="apple-touch-icon" href="icones/icone-180.png" />
 <link rel="icon" type="image/png" href="icones/icone-192.png" />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Sora:wght@600;700;800&display=swap" rel="stylesheet" />
+<!-- Les polices sont dans le projet : l app doit s ouvrir sans reseau. -->
+<link rel="stylesheet" href="polices.css" />
 <link rel="stylesheet" href="vendor/leaflet.css" />
 <link rel="stylesheet" href="app.css" />
 <title>Swap</title>
@@ -69,6 +68,7 @@
     <h2 class="block-title">Tu es où ?</h2>
     <p class="block-sub" id="autour-sub">—</p>
     <div id="geo"></div>
+    <div id="horsligne" class="horsligne" hidden></div>
     <div id="carte" class="carte"></div>
     <div id="autour" class="adresses"></div>
   </section>

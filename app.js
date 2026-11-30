@@ -823,6 +823,28 @@ function rendreAutour() {
   });
 }
 
+/* ── Sans reseau ─────────────────────────────────────────── */
+
+// Le GPS n a pas besoin d internet, il parle aux satellites. Les macros et les
+// adresses sont deja dans le telephone. Seul le fond de carte vient du reseau :
+// on le dit, plutot que de laisser croire a une panne.
+function rendreReseau() {
+  const el = $('horsligne');
+  if (!el) return;
+  el.hidden = navigator.onLine;
+  el.innerHTML = navigator.onLine ? '' : `Pas de connexion. Les macros, les adresses,
+    les distances et le GPS marchent quand même : tout est déjà dans le téléphone.
+    Seul le fond de carte manquera là où tu n'es jamais allé.`;
+}
+
+addEventListener('online', rendreReseau);
+addEventListener('offline', rendreReseau);
+
+// Le service worker garde l app et ses donnees dans le telephone.
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register('sw.js').catch(() => {});
+}
+
 /* ── Pied : sources ───────────────────────────────────────────────────── */
 
 $('footer-src').innerHTML = Object.keys(SOURCES).map((k) => {
@@ -843,5 +865,6 @@ rendreSwap();
 rendreFiltres();
 rendreClassement();
 rendreAutour();
+rendreReseau();
 demarrerGeo();
 if (!profil) ouvrirProfil();
