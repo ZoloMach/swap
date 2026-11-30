@@ -234,22 +234,22 @@ commercial n'a pas de 4G et c'est exactement là qu'on cherche quoi manger.
 | Sans connexion | Ça marche ? |
 |---|---|
 | Ouvrir l'app | oui, tout est dans le téléphone |
-| Les 336 produits et leurs macros | oui,  est en cache |
+| Les 336 produits et leurs macros | oui, `data.js` est en cache |
 | Les 110 adresses et les distances | oui |
 | Le GPS et le suivi en direct | oui — le GPS parle aux satellites, pas au réseau |
 | Le moteur de swap, les objectifs | oui |
 | Le fond de carte | seulement les quartiers déjà ouverts |
 
-Un service worker () met l'app, les données, Leaflet et les polices dans
+Un service worker (`sw.js`) met l'app, les données, Leaflet et les polices dans
 le téléphone à la première visite. Les tuiles de carte déjà vues sont gardées
 aussi, 400 au maximum, les plus anciennes sont jetées. Un quartier jamais ouvert
 restera gris : on ne télécharge pas la carte de Paris en douce, et l'app le dit
 à l'écran au lieu de laisser croire à une panne.
 
-Les polices sont dans , pas chez Google : une app ouverte sans réseau
+Les polices sont dans `polices/`, pas chez Google : une app ouverte sans réseau
 qui perd sa typographie, c'est la moitié de son identité en moins.
 
-**En publiant une mise à jour, change  en haut de .** Sinon les
+**En publiant une mise à jour, change `VERSION` en haut de `sw.js`.** Sinon les
 téléphones continueront de servir les anciens fichiers depuis leur cache.
 
 ## Mise en ligne
