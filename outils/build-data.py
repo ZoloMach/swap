@@ -43,6 +43,17 @@ SOURCES = {
         document='Fiches produit exki.com, valeurs macro-nutritionnelles',
         url='https://www.exki.com/fr/menu', verifie_le=AUJ,
         controle="colonne total recoupee avec colonne 100 g x poids net"),
+    'fiveguys': dict(
+        enseigne='Five Guys', niveau='officiel',
+        document='Guide nutritionnel Five Guys France (PDF du site), edition 2026-09-22',
+        url='https://www.fiveguys.fr/informations-nutritionnelles-et-allergies/', verifie_le=AUJ,
+        controle='rapport kJ/kcal a 4,184 et recoupement energie/macros (4-4-9)'),
+    'starbucks': dict(
+        enseigne='Starbucks', niveau='officiel',
+        document='Brochure "Food Nutritional Information" Starbucks France, edition Holiday 2026',
+        url='https://www.starbucks.fr/nutrition', verifie_le=AUJ,
+        controle='valeurs /100 g x poids de portion publie, rapport kJ/kcal a 4,184'
+                 ' et recoupement energie/macros (4-4-9)'),
     'pokawa': dict(
         enseigne='Pokawa', niveau='officiel',
         document='Carte pokawa.com, calories et macros par recette',
@@ -57,10 +68,13 @@ ENSEIGNES = {
     'cojean':     dict(nom='Cojean',      couleur='#0F87D2'),
     'exki':       dict(nom='EXKi',        couleur='#8CC63F'),
     'pokawa':     dict(nom='Pokawa',      couleur='#F2A33C'),
+    'fiveguys':   dict(nom='Five Guys',   couleur='#ED1C24'),
+    'starbucks':  dict(nom='Starbucks',   couleur='#00704A'),
 }
 
 # ── categories ────────────────────────────────────────────────────────────
 REGLES = [
+    ('accompagnement',  r'arachide|\(1 galette\)|\(1 tranche\)|^oeuf$|pain a h|pain a hot'),
     ('sauce',           r'\bsauce\b|ketchup|mayonnaise|moutarde|andalouse'),
     ('boisson',         r'coca|pepsi|fanta|sprite|orangina|oasis|lipton|vittel|perrier|badoit|evian|volvic'
                         r'|\bjus\b|smoothie|citronnade|kombucha|\bshot\b|milkshake|creamy shake|\bshake\b'
@@ -82,7 +96,8 @@ REGLES = [
                         r'|double cheese bacon|king bacon|tortilla cheese'),
     ('poulet',          r'poulet|chicken|nugget|tender|wings|krunch|krunchy|crispy|colonel|boxmaster'
                         r'|tower|chili cheese|veggie'),
-    ('sandwich',        r'sandwich|wrap|banh mi|toast|panini|croque'),
+    ('sandwich',        r'sandwich|wrap|banh mi|toast|panini|croque|hot dog|cheese dog'
+                        r'|bacon dog|blt|grilled cheese'),
     ('plat',            r'soupe|lasagne|quiche|pâtes|pasta|risotto|barlisotto|polenta|empanada'
                         r'|feuilleté|cacio e pepe|curry|spaghetti|soba|tabloul|taboul|rigatoni|bufala'),
     ('accompagnement',  r'frite|fries|potatoes|chips|cobette|salade verte|p’tit|p\'tit|concombre'
@@ -90,7 +105,16 @@ REGLES = [
 ]
 
 
+CATEGORIES = ('sandwich', 'salade', 'bowl', 'burger', 'poulet', 'poisson', 'plat',
+              'petit-dejeuner', 'dessert', 'boisson', 'sauce', 'accompagnement')
+
+
 def categorie(nom, cat_src=None):
+    # Quand la source donne le rayon exact de sa propre carte, il gagne : un
+    # « Muffin oeuf bacon » rangé par Starbucks dans ses sandwichs n'est pas un
+    # dessert, même si son nom commence par muffin.
+    if cat_src in CATEGORIES:
+        return cat_src
     n = nom.lower()
     for cat, pat in REGLES:
         if re.search(pat, n):
@@ -173,7 +197,16 @@ for r in jload('cojean.json'):
 for r in jload('exki.json'):
     ajoute('exki', r['nom'], r['kcal'], r['prot'], r['gluc'], r['lip'], r['poids'], r.get('categorie'))
 
-# ── Pokawa (pas de poids publie) ──────────────────────────────────────────
+# ── Five Guys ──────────────────────────────────────────────────
+for r in jload('fiveguys.json'):
+    ajoute('fiveguys', r['nom'], r['kcal'], r['prot'], r['gluc'], r['lip'])
+
+# ── Starbucks (categorie donnee par les rayons de leur propre brochure) ───
+for r in jload('starbucks.json'):
+    ajoute('starbucks', r['nom'], r['kcal'], r['prot'], r['gluc'], r['lip'],
+           r['poids'], r['cat'])
+
+# ── Pokawa (pas de poids publie) ───────────────────────────────────────────────────────────────────
 for r in jload('pokawa.json'):
     ajoute('pokawa', r['nom'], r['kcal'], r['prot'], r['gluc'], r['lip'], None)
 

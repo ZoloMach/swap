@@ -22,6 +22,9 @@ BRUT = os.path.join(DEST, 'brut')
 MARQUES = {
     "McDonald's": 'mcdonalds',
     'KFC': 'kfc',
+    'Five Guys': 'fiveguys',
+    'Starbucks': 'starbucks',
+    'Starbucks Coffee': 'starbucks',
 }
 
 IDF = re.compile(r'^(75|77|78|91|92|93|94|95)')
@@ -94,7 +97,8 @@ def extrait(elements):
         nom = propre(t.get('name')) or propre(t.get('brand'))
         # « McDonald's » tout seul ne distingue pas 82 restaurants : on ajoute
         # la rue, qui est ce qu'on cherche de toute facon.
-        if nom.lower() in ('mcdonald\'s', 'mcdonalds', 'kfc'):
+        if nom.lower() in ('mcdonald\'s', 'mcdonalds', 'kfc', 'starbucks',
+                           'starbucks coffee', 'five guys'):
             nom = '%s %s' % (nom, r)
         sortie.setdefault(cle, []).append(dict(
             nom=nom, adresse=r, cp=cp,

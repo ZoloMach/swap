@@ -1,0 +1,177 @@
+[
+ {
+  "nom": "Bacon (1 tranche)",
+  "kcal": 78.0,
+  "prot": 6.0,
+  "gluc": 2.0,
+  "lip": 5.5
+ },
+ {
+  "nom": "Steak de boeuf (1 galette)",
+  "kcal": 195.0,
+  "prot": 18.0,
+  "gluc": 0.0,
+  "lip": 14.0
+ },
+ {
+  "nom": "Hot Dog (la saucisse)",
+  "kcal": 192.0,
+  "prot": 11.0,
+  "gluc": 4.0,
+  "lip": 15.0
+ },
+ {
+  "nom": "Pain a hamburger",
+  "kcal": 238.0,
+  "prot": 1.0,
+  "gluc": 38.0,
+  "lip": 7.5
+ },
+ {
+  "nom": "Frites Mini",
+  "kcal": 350.0,
+  "prot": 4.0,
+  "gluc": 37.0,
+  "lip": 21.0
+ },
+ {
+  "nom": "Frites Grande",
+  "kcal": 1509.0,
+  "prot": 14.0,
+  "gluc": 162.0,
+  "lip": 89.0
+ },
+ {
+  "nom": "Loaded Fries",
+  "kcal": 751.0,
+  "prot": 14.0,
+  "gluc": 77.0,
+  "lip": 41.0
+ },
+ {
+  "nom": "Loaded Cajun Fries",
+  "kcal": 771.0,
+  "prot": 15.0,
+  "gluc": 79.0,
+  "lip": 42.0
+ },
+ {
+  "nom": "Base du Milkshake",
+  "kcal": 625.0,
+  "prot": 7.8,
+  "gluc": 75.0,
+  "lip": 33.0
+ },
+ {
+  "nom": "Hamburger",
+  "kcal": 666.0,
+  "prot": 42.0,
+  "gluc": 35.0,
+  "lip": 39.0
+ },
+ {
+  "nom": "Little Hamburger",
+  "kcal": 457.0,
+  "prot": 24.0,
+  "gluc": 35.0,
+  "lip": 24.0
+ },
+ {
+  "nom": "Cheeseburger",
+  "kcal": 801.0,
+  "prot": 50.0,
+  "gluc": 39.0,
+  "lip": 49.0
+ },
+ {
+  "nom": "Little Cheeseburger",
+  "kcal": 506.0,
+  "prot": 27.0,
+  "gluc": 39.0,
+  "lip": 27.0
+ },
+ {
+  "nom": "Bacon Burger",
+  "kcal": 734.0,
+  "prot": 49.0,
+  "gluc": 36.0,
+  "lip": 43.0
+ },
+ {
+  "nom": "Little Bacon Burger",
+  "kcal": 510.0,
+  "prot": 28.0,
+  "gluc": 36.0,
+  "lip": 27.0
+ },
+ {
+  "nom": "Bacon Cheeseburger",
+  "kcal": 870.0,
+  "prot": 56.0,
+  "gluc": 37.0,
+  "lip": 55.0
+ },
+ {
+  "nom": "Little Bacon Cheeseburger",
+  "kcal": 566.0,
+  "prot": 32.0,
+  "gluc": 36.0,
+  "lip": 32.0
+ },
+ {
+  "nom": "All Beef Hot Dog",
+  "kcal": 477.0,
+  "prot": 18.0,
+  "gluc": 35.0,
+  "lip": 29.0
+ },
+ {
+  "nom": "Cheese Dog",
+  "kcal": 549.0,
+  "prot": 22.0,
+  "gluc": 39.0,
+  "lip": 34.0
+ },
+ {
+  "nom": "Bacon Dog",
+  "kcal": 559.0,
+  "prot": 23.0,
+  "gluc": 38.0,
+  "lip": 35.0
+ },
+ {
+  "nom": "Bacon Cheese Dog",
+  "kcal": 603.0,
+  "prot": 28.0,
+  "gluc": 36.0,
+  "lip": 38.0
+ },
+ {
+  "nom": "Grilled Cheese",
+  "kcal": 434.0,
+  "prot": 2.0,
+  "gluc": 42.0,
+  "lip": 24.0
+ },
+ {
+  "nom": "BLT",
+  "kcal": 652.0,
+  "prot": 22.0,
+  "gluc": 45.0,
+  "lip": 41.0
+ },
+ {
+  "nom": "Arachides en vrac",
+  "kcal": 594.0,
+  "prot": 25.0,
+  "gluc": 25.0,
+  "lip": 43.0
+ },
+ {
+  "nom": "Base du Milkshake, Little",
+  "kcal": 313.0,
+  "prot": 3.9,
+  "gluc": 37.0,
+  "lip": 17.0
+ }
+]

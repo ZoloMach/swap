@@ -45,6 +45,22 @@ export const SOURCES = {
   "verifie_le": "2026-11-30",
   "controle": "colonne total recoupee avec colonne 100 g x poids net"
  },
+ "fiveguys": {
+  "enseigne": "Five Guys",
+  "niveau": "officiel",
+  "document": "Guide nutritionnel Five Guys France (PDF du site), edition 2026-09-22",
+  "url": "https://www.fiveguys.fr/informations-nutritionnelles-et-allergies/",
+  "verifie_le": "2026-11-30",
+  "controle": "rapport kJ/kcal a 4,184 et recoupement energie/macros (4-4-9)"
+ },
+ "starbucks": {
+  "enseigne": "Starbucks",
+  "niveau": "officiel",
+  "document": "Brochure \"Food Nutritional Information\" Starbucks France, edition Holiday 2026",
+  "url": "https://www.starbucks.fr/nutrition",
+  "verifie_le": "2026-11-30",
+  "controle": "valeurs /100 g x poids de portion publie, rapport kJ/kcal a 4,184 et recoupement energie/macros (4-4-9)"
+ },
  "pokawa": {
   "enseigne": "Pokawa",
   "niveau": "officiel",
@@ -79,6 +95,14 @@ export const ENSEIGNES = {
  "pokawa": {
   "nom": "Pokawa",
   "couleur": "#F2A33C"
+ },
+ "fiveguys": {
+  "nom": "Five Guys",
+  "couleur": "#ED1C24"
+ },
+ "starbucks": {
+  "nom": "Starbucks",
+  "couleur": "#00704A"
  }
 };
 
@@ -1819,6 +1843,595 @@ export const ADRESSES = {
    "lat": 48.867061,
    "lng": 2.383616,
    "source": "osm+ban"
+  }
+ ],
+ "fiveguys": [
+  {
+   "nom": "Five Guys",
+   "adresse": "42 Cour Saint-Émilion",
+   "cp": "",
+   "ville": "",
+   "lat": 48.833258,
+   "lng": 2.3869,
+   "source": "osm"
+  },
+  {
+   "nom": "Five Guys",
+   "adresse": "2 Boulevard Haussmann",
+   "cp": "",
+   "ville": "",
+   "lat": 48.872222,
+   "lng": 2.339722,
+   "source": "osm"
+  },
+  {
+   "nom": "Five Guys",
+   "adresse": "81 Boulevard de Clichy",
+   "cp": "",
+   "ville": "",
+   "lat": 48.883678,
+   "lng": 2.328501,
+   "source": "osm"
+  },
+  {
+   "nom": "Five Guys Opéra",
+   "adresse": "17 Boulevard des Capucines",
+   "cp": "",
+   "ville": "",
+   "lat": 48.870349,
+   "lng": 2.331704,
+   "source": "osm"
+  },
+  {
+   "nom": "Five Guys",
+   "adresse": "24 Rue Berger",
+   "cp": "75001",
+   "ville": "Paris",
+   "lat": 48.860948,
+   "lng": 2.347379,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Five Guys",
+   "adresse": "184 Rue du Temple",
+   "cp": "75003",
+   "ville": "Paris",
+   "lat": 48.867037,
+   "lng": 2.363297,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Five Guys",
+   "adresse": "49 Avenue des Champs Élysées",
+   "cp": "75008",
+   "ville": "Paris",
+   "lat": 48.870032,
+   "lng": 2.305585,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Five Guys",
+   "adresse": "3 Place Blanche",
+   "cp": "75009",
+   "ville": "Paris",
+   "lat": 48.883444,
+   "lng": 2.332514,
+   "source": "osm"
+  },
+  {
+   "nom": "Five Guys",
+   "adresse": "46 Rue de la Chaussée d'Antin",
+   "cp": "75009",
+   "ville": "Paris",
+   "lat": 48.873756,
+   "lng": 2.333102,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Five Guys",
+   "adresse": "6 Place Napoléon III",
+   "cp": "75010",
+   "ville": "Paris",
+   "lat": 48.880113,
+   "lng": 2.355144,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Five Guys",
+   "adresse": "5 Rue du Faubourg Saint-Antoine",
+   "cp": "75011",
+   "ville": "Paris",
+   "lat": 48.853106,
+   "lng": 2.37083,
+   "source": "osm"
+  }
+ ],
+ "starbucks": [
+  {
+   "nom": "Starbucks 1-7 Rue Pierre Lescot",
+   "adresse": "1-7 Rue Pierre Lescot",
+   "cp": "",
+   "ville": "",
+   "lat": 48.861565,
+   "lng": 2.347216,
+   "source": "osm"
+  },
+  {
+   "nom": "Starbucks 11 Boulevard de Sébastopol",
+   "adresse": "11 Boulevard de Sébastopol",
+   "cp": "",
+   "ville": "",
+   "lat": 48.858958,
+   "lng": 2.348178,
+   "source": "osm"
+  },
+  {
+   "nom": "Starbucks 162 Rue du Faubourg Saint-Honoré",
+   "adresse": "162 Rue du Faubourg Saint-Honoré",
+   "cp": "",
+   "ville": "",
+   "lat": 48.873401,
+   "lng": 2.309807,
+   "source": "osm"
+  },
+  {
+   "nom": "Starbucks 28 Avenue de l'Opéra",
+   "adresse": "28 Avenue de l'Opéra",
+   "cp": "",
+   "ville": "Paris",
+   "lat": 48.867317,
+   "lng": 2.334015,
+   "source": "osm"
+  },
+  {
+   "nom": "Starbucks Avenue de Wagram",
+   "adresse": "Avenue de Wagram",
+   "cp": "",
+   "ville": "",
+   "lat": 48.876163,
+   "lng": 2.296464,
+   "source": "osm"
+  },
+  {
+   "nom": "Starbucks Boulevard Saint-Michel",
+   "adresse": "Boulevard Saint-Michel",
+   "cp": "",
+   "ville": "",
+   "lat": 48.851942,
+   "lng": 2.34369,
+   "source": "osm"
+  },
+  {
+   "nom": "Starbucks 1 Place de la Rotonde",
+   "adresse": "1 Place de la Rotonde",
+   "cp": "75001",
+   "ville": "Paris",
+   "lat": 48.862427,
+   "lng": 2.344171,
+   "source": "osm"
+  },
+  {
+   "nom": "Starbucks 12S1 Place du Carrousel",
+   "adresse": "12S1 Place du Carrousel",
+   "cp": "75001",
+   "ville": "Paris",
+   "lat": 48.86188,
+   "lng": 2.334472,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Starbucks 2 Rue de l'Échelle",
+   "adresse": "2 Rue de l'Échelle",
+   "cp": "75001",
+   "ville": "Paris",
+   "lat": 48.863396,
+   "lng": 2.334135,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Starbucks 32 Rue Berger",
+   "adresse": "32 Rue Berger",
+   "cp": "75001",
+   "ville": "Paris",
+   "lat": 48.861583,
+   "lng": 2.346431,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Starbucks 77 Rue Rambuteau",
+   "adresse": "77 Rue Rambuteau",
+   "cp": "75001",
+   "ville": "Paris",
+   "lat": 48.862034,
+   "lng": 2.349544,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Starbucks Passage de la Canopée",
+   "adresse": "Passage de la Canopée",
+   "cp": "75001",
+   "ville": "Paris 1er Arrondissement",
+   "lat": 48.86149,
+   "lng": 2.346218,
+   "source": "osm"
+  },
+  {
+   "nom": "Starbucks 21 Rue des Petits Carreaux",
+   "adresse": "21 Rue des Petits Carreaux",
+   "cp": "75002",
+   "ville": "Paris",
+   "lat": 48.867175,
+   "lng": 2.347154,
+   "source": "osm"
+  },
+  {
+   "nom": "Starbucks 3 Boulevard des Capucines",
+   "adresse": "3 Boulevard des Capucines",
+   "cp": "75002",
+   "ville": "Paris",
+   "lat": 48.87069,
+   "lng": 2.333564,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Starbucks 7 Boulevard Poissonnière",
+   "adresse": "7 Boulevard Poissonnière",
+   "cp": "75002",
+   "ville": "Paris",
+   "lat": 48.870652,
+   "lng": 2.346893,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Starbucks 10 Rue de Rivoli",
+   "adresse": "10 Rue de Rivoli",
+   "cp": "75004",
+   "ville": "Paris",
+   "lat": 48.85549,
+   "lng": 2.360529,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Starbucks 32 Rue Quincampoix",
+   "adresse": "32 Rue Quincampoix",
+   "cp": "75004",
+   "ville": "Paris",
+   "lat": 48.860442,
+   "lng": 2.350354,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Starbucks 4 Rue du Renard",
+   "adresse": "4 Rue du Renard",
+   "cp": "75004",
+   "ville": "Paris",
+   "lat": 48.85785,
+   "lng": 2.351837,
+   "source": "osm"
+  },
+  {
+   "nom": "Starbucks 118 Rue Monge",
+   "adresse": "118 Rue Monge",
+   "cp": "75005",
+   "ville": "",
+   "lat": 48.838941,
+   "lng": 2.35063,
+   "source": "osm"
+  },
+  {
+   "nom": "Starbucks 24 Boulevard Saint-Michel",
+   "adresse": "24 Boulevard Saint-Michel",
+   "cp": "75006",
+   "ville": "Paris",
+   "lat": 48.851002,
+   "lng": 2.342682,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Starbucks 91 Boulevard Saint-Germain",
+   "adresse": "91 Boulevard Saint-Germain",
+   "cp": "75006",
+   "ville": "Paris",
+   "lat": 48.851965,
+   "lng": 2.339466,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Starbucks 88B Rue Saint-Dominique",
+   "adresse": "88B Rue Saint-Dominique",
+   "cp": "75007",
+   "ville": "Paris",
+   "lat": 48.859481,
+   "lng": 2.305981,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Starbucks 43 Rue Pasquier",
+   "adresse": "43 Rue Pasquier",
+   "cp": "75008",
+   "ville": "Paris",
+   "lat": 48.875376,
+   "lng": 2.323651,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Starbucks 78 Avenue des Champs Élysées",
+   "adresse": "78 Avenue des Champs Élysées",
+   "cp": "75008",
+   "ville": "Paris",
+   "lat": 48.871463,
+   "lng": 2.304426,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Starbucks 9 Rue d'Amsterdam",
+   "adresse": "9 Rue d'Amsterdam",
+   "cp": "75008",
+   "ville": "Paris",
+   "lat": 48.876425,
+   "lng": 2.326741,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Starbucks 18 Boulevard Montmartre",
+   "adresse": "18 Boulevard Montmartre",
+   "cp": "75009",
+   "ville": "Paris",
+   "lat": 48.87205,
+   "lng": 2.340708,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Starbucks 32 Boulevard Haussmann",
+   "adresse": "32 Boulevard Haussmann",
+   "cp": "75009",
+   "ville": "Paris",
+   "lat": 48.872926,
+   "lng": 2.334658,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Starbucks 4 Rue de Sèze",
+   "adresse": "4 Rue de Sèze",
+   "cp": "75009",
+   "ville": "Paris",
+   "lat": 48.870221,
+   "lng": 2.327432,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Starbucks 47 Passage du Havre",
+   "adresse": "47 Passage du Havre",
+   "cp": "75009",
+   "ville": "Paris",
+   "lat": 48.87512,
+   "lng": 2.327194,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Starbucks 5 Place Blanche",
+   "adresse": "5 Place Blanche",
+   "cp": "75009",
+   "ville": "Paris",
+   "lat": 48.883542,
+   "lng": 2.332095,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Starbucks 67 Rue la Fayette",
+   "adresse": "67 Rue la Fayette",
+   "cp": "75009",
+   "ville": "Paris",
+   "lat": 48.876179,
+   "lng": 2.344528,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Starbucks 10 Place Napoléon III",
+   "adresse": "10 Place Napoléon III",
+   "cp": "75010",
+   "ville": "Paris",
+   "lat": 48.880288,
+   "lng": 2.354299,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Starbucks 189 Rue du Faubourg Saint-Denis",
+   "adresse": "189 Rue du Faubourg Saint-Denis",
+   "cp": "75010",
+   "ville": "Paris",
+   "lat": 48.881685,
+   "lng": 2.3579,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Starbucks 2 Place de la République",
+   "adresse": "2 Place de la République",
+   "cp": "75011",
+   "ville": "Paris",
+   "lat": 48.866329,
+   "lng": 2.365122,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Starbucks 29 Rue du Faubourg Saint-Antoine",
+   "adresse": "29 Rue du Faubourg Saint-Antoine",
+   "cp": "75011",
+   "ville": "Paris",
+   "lat": 48.852629,
+   "lng": 2.371713,
+   "source": "osm"
+  },
+  {
+   "nom": "Starbucks 211 Rue de Bercy",
+   "adresse": "211 Rue de Bercy",
+   "cp": "75012",
+   "ville": "Paris",
+   "lat": 48.845174,
+   "lng": 2.371122,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Starbucks 28 Rue de Châlon",
+   "adresse": "28 Rue de Châlon",
+   "cp": "75012",
+   "ville": "Paris",
+   "lat": 48.844306,
+   "lng": 2.37646,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Starbucks 38P4 Rue de Châlon",
+   "adresse": "38P4 Rue de Châlon",
+   "cp": "75012",
+   "ville": "Paris",
+   "lat": 48.844907,
+   "lng": 2.376079,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Starbucks 4 Place Félix Éboué",
+   "adresse": "4 Place Félix Éboué",
+   "cp": "75012",
+   "ville": "",
+   "lat": 48.839263,
+   "lng": 2.39517,
+   "source": "osm"
+  },
+  {
+   "nom": "Starbucks 5 Rue de l'Ambroisie",
+   "adresse": "5 Rue de l'Ambroisie",
+   "cp": "75012",
+   "ville": "Paris",
+   "lat": 48.833869,
+   "lng": 2.386087,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Starbucks 6 Place Louis Armand",
+   "adresse": "6 Place Louis Armand",
+   "cp": "75012",
+   "ville": "Paris",
+   "lat": 48.84472,
+   "lng": 2.373654,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Starbucks 107 Avenue de France",
+   "adresse": "107 Avenue de France",
+   "cp": "75013",
+   "ville": "Paris",
+   "lat": 48.829903,
+   "lng": 2.376943,
+   "source": "osm"
+  },
+  {
+   "nom": "Starbucks 30 Avenue d'Italie",
+   "adresse": "30 Avenue d'Italie",
+   "cp": "75013",
+   "ville": "Paris",
+   "lat": 48.829505,
+   "lng": 2.354978,
+   "source": "osm"
+  },
+  {
+   "nom": "Starbucks 70 Boulevard du Montparnasse",
+   "adresse": "70 Boulevard du Montparnasse",
+   "cp": "75014",
+   "ville": "Paris",
+   "lat": 48.843341,
+   "lng": 2.324867,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Starbucks 22 Place Raoul Dautry",
+   "adresse": "22 Place Raoul Dautry",
+   "cp": "75015",
+   "ville": "Paris",
+   "lat": 48.841071,
+   "lng": 2.320505,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Starbucks 297 Rue de Vaugirard",
+   "adresse": "297 Rue de Vaugirard",
+   "cp": "75015",
+   "ville": "Paris",
+   "lat": 48.839089,
+   "lng": 2.300297,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Starbucks 43 Avenue Félix Faure",
+   "adresse": "43 Avenue Félix Faure",
+   "cp": "75015",
+   "ville": "Paris",
+   "lat": 48.840891,
+   "lng": 2.287724,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Starbucks 85 Rue Saint-Charles",
+   "adresse": "85 Rue Saint-Charles",
+   "cp": "75015",
+   "ville": "Paris",
+   "lat": 48.847009,
+   "lng": 2.286073,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Starbucks Avenue de la Motte-Picquet",
+   "adresse": "Avenue de la Motte-Picquet",
+   "cp": "75015",
+   "ville": "Paris",
+   "lat": 48.849459,
+   "lng": 2.298112,
+   "source": "osm"
+  },
+  {
+   "nom": "Starbucks 2T Place de la Porte Maillot",
+   "adresse": "2T Place de la Porte Maillot",
+   "cp": "75017",
+   "ville": "Paris",
+   "lat": 48.878599,
+   "lng": 2.283367,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Starbucks Rue Norvins",
+   "adresse": "Rue Norvins",
+   "cp": "75018",
+   "ville": "Paris",
+   "lat": 48.88681,
+   "lng": 2.340625,
+   "source": "osm"
+  },
+  {
+   "nom": "Starbucks 90 Avenue Victor Hugo",
+   "adresse": "90 Avenue Victor Hugo",
+   "cp": "75116",
+   "ville": "Paris",
+   "lat": 48.869218,
+   "lng": 2.283986,
+   "source": "osm"
+  },
+  {
+   "nom": "Starbucks 2610 North Main Street",
+   "adresse": "2610 North Main Street",
+   "cp": "75460",
+   "ville": "Paris",
+   "lat": 33.688262,
+   "lng": -95.553661,
+   "source": "osm"
+  },
+  {
+   "nom": "Starbucks 3855 Northeast Loop 286",
+   "adresse": "3855 Northeast Loop 286",
+   "cp": "75460",
+   "ville": "Paris",
+   "lat": 33.662802,
+   "lng": -95.509322,
+   "source": "osm"
   }
  ]
 };
@@ -4509,6 +5122,281 @@ export const PRODUITS = [
   "lip": 0.0
  },
  {
+  "id": "five-steak-de-boeuf-1-galette",
+  "enseigne": "fiveguys",
+  "nom": "Steak de boeuf (1 galette)",
+  "categorie": "accompagnement",
+  "poids_g": null,
+  "kcal": 195.0,
+  "prot": 18.0,
+  "gluc": 0.0,
+  "lip": 14.0
+ },
+ {
+  "id": "five-bacon-1-tranche",
+  "enseigne": "fiveguys",
+  "nom": "Bacon (1 tranche)",
+  "categorie": "accompagnement",
+  "poids_g": null,
+  "kcal": 78.0,
+  "prot": 6.0,
+  "gluc": 2.0,
+  "lip": 5.5
+ },
+ {
+  "id": "five-bacon-burger",
+  "enseigne": "fiveguys",
+  "nom": "Bacon Burger",
+  "categorie": "burger",
+  "poids_g": null,
+  "kcal": 734.0,
+  "prot": 49.0,
+  "gluc": 36.0,
+  "lip": 43.0
+ },
+ {
+  "id": "five-bacon-cheeseburger",
+  "enseigne": "fiveguys",
+  "nom": "Bacon Cheeseburger",
+  "categorie": "burger",
+  "poids_g": null,
+  "kcal": 870.0,
+  "prot": 56.0,
+  "gluc": 37.0,
+  "lip": 55.0
+ },
+ {
+  "id": "five-hamburger",
+  "enseigne": "fiveguys",
+  "nom": "Hamburger",
+  "categorie": "burger",
+  "poids_g": null,
+  "kcal": 666.0,
+  "prot": 42.0,
+  "gluc": 35.0,
+  "lip": 39.0
+ },
+ {
+  "id": "five-cheeseburger",
+  "enseigne": "fiveguys",
+  "nom": "Cheeseburger",
+  "categorie": "burger",
+  "poids_g": null,
+  "kcal": 801.0,
+  "prot": 50.0,
+  "gluc": 39.0,
+  "lip": 49.0
+ },
+ {
+  "id": "five-hot-dog-la-saucisse",
+  "enseigne": "fiveguys",
+  "nom": "Hot Dog (la saucisse)",
+  "categorie": "sandwich",
+  "poids_g": null,
+  "kcal": 192.0,
+  "prot": 11.0,
+  "gluc": 4.0,
+  "lip": 15.0
+ },
+ {
+  "id": "five-little-bacon-cheeseburger",
+  "enseigne": "fiveguys",
+  "nom": "Little Bacon Cheeseburger",
+  "categorie": "burger",
+  "poids_g": null,
+  "kcal": 566.0,
+  "prot": 32.0,
+  "gluc": 36.0,
+  "lip": 32.0
+ },
+ {
+  "id": "five-little-bacon-burger",
+  "enseigne": "fiveguys",
+  "nom": "Little Bacon Burger",
+  "categorie": "burger",
+  "poids_g": null,
+  "kcal": 510.0,
+  "prot": 28.0,
+  "gluc": 36.0,
+  "lip": 27.0
+ },
+ {
+  "id": "five-little-cheeseburger",
+  "enseigne": "fiveguys",
+  "nom": "Little Cheeseburger",
+  "categorie": "burger",
+  "poids_g": null,
+  "kcal": 506.0,
+  "prot": 27.0,
+  "gluc": 39.0,
+  "lip": 27.0
+ },
+ {
+  "id": "five-little-hamburger",
+  "enseigne": "fiveguys",
+  "nom": "Little Hamburger",
+  "categorie": "burger",
+  "poids_g": null,
+  "kcal": 457.0,
+  "prot": 24.0,
+  "gluc": 35.0,
+  "lip": 24.0
+ },
+ {
+  "id": "five-bacon-cheese-dog",
+  "enseigne": "fiveguys",
+  "nom": "Bacon Cheese Dog",
+  "categorie": "sandwich",
+  "poids_g": null,
+  "kcal": 603.0,
+  "prot": 28.0,
+  "gluc": 36.0,
+  "lip": 38.0
+ },
+ {
+  "id": "five-arachides-en-vrac",
+  "enseigne": "fiveguys",
+  "nom": "Arachides en vrac",
+  "categorie": "accompagnement",
+  "poids_g": null,
+  "kcal": 594.0,
+  "prot": 25.0,
+  "gluc": 25.0,
+  "lip": 43.0
+ },
+ {
+  "id": "five-bacon-dog",
+  "enseigne": "fiveguys",
+  "nom": "Bacon Dog",
+  "categorie": "sandwich",
+  "poids_g": null,
+  "kcal": 559.0,
+  "prot": 23.0,
+  "gluc": 38.0,
+  "lip": 35.0
+ },
+ {
+  "id": "five-cheese-dog",
+  "enseigne": "fiveguys",
+  "nom": "Cheese Dog",
+  "categorie": "sandwich",
+  "poids_g": null,
+  "kcal": 549.0,
+  "prot": 22.0,
+  "gluc": 39.0,
+  "lip": 34.0
+ },
+ {
+  "id": "five-all-beef-hot-dog",
+  "enseigne": "fiveguys",
+  "nom": "All Beef Hot Dog",
+  "categorie": "sandwich",
+  "poids_g": null,
+  "kcal": 477.0,
+  "prot": 18.0,
+  "gluc": 35.0,
+  "lip": 29.0
+ },
+ {
+  "id": "five-blt",
+  "enseigne": "fiveguys",
+  "nom": "BLT",
+  "categorie": "autre",
+  "poids_g": null,
+  "kcal": 652.0,
+  "prot": 22.0,
+  "gluc": 45.0,
+  "lip": 41.0
+ },
+ {
+  "id": "five-loaded-cajun-fries",
+  "enseigne": "fiveguys",
+  "nom": "Loaded Cajun Fries",
+  "categorie": "accompagnement",
+  "poids_g": null,
+  "kcal": 771.0,
+  "prot": 15.0,
+  "gluc": 79.0,
+  "lip": 42.0
+ },
+ {
+  "id": "five-loaded-fries",
+  "enseigne": "fiveguys",
+  "nom": "Loaded Fries",
+  "categorie": "accompagnement",
+  "poids_g": null,
+  "kcal": 751.0,
+  "prot": 14.0,
+  "gluc": 77.0,
+  "lip": 41.0
+ },
+ {
+  "id": "five-base-du-milkshake",
+  "enseigne": "fiveguys",
+  "nom": "Base du Milkshake",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 625.0,
+  "prot": 7.8,
+  "gluc": 75.0,
+  "lip": 33.0
+ },
+ {
+  "id": "five-base-du-milkshake-little",
+  "enseigne": "fiveguys",
+  "nom": "Base du Milkshake, Little",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 313.0,
+  "prot": 3.9,
+  "gluc": 37.0,
+  "lip": 17.0
+ },
+ {
+  "id": "five-frites-mini",
+  "enseigne": "fiveguys",
+  "nom": "Frites Mini",
+  "categorie": "accompagnement",
+  "poids_g": null,
+  "kcal": 350.0,
+  "prot": 4.0,
+  "gluc": 37.0,
+  "lip": 21.0
+ },
+ {
+  "id": "five-frites-grande",
+  "enseigne": "fiveguys",
+  "nom": "Frites Grande",
+  "categorie": "accompagnement",
+  "poids_g": null,
+  "kcal": 1509.0,
+  "prot": 14.0,
+  "gluc": 162.0,
+  "lip": 89.0
+ },
+ {
+  "id": "five-grilled-cheese",
+  "enseigne": "fiveguys",
+  "nom": "Grilled Cheese",
+  "categorie": "sandwich",
+  "poids_g": null,
+  "kcal": 434.0,
+  "prot": 2.0,
+  "gluc": 42.0,
+  "lip": 24.0
+ },
+ {
+  "id": "five-pain-a-hamburger",
+  "enseigne": "fiveguys",
+  "nom": "Pain a hamburger",
+  "categorie": "accompagnement",
+  "poids_g": null,
+  "kcal": 238.0,
+  "prot": 1.0,
+  "gluc": 38.0,
+  "lip": 7.5
+ },
+ {
   "id": "kfc-5-tenders",
   "enseigne": "kfc",
   "nom": "5 Tenders®",
@@ -5550,5 +6438,863 @@ export const PRODUITS = [
   "prot": 17.0,
   "gluc": 112.0,
   "lip": 32.0
+ },
+ {
+  "id": "star-yaourt-proteine-stracciatella",
+  "enseigne": "starbucks",
+  "nom": "Yaourt proteine stracciatella",
+  "categorie": "dessert",
+  "poids_g": 170.0,
+  "kcal": 138.0,
+  "prot": 13.6,
+  "gluc": 18.7,
+  "lip": 1.7
+ },
+ {
+  "id": "star-mini-sandwich-thon",
+  "enseigne": "starbucks",
+  "nom": "Mini sandwich thon",
+  "categorie": "sandwich",
+  "poids_g": 50.0,
+  "kcal": 102.0,
+  "prot": 7.8,
+  "gluc": 12.1,
+  "lip": 2.5
+ },
+ {
+  "id": "star-yaourt-proteine-pistache",
+  "enseigne": "starbucks",
+  "nom": "Yaourt proteine pistache",
+  "categorie": "dessert",
+  "poids_g": 170.0,
+  "kcal": 187.0,
+  "prot": 13.6,
+  "gluc": 23.8,
+  "lip": 3.4
+ },
+ {
+  "id": "star-mini-sandwich-iberique",
+  "enseigne": "starbucks",
+  "nom": "Mini sandwich iberique",
+  "categorie": "sandwich",
+  "poids_g": 45.0,
+  "kcal": 170.0,
+  "prot": 12.2,
+  "gluc": 10.1,
+  "lip": 9.0
+ },
+ {
+  "id": "star-toastie-dinde",
+  "enseigne": "starbucks",
+  "nom": "Toastie dinde",
+  "categorie": "sandwich",
+  "poids_g": 200.0,
+  "kcal": 456.0,
+  "prot": 30.0,
+  "gluc": 38.0,
+  "lip": 19.6
+ },
+ {
+  "id": "star-mini-sandwich-dinde",
+  "enseigne": "starbucks",
+  "nom": "Mini sandwich dinde",
+  "categorie": "sandwich",
+  "poids_g": 70.0,
+  "kcal": 156.0,
+  "prot": 10.2,
+  "gluc": 13.9,
+  "lip": 6.3
+ },
+ {
+  "id": "star-toastie-jambon-fromage",
+  "enseigne": "starbucks",
+  "nom": "Toastie jambon fromage",
+  "categorie": "sandwich",
+  "poids_g": 185.0,
+  "kcal": 401.0,
+  "prot": 23.7,
+  "gluc": 25.9,
+  "lip": 16.6
+ },
+ {
+  "id": "star-toastie-poulet-cajun",
+  "enseigne": "starbucks",
+  "nom": "Toastie poulet cajun",
+  "categorie": "sandwich",
+  "poids_g": 165.0,
+  "kcal": 363.0,
+  "prot": 19.8,
+  "gluc": 39.6,
+  "lip": 12.5
+ },
+ {
+  "id": "star-focaccia-primi-dinde",
+  "enseigne": "starbucks",
+  "nom": "Focaccia Primi dinde",
+  "categorie": "sandwich",
+  "poids_g": 175.0,
+  "kcal": 411.0,
+  "prot": 19.8,
+  "gluc": 31.5,
+  "lip": 22.8
+ },
+ {
+  "id": "star-muffin-oeuf-bacon",
+  "enseigne": "starbucks",
+  "nom": "Muffin oeuf bacon",
+  "categorie": "sandwich",
+  "poids_g": 130.0,
+  "kcal": 351.0,
+  "prot": 16.9,
+  "gluc": 26.0,
+  "lip": 19.5
+ },
+ {
+  "id": "star-mini-sandwich-saumon",
+  "enseigne": "starbucks",
+  "nom": "Mini sandwich saumon",
+  "categorie": "sandwich",
+  "poids_g": 50.0,
+  "kcal": 138.0,
+  "prot": 6.6,
+  "gluc": 13.0,
+  "lip": 6.7
+ },
+ {
+  "id": "star-panini-poulet-cheddar",
+  "enseigne": "starbucks",
+  "nom": "Panini poulet cheddar",
+  "categorie": "sandwich",
+  "poids_g": 195.0,
+  "kcal": 464.0,
+  "prot": 22.0,
+  "gluc": 50.7,
+  "lip": 17.6
+ },
+ {
+  "id": "star-toastie-cinq-fromages",
+  "enseigne": "starbucks",
+  "nom": "Toastie cinq fromages",
+  "categorie": "sandwich",
+  "poids_g": 155.0,
+  "kcal": 375.0,
+  "prot": 17.7,
+  "gluc": 24.8,
+  "lip": 15.5
+ },
+ {
+  "id": "star-yaourt-saveur-fraise",
+  "enseigne": "starbucks",
+  "nom": "Yaourt saveur fraise",
+  "categorie": "boisson",
+  "poids_g": 100.0,
+  "kcal": 60.0,
+  "prot": 2.8,
+  "gluc": 10.0,
+  "lip": 0.8
+ },
+ {
+  "id": "star-muffin-oeuf-avocat",
+  "enseigne": "starbucks",
+  "nom": "Muffin oeuf avocat",
+  "categorie": "sandwich",
+  "poids_g": 125.0,
+  "kcal": 292.0,
+  "prot": 12.4,
+  "gluc": 27.1,
+  "lip": 15.0
+ },
+ {
+  "id": "star-panini-tomate-mozzarella",
+  "enseigne": "starbucks",
+  "nom": "Panini tomate mozzarella",
+  "categorie": "sandwich",
+  "poids_g": 180.0,
+  "kcal": 504.0,
+  "prot": 20.2,
+  "gluc": 57.6,
+  "lip": 21.6
+ },
+ {
+  "id": "star-croque-monsieur",
+  "enseigne": "starbucks",
+  "nom": "Croque monsieur",
+  "categorie": "sandwich",
+  "poids_g": 145.0,
+  "kcal": 510.0,
+  "prot": 20.3,
+  "gluc": 24.6,
+  "lip": 36.2
+ },
+ {
+  "id": "star-croissant-brioche-jambon-fromage",
+  "enseigne": "starbucks",
+  "nom": "Croissant brioche jambon fromage",
+  "categorie": "sandwich",
+  "poids_g": 120.0,
+  "kcal": 349.0,
+  "prot": 13.6,
+  "gluc": 50.3,
+  "lip": 10.1
+ },
+ {
+  "id": "star-oeufs-brouilles-fromage",
+  "enseigne": "starbucks",
+  "nom": "Oeufs brouilles fromage",
+  "categorie": "sandwich",
+  "poids_g": 170.0,
+  "kcal": 532.0,
+  "prot": 18.7,
+  "gluc": 3.2,
+  "lip": 49.3
+ },
+ {
+  "id": "star-oeufs-brouilles-bacon",
+  "enseigne": "starbucks",
+  "nom": "Oeufs brouilles bacon",
+  "categorie": "sandwich",
+  "poids_g": 170.0,
+  "kcal": 510.0,
+  "prot": 17.0,
+  "gluc": 3.2,
+  "lip": 47.6
+ },
+ {
+  "id": "star-bagel-beurre-de-cacahuete",
+  "enseigne": "starbucks",
+  "nom": "Bagel beurre de cacahuete",
+  "categorie": "petit-dejeuner",
+  "poids_g": 85.0,
+  "kcal": 335.0,
+  "prot": 11.0,
+  "gluc": 42.5,
+  "lip": 12.8
+ },
+ {
+  "id": "star-bagel-nature",
+  "enseigne": "starbucks",
+  "nom": "Bagel nature",
+  "categorie": "petit-dejeuner",
+  "poids_g": 70.0,
+  "kcal": 238.0,
+  "prot": 7.7,
+  "gluc": 39.2,
+  "lip": 4.9
+ },
+ {
+  "id": "star-focaccia-veggie",
+  "enseigne": "starbucks",
+  "nom": "Focaccia veggie",
+  "categorie": "sandwich",
+  "poids_g": 135.0,
+  "kcal": 325.0,
+  "prot": 10.4,
+  "gluc": 37.8,
+  "lip": 14.8
+ },
+ {
+  "id": "star-poke-bowl",
+  "enseigne": "starbucks",
+  "nom": "Poke Bowl",
+  "categorie": "bowl",
+  "poids_g": 340.0,
+  "kcal": 551.0,
+  "prot": 16.7,
+  "gluc": 74.8,
+  "lip": 19.0
+ },
+ {
+  "id": "star-buddha-bowl-vegetarien",
+  "enseigne": "starbucks",
+  "nom": "Buddha Bowl vegetarien",
+  "categorie": "bowl",
+  "poids_g": 340.0,
+  "kcal": 670.0,
+  "prot": 19.0,
+  "gluc": 44.2,
+  "lip": 44.2
+ },
+ {
+  "id": "star-bagel-confiture-de-fraise",
+  "enseigne": "starbucks",
+  "nom": "Bagel confiture de fraise",
+  "categorie": "petit-dejeuner",
+  "poids_g": 85.0,
+  "kcal": 275.0,
+  "prot": 7.7,
+  "gluc": 48.5,
+  "lip": 5.1
+ },
+ {
+  "id": "star-barre-pistache",
+  "enseigne": "starbucks",
+  "nom": "Barre pistache",
+  "categorie": "dessert",
+  "poids_g": 40.0,
+  "kcal": 216.0,
+  "prot": 5.5,
+  "gluc": 17.4,
+  "lip": 12.4
+ },
+ {
+  "id": "star-pancakes",
+  "enseigne": "starbucks",
+  "nom": "Pancakes",
+  "categorie": "petit-dejeuner",
+  "poids_g": 120.0,
+  "kcal": 358.0,
+  "prot": 8.0,
+  "gluc": 43.2,
+  "lip": 16.8
+ },
+ {
+  "id": "star-cinnamon-roll",
+  "enseigne": "starbucks",
+  "nom": "Cinnamon roll",
+  "categorie": "dessert",
+  "poids_g": 110.0,
+  "kcal": 382.0,
+  "prot": 8.1,
+  "gluc": 58.3,
+  "lip": 12.1
+ },
+ {
+  "id": "star-pain-au-chocolat",
+  "enseigne": "starbucks",
+  "nom": "Pain au chocolat",
+  "categorie": "petit-dejeuner",
+  "poids_g": 90.0,
+  "kcal": 364.0,
+  "prot": 7.5,
+  "gluc": 38.7,
+  "lip": 19.8
+ },
+ {
+  "id": "star-carre-pistache",
+  "enseigne": "starbucks",
+  "nom": "Carre pistache",
+  "categorie": "dessert",
+  "poids_g": 90.0,
+  "kcal": 343.0,
+  "prot": 6.9,
+  "gluc": 36.9,
+  "lip": 18.0
+ },
+ {
+  "id": "star-croissant",
+  "enseigne": "starbucks",
+  "nom": "Croissant",
+  "categorie": "petit-dejeuner",
+  "poids_g": 70.0,
+  "kcal": 279.0,
+  "prot": 5.6,
+  "gluc": 28.0,
+  "lip": 15.4
+ },
+ {
+  "id": "star-tiramisu",
+  "enseigne": "starbucks",
+  "nom": "Tiramisu",
+  "categorie": "dessert",
+  "poids_g": 90.0,
+  "kcal": 228.0,
+  "prot": 4.5,
+  "gluc": 18.0,
+  "lip": 15.3
+ },
+ {
+  "id": "star-cake-banane",
+  "enseigne": "starbucks",
+  "nom": "Cake banane",
+  "categorie": "dessert",
+  "poids_g": 90.0,
+  "kcal": 347.0,
+  "prot": 6.4,
+  "gluc": 36.0,
+  "lip": 19.8
+ },
+ {
+  "id": "star-donut-bearista",
+  "enseigne": "starbucks",
+  "nom": "Donut Bearista",
+  "categorie": "dessert",
+  "poids_g": 53.0,
+  "kcal": 228.0,
+  "prot": 4.2,
+  "gluc": 19.1,
+  "lip": 14.8
+ },
+ {
+  "id": "star-pyramide-pistache",
+  "enseigne": "starbucks",
+  "nom": "Pyramide pistache",
+  "categorie": "dessert",
+  "poids_g": 85.0,
+  "kcal": 353.0,
+  "prot": 6.5,
+  "gluc": 33.1,
+  "lip": 21.2
+ },
+ {
+  "id": "star-muffin-myrtille",
+  "enseigne": "starbucks",
+  "nom": "Muffin myrtille",
+  "categorie": "dessert",
+  "poids_g": 130.0,
+  "kcal": 434.0,
+  "prot": 7.8,
+  "gluc": 58.5,
+  "lip": 18.2
+ },
+ {
+  "id": "star-cake-citron",
+  "enseigne": "starbucks",
+  "nom": "Cake citron",
+  "categorie": "dessert",
+  "poids_g": 115.0,
+  "kcal": 394.0,
+  "prot": 6.9,
+  "gluc": 52.9,
+  "lip": 17.2
+ },
+ {
+  "id": "star-barre-noisette",
+  "enseigne": "starbucks",
+  "nom": "Barre noisette",
+  "categorie": "dessert",
+  "poids_g": 40.0,
+  "kcal": 232.0,
+  "prot": 4.0,
+  "gluc": 15.2,
+  "lip": 16.8
+ },
+ {
+  "id": "star-jus-d-orange-33-cl",
+  "enseigne": "starbucks",
+  "nom": "Jus d orange 33 cl",
+  "categorie": "boisson",
+  "poids_g": 300.0,
+  "kcal": 105.0,
+  "prot": 1.8,
+  "gluc": 24.0,
+  "lip": 0.0
+ },
+ {
+  "id": "star-muffin-double-chocolat",
+  "enseigne": "starbucks",
+  "nom": "Muffin double chocolat",
+  "categorie": "dessert",
+  "poids_g": 130.0,
+  "kcal": 490.0,
+  "prot": 7.9,
+  "gluc": 63.7,
+  "lip": 22.1
+ },
+ {
+  "id": "star-muffin-pepites-de-chocolat",
+  "enseigne": "starbucks",
+  "nom": "Muffin pepites de chocolat",
+  "categorie": "dessert",
+  "poids_g": 130.0,
+  "kcal": 490.0,
+  "prot": 7.7,
+  "gluc": 65.0,
+  "lip": 22.1
+ },
+ {
+  "id": "star-paille-cookie",
+  "enseigne": "starbucks",
+  "nom": "Paille cookie",
+  "categorie": "dessert",
+  "poids_g": 20.0,
+  "kcal": 90.0,
+  "prot": 1.4,
+  "gluc": 15.2,
+  "lip": 2.6
+ },
+ {
+  "id": "star-pyramide-noisette",
+  "enseigne": "starbucks",
+  "nom": "Pyramide noisette",
+  "categorie": "dessert",
+  "poids_g": 85.0,
+  "kcal": 337.0,
+  "prot": 5.1,
+  "gluc": 38.2,
+  "lip": 17.9
+ },
+ {
+  "id": "star-smoothie-fruits-rouges-33-cl",
+  "enseigne": "starbucks",
+  "nom": "Smoothie fruits rouges 33 cl",
+  "categorie": "boisson",
+  "poids_g": 300.0,
+  "kcal": 159.0,
+  "prot": 2.4,
+  "gluc": 36.0,
+  "lip": 1.5
+ },
+ {
+  "id": "star-cheesecake-nature",
+  "enseigne": "starbucks",
+  "nom": "Cheesecake nature",
+  "categorie": "dessert",
+  "poids_g": 95.0,
+  "kcal": 322.0,
+  "prot": 4.8,
+  "gluc": 31.4,
+  "lip": 19.0
+ },
+ {
+  "id": "star-cake-caramel-vanille",
+  "enseigne": "starbucks",
+  "nom": "Cake caramel vanille",
+  "categorie": "dessert",
+  "poids_g": 100.0,
+  "kcal": 411.0,
+  "prot": 6.1,
+  "gluc": 44.0,
+  "lip": 23.0
+ },
+ {
+  "id": "star-cookie-tout-chocolat",
+  "enseigne": "starbucks",
+  "nom": "Cookie tout chocolat",
+  "categorie": "dessert",
+  "poids_g": 130.0,
+  "kcal": 584.0,
+  "prot": 8.6,
+  "gluc": 74.1,
+  "lip": 27.3
+ },
+ {
+  "id": "star-brownie",
+  "enseigne": "starbucks",
+  "nom": "Brownie",
+  "categorie": "dessert",
+  "poids_g": 90.0,
+  "kcal": 366.0,
+  "prot": 5.2,
+  "gluc": 43.9,
+  "lip": 18.1
+ },
+ {
+  "id": "star-cheesecake-banane-caramelisee",
+  "enseigne": "starbucks",
+  "nom": "Cheesecake banane caramelisee",
+  "categorie": "dessert",
+  "poids_g": 95.0,
+  "kcal": 338.0,
+  "prot": 4.8,
+  "gluc": 35.1,
+  "lip": 19.0
+ },
+ {
+  "id": "star-cheesecake-framboise",
+  "enseigne": "starbucks",
+  "nom": "Cheesecake framboise",
+  "categorie": "dessert",
+  "poids_g": 95.0,
+  "kcal": 346.0,
+  "prot": 4.8,
+  "gluc": 37.0,
+  "lip": 19.0
+ },
+ {
+  "id": "star-cookie-pepites-de-chocolat",
+  "enseigne": "starbucks",
+  "nom": "Cookie pepites de chocolat",
+  "categorie": "dessert",
+  "poids_g": 130.0,
+  "kcal": 592.0,
+  "prot": 8.2,
+  "gluc": 78.0,
+  "lip": 27.0
+ },
+ {
+  "id": "star-donut-sucre-cristal",
+  "enseigne": "starbucks",
+  "nom": "Donut sucre Cristal",
+  "categorie": "dessert",
+  "poids_g": 65.0,
+  "kcal": 292.0,
+  "prot": 4.0,
+  "gluc": 29.2,
+  "lip": 16.9
+ },
+ {
+  "id": "star-cookie-chocolat-blanc",
+  "enseigne": "starbucks",
+  "nom": "Cookie chocolat blanc",
+  "categorie": "dessert",
+  "poids_g": 130.0,
+  "kcal": 604.0,
+  "prot": 7.9,
+  "gluc": 74.4,
+  "lip": 30.3
+ },
+ {
+  "id": "star-cake-carotte",
+  "enseigne": "starbucks",
+  "nom": "Cake carotte",
+  "categorie": "dessert",
+  "poids_g": 100.0,
+  "kcal": 409.0,
+  "prot": 5.3,
+  "gluc": 50.0,
+  "lip": 21.0
+ },
+ {
+  "id": "star-muffin-red-velvet",
+  "enseigne": "starbucks",
+  "nom": "Muffin red velvet",
+  "categorie": "dessert",
+  "poids_g": 130.0,
+  "kcal": 502.0,
+  "prot": 6.1,
+  "gluc": 58.5,
+  "lip": 27.3
+ },
+ {
+  "id": "star-fruit-crush",
+  "enseigne": "starbucks",
+  "nom": "Fruit crush",
+  "categorie": "dessert",
+  "poids_g": 130.0,
+  "kcal": 476.0,
+  "prot": 5.7,
+  "gluc": 48.1,
+  "lip": 27.3
+ },
+ {
+  "id": "star-piece-chocolat-gold-coin",
+  "enseigne": "starbucks",
+  "nom": "Piece chocolat Gold Coin",
+  "categorie": "dessert",
+  "poids_g": 23.0,
+  "kcal": 120.0,
+  "prot": 1.4,
+  "gluc": 13.8,
+  "lip": 6.4
+ },
+ {
+  "id": "star-muffin-chocolat-chaud",
+  "enseigne": "starbucks",
+  "nom": "Muffin chocolat chaud",
+  "categorie": "dessert",
+  "poids_g": 150.0,
+  "kcal": 608.0,
+  "prot": 7.0,
+  "gluc": 68.3,
+  "lip": 33.1
+ },
+ {
+  "id": "star-donut-blanc",
+  "enseigne": "starbucks",
+  "nom": "Donut blanc",
+  "categorie": "dessert",
+  "poids_g": 75.0,
+  "kcal": 340.0,
+  "prot": 3.8,
+  "gluc": 33.8,
+  "lip": 21.0
+ },
+ {
+  "id": "star-madeleine",
+  "enseigne": "starbucks",
+  "nom": "Madeleine",
+  "categorie": "dessert",
+  "poids_g": 50.0,
+  "kcal": 225.0,
+  "prot": 2.5,
+  "gluc": 25.5,
+  "lip": 13.0
+ },
+ {
+  "id": "star-smoothie-tropical-33-cl",
+  "enseigne": "starbucks",
+  "nom": "Smoothie tropical 33 cl",
+  "categorie": "boisson",
+  "poids_g": 300.0,
+  "kcal": 168.0,
+  "prot": 1.8,
+  "gluc": 39.0,
+  "lip": 1.5
+ },
+ {
+  "id": "star-muffin-matcha-cerise",
+  "enseigne": "starbucks",
+  "nom": "Muffin matcha cerise",
+  "categorie": "dessert",
+  "poids_g": 130.0,
+  "kcal": 495.0,
+  "prot": 5.3,
+  "gluc": 65.0,
+  "lip": 23.4
+ },
+ {
+  "id": "star-cakepop-anniversaire",
+  "enseigne": "starbucks",
+  "nom": "Cakepop anniversaire",
+  "categorie": "dessert",
+  "poids_g": 34.0,
+  "kcal": 170.0,
+  "prot": 1.7,
+  "gluc": 18.7,
+  "lip": 9.9
+ },
+ {
+  "id": "star-cakepop-cookies-et-creme",
+  "enseigne": "starbucks",
+  "nom": "Cakepop cookies et creme",
+  "categorie": "dessert",
+  "poids_g": 34.0,
+  "kcal": 167.0,
+  "prot": 1.5,
+  "gluc": 18.7,
+  "lip": 9.5
+ },
+ {
+  "id": "star-cakepop-ours",
+  "enseigne": "starbucks",
+  "nom": "Cakepop ours",
+  "categorie": "dessert",
+  "poids_g": 35.0,
+  "kcal": 173.0,
+  "prot": 1.4,
+  "gluc": 20.3,
+  "lip": 9.1
+ },
+ {
+  "id": "star-gaufres-caramel",
+  "enseigne": "starbucks",
+  "nom": "Gaufres caramel",
+  "categorie": "dessert",
+  "poids_g": 78.0,
+  "kcal": 353.0,
+  "prot": 2.3,
+  "gluc": 48.4,
+  "lip": 16.4
+ },
+ {
+  "id": "star-confiture-de-fraise",
+  "enseigne": "starbucks",
+  "nom": "Confiture de fraise",
+  "categorie": "sauce",
+  "poids_g": 15.0,
+  "kcal": 39.0,
+  "prot": 0.1,
+  "gluc": 9.6,
+  "lip": 0.0
+ },
+ {
+  "id": "star-confiture-d-abricot",
+  "enseigne": "starbucks",
+  "nom": "Confiture d abricot",
+  "categorie": "sauce",
+  "poids_g": 15.0,
+  "kcal": 39.0,
+  "prot": 0.1,
+  "gluc": 9.6,
+  "lip": 0.0
+ },
+ {
+  "id": "star-jus-de-pomme-33-cl",
+  "enseigne": "starbucks",
+  "nom": "Jus de pomme 33 cl",
+  "categorie": "boisson",
+  "poids_g": 300.0,
+  "kcal": 120.0,
+  "prot": 0.3,
+  "gluc": 30.0,
+  "lip": 0.0
+ },
+ {
+  "id": "star-miel",
+  "enseigne": "starbucks",
+  "nom": "Miel",
+  "categorie": "sauce",
+  "poids_g": 15.0,
+  "kcal": 48.0,
+  "prot": 0.1,
+  "gluc": 12.0,
+  "lip": 0.0
+ },
+ {
+  "id": "star-bonbons-meteorites",
+  "enseigne": "starbucks",
+  "nom": "Bonbons Meteorites",
+  "categorie": "dessert",
+  "poids_g": 100.0,
+  "kcal": 356.0,
+  "prot": 0.0,
+  "gluc": 89.0,
+  "lip": 0.5
+ },
+ {
+  "id": "star-bonbons-mermaid",
+  "enseigne": "starbucks",
+  "nom": "Bonbons Mermaid",
+  "categorie": "dessert",
+  "poids_g": 4.0,
+  "kcal": 13.0,
+  "prot": 0.0,
+  "gluc": 3.3,
+  "lip": 0.0
+ },
+ {
+  "id": "star-the-glace-peche-blanche",
+  "enseigne": "starbucks",
+  "nom": "The glace peche blanche",
+  "categorie": "boisson",
+  "poids_g": 300.0,
+  "kcal": 99.0,
+  "prot": 0.0,
+  "gluc": 24.0,
+  "lip": 0.0
+ },
+ {
+  "id": "star-citronnade-33-cl",
+  "enseigne": "starbucks",
+  "nom": "Citronnade 33 cl",
+  "categorie": "boisson",
+  "poids_g": 300.0,
+  "kcal": 132.0,
+  "prot": 0.0,
+  "gluc": 33.0,
+  "lip": 0.0
+ },
+ {
+  "id": "star-smoothie-pomme-kiwi-33-cl",
+  "enseigne": "starbucks",
+  "nom": "Smoothie pomme kiwi 33 cl",
+  "categorie": "boisson",
+  "poids_g": 300.0,
+  "kcal": 123.0,
+  "prot": 0.0,
+  "gluc": 30.0,
+  "lip": 1.5
+ },
+ {
+  "id": "star-jus-exotique-33-cl",
+  "enseigne": "starbucks",
+  "nom": "Jus exotique 33 cl",
+  "categorie": "boisson",
+  "poids_g": 300.0,
+  "kcal": 117.0,
+  "prot": 0.0,
+  "gluc": 30.0,
+  "lip": 0.0
+ },
+ {
+  "id": "star-sirop-d-erable",
+  "enseigne": "starbucks",
+  "nom": "Sirop d erable",
+  "categorie": "sauce",
+  "poids_g": 20.0,
+  "kcal": 53.0,
+  "prot": 0.0,
+  "gluc": 13.2,
+  "lip": 0.1
  }
 ];

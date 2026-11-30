@@ -1736,5 +1736,594 @@
    "lng": 2.383616,
    "source": "osm+ban"
   }
+ ],
+ "fiveguys": [
+  {
+   "nom": "Five Guys",
+   "adresse": "42 Cour Saint-Émilion",
+   "cp": "",
+   "ville": "",
+   "lat": 48.833258,
+   "lng": 2.3869,
+   "source": "osm"
+  },
+  {
+   "nom": "Five Guys",
+   "adresse": "2 Boulevard Haussmann",
+   "cp": "",
+   "ville": "",
+   "lat": 48.872222,
+   "lng": 2.339722,
+   "source": "osm"
+  },
+  {
+   "nom": "Five Guys",
+   "adresse": "81 Boulevard de Clichy",
+   "cp": "",
+   "ville": "",
+   "lat": 48.883678,
+   "lng": 2.328501,
+   "source": "osm"
+  },
+  {
+   "nom": "Five Guys Opéra",
+   "adresse": "17 Boulevard des Capucines",
+   "cp": "",
+   "ville": "",
+   "lat": 48.870349,
+   "lng": 2.331704,
+   "source": "osm"
+  },
+  {
+   "nom": "Five Guys",
+   "adresse": "24 Rue Berger",
+   "cp": "75001",
+   "ville": "Paris",
+   "lat": 48.860948,
+   "lng": 2.347379,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Five Guys",
+   "adresse": "184 Rue du Temple",
+   "cp": "75003",
+   "ville": "Paris",
+   "lat": 48.867037,
+   "lng": 2.363297,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Five Guys",
+   "adresse": "49 Avenue des Champs Élysées",
+   "cp": "75008",
+   "ville": "Paris",
+   "lat": 48.870032,
+   "lng": 2.305585,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Five Guys",
+   "adresse": "3 Place Blanche",
+   "cp": "75009",
+   "ville": "Paris",
+   "lat": 48.883444,
+   "lng": 2.332514,
+   "source": "osm"
+  },
+  {
+   "nom": "Five Guys",
+   "adresse": "46 Rue de la Chaussée d'Antin",
+   "cp": "75009",
+   "ville": "Paris",
+   "lat": 48.873756,
+   "lng": 2.333102,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Five Guys",
+   "adresse": "6 Place Napoléon III",
+   "cp": "75010",
+   "ville": "Paris",
+   "lat": 48.880113,
+   "lng": 2.355144,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Five Guys",
+   "adresse": "5 Rue du Faubourg Saint-Antoine",
+   "cp": "75011",
+   "ville": "Paris",
+   "lat": 48.853106,
+   "lng": 2.37083,
+   "source": "osm"
+  }
+ ],
+ "starbucks": [
+  {
+   "nom": "Starbucks 1-7 Rue Pierre Lescot",
+   "adresse": "1-7 Rue Pierre Lescot",
+   "cp": "",
+   "ville": "",
+   "lat": 48.861565,
+   "lng": 2.347216,
+   "source": "osm"
+  },
+  {
+   "nom": "Starbucks 11 Boulevard de Sébastopol",
+   "adresse": "11 Boulevard de Sébastopol",
+   "cp": "",
+   "ville": "",
+   "lat": 48.858958,
+   "lng": 2.348178,
+   "source": "osm"
+  },
+  {
+   "nom": "Starbucks 162 Rue du Faubourg Saint-Honoré",
+   "adresse": "162 Rue du Faubourg Saint-Honoré",
+   "cp": "",
+   "ville": "",
+   "lat": 48.873401,
+   "lng": 2.309807,
+   "source": "osm"
+  },
+  {
+   "nom": "Starbucks 28 Avenue de l'Opéra",
+   "adresse": "28 Avenue de l'Opéra",
+   "cp": "",
+   "ville": "Paris",
+   "lat": 48.867317,
+   "lng": 2.334015,
+   "source": "osm"
+  },
+  {
+   "nom": "Starbucks Avenue de Wagram",
+   "adresse": "Avenue de Wagram",
+   "cp": "",
+   "ville": "",
+   "lat": 48.876163,
+   "lng": 2.296464,
+   "source": "osm"
+  },
+  {
+   "nom": "Starbucks Boulevard Saint-Michel",
+   "adresse": "Boulevard Saint-Michel",
+   "cp": "",
+   "ville": "",
+   "lat": 48.851942,
+   "lng": 2.34369,
+   "source": "osm"
+  },
+  {
+   "nom": "Starbucks 1 Place de la Rotonde",
+   "adresse": "1 Place de la Rotonde",
+   "cp": "75001",
+   "ville": "Paris",
+   "lat": 48.862427,
+   "lng": 2.344171,
+   "source": "osm"
+  },
+  {
+   "nom": "Starbucks 12S1 Place du Carrousel",
+   "adresse": "12S1 Place du Carrousel",
+   "cp": "75001",
+   "ville": "Paris",
+   "lat": 48.86188,
+   "lng": 2.334472,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Starbucks 2 Rue de l'Échelle",
+   "adresse": "2 Rue de l'Échelle",
+   "cp": "75001",
+   "ville": "Paris",
+   "lat": 48.863396,
+   "lng": 2.334135,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Starbucks 32 Rue Berger",
+   "adresse": "32 Rue Berger",
+   "cp": "75001",
+   "ville": "Paris",
+   "lat": 48.861583,
+   "lng": 2.346431,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Starbucks 77 Rue Rambuteau",
+   "adresse": "77 Rue Rambuteau",
+   "cp": "75001",
+   "ville": "Paris",
+   "lat": 48.862034,
+   "lng": 2.349544,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Starbucks Passage de la Canopée",
+   "adresse": "Passage de la Canopée",
+   "cp": "75001",
+   "ville": "Paris 1er Arrondissement",
+   "lat": 48.86149,
+   "lng": 2.346218,
+   "source": "osm"
+  },
+  {
+   "nom": "Starbucks 21 Rue des Petits Carreaux",
+   "adresse": "21 Rue des Petits Carreaux",
+   "cp": "75002",
+   "ville": "Paris",
+   "lat": 48.867175,
+   "lng": 2.347154,
+   "source": "osm"
+  },
+  {
+   "nom": "Starbucks 3 Boulevard des Capucines",
+   "adresse": "3 Boulevard des Capucines",
+   "cp": "75002",
+   "ville": "Paris",
+   "lat": 48.87069,
+   "lng": 2.333564,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Starbucks 7 Boulevard Poissonnière",
+   "adresse": "7 Boulevard Poissonnière",
+   "cp": "75002",
+   "ville": "Paris",
+   "lat": 48.870652,
+   "lng": 2.346893,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Starbucks 10 Rue de Rivoli",
+   "adresse": "10 Rue de Rivoli",
+   "cp": "75004",
+   "ville": "Paris",
+   "lat": 48.85549,
+   "lng": 2.360529,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Starbucks 32 Rue Quincampoix",
+   "adresse": "32 Rue Quincampoix",
+   "cp": "75004",
+   "ville": "Paris",
+   "lat": 48.860442,
+   "lng": 2.350354,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Starbucks 4 Rue du Renard",
+   "adresse": "4 Rue du Renard",
+   "cp": "75004",
+   "ville": "Paris",
+   "lat": 48.85785,
+   "lng": 2.351837,
+   "source": "osm"
+  },
+  {
+   "nom": "Starbucks 118 Rue Monge",
+   "adresse": "118 Rue Monge",
+   "cp": "75005",
+   "ville": "",
+   "lat": 48.838941,
+   "lng": 2.35063,
+   "source": "osm"
+  },
+  {
+   "nom": "Starbucks 24 Boulevard Saint-Michel",
+   "adresse": "24 Boulevard Saint-Michel",
+   "cp": "75006",
+   "ville": "Paris",
+   "lat": 48.851002,
+   "lng": 2.342682,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Starbucks 91 Boulevard Saint-Germain",
+   "adresse": "91 Boulevard Saint-Germain",
+   "cp": "75006",
+   "ville": "Paris",
+   "lat": 48.851965,
+   "lng": 2.339466,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Starbucks 88B Rue Saint-Dominique",
+   "adresse": "88B Rue Saint-Dominique",
+   "cp": "75007",
+   "ville": "Paris",
+   "lat": 48.859481,
+   "lng": 2.305981,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Starbucks 43 Rue Pasquier",
+   "adresse": "43 Rue Pasquier",
+   "cp": "75008",
+   "ville": "Paris",
+   "lat": 48.875376,
+   "lng": 2.323651,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Starbucks 78 Avenue des Champs Élysées",
+   "adresse": "78 Avenue des Champs Élysées",
+   "cp": "75008",
+   "ville": "Paris",
+   "lat": 48.871463,
+   "lng": 2.304426,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Starbucks 9 Rue d'Amsterdam",
+   "adresse": "9 Rue d'Amsterdam",
+   "cp": "75008",
+   "ville": "Paris",
+   "lat": 48.876425,
+   "lng": 2.326741,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Starbucks 18 Boulevard Montmartre",
+   "adresse": "18 Boulevard Montmartre",
+   "cp": "75009",
+   "ville": "Paris",
+   "lat": 48.87205,
+   "lng": 2.340708,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Starbucks 32 Boulevard Haussmann",
+   "adresse": "32 Boulevard Haussmann",
+   "cp": "75009",
+   "ville": "Paris",
+   "lat": 48.872926,
+   "lng": 2.334658,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Starbucks 4 Rue de Sèze",
+   "adresse": "4 Rue de Sèze",
+   "cp": "75009",
+   "ville": "Paris",
+   "lat": 48.870221,
+   "lng": 2.327432,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Starbucks 47 Passage du Havre",
+   "adresse": "47 Passage du Havre",
+   "cp": "75009",
+   "ville": "Paris",
+   "lat": 48.87512,
+   "lng": 2.327194,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Starbucks 5 Place Blanche",
+   "adresse": "5 Place Blanche",
+   "cp": "75009",
+   "ville": "Paris",
+   "lat": 48.883542,
+   "lng": 2.332095,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Starbucks 67 Rue la Fayette",
+   "adresse": "67 Rue la Fayette",
+   "cp": "75009",
+   "ville": "Paris",
+   "lat": 48.876179,
+   "lng": 2.344528,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Starbucks 10 Place Napoléon III",
+   "adresse": "10 Place Napoléon III",
+   "cp": "75010",
+   "ville": "Paris",
+   "lat": 48.880288,
+   "lng": 2.354299,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Starbucks 189 Rue du Faubourg Saint-Denis",
+   "adresse": "189 Rue du Faubourg Saint-Denis",
+   "cp": "75010",
+   "ville": "Paris",
+   "lat": 48.881685,
+   "lng": 2.3579,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Starbucks 2 Place de la République",
+   "adresse": "2 Place de la République",
+   "cp": "75011",
+   "ville": "Paris",
+   "lat": 48.866329,
+   "lng": 2.365122,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Starbucks 29 Rue du Faubourg Saint-Antoine",
+   "adresse": "29 Rue du Faubourg Saint-Antoine",
+   "cp": "75011",
+   "ville": "Paris",
+   "lat": 48.852629,
+   "lng": 2.371713,
+   "source": "osm"
+  },
+  {
+   "nom": "Starbucks 211 Rue de Bercy",
+   "adresse": "211 Rue de Bercy",
+   "cp": "75012",
+   "ville": "Paris",
+   "lat": 48.845174,
+   "lng": 2.371122,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Starbucks 28 Rue de Châlon",
+   "adresse": "28 Rue de Châlon",
+   "cp": "75012",
+   "ville": "Paris",
+   "lat": 48.844306,
+   "lng": 2.37646,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Starbucks 38P4 Rue de Châlon",
+   "adresse": "38P4 Rue de Châlon",
+   "cp": "75012",
+   "ville": "Paris",
+   "lat": 48.844907,
+   "lng": 2.376079,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Starbucks 4 Place Félix Éboué",
+   "adresse": "4 Place Félix Éboué",
+   "cp": "75012",
+   "ville": "",
+   "lat": 48.839263,
+   "lng": 2.39517,
+   "source": "osm"
+  },
+  {
+   "nom": "Starbucks 5 Rue de l'Ambroisie",
+   "adresse": "5 Rue de l'Ambroisie",
+   "cp": "75012",
+   "ville": "Paris",
+   "lat": 48.833869,
+   "lng": 2.386087,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Starbucks 6 Place Louis Armand",
+   "adresse": "6 Place Louis Armand",
+   "cp": "75012",
+   "ville": "Paris",
+   "lat": 48.84472,
+   "lng": 2.373654,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Starbucks 107 Avenue de France",
+   "adresse": "107 Avenue de France",
+   "cp": "75013",
+   "ville": "Paris",
+   "lat": 48.829903,
+   "lng": 2.376943,
+   "source": "osm"
+  },
+  {
+   "nom": "Starbucks 30 Avenue d'Italie",
+   "adresse": "30 Avenue d'Italie",
+   "cp": "75013",
+   "ville": "Paris",
+   "lat": 48.829505,
+   "lng": 2.354978,
+   "source": "osm"
+  },
+  {
+   "nom": "Starbucks 70 Boulevard du Montparnasse",
+   "adresse": "70 Boulevard du Montparnasse",
+   "cp": "75014",
+   "ville": "Paris",
+   "lat": 48.843341,
+   "lng": 2.324867,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Starbucks 22 Place Raoul Dautry",
+   "adresse": "22 Place Raoul Dautry",
+   "cp": "75015",
+   "ville": "Paris",
+   "lat": 48.841071,
+   "lng": 2.320505,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Starbucks 297 Rue de Vaugirard",
+   "adresse": "297 Rue de Vaugirard",
+   "cp": "75015",
+   "ville": "Paris",
+   "lat": 48.839089,
+   "lng": 2.300297,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Starbucks 43 Avenue Félix Faure",
+   "adresse": "43 Avenue Félix Faure",
+   "cp": "75015",
+   "ville": "Paris",
+   "lat": 48.840891,
+   "lng": 2.287724,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Starbucks 85 Rue Saint-Charles",
+   "adresse": "85 Rue Saint-Charles",
+   "cp": "75015",
+   "ville": "Paris",
+   "lat": 48.847009,
+   "lng": 2.286073,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Starbucks Avenue de la Motte-Picquet",
+   "adresse": "Avenue de la Motte-Picquet",
+   "cp": "75015",
+   "ville": "Paris",
+   "lat": 48.849459,
+   "lng": 2.298112,
+   "source": "osm"
+  },
+  {
+   "nom": "Starbucks 2T Place de la Porte Maillot",
+   "adresse": "2T Place de la Porte Maillot",
+   "cp": "75017",
+   "ville": "Paris",
+   "lat": 48.878599,
+   "lng": 2.283367,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Starbucks Rue Norvins",
+   "adresse": "Rue Norvins",
+   "cp": "75018",
+   "ville": "Paris",
+   "lat": 48.88681,
+   "lng": 2.340625,
+   "source": "osm"
+  },
+  {
+   "nom": "Starbucks 90 Avenue Victor Hugo",
+   "adresse": "90 Avenue Victor Hugo",
+   "cp": "75116",
+   "ville": "Paris",
+   "lat": 48.869218,
+   "lng": 2.283986,
+   "source": "osm"
+  },
+  {
+   "nom": "Starbucks 2610 North Main Street",
+   "adresse": "2610 North Main Street",
+   "cp": "75460",
+   "ville": "Paris",
+   "lat": 33.688262,
+   "lng": -95.553661,
+   "source": "osm"
+  },
+  {
+   "nom": "Starbucks 3855 Northeast Loop 286",
+   "adresse": "3855 Northeast Loop 286",
+   "cp": "75460",
+   "ville": "Paris",
+   "lat": 33.662802,
+   "lng": -95.509322,
+   "source": "osm"
+  }
  ]
 }

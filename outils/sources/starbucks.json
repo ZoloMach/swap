@@ -1,0 +1,782 @@
+[
+ {
+  "nom": "Panini tomate mozzarella",
+  "rayon": "SANDWICHS",
+  "cat": "sandwich",
+  "poids": 180.0,
+  "kcal": 504,
+  "prot": 20.2,
+  "gluc": 57.6,
+  "lip": 21.6
+ },
+ {
+  "nom": "Panini poulet cheddar",
+  "rayon": "SANDWICHS",
+  "cat": "sandwich",
+  "poids": 195.0,
+  "kcal": 464,
+  "prot": 22.0,
+  "gluc": 50.7,
+  "lip": 17.6
+ },
+ {
+  "nom": "Focaccia Primi dinde",
+  "rayon": "SANDWICHS",
+  "cat": "sandwich",
+  "poids": 175.0,
+  "kcal": 411,
+  "prot": 19.8,
+  "gluc": 31.5,
+  "lip": 22.8
+ },
+ {
+  "nom": "Focaccia veggie",
+  "rayon": "SANDWICHS",
+  "cat": "sandwich",
+  "poids": 135.0,
+  "kcal": 325,
+  "prot": 10.4,
+  "gluc": 37.8,
+  "lip": 14.8
+ },
+ {
+  "nom": "Toastie jambon fromage",
+  "rayon": "SANDWICHS",
+  "cat": "sandwich",
+  "poids": 185.0,
+  "kcal": 401,
+  "prot": 23.7,
+  "gluc": 25.9,
+  "lip": 16.6
+ },
+ {
+  "nom": "Toastie cinq fromages",
+  "rayon": "SANDWICHS",
+  "cat": "sandwich",
+  "poids": 155.0,
+  "kcal": 375,
+  "prot": 17.7,
+  "gluc": 24.8,
+  "lip": 15.5
+ },
+ {
+  "nom": "Toastie dinde",
+  "rayon": "SANDWICHS",
+  "cat": "sandwich",
+  "poids": 200.0,
+  "kcal": 456,
+  "prot": 30.0,
+  "gluc": 38.0,
+  "lip": 19.6
+ },
+ {
+  "nom": "Toastie poulet cajun",
+  "rayon": "SANDWICHS",
+  "cat": "sandwich",
+  "poids": 165.0,
+  "kcal": 363,
+  "prot": 19.8,
+  "gluc": 39.6,
+  "lip": 12.5
+ },
+ {
+  "nom": "Muffin oeuf bacon",
+  "rayon": "SANDWICHS",
+  "cat": "sandwich",
+  "poids": 130.0,
+  "kcal": 351,
+  "prot": 16.9,
+  "gluc": 26.0,
+  "lip": 19.5
+ },
+ {
+  "nom": "Muffin oeuf avocat",
+  "rayon": "SANDWICHS",
+  "cat": "sandwich",
+  "poids": 125.0,
+  "kcal": 292,
+  "prot": 12.4,
+  "gluc": 27.1,
+  "lip": 15.0
+ },
+ {
+  "nom": "Oeufs brouilles fromage",
+  "rayon": "SANDWICHS",
+  "cat": "sandwich",
+  "poids": 170.0,
+  "kcal": 532,
+  "prot": 18.7,
+  "gluc": 3.2,
+  "lip": 49.3
+ },
+ {
+  "nom": "Oeufs brouilles bacon",
+  "rayon": "SANDWICHS",
+  "cat": "sandwich",
+  "poids": 170.0,
+  "kcal": 510,
+  "prot": 17.0,
+  "gluc": 3.2,
+  "lip": 47.6
+ },
+ {
+  "nom": "Mini sandwich thon",
+  "rayon": "SANDWICHS",
+  "cat": "sandwich",
+  "poids": 50.0,
+  "kcal": 102,
+  "prot": 7.8,
+  "gluc": 12.1,
+  "lip": 2.5
+ },
+ {
+  "nom": "Mini sandwich dinde",
+  "rayon": "SANDWICHS",
+  "cat": "sandwich",
+  "poids": 70.0,
+  "kcal": 156,
+  "prot": 10.2,
+  "gluc": 13.9,
+  "lip": 6.3
+ },
+ {
+  "nom": "Mini sandwich iberique",
+  "rayon": "SANDWICHS",
+  "cat": "sandwich",
+  "poids": 45.0,
+  "kcal": 170,
+  "prot": 12.2,
+  "gluc": 10.1,
+  "lip": 9.0
+ },
+ {
+  "nom": "Mini sandwich saumon",
+  "rayon": "SANDWICHS",
+  "cat": "sandwich",
+  "poids": 50.0,
+  "kcal": 138,
+  "prot": 6.6,
+  "gluc": 13.0,
+  "lip": 6.7
+ },
+ {
+  "nom": "Croque monsieur",
+  "rayon": "SANDWICHS",
+  "cat": "sandwich",
+  "poids": 145.0,
+  "kcal": 510,
+  "prot": 20.3,
+  "gluc": 24.6,
+  "lip": 36.2
+ },
+ {
+  "nom": "Croissant brioche jambon fromage",
+  "rayon": "SANDWICHS",
+  "cat": "sandwich",
+  "poids": 120.0,
+  "kcal": 349,
+  "prot": 13.6,
+  "gluc": 50.3,
+  "lip": 10.1
+ },
+ {
+  "nom": "Donut sucre Cristal",
+  "rayon": "DONUTS",
+  "cat": "dessert",
+  "poids": 65.0,
+  "kcal": 292,
+  "prot": 4.0,
+  "gluc": 29.2,
+  "lip": 16.9
+ },
+ {
+  "nom": "Donut blanc",
+  "rayon": "DONUTS",
+  "cat": "dessert",
+  "poids": 75.0,
+  "kcal": 340,
+  "prot": 3.8,
+  "gluc": 33.8,
+  "lip": 21.0
+ },
+ {
+  "nom": "Donut Bearista",
+  "rayon": "DONUTS",
+  "cat": "dessert",
+  "poids": 53.0,
+  "kcal": 228,
+  "prot": 4.2,
+  "gluc": 19.1,
+  "lip": 14.8
+ },
+ {
+  "nom": "Muffin myrtille",
+  "rayon": "MUFFINS",
+  "cat": "dessert",
+  "poids": 130.0,
+  "kcal": 434,
+  "prot": 7.8,
+  "gluc": 58.5,
+  "lip": 18.2
+ },
+ {
+  "nom": "Muffin double chocolat",
+  "rayon": "MUFFINS",
+  "cat": "dessert",
+  "poids": 130.0,
+  "kcal": 490,
+  "prot": 7.9,
+  "gluc": 63.7,
+  "lip": 22.1
+ },
+ {
+  "nom": "Muffin pepites de chocolat",
+  "rayon": "MUFFINS",
+  "cat": "dessert",
+  "poids": 130.0,
+  "kcal": 490,
+  "prot": 7.7,
+  "gluc": 65.0,
+  "lip": 22.1
+ },
+ {
+  "nom": "Muffin chocolat chaud",
+  "rayon": "MUFFINS",
+  "cat": "dessert",
+  "poids": 150.0,
+  "kcal": 608,
+  "prot": 7.0,
+  "gluc": 68.3,
+  "lip": 33.1
+ },
+ {
+  "nom": "Muffin matcha cerise",
+  "rayon": "MUFFINS",
+  "cat": "dessert",
+  "poids": 130.0,
+  "kcal": 495,
+  "prot": 5.3,
+  "gluc": 65.0,
+  "lip": 23.4
+ },
+ {
+  "nom": "Muffin red velvet",
+  "rayon": "MUFFINS",
+  "cat": "dessert",
+  "poids": 130.0,
+  "kcal": 502,
+  "prot": 6.1,
+  "gluc": 58.5,
+  "lip": 27.3
+ },
+ {
+  "nom": "Cake banane",
+  "rayon": "LOAF CAKES",
+  "cat": "dessert",
+  "poids": 90.0,
+  "kcal": 347,
+  "prot": 6.4,
+  "gluc": 36.0,
+  "lip": 19.8
+ },
+ {
+  "nom": "Cake carotte",
+  "rayon": "LOAF CAKES",
+  "cat": "dessert",
+  "poids": 100.0,
+  "kcal": 409,
+  "prot": 5.3,
+  "gluc": 50.0,
+  "lip": 21.0
+ },
+ {
+  "nom": "Cake citron",
+  "rayon": "LOAF CAKES",
+  "cat": "dessert",
+  "poids": 115.0,
+  "kcal": 394,
+  "prot": 6.9,
+  "gluc": 52.9,
+  "lip": 17.2
+ },
+ {
+  "nom": "Cake caramel vanille",
+  "rayon": "LOAF CAKES",
+  "cat": "dessert",
+  "poids": 100.0,
+  "kcal": 411,
+  "prot": 6.1,
+  "gluc": 44.0,
+  "lip": 23.0
+ },
+ {
+  "nom": "Cakepop anniversaire",
+  "rayon": "CAKEPOPS",
+  "cat": "dessert",
+  "poids": 34.0,
+  "kcal": 170,
+  "prot": 1.7,
+  "gluc": 18.7,
+  "lip": 9.9
+ },
+ {
+  "nom": "Cakepop cookies et creme",
+  "rayon": "CAKEPOPS",
+  "cat": "dessert",
+  "poids": 34.0,
+  "kcal": 167,
+  "prot": 1.5,
+  "gluc": 18.7,
+  "lip": 9.5
+ },
+ {
+  "nom": "Cakepop ours",
+  "rayon": "CAKEPOPS",
+  "cat": "dessert",
+  "poids": 35.0,
+  "kcal": 173,
+  "prot": 1.4,
+  "gluc": 20.3,
+  "lip": 9.1
+ },
+ {
+  "nom": "Brownie",
+  "rayon": "SQUARE CAKES",
+  "cat": "dessert",
+  "poids": 90.0,
+  "kcal": 366,
+  "prot": 5.2,
+  "gluc": 43.9,
+  "lip": 18.1
+ },
+ {
+  "nom": "Carre pistache",
+  "rayon": "SQUARE CAKES",
+  "cat": "dessert",
+  "poids": 90.0,
+  "kcal": 343,
+  "prot": 6.9,
+  "gluc": 36.9,
+  "lip": 18.0
+ },
+ {
+  "nom": "Cheesecake banane caramelisee",
+  "rayon": "CHEESECAKES",
+  "cat": "dessert",
+  "poids": 95.0,
+  "kcal": 338,
+  "prot": 4.8,
+  "gluc": 35.1,
+  "lip": 19.0
+ },
+ {
+  "nom": "Cheesecake framboise",
+  "rayon": "CHEESECAKES",
+  "cat": "dessert",
+  "poids": 95.0,
+  "kcal": 346,
+  "prot": 4.8,
+  "gluc": 37.0,
+  "lip": 19.0
+ },
+ {
+  "nom": "Cheesecake nature",
+  "rayon": "CHEESECAKES",
+  "cat": "dessert",
+  "poids": 95.0,
+  "kcal": 322,
+  "prot": 4.8,
+  "gluc": 31.4,
+  "lip": 19.0
+ },
+ {
+  "nom": "Pancakes",
+  "rayon": "SWEET BUNS & BREADS",
+  "cat": "petit-dejeuner",
+  "poids": 120.0,
+  "kcal": 358,
+  "prot": 8.0,
+  "gluc": 43.2,
+  "lip": 16.8
+ },
+ {
+  "nom": "Pyramide pistache",
+  "rayon": "SWEET BUNS & BREADS",
+  "cat": "dessert",
+  "poids": 85.0,
+  "kcal": 353,
+  "prot": 6.5,
+  "gluc": 33.1,
+  "lip": 21.2
+ },
+ {
+  "nom": "Pyramide noisette",
+  "rayon": "SWEET BUNS & BREADS",
+  "cat": "dessert",
+  "poids": 85.0,
+  "kcal": 337,
+  "prot": 5.1,
+  "gluc": 38.2,
+  "lip": 17.9
+ },
+ {
+  "nom": "Bagel nature",
+  "rayon": "SWEET BUNS & BREADS",
+  "cat": "petit-dejeuner",
+  "poids": 70.0,
+  "kcal": 238,
+  "prot": 7.7,
+  "gluc": 39.2,
+  "lip": 4.9
+ },
+ {
+  "nom": "Bagel confiture de fraise",
+  "rayon": "SWEET BUNS & BREADS",
+  "cat": "petit-dejeuner",
+  "poids": 85.0,
+  "kcal": 275,
+  "prot": 7.7,
+  "gluc": 48.5,
+  "lip": 5.1
+ },
+ {
+  "nom": "Bagel beurre de cacahuete",
+  "rayon": "SWEET BUNS & BREADS",
+  "cat": "petit-dejeuner",
+  "poids": 85.0,
+  "kcal": 335,
+  "prot": 11.0,
+  "gluc": 42.5,
+  "lip": 12.8
+ },
+ {
+  "nom": "Croissant",
+  "rayon": "BAKED IN STORE",
+  "cat": "petit-dejeuner",
+  "poids": 70.0,
+  "kcal": 279,
+  "prot": 5.6,
+  "gluc": 28.0,
+  "lip": 15.4
+ },
+ {
+  "nom": "Pain au chocolat",
+  "rayon": "BAKED IN STORE",
+  "cat": "petit-dejeuner",
+  "poids": 90.0,
+  "kcal": 364,
+  "prot": 7.5,
+  "gluc": 38.7,
+  "lip": 19.8
+ },
+ {
+  "nom": "Cookie pepites de chocolat",
+  "rayon": "BAKED IN STORE",
+  "cat": "dessert",
+  "poids": 130.0,
+  "kcal": 592,
+  "prot": 8.2,
+  "gluc": 78.0,
+  "lip": 27.0
+ },
+ {
+  "nom": "Cookie tout chocolat",
+  "rayon": "BAKED IN STORE",
+  "cat": "dessert",
+  "poids": 130.0,
+  "kcal": 584,
+  "prot": 8.6,
+  "gluc": 74.1,
+  "lip": 27.3
+ },
+ {
+  "nom": "Cookie chocolat blanc",
+  "rayon": "BAKED IN STORE",
+  "cat": "dessert",
+  "poids": 130.0,
+  "kcal": 604,
+  "prot": 7.9,
+  "gluc": 74.4,
+  "lip": 30.3
+ },
+ {
+  "nom": "Cinnamon roll",
+  "rayon": "NO BAKED IN STORE - PRECOOKED",
+  "cat": "dessert",
+  "poids": 110.0,
+  "kcal": 382,
+  "prot": 8.1,
+  "gluc": 58.3,
+  "lip": 12.1
+ },
+ {
+  "nom": "Buddha Bowl vegetarien",
+  "rayon": "SALAD BOWL",
+  "cat": "bowl",
+  "poids": 340.0,
+  "kcal": 670,
+  "prot": 19.0,
+  "gluc": 44.2,
+  "lip": 44.2
+ },
+ {
+  "nom": "Poke Bowl",
+  "rayon": "SALAD BOWL",
+  "cat": "bowl",
+  "poids": 340.0,
+  "kcal": 551,
+  "prot": 16.7,
+  "gluc": 74.8,
+  "lip": 19.0
+ },
+ {
+  "nom": "Yaourt proteine stracciatella",
+  "rayon": "YOGURT",
+  "cat": "dessert",
+  "poids": 170.0,
+  "kcal": 138,
+  "prot": 13.6,
+  "gluc": 18.7,
+  "lip": 1.7
+ },
+ {
+  "nom": "Yaourt proteine pistache",
+  "rayon": "YOGURT",
+  "cat": "dessert",
+  "poids": 170.0,
+  "kcal": 187,
+  "prot": 13.6,
+  "gluc": 23.8,
+  "lip": 3.4
+ },
+ {
+  "nom": "Tiramisu",
+  "rayon": "YOGURT",
+  "cat": "dessert",
+  "poids": 90.0,
+  "kcal": 228,
+  "prot": 4.5,
+  "gluc": 18.0,
+  "lip": 15.3
+ },
+ {
+  "nom": "Piece chocolat Gold Coin",
+  "rayon": "IMPULSE",
+  "cat": "dessert",
+  "poids": 23.0,
+  "kcal": 120,
+  "prot": 1.4,
+  "gluc": 13.8,
+  "lip": 6.4
+ },
+ {
+  "nom": "Gaufres caramel",
+  "rayon": "IMPULSE",
+  "cat": "dessert",
+  "poids": 78.0,
+  "kcal": 353,
+  "prot": 2.3,
+  "gluc": 48.4,
+  "lip": 16.4
+ },
+ {
+  "nom": "Madeleine",
+  "rayon": "IMPULSE",
+  "cat": "dessert",
+  "poids": 50.0,
+  "kcal": 225,
+  "prot": 2.5,
+  "gluc": 25.5,
+  "lip": 13.0
+ },
+ {
+  "nom": "Paille cookie",
+  "rayon": "IMPULSE",
+  "cat": "dessert",
+  "poids": 20.0,
+  "kcal": 90,
+  "prot": 1.4,
+  "gluc": 15.2,
+  "lip": 2.6
+ },
+ {
+  "nom": "Bonbons Meteorites",
+  "rayon": "IMPULSE",
+  "cat": "dessert",
+  "poids": 100.0,
+  "kcal": 356,
+  "prot": 0.0,
+  "gluc": 89.0,
+  "lip": 0.5
+ },
+ {
+  "nom": "Bonbons Mermaid",
+  "rayon": "IMPULSE",
+  "cat": "dessert",
+  "poids": 4.0,
+  "kcal": 13,
+  "prot": 0.0,
+  "gluc": 3.3,
+  "lip": 0.0
+ },
+ {
+  "nom": "Barre noisette",
+  "rayon": "IMPULSE",
+  "cat": "dessert",
+  "poids": 40.0,
+  "kcal": 232,
+  "prot": 4.0,
+  "gluc": 15.2,
+  "lip": 16.8
+ },
+ {
+  "nom": "Barre pistache",
+  "rayon": "IMPULSE",
+  "cat": "dessert",
+  "poids": 40.0,
+  "kcal": 216,
+  "prot": 5.5,
+  "gluc": 17.4,
+  "lip": 12.4
+ },
+ {
+  "nom": "Fruit crush",
+  "rayon": "IMPULSE",
+  "cat": "dessert",
+  "poids": 130.0,
+  "kcal": 476,
+  "prot": 5.7,
+  "gluc": 48.1,
+  "lip": 27.3
+ },
+ {
+  "nom": "The glace peche blanche",
+  "rayon": "READY TO DRINK",
+  "cat": "boisson",
+  "poids": 300.0,
+  "kcal": 99,
+  "prot": 0.0,
+  "gluc": 24.0,
+  "lip": 0.0
+ },
+ {
+  "nom": "Jus de pomme 33 cl",
+  "rayon": "READY TO DRINK",
+  "cat": "boisson",
+  "poids": 300.0,
+  "kcal": 120,
+  "prot": 0.3,
+  "gluc": 30.0,
+  "lip": 0.0
+ },
+ {
+  "nom": "Citronnade 33 cl",
+  "rayon": "READY TO DRINK",
+  "cat": "boisson",
+  "poids": 300.0,
+  "kcal": 132,
+  "prot": 0.0,
+  "gluc": 33.0,
+  "lip": 0.0
+ },
+ {
+  "nom": "Smoothie fruits rouges 33 cl",
+  "rayon": "READY TO DRINK",
+  "cat": "boisson",
+  "poids": 300.0,
+  "kcal": 159,
+  "prot": 2.4,
+  "gluc": 36.0,
+  "lip": 1.5
+ },
+ {
+  "nom": "Smoothie pomme kiwi 33 cl",
+  "rayon": "READY TO DRINK",
+  "cat": "boisson",
+  "poids": 300.0,
+  "kcal": 123,
+  "prot": 0.0,
+  "gluc": 30.0,
+  "lip": 1.5
+ },
+ {
+  "nom": "Jus exotique 33 cl",
+  "rayon": "READY TO DRINK",
+  "cat": "boisson",
+  "poids": 300.0,
+  "kcal": 117,
+  "prot": 0.0,
+  "gluc": 30.0,
+  "lip": 0.0
+ },
+ {
+  "nom": "Smoothie tropical 33 cl",
+  "rayon": "READY TO DRINK",
+  "cat": "boisson",
+  "poids": 300.0,
+  "kcal": 168,
+  "prot": 1.8,
+  "gluc": 39.0,
+  "lip": 1.5
+ },
+ {
+  "nom": "Jus d orange 33 cl",
+  "rayon": "READY TO DRINK",
+  "cat": "boisson",
+  "poids": 300.0,
+  "kcal": 105,
+  "prot": 1.8,
+  "gluc": 24.0,
+  "lip": 0.0
+ },
+ {
+  "nom": "Yaourt saveur fraise",
+  "rayon": "READY TO DRINK",
+  "cat": "boisson",
+  "poids": 100.0,
+  "kcal": 60,
+  "prot": 2.8,
+  "gluc": 10.0,
+  "lip": 0.8
+ },
+ {
+  "nom": "Confiture de fraise",
+  "rayon": "SIDES",
+  "cat": "sauce",
+  "poids": 15.0,
+  "kcal": 39,
+  "prot": 0.1,
+  "gluc": 9.6,
+  "lip": 0.0
+ },
+ {
+  "nom": "Confiture d abricot",
+  "rayon": "SIDES",
+  "cat": "sauce",
+  "poids": 15.0,
+  "kcal": 39,
+  "prot": 0.1,
+  "gluc": 9.6,
+  "lip": 0.0
+ },
+ {
+  "nom": "Miel",
+  "rayon": "SIDES",
+  "cat": "sauce",
+  "poids": 15.0,
+  "kcal": 48,
+  "prot": 0.1,
+  "gluc": 12.0,
+  "lip": 0.0
+ },
+ {
+  "nom": "Sirop d erable",
+  "rayon": "SIDES",
+  "cat": "sauce",
+  "poids": 20.0,
+  "kcal": 53,
+  "prot": 0.0,
+  "gluc": 13.2,
+  "lip": 0.1
+ }
+]
