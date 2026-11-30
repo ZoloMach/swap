@@ -2842,5 +2842,178 @@
    "lng": -95.598167,
    "source": "osm"
   }
+ ],
+ "pret": [
+  {
+   "nom": "Pret A Manger 112 Rue Saint-Honoré",
+   "adresse": "112 Rue Saint-Honoré",
+   "cp": "75001",
+   "ville": "Paris",
+   "lat": 48.861746,
+   "lng": 2.34145,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Pret A Manger 7 Place de la Sorbonne",
+   "adresse": "7 Place de la Sorbonne",
+   "cp": "75005",
+   "ville": "Paris",
+   "lat": 48.848544,
+   "lng": 2.341876,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Pret A Manger 19 Rue Marbeuf",
+   "adresse": "19 Rue Marbeuf",
+   "cp": "75008",
+   "ville": "Paris",
+   "lat": 48.868465,
+   "lng": 2.303211,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Pret A Manger 1S Rue Intérieure",
+   "adresse": "1S Rue Intérieure",
+   "cp": "75008",
+   "ville": "Paris",
+   "lat": 48.876134,
+   "lng": 2.325724,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Pret A Manger 23 Rue Duphot",
+   "adresse": "23 Rue Duphot",
+   "cp": "75008",
+   "ville": "Paris",
+   "lat": 48.869027,
+   "lng": 2.32516,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Pret A Manger 3 Place Saint-Augustin",
+   "adresse": "3 Place Saint-Augustin",
+   "cp": "75008",
+   "ville": "Paris",
+   "lat": 48.87462,
+   "lng": 2.319089,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Pret A Manger 58 Avenue Marceau",
+   "adresse": "58 Avenue Marceau",
+   "cp": "75008",
+   "ville": "Paris",
+   "lat": 48.870066,
+   "lng": 2.298396,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Pret A Manger 11 Rue de Sèze",
+   "adresse": "11 Rue de Sèze",
+   "cp": "75009",
+   "ville": "Paris",
+   "lat": 48.870425,
+   "lng": 2.326191,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Pret A Manger 34 Rue Tronchet",
+   "adresse": "34 Rue Tronchet",
+   "cp": "75009",
+   "ville": "Paris",
+   "lat": 48.873213,
+   "lng": 2.327065,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Pret A Manger 34 Rue de Mogador",
+   "adresse": "34 Rue de Mogador",
+   "cp": "75009",
+   "ville": "Paris",
+   "lat": 48.876039,
+   "lng": 2.331257,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Pret A Manger 35 Rue de Londres",
+   "adresse": "35 Rue de Londres",
+   "cp": "75009",
+   "ville": "Paris",
+   "lat": 48.877561,
+   "lng": 2.327482,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Pret A Manger 36 Passage du Havre",
+   "adresse": "36 Passage du Havre",
+   "cp": "75009",
+   "ville": "Paris",
+   "lat": 48.875253,
+   "lng": 2.3276,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Pret A Manger 45 Rue la Fayette",
+   "adresse": "45 Rue la Fayette",
+   "cp": "75009",
+   "ville": "Paris",
+   "lat": 48.875159,
+   "lng": 2.340667,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Pret A Manger 10 Place Napoléon III",
+   "adresse": "10 Place Napoléon III",
+   "cp": "75010",
+   "ville": "Paris",
+   "lat": 48.880473,
+   "lng": 2.354345,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Pret A Manger 20 Avenue d'Italie",
+   "adresse": "20 Avenue d'Italie",
+   "cp": "75013",
+   "ville": "Paris",
+   "lat": 48.829813,
+   "lng": 2.355785,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Pret A Manger Avenue Pierre Mendès France",
+   "adresse": "Avenue Pierre Mendès France",
+   "cp": "75013",
+   "ville": "Paris",
+   "lat": 48.839389,
+   "lng": 2.369122,
+   "source": "osm"
+  },
+  {
+   "nom": "Pret à Manger 110 Avenue de France",
+   "adresse": "110 Avenue de France",
+   "cp": "75013",
+   "ville": "Paris",
+   "lat": 48.830406,
+   "lng": 2.377349,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Pret A Manger 30 Allée du Chef d'Escadron de Guillebon",
+   "adresse": "30 Allée du Chef d'Escadron de Guillebon",
+   "cp": "75014",
+   "ville": "Paris",
+   "lat": 48.840604,
+   "lng": 2.320136,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Pret A Manger 39 Rue Mstislav Rostropovitch",
+   "adresse": "39 Rue Mstislav Rostropovitch",
+   "cp": "75017",
+   "ville": "Paris",
+   "lat": 48.889697,
+   "lng": 2.312944,
+   "source": "osm"
+  }
  ]
 }

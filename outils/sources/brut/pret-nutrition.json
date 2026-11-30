@@ -1,0 +1,9074 @@
+{
+ "source": "fiches produit pretamanger.fr, donnees __NEXT_DATA__",
+ "releve_le": "2026-11-30",
+ "produits": [
+  {
+   "code": "FR001021",
+   "nom": "Tarte Patate douce, Comté, Butternut & Noisettes",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR001021/tarte-patate-douce-comte-butternut-and-noisettes",
+   "rayons": [
+    "Recettes Chaudes et Soupes",
+    "Autres recettes chaudes"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "2338",
+     "per100g": "1169"
+    },
+    "Energy (KCal)": {
+     "perServing": "560",
+     "per100g": "280"
+    },
+    "Fat": {
+     "perServing": "36",
+     "per100g": "18"
+    },
+    "Saturates": {
+     "perServing": "19.8",
+     "per100g": "9.9"
+    },
+    "Carbohydrates": {
+     "perServing": "42",
+     "per100g": "21"
+    },
+    "Sugars": {
+     "perServing": "6.4",
+     "per100g": "3.2"
+    },
+    "Protein": {
+     "perServing": "17.2",
+     "per100g": "8.6"
+    },
+    "Salt": {
+     "perServing": "1.7",
+     "per100g": "0.9"
+    },
+    "Sodium": {
+     "perServing": "680",
+     "per100g": "340"
+    }
+   }
+  },
+  {
+   "code": "FR001023",
+   "nom": "Spéculoos Latte glacé",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR001023/speculoos-latte-glace",
+   "rayons": [
+    "Boissons Glacées "
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "808",
+     "per100g": "271.1"
+    },
+    "Energy (KCal)": {
+     "perServing": "192",
+     "per100g": "64.4"
+    },
+    "Fat": {
+     "perServing": "4.1",
+     "per100g": "1.4"
+    },
+    "Saturates": {
+     "perServing": "2.7",
+     "per100g": "0.9"
+    },
+    "Carbohydrates": {
+     "perServing": "29.7",
+     "per100g": "10"
+    },
+    "Sugars": {
+     "perServing": "29.3",
+     "per100g": "9.8"
+    },
+    "Protein": {
+     "perServing": "8.9",
+     "per100g": "3"
+    },
+    "Salt": {
+     "perServing": "0.4",
+     "per100g": "0.1"
+    },
+    "Sodium": {
+     "perServing": "162",
+     "per100g": "54.4"
+    }
+   }
+  },
+  {
+   "code": "FR001024",
+   "nom": "Spéculoos Latte",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR001024/speculoos-latte",
+   "rayons": [
+    "Cafés bio "
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "702",
+     "per100g": "255.3"
+    },
+    "Energy (KCal)": {
+     "perServing": "167",
+     "per100g": "60.7"
+    },
+    "Fat": {
+     "perServing": "3.9",
+     "per100g": "1.4"
+    },
+    "Saturates": {
+     "perServing": "2.5",
+     "per100g": "0.9"
+    },
+    "Carbohydrates": {
+     "perServing": "24.6",
+     "per100g": "8.9"
+    },
+    "Sugars": {
+     "perServing": "24.3",
+     "per100g": "8.8"
+    },
+    "Protein": {
+     "perServing": "8.3",
+     "per100g": "3"
+    },
+    "Salt": {
+     "perServing": "0.4",
+     "per100g": "0.1"
+    },
+    "Sodium": {
+     "perServing": "154",
+     "per100g": "56"
+    }
+   }
+  },
+  {
+   "code": "FR001026",
+   "nom": "Lait Chocolaté Spéculoos Glacé",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR001026/lait-chocolate-speculoos-glace",
+   "rayons": [
+    "Boissons Glacées "
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "1235",
+     "per100g": "392.1"
+    },
+    "Energy (KCal)": {
+     "perServing": "293",
+     "per100g": "93"
+    },
+    "Fat": {
+     "perServing": "5",
+     "per100g": "1.6"
+    },
+    "Saturates": {
+     "perServing": "3.3",
+     "per100g": "1"
+    },
+    "Carbohydrates": {
+     "perServing": "48.6",
+     "per100g": "15.4"
+    },
+    "Sugars": {
+     "perServing": "47.1",
+     "per100g": "15"
+    },
+    "Protein": {
+     "perServing": "11.1",
+     "per100g": "3.5"
+    },
+    "Salt": {
+     "perServing": "0.3",
+     "per100g": "0.1"
+    },
+    "Sodium": {
+     "perServing": "131",
+     "per100g": "41.6"
+    }
+   }
+  },
+  {
+   "code": "FR001027",
+   "nom": "Lait Chocolaté Spéculoos ",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR001027/lait-chocolate-speculoos",
+   "rayons": [
+    "Autres boissons chaudes "
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "1235",
+     "per100g": "392.1"
+    },
+    "Energy (KCal)": {
+     "perServing": "293",
+     "per100g": "93"
+    },
+    "Fat": {
+     "perServing": "5",
+     "per100g": "1.6"
+    },
+    "Saturates": {
+     "perServing": "3.3",
+     "per100g": "1"
+    },
+    "Carbohydrates": {
+     "perServing": "48.6",
+     "per100g": "15.4"
+    },
+    "Sugars": {
+     "perServing": "47.1",
+     "per100g": "15"
+    },
+    "Dietary Fibre": {
+     "perServing": "4.2",
+     "per100g": "1.3"
+    },
+    "Protein": {
+     "perServing": "11.1",
+     "per100g": "3.5"
+    },
+    "Salt": {
+     "perServing": "0.3",
+     "per100g": "0.1"
+    },
+    "Sodium": {
+     "perServing": "131",
+     "per100g": "41.6"
+    }
+   }
+  },
+  {
+   "code": "FR001028",
+   "nom": "Hot Baguette Caesar Poulet Bacon",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR001028/hot-baguette-caesar-poulet-bacon",
+   "rayons": [
+    "Baguettes"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "3257",
+     "per100g": "1171.2"
+    },
+    "Energy (KCal)": {
+     "perServing": "778",
+     "per100g": "279.8"
+    },
+    "Fat": {
+     "perServing": "35",
+     "per100g": "12.6"
+    },
+    "Saturates": {
+     "perServing": "10",
+     "per100g": "3.6"
+    },
+    "Carbohydrates": {
+     "perServing": "69.3",
+     "per100g": "24.9"
+    },
+    "Sugars": {
+     "perServing": "5",
+     "per100g": "1.8"
+    },
+    "Dietary Fibre": {
+     "perServing": "6.8",
+     "per100g": "2.4"
+    },
+    "Protein": {
+     "perServing": "42.9",
+     "per100g": "15.4"
+    },
+    "Salt": {
+     "perServing": "4.3",
+     "per100g": "1.5"
+    },
+    "Sodium": {
+     "perServing": "1700",
+     "per100g": "611.3"
+    }
+   }
+  },
+  {
+   "code": "FR001029",
+   "nom": "Hot Baguette Italian Cheesy",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR001029/hot-baguette-italian-cheesy",
+   "rayons": [
+    "Baguettes"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "2755",
+     "per100g": "1187"
+    },
+    "Energy (KCal)": {
+     "perServing": "658",
+     "per100g": "283.5"
+    },
+    "Fat": {
+     "perServing": "27.5",
+     "per100g": "11.8"
+    },
+    "Saturates": {
+     "perServing": "11.9",
+     "per100g": "5.1"
+    },
+    "Carbohydrates": {
+     "perServing": "68.9",
+     "per100g": "29.7"
+    },
+    "Sugars": {
+     "perServing": "6.5",
+     "per100g": "2.8"
+    },
+    "Dietary Fibre": {
+     "perServing": "8.5",
+     "per100g": "3.7"
+    },
+    "Protein": {
+     "perServing": "29.3",
+     "per100g": "12.6"
+    },
+    "Salt": {
+     "perServing": "3.6",
+     "per100g": "1.5"
+    },
+    "Sodium": {
+     "perServing": "1425",
+     "per100g": "614"
+    }
+   }
+  },
+  {
+   "code": "FR001030",
+   "nom": "Dessert façon Tarte au Citron Meringuée",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR001030/dessert-facon-tarte-au-citron-meringuee",
+   "rayons": [
+    "Pots Desserts & Entremets ",
+    "Nos favoris de Noël ✨​"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "1560",
+     "per100g": "1300"
+    },
+    "Energy (KCal)": {
+     "perServing": "373",
+     "per100g": "310.8"
+    },
+    "Fat": {
+     "perServing": "18.8",
+     "per100g": "15.7"
+    },
+    "Saturates": {
+     "perServing": "14",
+     "per100g": "11.7"
+    },
+    "Carbohydrates": {
+     "perServing": "46.3",
+     "per100g": "38.6"
+    },
+    "Sugars": {
+     "perServing": "25",
+     "per100g": "20.8"
+    },
+    "Protein": {
+     "perServing": "4.4",
+     "per100g": "3.7"
+    },
+    "Salt": {
+     "perServing": "0.2",
+     "per100g": "0.2"
+    },
+    "Sodium": {
+     "perServing": "72",
+     "per100g": "60"
+    }
+   }
+  },
+  {
+   "code": "FR001033",
+   "nom": "Petit Pot Poulet Sweet & Spicy",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR001033/petit-pot-poulet-sweet-and-spicy",
+   "rayons": [
+    "Petits Pots"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "912",
+     "per100g": "741.5"
+    },
+    "Energy (KCal)": {
+     "perServing": "218",
+     "per100g": "177.2"
+    },
+    "Fat": {
+     "perServing": "12.4",
+     "per100g": "10.1"
+    },
+    "Saturates": {
+     "perServing": "1.1",
+     "per100g": "0.9"
+    },
+    "Carbohydrates": {
+     "perServing": "15.9",
+     "per100g": "12.9"
+    },
+    "Sugars": {
+     "perServing": "3.1",
+     "per100g": "2.5"
+    },
+    "Protein": {
+     "perServing": "10.4",
+     "per100g": "8.5"
+    },
+    "Salt": {
+     "perServing": "1.3",
+     "per100g": "1.1"
+    },
+    "Sodium": {
+     "perServing": "539",
+     "per100g": "438.2"
+    }
+   }
+  },
+  {
+   "code": "FR001034",
+   "nom": "Brioche Perdue Pomme & Crème de Marron",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR001034/brioche-perdue-pomme-and-creme-de-marron",
+   "rayons": [
+    "Pots Desserts & Entremets "
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "1511",
+     "per100g": "944.4"
+    },
+    "Energy (KCal)": {
+     "perServing": "359",
+     "per100g": "224.4"
+    },
+    "Fat": {
+     "perServing": "11.7",
+     "per100g": "7.3"
+    },
+    "Saturates": {
+     "perServing": "6.5",
+     "per100g": "4.1"
+    },
+    "Carbohydrates": {
+     "perServing": "55.7",
+     "per100g": "34.8"
+    },
+    "Sugars": {
+     "perServing": "26.4",
+     "per100g": "16.5"
+    },
+    "Protein": {
+     "perServing": "6.4",
+     "per100g": "4"
+    },
+    "Salt": {
+     "perServing": "0.8",
+     "per100g": "0.5"
+    },
+    "Sodium": {
+     "perServing": "311",
+     "per100g": "194.4"
+    }
+   }
+  },
+  {
+   "code": "FR001035",
+   "nom": "Omelette Frittata Champignons rôtis, Tomates séchées & Feta",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR001035/omelette-frittata-champignons-rotis-tomates-sechees-and-feta",
+   "rayons": [
+    "Petit-déjeuner​"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "1475",
+     "per100g": "452.5"
+    },
+    "Energy (KCal)": {
+     "perServing": "354",
+     "per100g": "108.6"
+    },
+    "Fat": {
+     "perServing": "23.5",
+     "per100g": "7.2"
+    },
+    "Saturates": {
+     "perServing": "7.8",
+     "per100g": "2.4"
+    },
+    "Carbohydrates": {
+     "perServing": "8",
+     "per100g": "2.5"
+    },
+    "Sugars": {
+     "perServing": "7.3",
+     "per100g": "2.2"
+    },
+    "Protein": {
+     "perServing": "27.1",
+     "per100g": "8.3"
+    },
+    "Salt": {
+     "perServing": "1.7",
+     "per100g": "0.5"
+    },
+    "Sodium": {
+     "perServing": "673",
+     "per100g": "206.4"
+    }
+   }
+  },
+  {
+   "code": "FR001036",
+   "nom": "Omelette Frittata Tomates séchées, Feta & Bacon",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR001036/omelette-frittata-tomates-sechees-feta-and-bacon",
+   "rayons": [
+    "Petit-déjeuner​"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "1629",
+     "per100g": "520.3"
+    },
+    "Energy (KCal)": {
+     "perServing": "391",
+     "per100g": "124.9"
+    },
+    "Fat": {
+     "perServing": "25.5",
+     "per100g": "8.1"
+    },
+    "Saturates": {
+     "perServing": "9",
+     "per100g": "2.9"
+    },
+    "Carbohydrates": {
+     "perServing": "7.9",
+     "per100g": "2.5"
+    },
+    "Sugars": {
+     "perServing": "7",
+     "per100g": "2.2"
+    },
+    "Protein": {
+     "perServing": "31.8",
+     "per100g": "10.2"
+    },
+    "Salt": {
+     "perServing": "2.1",
+     "per100g": "0.7"
+    },
+    "Sodium": {
+     "perServing": "844",
+     "per100g": "269.6"
+    }
+   }
+  },
+  {
+   "code": "FR001037",
+   "nom": "Tarti'Pret",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR001037/tartipret",
+   "rayons": [
+    "Recettes Chaudes et Soupes",
+    "Autres recettes chaudes"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "2478",
+     "per100g": "700"
+    },
+    "Energy (KCal)": {
+     "perServing": "597",
+     "per100g": "168.6"
+    },
+    "Fat": {
+     "perServing": "41",
+     "per100g": "11.6"
+    },
+    "Saturates": {
+     "perServing": "24.4",
+     "per100g": "6.9"
+    },
+    "Carbohydrates": {
+     "perServing": "33.5",
+     "per100g": "9.5"
+    },
+    "Sugars": {
+     "perServing": "5.9",
+     "per100g": "1.7"
+    },
+    "Protein": {
+     "perServing": "23.1",
+     "per100g": "6.5"
+    },
+    "Salt": {
+     "perServing": "3",
+     "per100g": "0.9"
+    },
+    "Sodium": {
+     "perServing": "1217",
+     "per100g": "343.8"
+    }
+   }
+  },
+  {
+   "code": "FR001038",
+   "nom": "Fusilloni & sauce à la truffe aromatisée",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR001038/fusilloni-and-sauce-a-la-truffe-aromatisee",
+   "rayons": [
+    "Nos favoris de Noël ✨​",
+    "Plats chauds"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "2520",
+     "per100g": "785"
+    },
+    "Energy (KCal)": {
+     "perServing": "602",
+     "per100g": "187.5"
+    },
+    "Fat": {
+     "perServing": "30.6",
+     "per100g": "9.5"
+    },
+    "Saturates": {
+     "perServing": "16.1",
+     "per100g": "5"
+    },
+    "Carbohydrates": {
+     "perServing": "67.7",
+     "per100g": "21.1"
+    },
+    "Sugars": {
+     "perServing": "4.2",
+     "per100g": "1.3"
+    },
+    "Protein": {
+     "perServing": "12.5",
+     "per100g": "3.9"
+    },
+    "Salt": {
+     "perServing": "1.5",
+     "per100g": "0.5"
+    },
+    "Sodium": {
+     "perServing": "592",
+     "per100g": "184.4"
+    }
+   }
+  },
+  {
+   "code": "FR001039",
+   "nom": "Pain brioché Toastie Champignons Sweet & Spicy",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR001039/pain-brioche-toastie-champignons-sweet-and-spicy",
+   "rayons": [
+    "Pains briochés toastés"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "2260",
+     "per100g": "1130"
+    },
+    "Energy (KCal)": {
+     "perServing": "543",
+     "per100g": "271.5"
+    },
+    "Fat": {
+     "perServing": "37.6",
+     "per100g": "18.8"
+    },
+    "Saturates": {
+     "perServing": "12.9",
+     "per100g": "6.5"
+    },
+    "Carbohydrates": {
+     "perServing": "37",
+     "per100g": "18.5"
+    },
+    "Sugars": {
+     "perServing": "8.6",
+     "per100g": "4.3"
+    },
+    "Dietary Fibre": {
+     "perServing": "1.6",
+     "per100g": "0.8"
+    },
+    "Protein": {
+     "perServing": "13.3",
+     "per100g": "6.7"
+    },
+    "Salt": {
+     "perServing": "2.6",
+     "per100g": "1.3"
+    },
+    "Sodium": {
+     "perServing": "1023",
+     "per100g": "511.5"
+    }
+   }
+  },
+  {
+   "code": "FR001041",
+   "nom": "Petit Pot façon Banoffee",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR001041/petit-pot-facon-banoffee",
+   "rayons": [
+    "Pots Desserts & Entremets ",
+    "Petit-déjeuner​"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "1185",
+     "per100g": "933.1"
+    },
+    "Energy (KCal)": {
+     "perServing": "285",
+     "per100g": "224.4"
+    },
+    "Fat": {
+     "perServing": "17.6",
+     "per100g": "13.9"
+    },
+    "Saturates": {
+     "perServing": "12.3",
+     "per100g": "9.7"
+    },
+    "Carbohydrates": {
+     "perServing": "28",
+     "per100g": "22"
+    },
+    "Sugars": {
+     "perServing": "19.9",
+     "per100g": "15.7"
+    },
+    "Protein": {
+     "perServing": "3",
+     "per100g": "2.4"
+    },
+    "Salt": {
+     "perServing": "0.2",
+     "per100g": "0.2"
+    },
+    "Sodium": {
+     "perServing": "87",
+     "per100g": "68.5"
+    }
+   }
+  },
+  {
+   "code": "FR001850",
+   "nom": "Smoothie Tropical Mint - Smoothie Tropical Mint Mangue, Ananas, Noix de Coco, Menthe",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR001850/smoothie-tropical-mint-smoothie-tropical-mint-mangue-ananas-noix-de-coco-menthe",
+   "rayons": [
+    "Boissons Glacées "
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "933",
+     "per100g": "207.3"
+    },
+    "Energy (KCal)": {
+     "perServing": "220",
+     "per100g": "48.9"
+    },
+    "Fat": {
+     "perServing": "3.6",
+     "per100g": "0.8"
+    },
+    "Saturates": {
+     "perServing": "2.8",
+     "per100g": "0.6"
+    },
+    "Carbohydrates": {
+     "perServing": "45",
+     "per100g": "10"
+    },
+    "Sugars": {
+     "perServing": "45",
+     "per100g": "10"
+    },
+    "Protein": {
+     "perServing": "1.2",
+     "per100g": "0.3"
+    },
+    "Salt": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Sodium": {
+     "perServing": "6",
+     "per100g": "1.3"
+    }
+   }
+  },
+  {
+   "code": "FR001877",
+   "nom": "Super Bowl Poulet Green & Red",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR001877/super-bowl-poulet-green-and-red",
+   "rayons": [
+    "Salades",
+    "Salades"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "1712",
+     "per100g": "523.5"
+    },
+    "Energy (KCal)": {
+     "perServing": "408",
+     "per100g": "124.8"
+    },
+    "Fat": {
+     "perServing": "23",
+     "per100g": "7"
+    },
+    "Saturates": {
+     "perServing": "3.1",
+     "per100g": "0.9"
+    },
+    "Carbohydrates": {
+     "perServing": "15",
+     "per100g": "4.6"
+    },
+    "Sugars": {
+     "perServing": "5.1",
+     "per100g": "1.6"
+    },
+    "Protein": {
+     "perServing": "32",
+     "per100g": "9.8"
+    },
+    "Salt": {
+     "perServing": "2.6",
+     "per100g": "0.8"
+    },
+    "Sodium": {
+     "perServing": "1055",
+     "per100g": "322.6"
+    }
+   }
+  },
+  {
+   "code": "FR002006",
+   "nom": "Pinsa Mortadelle, Mozza & Basilic",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR002006/pinsa-mortadelle-mozza-and-basilic",
+   "rayons": [
+    "Pinsa"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "2727",
+     "per100g": "1025.2"
+    },
+    "Energy (KCal)": {
+     "perServing": "651",
+     "per100g": "244.7"
+    },
+    "Fat": {
+     "perServing": "31.4",
+     "per100g": "11.8"
+    },
+    "Saturates": {
+     "perServing": "12.9",
+     "per100g": "4.8"
+    },
+    "Carbohydrates": {
+     "perServing": "55.9",
+     "per100g": "21"
+    },
+    "Sugars": {
+     "perServing": "1",
+     "per100g": "0.4"
+    },
+    "Dietary Fibre": {
+     "perServing": "4.1",
+     "per100g": "1.5"
+    },
+    "Protein": {
+     "perServing": "34.3",
+     "per100g": "12.9"
+    },
+    "Salt": {
+     "perServing": "3.1",
+     "per100g": "1.2"
+    },
+    "Sodium": {
+     "perServing": "1249",
+     "per100g": "469.5"
+    }
+   }
+  },
+  {
+   "code": "FR002794",
+   "nom": "Frappé Matcha",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR002794/frappe-matcha",
+   "rayons": [
+    "Boissons Glacées "
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "847",
+     "per100g": "423.5"
+    },
+    "Energy (KCal)": {
+     "perServing": "203",
+     "per100g": "101.5"
+    },
+    "Fat": {
+     "perServing": "6.7",
+     "per100g": "3.4"
+    },
+    "Saturates": {
+     "perServing": "4.3",
+     "per100g": "2.2"
+    },
+    "Carbohydrates": {
+     "perServing": "26",
+     "per100g": "13"
+    },
+    "Sugars": {
+     "perServing": "16",
+     "per100g": "8"
+    },
+    "Protein": {
+     "perServing": "9.8",
+     "per100g": "4.9"
+    },
+    "Salt": {
+     "perServing": "0.1",
+     "per100g": "0.1"
+    },
+    "Sodium": {
+     "perServing": "44",
+     "per100g": "22"
+    }
+   }
+  },
+  {
+   "code": "FR002795",
+   "nom": "Tiramisu",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR002795/tiramisu",
+   "rayons": [
+    "Pots Desserts & Entremets "
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "1218",
+     "per100g": "1218"
+    },
+    "Energy (KCal)": {
+     "perServing": "293",
+     "per100g": "293"
+    },
+    "Fat": {
+     "perServing": "17",
+     "per100g": "17"
+    },
+    "Saturates": {
+     "perServing": "12",
+     "per100g": "12"
+    },
+    "Carbohydrates": {
+     "perServing": "30",
+     "per100g": "30"
+    },
+    "Sugars": {
+     "perServing": "21",
+     "per100g": "21"
+    },
+    "Protein": {
+     "perServing": "4.4",
+     "per100g": "4.4"
+    },
+    "Salt": {
+     "perServing": "0.1",
+     "per100g": "0.1"
+    },
+    "Sodium": {
+     "perServing": "56",
+     "per100g": "56"
+    }
+   }
+  },
+  {
+   "code": "FR002797",
+   "nom": "Soupe façon Bouillon Japonais au Poulet",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR002797/soupe-facon-bouillon-japonais-au-poulet",
+   "rayons": [
+    "Soupes"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "1229",
+     "per100g": "334.9"
+    },
+    "Energy (KCal)": {
+     "perServing": "297",
+     "per100g": "80.9"
+    },
+    "Fat": {
+     "perServing": "18",
+     "per100g": "4.9"
+    },
+    "Saturates": {
+     "perServing": "4.8",
+     "per100g": "1.3"
+    },
+    "Carbohydrates": {
+     "perServing": "20",
+     "per100g": "5.4"
+    },
+    "Sugars": {
+     "perServing": "3.3",
+     "per100g": "0.9"
+    },
+    "Protein": {
+     "perServing": "12",
+     "per100g": "3.3"
+    },
+    "Salt": {
+     "perServing": "2.7",
+     "per100g": "0.7"
+    },
+    "Sodium": {
+     "perServing": "1086",
+     "per100g": "295.9"
+    }
+   }
+  },
+  {
+   "code": "FR002799",
+   "nom": "Sandwich Spicy Tuna",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR002799/sandwich-spicy-tuna",
+   "rayons": [
+    "Sandwiches "
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "1679",
+     "per100g": "714.5"
+    },
+    "Energy (KCal)": {
+     "perServing": "399",
+     "per100g": "169.8"
+    },
+    "Fat": {
+     "perServing": "11",
+     "per100g": "4.7"
+    },
+    "Saturates": {
+     "perServing": "5.2",
+     "per100g": "2.2"
+    },
+    "Carbohydrates": {
+     "perServing": "52",
+     "per100g": "22.1"
+    },
+    "Sugars": {
+     "perServing": "14",
+     "per100g": "6"
+    },
+    "Protein": {
+     "perServing": "23.3",
+     "per100g": "9.9"
+    },
+    "Salt": {
+     "perServing": "2.9",
+     "per100g": "1.3"
+    },
+    "Sodium": {
+     "perServing": "1178",
+     "per100g": "501.3"
+    }
+   }
+  },
+  {
+   "code": "FR002800",
+   "nom": "Pinsa Mozza, Courgette & Poivron",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR002800/pinsa-mozza-courgette-and-poivron",
+   "rayons": [
+    "Pinsa"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "2567",
+     "per100g": "879.1"
+    },
+    "Energy (KCal)": {
+     "perServing": "610",
+     "per100g": "208.9"
+    },
+    "Fat": {
+     "perServing": "28",
+     "per100g": "9.6"
+    },
+    "Saturates": {
+     "perServing": "11",
+     "per100g": "3.8"
+    },
+    "Carbohydrates": {
+     "perServing": "64",
+     "per100g": "21.9"
+    },
+    "Sugars": {
+     "perServing": "5.3",
+     "per100g": "1.8"
+    },
+    "Protein": {
+     "perServing": "26",
+     "per100g": "8.9"
+    },
+    "Salt": {
+     "perServing": "2.7",
+     "per100g": "0.9"
+    },
+    "Sodium": {
+     "perServing": "1064",
+     "per100g": "364.4"
+    }
+   }
+  },
+  {
+   "code": "FR002801",
+   "nom": "Pain Pita Poulet Façon Grecque",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR002801/pain-pita-poulet-facon-grecque",
+   "rayons": [
+    "Wraps & Pains Pita "
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "1856",
+     "per100g": "660.5"
+    },
+    "Energy (KCal)": {
+     "perServing": "441",
+     "per100g": "156.9"
+    },
+    "Fat": {
+     "perServing": "13",
+     "per100g": "4.6"
+    },
+    "Saturates": {
+     "perServing": "4.3",
+     "per100g": "1.5"
+    },
+    "Carbohydrates": {
+     "perServing": "47",
+     "per100g": "16.7"
+    },
+    "Sugars": {
+     "perServing": "5.8",
+     "per100g": "2.1"
+    },
+    "Protein": {
+     "perServing": "34",
+     "per100g": "12.1"
+    },
+    "Salt": {
+     "perServing": "2.2",
+     "per100g": "0.8"
+    },
+    "Sodium": {
+     "perServing": "868",
+     "per100g": "308.9"
+    }
+   }
+  },
+  {
+   "code": "FR002806",
+   "nom": "Infusion Hibiscus & Fruits Rouges",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR002806/infusion-hibiscus-and-fruits-rouges",
+   "rayons": [
+    "Thés bio"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "1",
+     "per100g": "0.3"
+    },
+    "Energy (KCal)": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Fat": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Saturates": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Carbohydrates": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Sugars": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Protein": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Salt": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Sodium": {
+     "perServing": "17",
+     "per100g": "5"
+    }
+   }
+  },
+  {
+   "code": "FR002874",
+   "nom": "Soupe veloutée Champignons de Paris",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR002874/soupe-veloutee-champignons-de-paris",
+   "rayons": [
+    "Soupes"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "704",
+     "per100g": "192.9"
+    },
+    "Energy (KCal)": {
+     "perServing": "168",
+     "per100g": "46"
+    },
+    "Fat": {
+     "perServing": "11",
+     "per100g": "3"
+    },
+    "Saturates": {
+     "perServing": "7.7",
+     "per100g": "2.1"
+    },
+    "Carbohydrates": {
+     "perServing": "11",
+     "per100g": "3"
+    },
+    "Sugars": {
+     "perServing": "1.8",
+     "per100g": "0.5"
+    },
+    "Protein": {
+     "perServing": "4.7",
+     "per100g": "1.3"
+    },
+    "Salt": {
+     "perServing": "3.4",
+     "per100g": "0.9"
+    },
+    "Sodium": {
+     "perServing": "1358",
+     "per100g": "372.1"
+    }
+   }
+  },
+  {
+   "code": "FR002875",
+   "nom": "Soupe vegan à la Tomate",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR002875/soupe-vegan-a-la-tomate",
+   "rayons": [
+    "Soupes"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "456",
+     "per100g": "124.9"
+    },
+    "Energy (KCal)": {
+     "perServing": "110",
+     "per100g": "30.1"
+    },
+    "Fat": {
+     "perServing": "1.8",
+     "per100g": "0.5"
+    },
+    "Saturates": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Carbohydrates": {
+     "perServing": "20.8",
+     "per100g": "5.7"
+    },
+    "Sugars": {
+     "perServing": "16.8",
+     "per100g": "4.6"
+    },
+    "Protein": {
+     "perServing": "2.9",
+     "per100g": "0.8"
+    },
+    "Salt": {
+     "perServing": "2.1",
+     "per100g": "0.6"
+    },
+    "Sodium": {
+     "perServing": "847",
+     "per100g": "232.1"
+    }
+   }
+  },
+  {
+   "code": "FR002881",
+   "nom": "Soupe façon Mexicaine Poulet & Tomate",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR002881/soupe-facon-mexicaine-poulet-and-tomate",
+   "rayons": [
+    "Soupes"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "1773",
+     "per100g": "483.1"
+    },
+    "Energy (KCal)": {
+     "perServing": "426",
+     "per100g": "116.1"
+    },
+    "Fat": {
+     "perServing": "32",
+     "per100g": "8.7"
+    },
+    "Saturates": {
+     "perServing": "10",
+     "per100g": "2.7"
+    },
+    "Carbohydrates": {
+     "perServing": "20",
+     "per100g": "5.4"
+    },
+    "Sugars": {
+     "perServing": "8.1",
+     "per100g": "2.2"
+    },
+    "Protein": {
+     "perServing": "14",
+     "per100g": "3.8"
+    },
+    "Salt": {
+     "perServing": "3",
+     "per100g": "0.8"
+    },
+    "Sodium": {
+     "perServing": "1204",
+     "per100g": "328.1"
+    }
+   }
+  },
+  {
+   "code": "FR002883",
+   "nom": "Barre Pop-Corn*",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR002883/barre-pop-corn",
+   "rayons": [
+    "Snacks Sucrés"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "736",
+     "per100g": "2164.7"
+    },
+    "Energy (KCal)": {
+     "perServing": "176",
+     "per100g": "517.6"
+    },
+    "Fat": {
+     "perServing": "9",
+     "per100g": "26.5"
+    },
+    "Saturates": {
+     "perServing": "5.1",
+     "per100g": "15"
+    },
+    "Carbohydrates": {
+     "perServing": "22",
+     "per100g": "64.7"
+    },
+    "Sugars": {
+     "perServing": "13",
+     "per100g": "38.2"
+    },
+    "Protein": {
+     "perServing": "1.7",
+     "per100g": "5"
+    },
+    "Salt": {
+     "perServing": "0.1",
+     "per100g": "0.4"
+    },
+    "Sodium": {
+     "perServing": "52",
+     "per100g": "152.9"
+    }
+   }
+  },
+  {
+   "code": "FR003012",
+   "nom": "Sandwich Slim Pret Cheddar Chutney",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR003012/sandwich-slim-pret-cheddar-chutney",
+   "rayons": [
+    "Sandwiches "
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "1029",
+     "per100g": "846.9"
+    },
+    "Energy (KCal)": {
+     "perServing": "245",
+     "per100g": "201.6"
+    },
+    "Fat": {
+     "perServing": "10.8",
+     "per100g": "8.9"
+    },
+    "Saturates": {
+     "perServing": "4.8",
+     "per100g": "4"
+    },
+    "Carbohydrates": {
+     "perServing": "25.8",
+     "per100g": "21.2"
+    },
+    "Sugars": {
+     "perServing": "7",
+     "per100g": "5.8"
+    },
+    "Protein": {
+     "perServing": "9.6",
+     "per100g": "7.9"
+    },
+    "Salt": {
+     "perServing": "1.1",
+     "per100g": "0.9"
+    },
+    "Sodium": {
+     "perServing": "423",
+     "per100g": "348.1"
+    }
+   }
+  },
+  {
+   "code": "FR003017",
+   "nom": "Mangue & Citron Vert",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR003017/mangue-and-citron-vert",
+   "rayons": [
+    "Fruits"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "301",
+     "per100g": "231.5"
+    },
+    "Energy (KCal)": {
+     "perServing": "71",
+     "per100g": "54.6"
+    },
+    "Fat": {
+     "perServing": "0.3",
+     "per100g": "0.2"
+    },
+    "Saturates": {
+     "perServing": "0.1",
+     "per100g": "0.1"
+    },
+    "Carbohydrates": {
+     "perServing": "16.5",
+     "per100g": "12.7"
+    },
+    "Sugars": {
+     "perServing": "16",
+     "per100g": "12.3"
+    },
+    "Dietary Fibre": {
+     "perServing": "3",
+     "per100g": "2.3"
+    },
+    "Protein": {
+     "perServing": "0.8",
+     "per100g": "0.6"
+    },
+    "Salt": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Sodium": {
+     "perServing": "2.6",
+     "per100g": "2"
+    }
+   }
+  },
+  {
+   "code": "FR003030",
+   "nom": "Baguette Jambon-Beurre",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR003030/baguette-jambon-beurre",
+   "rayons": [
+    "Baguettes"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "2414",
+     "per100g": "1065.8"
+    },
+    "Energy (KCal)": {
+     "perServing": "574",
+     "per100g": "253.4"
+    },
+    "Fat": {
+     "perServing": "19.3",
+     "per100g": "8.5"
+    },
+    "Saturates": {
+     "perServing": "11.7",
+     "per100g": "5.2"
+    },
+    "Carbohydrates": {
+     "perServing": "75.1",
+     "per100g": "33.2"
+    },
+    "Sugars": {
+     "perServing": "1.9",
+     "per100g": "0.8"
+    },
+    "Protein": {
+     "perServing": "26.1",
+     "per100g": "11.5"
+    },
+    "Salt": {
+     "perServing": "3.3",
+     "per100g": "1.5"
+    },
+    "Sodium": {
+     "perServing": "1331",
+     "per100g": "587.6"
+    }
+   }
+  },
+  {
+   "code": "FR003052",
+   "nom": "Pain Losange & Beurre",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR003052/pain-losange-and-beurre",
+   "rayons": [
+    "Pains"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "1001",
+     "per100g": "1283.3"
+    },
+    "Energy (KCal)": {
+     "perServing": "236",
+     "per100g": "302.6"
+    },
+    "Fat": {
+     "perServing": "7.5",
+     "per100g": "9.6"
+    },
+    "Saturates": {
+     "perServing": "4.8",
+     "per100g": "6.2"
+    },
+    "Carbohydrates": {
+     "perServing": "35",
+     "per100g": "44.9"
+    },
+    "Sugars": {
+     "perServing": "1.7",
+     "per100g": "2.2"
+    },
+    "Dietary Fibre": {
+     "perServing": "2",
+     "per100g": "2.6"
+    },
+    "Protein": {
+     "perServing": "6.4",
+     "per100g": "8.2"
+    },
+    "Salt": {
+     "perServing": "0.9",
+     "per100g": "1.1"
+    },
+    "Sodium": {
+     "perServing": "340",
+     "per100g": "435.9"
+    }
+   }
+  },
+  {
+   "code": "FR003053",
+   "nom": "Banane",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR003053/banane",
+   "rayons": [
+    "Fruits"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "563",
+     "per100g": "410.9"
+    },
+    "Energy (KCal)": {
+     "perServing": "134",
+     "per100g": "97.8"
+    },
+    "Fat": {
+     "perServing": "0.4",
+     "per100g": "0.3"
+    },
+    "Saturates": {
+     "perServing": "0.1",
+     "per100g": "0.1"
+    },
+    "Carbohydrates": {
+     "perServing": "30.8",
+     "per100g": "22.5"
+    },
+    "Sugars": {
+     "perServing": "27.9",
+     "per100g": "20.4"
+    },
+    "Dietary Fibre": {
+     "perServing": "3.3",
+     "per100g": "2.4"
+    },
+    "Protein": {
+     "perServing": "1.6",
+     "per100g": "1.2"
+    },
+    "Salt": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Sodium": {
+     "perServing": "0",
+     "per100g": "0"
+    }
+   }
+  },
+  {
+   "code": "FR003054",
+   "nom": "Latte",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR003054/latte",
+   "rayons": [
+    "FR Coffee Subscription",
+    "Cafés bio "
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "479",
+     "per100g": "184.9"
+    },
+    "Energy (KCal)": {
+     "perServing": "114",
+     "per100g": "44"
+    },
+    "Fat": {
+     "perServing": "4",
+     "per100g": "1.5"
+    },
+    "Saturates": {
+     "perServing": "2.7",
+     "per100g": "1"
+    },
+    "Carbohydrates": {
+     "perServing": "11.6",
+     "per100g": "4.5"
+    },
+    "Sugars": {
+     "perServing": "11.6",
+     "per100g": "4.5"
+    },
+    "Dietary Fibre": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Protein": {
+     "perServing": "7.7",
+     "per100g": "3"
+    },
+    "Salt": {
+     "perServing": "0.3",
+     "per100g": "0.1"
+    },
+    "Sodium": {
+     "perServing": "100",
+     "per100g": "38.6"
+    }
+   }
+  },
+  {
+   "code": "FR003060",
+   "nom": "Pomme",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR003060/pomme",
+   "rayons": [
+    "Fruits"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "298",
+     "per100g": "198.7"
+    },
+    "Energy (KCal)": {
+     "perServing": "71",
+     "per100g": "47.3"
+    },
+    "Fat": {
+     "perServing": "0.2",
+     "per100g": "0.1"
+    },
+    "Saturates": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Carbohydrates": {
+     "perServing": "16.8",
+     "per100g": "11.2"
+    },
+    "Sugars": {
+     "perServing": "16.7",
+     "per100g": "11.1"
+    },
+    "Dietary Fibre": {
+     "perServing": "3.8",
+     "per100g": "2.5"
+    },
+    "Protein": {
+     "perServing": "0.5",
+     "per100g": "0.3"
+    },
+    "Salt": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Sodium": {
+     "perServing": "0",
+     "per100g": "0"
+    }
+   }
+  },
+  {
+   "code": "FR003069",
+   "nom": "Love Bar*",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR003069/love-bar",
+   "rayons": [
+    "Snacks Sucrés"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "1375",
+     "per100g": "1964.3"
+    },
+    "Energy (KCal)": {
+     "perServing": "329",
+     "per100g": "470"
+    },
+    "Fat": {
+     "perServing": "17.1",
+     "per100g": "24.4"
+    },
+    "Saturates": {
+     "perServing": "7.8",
+     "per100g": "11.1"
+    },
+    "Carbohydrates": {
+     "perServing": "37.4",
+     "per100g": "53.4"
+    },
+    "Sugars": {
+     "perServing": "20.9",
+     "per100g": "29.9"
+    },
+    "Dietary Fibre": {
+     "perServing": "2.6",
+     "per100g": "3.7"
+    },
+    "Protein": {
+     "perServing": "5.1",
+     "per100g": "7.3"
+    },
+    "Salt": {
+     "perServing": "0.2",
+     "per100g": "0.3"
+    },
+    "Sodium": {
+     "perServing": "80",
+     "per100g": "114.3"
+    }
+   }
+  },
+  {
+   "code": "FR003070",
+   "nom": "Pret Bar*",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR003070/pret-bar",
+   "rayons": [
+    "Snacks Sucrés"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "1175",
+     "per100g": "1835.9"
+    },
+    "Energy (KCal)": {
+     "perServing": "279",
+     "per100g": "435.9"
+    },
+    "Fat": {
+     "perServing": "11.5",
+     "per100g": "18"
+    },
+    "Saturates": {
+     "perServing": "6.5",
+     "per100g": "10.2"
+    },
+    "Carbohydrates": {
+     "perServing": "34.5",
+     "per100g": "53.9"
+    },
+    "Sugars": {
+     "perServing": "21.9",
+     "per100g": "34.2"
+    },
+    "Dietary Fibre": {
+     "perServing": "3.6",
+     "per100g": "5.6"
+    },
+    "Protein": {
+     "perServing": "4.1",
+     "per100g": "6.4"
+    },
+    "Salt": {
+     "perServing": "0.1",
+     "per100g": "0.2"
+    },
+    "Sodium": {
+     "perServing": "39",
+     "per100g": "60.9"
+    }
+   }
+  },
+  {
+   "code": "FR003071",
+   "nom": "Choc Bar*",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR003071/choc-bar",
+   "rayons": [
+    "Snacks Sucrés"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "1600",
+     "per100g": "2285.7"
+    },
+    "Energy (KCal)": {
+     "perServing": "380",
+     "per100g": "542.9"
+    },
+    "Fat": {
+     "perServing": "20.1",
+     "per100g": "28.7"
+    },
+    "Saturates": {
+     "perServing": "11.1",
+     "per100g": "15.9"
+    },
+    "Carbohydrates": {
+     "perServing": "39.6",
+     "per100g": "56.6"
+    },
+    "Sugars": {
+     "perServing": "24.8",
+     "per100g": "35.4"
+    },
+    "Dietary Fibre": {
+     "perServing": "1",
+     "per100g": "1.4"
+    },
+    "Protein": {
+     "perServing": "3.5",
+     "per100g": "5"
+    },
+    "Salt": {
+     "perServing": "0.3",
+     "per100g": "0.4"
+    },
+    "Sodium": {
+     "perServing": "118",
+     "per100g": "168.6"
+    },
+    "Calcium": {
+     "perServing": "12",
+     "per100g": "17.1"
+    },
+    "Chloride": {
+     "perServing": "15",
+     "per100g": "21.4"
+    },
+    "Copper": {
+     "perServing": "17",
+     "per100g": "24.3"
+    },
+    "Folate": {
+     "perServing": "6",
+     "per100g": "8.6"
+    },
+    "Iodine": {
+     "perServing": "8",
+     "per100g": "11.4"
+    },
+    "Iron": {
+     "perServing": "14",
+     "per100g": "20"
+    },
+    "Magnesium": {
+     "perServing": "14",
+     "per100g": "20"
+    },
+    "Niacin": {
+     "perServing": "4",
+     "per100g": "5.7"
+    },
+    "Phosphorus": {
+     "perServing": "20",
+     "per100g": "28.6"
+    },
+    "Potassium": {
+     "perServing": "8",
+     "per100g": "11.4"
+    },
+    "Riboflavin": {
+     "perServing": "14",
+     "per100g": "20"
+    },
+    "Selenium": {
+     "perServing": "3",
+     "per100g": "4.3"
+    },
+    "Thiamin": {
+     "perServing": "9",
+     "per100g": "12.9"
+    },
+    "Vitamin B12": {
+     "perServing": "14",
+     "per100g": "20"
+    },
+    "Vitamin B6": {
+     "perServing": "10",
+     "per100g": "14.3"
+    },
+    "Zinc": {
+     "perServing": "10",
+     "per100g": "14.3"
+    }
+   }
+  },
+  {
+   "code": "FR003072",
+   "nom": "Brownie au chocolat*",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR003072/brownie-au-chocolat",
+   "rayons": [
+    "Snacks Sucrés"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "1218",
+     "per100g": "2030"
+    },
+    "Energy (KCal)": {
+     "perServing": "300",
+     "per100g": "500"
+    },
+    "Fat": {
+     "perServing": "19",
+     "per100g": "31.7"
+    },
+    "Saturates": {
+     "perServing": "7.9",
+     "per100g": "13.2"
+    },
+    "Carbohydrates": {
+     "perServing": "29.5",
+     "per100g": "49.2"
+    },
+    "Sugars": {
+     "perServing": "27.5",
+     "per100g": "45.8"
+    },
+    "Dietary Fibre": {
+     "perServing": "1.1",
+     "per100g": "1.8"
+    },
+    "Protein": {
+     "perServing": "3.8",
+     "per100g": "6.3"
+    },
+    "Salt": {
+     "perServing": "0.1",
+     "per100g": "0.1"
+    },
+    "Sodium": {
+     "perServing": "26",
+     "per100g": "43.3"
+    },
+    "Calcium": {
+     "perServing": "8",
+     "per100g": "13.3"
+    },
+    "Chloride": {
+     "perServing": "6",
+     "per100g": "10"
+    },
+    "Copper": {
+     "perServing": "22",
+     "per100g": "36.7"
+    },
+    "Folate": {
+     "perServing": "4",
+     "per100g": "6.7"
+    },
+    "Iodine": {
+     "perServing": "9",
+     "per100g": "15"
+    },
+    "Iron": {
+     "perServing": "7",
+     "per100g": "11.7"
+    },
+    "Magnesium": {
+     "perServing": "14",
+     "per100g": "23.3"
+    },
+    "Niacin": {
+     "perServing": "1",
+     "per100g": "1.7"
+    },
+    "Phosphorus": {
+     "perServing": "18",
+     "per100g": "30"
+    },
+    "Potassium": {
+     "perServing": "5",
+     "per100g": "8.3"
+    },
+    "Riboflavin": {
+     "perServing": "12",
+     "per100g": "20"
+    },
+    "Selenium": {
+     "perServing": "3",
+     "per100g": "5"
+    },
+    "Thiamin": {
+     "perServing": "4",
+     "per100g": "6.7"
+    },
+    "Vitamin B12": {
+     "perServing": "26",
+     "per100g": "43.3"
+    },
+    "Vitamin B6": {
+     "perServing": "3",
+     "per100g": "5"
+    },
+    "Zinc": {
+     "perServing": "10",
+     "per100g": "16.7"
+    }
+   }
+  },
+  {
+   "code": "FR003073",
+   "nom": "Croissant au beurre",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR003073/croissant-au-beurre",
+   "rayons": [
+    "Viennoiseries"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "1269",
+     "per100g": "1812.9"
+    },
+    "Energy (KCal)": {
+     "perServing": "304",
+     "per100g": "434.3"
+    },
+    "Fat": {
+     "perServing": "17.3",
+     "per100g": "24.7"
+    },
+    "Saturates": {
+     "perServing": "11.8",
+     "per100g": "16.9"
+    },
+    "Carbohydrates": {
+     "perServing": "29.9",
+     "per100g": "42.7"
+    },
+    "Sugars": {
+     "perServing": "4.3",
+     "per100g": "6.1"
+    },
+    "Dietary Fibre": {
+     "perServing": "1.8",
+     "per100g": "2.6"
+    },
+    "Protein": {
+     "perServing": "6.3",
+     "per100g": "9"
+    },
+    "Salt": {
+     "perServing": "0.8",
+     "per100g": "1.2"
+    },
+    "Sodium": {
+     "perServing": "322",
+     "per100g": "460"
+    }
+   }
+  },
+  {
+   "code": "FR003074",
+   "nom": "Pain aux raisins",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR003074/pain-aux-raisins",
+   "rayons": [
+    "Viennoiseries"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "1491",
+     "per100g": "1406.6"
+    },
+    "Energy (KCal)": {
+     "perServing": "356",
+     "per100g": "335.8"
+    },
+    "Fat": {
+     "perServing": "16.2",
+     "per100g": "15.3"
+    },
+    "Saturates": {
+     "perServing": "10.7",
+     "per100g": "10.1"
+    },
+    "Carbohydrates": {
+     "perServing": "44.4",
+     "per100g": "41.9"
+    },
+    "Sugars": {
+     "perServing": "21",
+     "per100g": "19.8"
+    },
+    "Dietary Fibre": {
+     "perServing": "1.9",
+     "per100g": "1.8"
+    },
+    "Protein": {
+     "perServing": "7",
+     "per100g": "6.6"
+    },
+    "Salt": {
+     "perServing": "0.8",
+     "per100g": "0.7"
+    },
+    "Sodium": {
+     "perServing": "310",
+     "per100g": "292.5"
+    }
+   }
+  },
+  {
+   "code": "FR003075",
+   "nom": "Pain au chocolat",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR003075/pain-au-chocolat",
+   "rayons": [
+    "Viennoiseries"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "1187",
+     "per100g": "1771.6"
+    },
+    "Energy (KCal)": {
+     "perServing": "284",
+     "per100g": "423.9"
+    },
+    "Fat": {
+     "perServing": "16.2",
+     "per100g": "24.2"
+    },
+    "Saturates": {
+     "perServing": "10.8",
+     "per100g": "16.1"
+    },
+    "Carbohydrates": {
+     "perServing": "28.8",
+     "per100g": "43"
+    },
+    "Sugars": {
+     "perServing": "9.3",
+     "per100g": "13.9"
+    },
+    "Dietary Fibre": {
+     "perServing": "1.9",
+     "per100g": "2.8"
+    },
+    "Protein": {
+     "perServing": "5",
+     "per100g": "7.5"
+    },
+    "Salt": {
+     "perServing": "0.6",
+     "per100g": "0.9"
+    },
+    "Sodium": {
+     "perServing": "249",
+     "per100g": "371.6"
+    }
+   }
+  },
+  {
+   "code": "FR003076",
+   "nom": "Cookie aux morceaux de Chocolat",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR003076/cookie-aux-morceaux-de-chocolat",
+   "rayons": [
+    "Cookies & Pâtisseries"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "1920",
+     "per100g": "2133.3"
+    },
+    "Energy (KCal)": {
+     "perServing": "458",
+     "per100g": "508.9"
+    },
+    "Fat": {
+     "perServing": "21",
+     "per100g": "23.3"
+    },
+    "Saturates": {
+     "perServing": "7.9",
+     "per100g": "8.8"
+    },
+    "Carbohydrates": {
+     "perServing": "59",
+     "per100g": "65.6"
+    },
+    "Sugars": {
+     "perServing": "33",
+     "per100g": "36.7"
+    },
+    "Protein": {
+     "perServing": "6.6",
+     "per100g": "7.3"
+    },
+    "Salt": {
+     "perServing": "0.8",
+     "per100g": "0.9"
+    },
+    "Sodium": {
+     "perServing": "332",
+     "per100g": "368.9"
+    }
+   }
+  },
+  {
+   "code": "FR003082",
+   "nom": "Coca Cola",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR003082/coca-cola",
+   "rayons": [
+    "Eau & Softs"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "594",
+     "per100g": "180"
+    },
+    "Energy (KCal)": {
+     "perServing": "139",
+     "per100g": "42.1"
+    },
+    "Fat": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Saturates": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Carbohydrates": {
+     "perServing": "35",
+     "per100g": "10.6"
+    },
+    "Sugars": {
+     "perServing": "35",
+     "per100g": "10.6"
+    },
+    "Protein": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Sodium": {
+     "perServing": "0",
+     "per100g": "0"
+    }
+   }
+  },
+  {
+   "code": "FR003083",
+   "nom": "Coca Cola Light",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR003083/coca-cola-light",
+   "rayons": [
+    "Eau & Softs"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "5",
+     "per100g": "1.5"
+    },
+    "Energy (KCal)": {
+     "perServing": "1",
+     "per100g": "0.3"
+    },
+    "Fat": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Saturates": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Carbohydrates": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Sugars": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Protein": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Sodium": {
+     "perServing": "0",
+     "per100g": "0"
+    }
+   }
+  },
+  {
+   "code": "FR003084",
+   "nom": "Coca Cola Zero",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR003084/coca-cola-zero",
+   "rayons": [
+    "Eau & Softs"
+   ],
+   "table": {
+    "Energy (KCal)": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Fat": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Saturates": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Carbohydrates": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Sugars": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Protein": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Salt": {
+     "perServing": "0.1",
+     "per100g": "0"
+    },
+    "Sodium": {
+     "perServing": "37.2",
+     "per100g": "11.3"
+    }
+   }
+  },
+  {
+   "code": "FR003087",
+   "nom": "Badoit",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR003087/badoit",
+   "rayons": [
+    "Eau & Softs"
+   ],
+   "table": {
+    "Energy (KCal)": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Fat": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Saturates": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Carbohydrates": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Sugars": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Protein": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Salt": {
+     "perServing": "0.2",
+     "per100g": "0"
+    },
+    "Sodium": {
+     "perServing": "82.5",
+     "per100g": "16.5"
+    }
+   }
+  },
+  {
+   "code": "FR003089",
+   "nom": "Wrap Avocat & Pignons Toastés",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR003089/wrap-avocat-and-pignons-toastes",
+   "rayons": [
+    "Wraps & Pains Pita "
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "1997",
+     "per100g": "798.8"
+    },
+    "Energy (KCal)": {
+     "perServing": "472",
+     "per100g": "188.8"
+    },
+    "Fat": {
+     "perServing": "28.4",
+     "per100g": "11.4"
+    },
+    "Saturates": {
+     "perServing": "6",
+     "per100g": "2.4"
+    },
+    "Carbohydrates": {
+     "perServing": "38.8",
+     "per100g": "15.5"
+    },
+    "Sugars": {
+     "perServing": "3.8",
+     "per100g": "1.5"
+    },
+    "Protein": {
+     "perServing": "12.3",
+     "per100g": "4.9"
+    },
+    "Salt": {
+     "perServing": "1.3",
+     "per100g": "0.5"
+    },
+    "Sodium": {
+     "perServing": "509",
+     "per100g": "203.6"
+    }
+   }
+  },
+  {
+   "code": "FR003107",
+   "nom": "Fromage Blanc 0 % Miel & Granola",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR003107/fromage-blanc-0-percent-miel-and-granola",
+   "rayons": [
+    "Pots Desserts & Entremets ",
+    "Petit-déjeuner​"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "1015",
+     "per100g": "740.9"
+    },
+    "Energy (KCal)": {
+     "perServing": "241",
+     "per100g": "175.9"
+    },
+    "Fat": {
+     "perServing": "4.4",
+     "per100g": "3.2"
+    },
+    "Saturates": {
+     "perServing": "0.6",
+     "per100g": "0.4"
+    },
+    "Carbohydrates": {
+     "perServing": "38.6",
+     "per100g": "28.2"
+    },
+    "Sugars": {
+     "perServing": "27.8",
+     "per100g": "20.3"
+    },
+    "Protein": {
+     "perServing": "10.4",
+     "per100g": "7.6"
+    },
+    "Salt": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Sodium": {
+     "perServing": "2",
+     "per100g": "1.5"
+    }
+   }
+  },
+  {
+   "code": "FR003109",
+   "nom": "Fromage Blanc 0 %, Fruits Rouges & Granola",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR003109/fromage-blanc-0-percent-fruits-rouges-and-granola",
+   "rayons": [
+    "Pots Desserts & Entremets ",
+    "Petit-déjeuner​"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "977",
+     "per100g": "491"
+    },
+    "Energy (KCal)": {
+     "perServing": "232",
+     "per100g": "116.6"
+    },
+    "Fat": {
+     "perServing": "3.7",
+     "per100g": "1.9"
+    },
+    "Saturates": {
+     "perServing": "0.5",
+     "per100g": "0.3"
+    },
+    "Carbohydrates": {
+     "perServing": "35.4",
+     "per100g": "17.8"
+    },
+    "Sugars": {
+     "perServing": "18.3",
+     "per100g": "9.2"
+    },
+    "Protein": {
+     "perServing": "12.9",
+     "per100g": "6.5"
+    },
+    "Salt": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Sodium": {
+     "perServing": "7",
+     "per100g": "3.5"
+    }
+   }
+  },
+  {
+   "code": "FR003115",
+   "nom": "Cappuccino",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR003115/cappuccino",
+   "rayons": [
+    "FR Coffee Subscription",
+    "Cafés bio "
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "381",
+     "per100g": "186.8"
+    },
+    "Energy (KCal)": {
+     "perServing": "90",
+     "per100g": "44.1"
+    },
+    "Fat": {
+     "perServing": "2.9",
+     "per100g": "1.4"
+    },
+    "Saturates": {
+     "perServing": "1.9",
+     "per100g": "0.9"
+    },
+    "Carbohydrates": {
+     "perServing": "9.9",
+     "per100g": "4.9"
+    },
+    "Sugars": {
+     "perServing": "9.8",
+     "per100g": "4.8"
+    },
+    "Dietary Fibre": {
+     "perServing": "0.1",
+     "per100g": "0"
+    },
+    "Protein": {
+     "perServing": "6.1",
+     "per100g": "3"
+    },
+    "Salt": {
+     "perServing": "0.2",
+     "per100g": "0.1"
+    },
+    "Sodium": {
+     "perServing": "97",
+     "per100g": "47.5"
+    }
+   }
+  },
+  {
+   "code": "FR003121",
+   "nom": "Mocha",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR003121/mocha",
+   "rayons": [
+    "FR Coffee Subscription",
+    "Cafés bio "
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "760",
+     "per100g": "282.5"
+    },
+    "Energy (KCal)": {
+     "perServing": "180",
+     "per100g": "66.9"
+    },
+    "Fat": {
+     "perServing": "4.8",
+     "per100g": "1.8"
+    },
+    "Saturates": {
+     "perServing": "3.1",
+     "per100g": "1.2"
+    },
+    "Carbohydrates": {
+     "perServing": "24.6",
+     "per100g": "9.1"
+    },
+    "Sugars": {
+     "perServing": "23.5",
+     "per100g": "8.7"
+    },
+    "Dietary Fibre": {
+     "perServing": "1.6",
+     "per100g": "0.6"
+    },
+    "Protein": {
+     "perServing": "8.9",
+     "per100g": "3.3"
+    },
+    "Salt": {
+     "perServing": "0.3",
+     "per100g": "0.1"
+    },
+    "Sodium": {
+     "perServing": "121",
+     "per100g": "45"
+    }
+   }
+  },
+  {
+   "code": "FR003127",
+   "nom": "Espresso",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR003127/espresso",
+   "rayons": [
+    "FR Coffee Subscription",
+    "Cafés bio "
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Energy (KCal)": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Fat": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Saturates": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Carbohydrates": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Sugars": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Dietary Fibre": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Protein": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Salt": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Sodium": {
+     "perServing": "0",
+     "per100g": "0"
+    }
+   }
+  },
+  {
+   "code": "FR003129",
+   "nom": "Americano",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR003129/americano",
+   "rayons": [
+    "Boissons Chaudes",
+    "Cafés bio "
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Energy (KCal)": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Fat": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Saturates": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Carbohydrates": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Sugars": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Dietary Fibre": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Protein": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Salt": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Sodium": {
+     "perServing": "0",
+     "per100g": "0"
+    }
+   }
+  },
+  {
+   "code": "FR003137",
+   "nom": "Macchiato",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR003137/macchiato",
+   "rayons": [
+    "FR Coffee Subscription",
+    "Cafés bio "
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "31",
+     "per100g": "140.9"
+    },
+    "Energy (KCal)": {
+     "perServing": "5",
+     "per100g": "22.7"
+    },
+    "Fat": {
+     "perServing": "0.2",
+     "per100g": "0.9"
+    },
+    "Saturates": {
+     "perServing": "0.1",
+     "per100g": "0.5"
+    },
+    "Carbohydrates": {
+     "perServing": "0.5",
+     "per100g": "2.3"
+    },
+    "Sugars": {
+     "perServing": "0.5",
+     "per100g": "2.3"
+    },
+    "Dietary Fibre": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Protein": {
+     "perServing": "0.3",
+     "per100g": "1.4"
+    },
+    "Salt": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Sodium": {
+     "perServing": "0",
+     "per100g": "0"
+    }
+   }
+  },
+  {
+   "code": "FR003143",
+   "nom": "Chocolat chaud onctueux",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR003143/chocolat-chaud-onctueux",
+   "rayons": [
+    "FR Coffee Subscription",
+    "Autres boissons chaudes "
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "1008",
+     "per100g": "504"
+    },
+    "Energy (KCal)": {
+     "perServing": "240",
+     "per100g": "120"
+    },
+    "Fat": {
+     "perServing": "5",
+     "per100g": "2.5"
+    },
+    "Saturates": {
+     "perServing": "3.2",
+     "per100g": "1.6"
+    },
+    "Carbohydrates": {
+     "perServing": "40",
+     "per100g": "20"
+    },
+    "Sugars": {
+     "perServing": "25.2",
+     "per100g": "12.6"
+    },
+    "Dietary Fibre": {
+     "perServing": "2",
+     "per100g": "1"
+    },
+    "Protein": {
+     "perServing": "7.6",
+     "per100g": "3.8"
+    },
+    "Salt": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Sodium": {
+     "perServing": "7",
+     "per100g": "3.5"
+    }
+   }
+  },
+  {
+   "code": "FR003147",
+   "nom": "Thé English Breakfast",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR003147/the-english-breakfast",
+   "rayons": [
+    "FR Coffee Subscription",
+    "Thés bio"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "59",
+     "per100g": "98.3"
+    },
+    "Energy (KCal)": {
+     "perServing": "14",
+     "per100g": "23.3"
+    },
+    "Fat": {
+     "perServing": "0.5",
+     "per100g": "0.8"
+    },
+    "Saturates": {
+     "perServing": "0.3",
+     "per100g": "0.5"
+    },
+    "Carbohydrates": {
+     "perServing": "1.4",
+     "per100g": "2.3"
+    },
+    "Sugars": {
+     "perServing": "1.4",
+     "per100g": "2.3"
+    },
+    "Dietary Fibre": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Protein": {
+     "perServing": "0.9",
+     "per100g": "1.5"
+    },
+    "Salt": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Sodium": {
+     "perServing": "0",
+     "per100g": "0"
+    }
+   }
+  },
+  {
+   "code": "FR003151",
+   "nom": "Thé Earl Grey",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR003151/the-earl-grey",
+   "rayons": [
+    "FR Coffee Subscription",
+    "Thés bio"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "59",
+     "per100g": "98.3"
+    },
+    "Energy (KCal)": {
+     "perServing": "14",
+     "per100g": "23.3"
+    },
+    "Fat": {
+     "perServing": "0.5",
+     "per100g": "0.8"
+    },
+    "Saturates": {
+     "perServing": "0.3",
+     "per100g": "0.5"
+    },
+    "Carbohydrates": {
+     "perServing": "1.4",
+     "per100g": "2.3"
+    },
+    "Sugars": {
+     "perServing": "1.4",
+     "per100g": "2.3"
+    },
+    "Dietary Fibre": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Protein": {
+     "perServing": "0.9",
+     "per100g": "1.5"
+    },
+    "Salt": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Sodium": {
+     "perServing": "0",
+     "per100g": "0"
+    }
+   }
+  },
+  {
+   "code": "FR003154",
+   "nom": "Infusion à la Menthe",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR003154/infusion-a-la-menthe",
+   "rayons": [
+    "FR Coffee Subscription",
+    "Thés bio"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Energy (KCal)": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Fat": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Saturates": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Carbohydrates": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Sugars": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Dietary Fibre": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Protein": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Salt": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Sodium": {
+     "perServing": "0",
+     "per100g": "0"
+    }
+   }
+  },
+  {
+   "code": "FR003155",
+   "nom": "Thé Vert Tropical",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR003155/the-vert-tropical",
+   "rayons": [
+    "FR Coffee Subscription",
+    "Thés bio"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Energy (KCal)": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Fat": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Saturates": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Carbohydrates": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Sugars": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Dietary Fibre": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Protein": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Salt": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Sodium": {
+     "perServing": "0",
+     "per100g": "0"
+    }
+   }
+  },
+  {
+   "code": "FR003191",
+   "nom": "Mangue sechée",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR003191/mangue-sechee",
+   "rayons": [
+    "Snacks Sucrés"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "493",
+     "per100g": "1408.6"
+    },
+    "Energy (KCal)": {
+     "perServing": "116",
+     "per100g": "331.4"
+    },
+    "Fat": {
+     "perServing": "0.3",
+     "per100g": "0.9"
+    },
+    "Saturates": {
+     "perServing": "0.1",
+     "per100g": "0.3"
+    },
+    "Carbohydrates": {
+     "perServing": "28.5",
+     "per100g": "81.4"
+    },
+    "Sugars": {
+     "perServing": "13.4",
+     "per100g": "38.3"
+    },
+    "Dietary Fibre": {
+     "perServing": "1.3",
+     "per100g": "3.7"
+    },
+    "Protein": {
+     "perServing": "0.6",
+     "per100g": "1.7"
+    },
+    "Salt": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Sodium": {
+     "perServing": "4",
+     "per100g": "11.4"
+    }
+   }
+  },
+  {
+   "code": "FR003212",
+   "nom": "Croissant Jambon, Fromage, Tomates & Lardons fumés",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR003212/croissant-jambon-fromage-tomates-and-lardons-fumes",
+   "rayons": [
+    "Autres recettes chaudes"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "1410",
+     "per100g": "1281.8"
+    },
+    "Energy (KCal)": {
+     "perServing": "338",
+     "per100g": "307.3"
+    },
+    "Fat": {
+     "perServing": "22.1",
+     "per100g": "20.1"
+    },
+    "Saturates": {
+     "perServing": "12",
+     "per100g": "10.9"
+    },
+    "Carbohydrates": {
+     "perServing": "21.2",
+     "per100g": "19.3"
+    },
+    "Sugars": {
+     "perServing": "3",
+     "per100g": "2.7"
+    },
+    "Protein": {
+     "perServing": "12.9",
+     "per100g": "11.7"
+    },
+    "Salt": {
+     "perServing": "1.4",
+     "per100g": "1.3"
+    },
+    "Sodium": {
+     "perServing": "570",
+     "per100g": "518.2"
+    }
+   }
+  },
+  {
+   "code": "FR003213",
+   "nom": "Croissant Mozzarella & Tomate",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR003213/croissant-mozzarella-and-tomate",
+   "rayons": [
+    "Autres recettes chaudes"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "1343",
+     "per100g": "1370.4"
+    },
+    "Energy (KCal)": {
+     "perServing": "322",
+     "per100g": "328.6"
+    },
+    "Fat": {
+     "perServing": "21.2",
+     "per100g": "21.6"
+    },
+    "Saturates": {
+     "perServing": "11.3",
+     "per100g": "11.5"
+    },
+    "Carbohydrates": {
+     "perServing": "20.5",
+     "per100g": "20.9"
+    },
+    "Sugars": {
+     "perServing": "3.3",
+     "per100g": "3.4"
+    },
+    "Protein": {
+     "perServing": "11.4",
+     "per100g": "11.6"
+    },
+    "Salt": {
+     "perServing": "1.2",
+     "per100g": "1.2"
+    },
+    "Sodium": {
+     "perServing": "472",
+     "per100g": "481.6"
+    }
+   }
+  },
+  {
+   "code": "FR003235",
+   "nom": "Lait chaud bio",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR003235/lait-chaud-bio",
+   "rayons": [
+    "FR Coffee Subscription",
+    "Autres boissons chaudes "
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "653",
+     "per100g": "192.1"
+    },
+    "Energy (KCal)": {
+     "perServing": "156",
+     "per100g": "45.9"
+    },
+    "Fat": {
+     "perServing": "5.4",
+     "per100g": "1.6"
+    },
+    "Saturates": {
+     "perServing": "3.7",
+     "per100g": "1.1"
+    },
+    "Carbohydrates": {
+     "perServing": "16",
+     "per100g": "4.7"
+    },
+    "Sugars": {
+     "perServing": "16",
+     "per100g": "4.7"
+    },
+    "Dietary Fibre": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Protein": {
+     "perServing": "10.5",
+     "per100g": "3.1"
+    },
+    "Salt": {
+     "perServing": "0.5",
+     "per100g": "0.1"
+    },
+    "Sodium": {
+     "perServing": "200",
+     "per100g": "58.8"
+    }
+   }
+  },
+  {
+   "code": "FR003346",
+   "nom": "Café Frappé",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR003346/cafe-frappe",
+   "rayons": [
+    "Boissons Glacées "
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "892",
+     "per100g": "282.3"
+    },
+    "Energy (KCal)": {
+     "perServing": "214",
+     "per100g": "67.7"
+    },
+    "Fat": {
+     "perServing": "8",
+     "per100g": "2.5"
+    },
+    "Saturates": {
+     "perServing": "5.3",
+     "per100g": "1.7"
+    },
+    "Carbohydrates": {
+     "perServing": "27",
+     "per100g": "8.5"
+    },
+    "Sugars": {
+     "perServing": "4.7",
+     "per100g": "1.5"
+    },
+    "Protein": {
+     "perServing": "9.5",
+     "per100g": "3"
+    },
+    "Salt": {
+     "perServing": "0.3",
+     "per100g": "0.1"
+    },
+    "Sodium": {
+     "perServing": "125",
+     "per100g": "39.6"
+    }
+   }
+  },
+  {
+   "code": "FR003360",
+   "nom": "Jus d'orange",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR003360/jus-dorange",
+   "rayons": [
+    "Jus & Smoothies "
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "505",
+     "per100g": "202"
+    },
+    "Energy (KCal)": {
+     "perServing": "120",
+     "per100g": "48"
+    },
+    "Fat": {
+     "perServing": "0.3",
+     "per100g": "0.1"
+    },
+    "Saturates": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Carbohydrates": {
+     "perServing": "27.3",
+     "per100g": "10.9"
+    },
+    "Sugars": {
+     "perServing": "23.3",
+     "per100g": "9.3"
+    },
+    "Dietary Fibre": {
+     "perServing": "0.8",
+     "per100g": "0.3"
+    },
+    "Protein": {
+     "perServing": "1.5",
+     "per100g": "0.6"
+    },
+    "Salt": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Sodium": {
+     "perServing": "0",
+     "per100g": "0"
+    }
+   }
+  },
+  {
+   "code": "FR003362",
+   "nom": "Jus Orange & Fraise",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR003362/jus-orange-and-fraise",
+   "rayons": [
+    "Jus & Smoothies "
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "463",
+     "per100g": "185.2"
+    },
+    "Energy (KCal)": {
+     "perServing": "110",
+     "per100g": "44"
+    },
+    "Fat": {
+     "perServing": "0.3",
+     "per100g": "0.1"
+    },
+    "Saturates": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Carbohydrates": {
+     "perServing": "24.5",
+     "per100g": "9.8"
+    },
+    "Sugars": {
+     "perServing": "21.3",
+     "per100g": "8.5"
+    },
+    "Dietary Fibre": {
+     "perServing": "1.3",
+     "per100g": "0.5"
+    },
+    "Protein": {
+     "perServing": "1.5",
+     "per100g": "0.6"
+    },
+    "Salt": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Sodium": {
+     "perServing": "0",
+     "per100g": "0"
+    }
+   }
+  },
+  {
+   "code": "FR003365",
+   "nom": "Smoothie Fruits Rouges",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR003365/smoothie-fruits-rouges",
+   "rayons": [
+    "Jus & Smoothies "
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "338",
+     "per100g": "135.2"
+    },
+    "Energy (KCal)": {
+     "perServing": "80",
+     "per100g": "32"
+    },
+    "Fat": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Saturates": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Carbohydrates": {
+     "perServing": "20",
+     "per100g": "8"
+    },
+    "Sugars": {
+     "perServing": "20",
+     "per100g": "8"
+    },
+    "Dietary Fibre": {
+     "perServing": "2.5",
+     "per100g": "1"
+    },
+    "Protein": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Salt": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Sodium": {
+     "perServing": "12",
+     "per100g": "4.8"
+    }
+   }
+  },
+  {
+   "code": "FR003366",
+   "nom": "Smoothie Fruits Exotiques",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR003366/smoothie-fruits-exotiques",
+   "rayons": [
+    "Jus & Smoothies "
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "507",
+     "per100g": "202.8"
+    },
+    "Energy (KCal)": {
+     "perServing": "120",
+     "per100g": "48"
+    },
+    "Fat": {
+     "perServing": "0.3",
+     "per100g": "0.1"
+    },
+    "Saturates": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Carbohydrates": {
+     "perServing": "30",
+     "per100g": "12"
+    },
+    "Sugars": {
+     "perServing": "30",
+     "per100g": "12"
+    },
+    "Dietary Fibre": {
+     "perServing": "2.5",
+     "per100g": "1"
+    },
+    "Protein": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Salt": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Sodium": {
+     "perServing": "12",
+     "per100g": "4.8"
+    }
+   }
+  },
+  {
+   "code": "FR003479",
+   "nom": "Shot Gingembre & Pomme",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR003479/shot-gingembre-and-pomme",
+   "rayons": [
+    "Jus & Smoothies "
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "234",
+     "per100g": "212.7"
+    },
+    "Energy (KCal)": {
+     "perServing": "55",
+     "per100g": "50"
+    },
+    "Fat": {
+     "perServing": "0.3",
+     "per100g": "0.3"
+    },
+    "Saturates": {
+     "perServing": "0.1",
+     "per100g": "0.1"
+    },
+    "Carbohydrates": {
+     "perServing": "11.4",
+     "per100g": "10.4"
+    },
+    "Sugars": {
+     "perServing": "9.7",
+     "per100g": "8.8"
+    },
+    "Dietary Fibre": {
+     "perServing": "2",
+     "per100g": "1.8"
+    },
+    "Protein": {
+     "perServing": "0.8",
+     "per100g": "0.7"
+    },
+    "Salt": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Sodium": {
+     "perServing": "4",
+     "per100g": "3.6"
+    }
+   }
+  },
+  {
+   "code": "FR003482",
+   "nom": "Sandwich Saumon fumé",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR003482/sandwich-saumon-fume",
+   "rayons": [
+    "Sandwiches "
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "1613",
+     "per100g": "1008.1"
+    },
+    "Energy (KCal)": {
+     "perServing": "384",
+     "per100g": "240"
+    },
+    "Fat": {
+     "perServing": "15.1",
+     "per100g": "9.4"
+    },
+    "Saturates": {
+     "perServing": "5.2",
+     "per100g": "3.3"
+    },
+    "Carbohydrates": {
+     "perServing": "42.2",
+     "per100g": "26.4"
+    },
+    "Sugars": {
+     "perServing": "3.5",
+     "per100g": "2.2"
+    },
+    "Protein": {
+     "perServing": "22.2",
+     "per100g": "13.9"
+    },
+    "Salt": {
+     "perServing": "2.9",
+     "per100g": "1.8"
+    },
+    "Sodium": {
+     "perServing": "1178",
+     "per100g": "736.3"
+    }
+   }
+  },
+  {
+   "code": "FR003489",
+   "nom": "Sandwich PRET Cheddar Chutney",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR003489/sandwich-pret-cheddar-chutney",
+   "rayons": [
+    "Sandwiches "
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "1986",
+     "per100g": "757.1"
+    },
+    "Energy (KCal)": {
+     "perServing": "474",
+     "per100g": "180.7"
+    },
+    "Fat": {
+     "perServing": "21",
+     "per100g": "8"
+    },
+    "Saturates": {
+     "perServing": "9.5",
+     "per100g": "3.6"
+    },
+    "Carbohydrates": {
+     "perServing": "50",
+     "per100g": "19.1"
+    },
+    "Sugars": {
+     "perServing": "11",
+     "per100g": "4.2"
+    },
+    "Protein": {
+     "perServing": "19",
+     "per100g": "7.2"
+    },
+    "Salt": {
+     "perServing": "2.2",
+     "per100g": "0.8"
+    },
+    "Sodium": {
+     "perServing": "866",
+     "per100g": "330.2"
+    }
+   }
+  },
+  {
+   "code": "FR003503",
+   "nom": "Chocolat Frappé",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR003503/chocolat-frappe",
+   "rayons": [
+    "Boissons Glacées "
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "1626",
+     "per100g": "396.6"
+    },
+    "Energy (KCal)": {
+     "perServing": "387",
+     "per100g": "94.4"
+    },
+    "Fat": {
+     "perServing": "11",
+     "per100g": "2.7"
+    },
+    "Saturates": {
+     "perServing": "7.4",
+     "per100g": "1.8"
+    },
+    "Carbohydrates": {
+     "perServing": "56",
+     "per100g": "13.7"
+    },
+    "Sugars": {
+     "perServing": "44",
+     "per100g": "10.7"
+    },
+    "Protein": {
+     "perServing": "14.5",
+     "per100g": "3.5"
+    },
+    "Salt": {
+     "perServing": "0.2",
+     "per100g": "0.1"
+    },
+    "Sodium": {
+     "perServing": "87",
+     "per100g": "21.2"
+    }
+   }
+  },
+  {
+   "code": "FR003517",
+   "nom": "Hot Wrap Poulet & Piment Chipotle",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR003517/hot-wrap-poulet-and-piment-chipotle",
+   "rayons": [
+    "Autres recettes chaudes"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "1920",
+     "per100g": "887.2"
+    },
+    "Energy (KCal)": {
+     "perServing": "457",
+     "per100g": "211.2"
+    },
+    "Fat": {
+     "perServing": "15.9",
+     "per100g": "7.3"
+    },
+    "Saturates": {
+     "perServing": "5.6",
+     "per100g": "2.6"
+    },
+    "Carbohydrates": {
+     "perServing": "48.4",
+     "per100g": "22.4"
+    },
+    "Sugars": {
+     "perServing": "10.9",
+     "per100g": "5"
+    },
+    "Protein": {
+     "perServing": "28.4",
+     "per100g": "13.1"
+    },
+    "Salt": {
+     "perServing": "2.7",
+     "per100g": "1.2"
+    },
+    "Sodium": {
+     "perServing": "1079",
+     "per100g": "498.6"
+    }
+   }
+  },
+  {
+   "code": "FR003591",
+   "nom": "Chai Latte bio",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR003591/chai-latte-bio",
+   "rayons": [
+    "FR Coffee Subscription",
+    "Autres boissons chaudes "
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "756",
+     "per100g": "229.1"
+    },
+    "Energy (KCal)": {
+     "perServing": "180",
+     "per100g": "54.5"
+    },
+    "Fat": {
+     "perServing": "3.6",
+     "per100g": "1.1"
+    },
+    "Saturates": {
+     "perServing": "2.2",
+     "per100g": "0.7"
+    },
+    "Carbohydrates": {
+     "perServing": "29.8",
+     "per100g": "9"
+    },
+    "Sugars": {
+     "perServing": "29.8",
+     "per100g": "9"
+    },
+    "Dietary Fibre": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Protein": {
+     "perServing": "7.1",
+     "per100g": "2.2"
+    },
+    "Salt": {
+     "perServing": "0.2",
+     "per100g": "0.1"
+    },
+    "Sodium": {
+     "perServing": "92",
+     "per100g": "27.9"
+    }
+   }
+  },
+  {
+   "code": "FR003598",
+   "nom": "Americano glacé",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR003598/americano-glace",
+   "rayons": [
+    "FR Coffee Subscription",
+    "Boissons Glacées "
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "3",
+     "per100g": "0.9"
+    },
+    "Energy (KCal)": {
+     "perServing": "1",
+     "per100g": "0.3"
+    },
+    "Fat": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Saturates": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Carbohydrates": {
+     "perServing": "0.1",
+     "per100g": "0"
+    },
+    "Sugars": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Protein": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Salt": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Sodium": {
+     "perServing": "0",
+     "per100g": "0"
+    }
+   }
+  },
+  {
+   "code": "FR003601",
+   "nom": "Chai Latte glacé",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR003601/chai-latte-glace",
+   "rayons": [
+    "FR Coffee Subscription",
+    "Boissons Glacées "
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "756",
+     "per100g": "229.1"
+    },
+    "Energy (KCal)": {
+     "perServing": "180",
+     "per100g": "54.5"
+    },
+    "Fat": {
+     "perServing": "3.6",
+     "per100g": "1.1"
+    },
+    "Saturates": {
+     "perServing": "2.2",
+     "per100g": "0.7"
+    },
+    "Carbohydrates": {
+     "perServing": "29.8",
+     "per100g": "9"
+    },
+    "Sugars": {
+     "perServing": "29.8",
+     "per100g": "9"
+    },
+    "Protein": {
+     "perServing": "7.1",
+     "per100g": "2.2"
+    },
+    "Salt": {
+     "perServing": "0.2",
+     "per100g": "0.1"
+    },
+    "Sodium": {
+     "perServing": "92",
+     "per100g": "27.9"
+    }
+   }
+  },
+  {
+   "code": "FR003608",
+   "nom": "Quiche lorraine",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR003608/quiche-lorraine",
+   "rayons": [
+    "Autres recettes chaudes"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "2332",
+     "per100g": "1166"
+    },
+    "Energy (KCal)": {
+     "perServing": "560",
+     "per100g": "280"
+    },
+    "Fat": {
+     "perServing": "36",
+     "per100g": "18"
+    },
+    "Saturates": {
+     "perServing": "19.4",
+     "per100g": "9.7"
+    },
+    "Carbohydrates": {
+     "perServing": "38",
+     "per100g": "19"
+    },
+    "Sugars": {
+     "perServing": "4",
+     "per100g": "2"
+    },
+    "Dietary Fibre": {
+     "perServing": "1.8",
+     "per100g": "0.9"
+    },
+    "Protein": {
+     "perServing": "20",
+     "per100g": "10"
+    },
+    "Salt": {
+     "perServing": "2.2",
+     "per100g": "1.1"
+    },
+    "Sodium": {
+     "perServing": "880",
+     "per100g": "440"
+    }
+   }
+  },
+  {
+   "code": "FR003611",
+   "nom": "Galettes de maïs au chocolat noir",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR003611/galettes-de-mais-au-chocolat-noir",
+   "rayons": [
+    "Snacks Sucrés"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "1000",
+     "per100g": "2000"
+    },
+    "Energy (KCal)": {
+     "perServing": "239",
+     "per100g": "478"
+    },
+    "Fat": {
+     "perServing": "10.2",
+     "per100g": "20.4"
+    },
+    "Saturates": {
+     "perServing": "6.4",
+     "per100g": "12.8"
+    },
+    "Carbohydrates": {
+     "perServing": "32.3",
+     "per100g": "64.6"
+    },
+    "Sugars": {
+     "perServing": "15",
+     "per100g": "30"
+    },
+    "Protein": {
+     "perServing": "3.2",
+     "per100g": "6.4"
+    },
+    "Salt": {
+     "perServing": "0.1",
+     "per100g": "0.2"
+    },
+    "Sodium": {
+     "perServing": "32.5",
+     "per100g": "65"
+    }
+   }
+  },
+  {
+   "code": "FR003613",
+   "nom": "Latte glacé",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR003613/latte-glace",
+   "rayons": [
+    "FR Coffee Subscription",
+    "Boissons Glacées "
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "504",
+     "per100g": "168"
+    },
+    "Energy (KCal)": {
+     "perServing": "120",
+     "per100g": "40"
+    },
+    "Fat": {
+     "perServing": "4.4",
+     "per100g": "1.5"
+    },
+    "Saturates": {
+     "perServing": "2.7",
+     "per100g": "0.9"
+    },
+    "Carbohydrates": {
+     "perServing": "11.5",
+     "per100g": "3.8"
+    },
+    "Sugars": {
+     "perServing": "11.4",
+     "per100g": "3.8"
+    },
+    "Dietary Fibre": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Protein": {
+     "perServing": "8.6",
+     "per100g": "2.9"
+    },
+    "Salt": {
+     "perServing": "0.3",
+     "per100g": "0.1"
+    },
+    "Sodium": {
+     "perServing": "120",
+     "per100g": "40"
+    }
+   }
+  },
+  {
+   "code": "FR003615",
+   "nom": "Eau aromatisée Canneberge & Framboise",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR003615/eau-aromatisee-canneberge-and-framboise",
+   "rayons": [
+    "Eau & Softs"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "740",
+     "per100g": "148"
+    },
+    "Energy (KCal)": {
+     "perServing": "175",
+     "per100g": "35"
+    },
+    "Fat": {
+     "perServing": "0.1",
+     "per100g": "0"
+    },
+    "Saturates": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Carbohydrates": {
+     "perServing": "39.3",
+     "per100g": "7.9"
+    },
+    "Sugars": {
+     "perServing": "37.5",
+     "per100g": "7.5"
+    },
+    "Dietary Fibre": {
+     "perServing": "0.7",
+     "per100g": "0.1"
+    },
+    "Protein": {
+     "perServing": "0.7",
+     "per100g": "0.1"
+    },
+    "Salt": {
+     "perServing": "0.2",
+     "per100g": "0"
+    },
+    "Sodium": {
+     "perServing": "80",
+     "per100g": "16"
+    }
+   }
+  },
+  {
+   "code": "FR003616",
+   "nom": "Eau aromatisée Mangue & Fruit de la Passion",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR003616/eau-aromatisee-mangue-and-fruit-de-la-passion",
+   "rayons": [
+    "Eau & Softs"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "580",
+     "per100g": "116"
+    },
+    "Energy (KCal)": {
+     "perServing": "135",
+     "per100g": "27"
+    },
+    "Fat": {
+     "perServing": "0.1",
+     "per100g": "0"
+    },
+    "Saturates": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Carbohydrates": {
+     "perServing": "29.9",
+     "per100g": "6"
+    },
+    "Sugars": {
+     "perServing": "28.6",
+     "per100g": "5.7"
+    },
+    "Dietary Fibre": {
+     "perServing": "0.6",
+     "per100g": "0.1"
+    },
+    "Protein": {
+     "perServing": "1",
+     "per100g": "0.2"
+    },
+    "Salt": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Sodium": {
+     "perServing": "0",
+     "per100g": "0"
+    }
+   }
+  },
+  {
+   "code": "FR003653",
+   "nom": "Biscuit cœur fondant Choco-Noisettes",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR003653/biscuit-coeur-fondant-choco-noisettes",
+   "rayons": [
+    "Cookies & Pâtisseries"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "1497",
+     "per100g": "1996"
+    },
+    "Energy (KCal)": {
+     "perServing": "357",
+     "per100g": "476"
+    },
+    "Fat": {
+     "perServing": "14.3",
+     "per100g": "19.1"
+    },
+    "Saturates": {
+     "perServing": "3.6",
+     "per100g": "4.8"
+    },
+    "Carbohydrates": {
+     "perServing": "45.8",
+     "per100g": "61.1"
+    },
+    "Sugars": {
+     "perServing": "27",
+     "per100g": "36"
+    },
+    "Protein": {
+     "perServing": "5.1",
+     "per100g": "6.8"
+    },
+    "Salt": {
+     "perServing": "0.4",
+     "per100g": "0.5"
+    },
+    "Sodium": {
+     "perServing": "160",
+     "per100g": "213.3"
+    }
+   }
+  },
+  {
+   "code": "FR003679",
+   "nom": "Shot Orange, Curcuma & Piment",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR003679/shot-orange-curcuma-and-piment",
+   "rayons": [
+    "Jus & Smoothies "
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "197",
+     "per100g": "179.1"
+    },
+    "Energy (KCal)": {
+     "perServing": "47",
+     "per100g": "42.7"
+    },
+    "Fat": {
+     "perServing": "0.2",
+     "per100g": "0.2"
+    },
+    "Saturates": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Carbohydrates": {
+     "perServing": "5.2",
+     "per100g": "4.7"
+    },
+    "Sugars": {
+     "perServing": "3.7",
+     "per100g": "3.4"
+    },
+    "Dietary Fibre": {
+     "perServing": "1.4",
+     "per100g": "1.3"
+    },
+    "Protein": {
+     "perServing": "0.4",
+     "per100g": "0.4"
+    },
+    "Salt": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Sodium": {
+     "perServing": "9",
+     "per100g": "8.2"
+    }
+   }
+  },
+  {
+   "code": "FR003697",
+   "nom": "Hot Wrap Falafels, Cheddar & Poivrons",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR003697/hot-wrap-falafels-cheddar-and-poivrons",
+   "rayons": [
+    "Autres recettes chaudes"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "2683",
+     "per100g": "1099.6"
+    },
+    "Energy (KCal)": {
+     "perServing": "644",
+     "per100g": "263.9"
+    },
+    "Fat": {
+     "perServing": "35.2",
+     "per100g": "14.4"
+    },
+    "Saturates": {
+     "perServing": "13.3",
+     "per100g": "5.5"
+    },
+    "Carbohydrates": {
+     "perServing": "58.3",
+     "per100g": "23.9"
+    },
+    "Sugars": {
+     "perServing": "12.8",
+     "per100g": "5.2"
+    },
+    "Protein": {
+     "perServing": "19.5",
+     "per100g": "8"
+    },
+    "Salt": {
+     "perServing": "3.1",
+     "per100g": "1.3"
+    },
+    "Sodium": {
+     "perServing": "1243",
+     "per100g": "509.4"
+    }
+   }
+  },
+  {
+   "code": "FR003706",
+   "nom": "Pain Pita Avocat & Falafels",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR003706/pain-pita-avocat-and-falafels",
+   "rayons": [
+    "Wraps & Pains Pita "
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "2216",
+     "per100g": "721.4"
+    },
+    "Energy (KCal)": {
+     "perServing": "529",
+     "per100g": "172.2"
+    },
+    "Fat": {
+     "perServing": "26",
+     "per100g": "8.5"
+    },
+    "Saturates": {
+     "perServing": "3.7",
+     "per100g": "1.2"
+    },
+    "Carbohydrates": {
+     "perServing": "58",
+     "per100g": "18.9"
+    },
+    "Sugars": {
+     "perServing": "7.3",
+     "per100g": "2.4"
+    },
+    "Protein": {
+     "perServing": "13",
+     "per100g": "4.2"
+    },
+    "Salt": {
+     "perServing": "1.3",
+     "per100g": "0.4"
+    },
+    "Sodium": {
+     "perServing": "510",
+     "per100g": "166"
+    }
+   }
+  },
+  {
+   "code": "FR003712",
+   "nom": "Sandwich Super Club",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR003712/sandwich-super-club",
+   "rayons": [
+    "Sandwiches "
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "1766",
+     "per100g": "655"
+    },
+    "Energy (KCal)": {
+     "perServing": "420",
+     "per100g": "155.8"
+    },
+    "Fat": {
+     "perServing": "14.6",
+     "per100g": "5.4"
+    },
+    "Saturates": {
+     "perServing": "2.4",
+     "per100g": "0.9"
+    },
+    "Carbohydrates": {
+     "perServing": "43",
+     "per100g": "15.9"
+    },
+    "Sugars": {
+     "perServing": "5.6",
+     "per100g": "2.1"
+    },
+    "Protein": {
+     "perServing": "28.8",
+     "per100g": "10.7"
+    },
+    "Salt": {
+     "perServing": "1.7",
+     "per100g": "0.6"
+    },
+    "Sodium": {
+     "perServing": "695",
+     "per100g": "257.8"
+    }
+   }
+  },
+  {
+   "code": "FR003713",
+   "nom": "Super Club Slim Pret",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR003713/super-club-slim-pret",
+   "rayons": [
+    "Sandwiches "
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "1058",
+     "per100g": "835"
+    },
+    "Energy (KCal)": {
+     "perServing": "253",
+     "per100g": "199.7"
+    },
+    "Fat": {
+     "perServing": "13.2",
+     "per100g": "10.4"
+    },
+    "Saturates": {
+     "perServing": "1.9",
+     "per100g": "1.5"
+    },
+    "Carbohydrates": {
+     "perServing": "20.5",
+     "per100g": "16.2"
+    },
+    "Sugars": {
+     "perServing": "2.5",
+     "per100g": "2"
+    },
+    "Dietary Fibre": {
+     "perServing": "2.8",
+     "per100g": "2.2"
+    },
+    "Protein": {
+     "perServing": "14.3",
+     "per100g": "11.3"
+    },
+    "Salt": {
+     "perServing": "1.4",
+     "per100g": "1.1"
+    },
+    "Sodium": {
+     "perServing": "557",
+     "per100g": "439.6"
+    }
+   }
+  },
+  {
+   "code": "FR003728",
+   "nom": "Fruits secs, Noix & Chocolat",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR003728/fruits-secs-noix-and-chocolat",
+   "rayons": [
+    "Snacks Sucrés"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "737",
+     "per100g": "2105.7"
+    },
+    "Energy (KCal)": {
+     "perServing": "177",
+     "per100g": "505.7"
+    },
+    "Fat": {
+     "perServing": "11.2",
+     "per100g": "32"
+    },
+    "Saturates": {
+     "perServing": "1.7",
+     "per100g": "4.9"
+    },
+    "Carbohydrates": {
+     "perServing": "12.9",
+     "per100g": "36.9"
+    },
+    "Sugars": {
+     "perServing": "12",
+     "per100g": "34.3"
+    },
+    "Protein": {
+     "perServing": "5.2",
+     "per100g": "14.9"
+    },
+    "Salt": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Sodium": {
+     "perServing": "4",
+     "per100g": "11.4"
+    }
+   }
+  },
+  {
+   "code": "FR003734",
+   "nom": "Roulé à la cannelle",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR003734/roule-a-la-cannelle",
+   "rayons": [
+    "Viennoiseries"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "2041",
+     "per100g": "1855.5"
+    },
+    "Energy (KCal)": {
+     "perServing": "489",
+     "per100g": "444.5"
+    },
+    "Fat": {
+     "perServing": "27.7",
+     "per100g": "25.2"
+    },
+    "Saturates": {
+     "perServing": "19.1",
+     "per100g": "17.4"
+    },
+    "Carbohydrates": {
+     "perServing": "51.8",
+     "per100g": "47.1"
+    },
+    "Sugars": {
+     "perServing": "22.7",
+     "per100g": "20.6"
+    },
+    "Protein": {
+     "perServing": "6.8",
+     "per100g": "6.2"
+    },
+    "Salt": {
+     "perServing": "1.1",
+     "per100g": "1"
+    },
+    "Sodium": {
+     "perServing": "445",
+     "per100g": "404.5"
+    }
+   }
+  },
+  {
+   "code": "FR003741",
+   "nom": "Baguette Saumon fumé, Fromage nature & Aneth",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR003741/baguette-saumon-fume-fromage-nature-and-aneth",
+   "rayons": [
+    "Nos favoris de Noël ✨​",
+    "Baguettes"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "2349",
+     "per100g": "983.7"
+    },
+    "Energy (KCal)": {
+     "perServing": "558",
+     "per100g": "233.7"
+    },
+    "Fat": {
+     "perServing": "15.9",
+     "per100g": "6.7"
+    },
+    "Saturates": {
+     "perServing": "5.9",
+     "per100g": "2.5"
+    },
+    "Carbohydrates": {
+     "perServing": "72.4",
+     "per100g": "30.3"
+    },
+    "Sugars": {
+     "perServing": "5.8",
+     "per100g": "2.4"
+    },
+    "Protein": {
+     "perServing": "29",
+     "per100g": "12.1"
+    },
+    "Salt": {
+     "perServing": "4.5",
+     "per100g": "1.9"
+    },
+    "Sodium": {
+     "perServing": "1790",
+     "per100g": "749.6"
+    }
+   }
+  },
+  {
+   "code": "FR003745",
+   "nom": "Golden Latte",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR003745/golden-latte",
+   "rayons": [
+    "Autres boissons chaudes "
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "833",
+     "per100g": "292.3"
+    },
+    "Energy (KCal)": {
+     "perServing": "198",
+     "per100g": "69.5"
+    },
+    "Fat": {
+     "perServing": "3.2",
+     "per100g": "1.1"
+    },
+    "Saturates": {
+     "perServing": "2.2",
+     "per100g": "0.8"
+    },
+    "Carbohydrates": {
+     "perServing": "39.4",
+     "per100g": "13.8"
+    },
+    "Sugars": {
+     "perServing": "18.4",
+     "per100g": "6.5"
+    },
+    "Dietary Fibre": {
+     "perServing": "0.6",
+     "per100g": "0.2"
+    },
+    "Protein": {
+     "perServing": "1.5",
+     "per100g": "0.5"
+    },
+    "Salt": {
+     "perServing": "0.1",
+     "per100g": "0"
+    },
+    "Sodium": {
+     "perServing": "41",
+     "per100g": "14.4"
+    }
+   }
+  },
+  {
+   "code": "FR003767",
+   "nom": "Lait chocolaté bio",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR003767/lait-chocolate-bio",
+   "rayons": [
+    "FR Coffee Subscription",
+    "Autres boissons chaudes "
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "1060",
+     "per100g": "378.6"
+    },
+    "Energy (KCal)": {
+     "perServing": "251",
+     "per100g": "89.6"
+    },
+    "Fat": {
+     "perServing": "6.1",
+     "per100g": "2.2"
+    },
+    "Saturates": {
+     "perServing": "3.9",
+     "per100g": "1.4"
+    },
+    "Carbohydrates": {
+     "perServing": "37.5",
+     "per100g": "13.4"
+    },
+    "Sugars": {
+     "perServing": "35.3",
+     "per100g": "12.6"
+    },
+    "Protein": {
+     "perServing": "10.4",
+     "per100g": "3.7"
+    },
+    "Salt": {
+     "perServing": "0.3",
+     "per100g": "0.1"
+    },
+    "Sodium": {
+     "perServing": "123",
+     "per100g": "43.9"
+    }
+   }
+  },
+  {
+   "code": "FR003784",
+   "nom": "Sunshine Bowl",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR003784/sunshine-bowl",
+   "rayons": [
+    "Pots Desserts & Entremets ",
+    "Petit-déjeuner​"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "1160",
+     "per100g": "730.9"
+    },
+    "Energy (KCal)": {
+     "perServing": "277",
+     "per100g": "174.5"
+    },
+    "Fat": {
+     "perServing": "11.3",
+     "per100g": "7.1"
+    },
+    "Saturates": {
+     "perServing": "6.1",
+     "per100g": "3.8"
+    },
+    "Carbohydrates": {
+     "perServing": "37.9",
+     "per100g": "23.9"
+    },
+    "Sugars": {
+     "perServing": "27.6",
+     "per100g": "17.4"
+    },
+    "Dietary Fibre": {
+     "perServing": "3.2",
+     "per100g": "2"
+    },
+    "Protein": {
+     "perServing": "11.3",
+     "per100g": "7.1"
+    },
+    "Salt": {
+     "perServing": "0.1",
+     "per100g": "0.1"
+    },
+    "Sodium": {
+     "perServing": "35",
+     "per100g": "22.1"
+    }
+   }
+  },
+  {
+   "code": "FR003794",
+   "nom": "Matcha Latte bio",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR003794/matcha-latte-bio",
+   "rayons": [
+    "FR Coffee Subscription",
+    "Autres boissons chaudes "
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "699",
+     "per100g": "252.3"
+    },
+    "Energy (KCal)": {
+     "perServing": "166",
+     "per100g": "59.9"
+    },
+    "Fat": {
+     "perServing": "2.5",
+     "per100g": "0.9"
+    },
+    "Saturates": {
+     "perServing": "1.9",
+     "per100g": "0.7"
+    },
+    "Carbohydrates": {
+     "perServing": "34.5",
+     "per100g": "12.5"
+    },
+    "Sugars": {
+     "perServing": "17.9",
+     "per100g": "6.5"
+    },
+    "Dietary Fibre": {
+     "perServing": "0.6",
+     "per100g": "0.2"
+    },
+    "Protein": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Salt": {
+     "perServing": "0.2",
+     "per100g": "0.1"
+    },
+    "Sodium": {
+     "perServing": "69",
+     "per100g": "24.9"
+    }
+   }
+  },
+  {
+   "code": "FR003798",
+   "nom": "Tarte Chèvre Épinards",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR003798/tarte-chevre-epinards",
+   "rayons": [
+    "Autres recettes chaudes"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "2190",
+     "per100g": "1095"
+    },
+    "Energy (KCal)": {
+     "perServing": "526",
+     "per100g": "263"
+    },
+    "Fat": {
+     "perServing": "34",
+     "per100g": "17"
+    },
+    "Saturates": {
+     "perServing": "22",
+     "per100g": "11"
+    },
+    "Carbohydrates": {
+     "perServing": "36",
+     "per100g": "18"
+    },
+    "Sugars": {
+     "perServing": "2.8",
+     "per100g": "1.4"
+    },
+    "Protein": {
+     "perServing": "17.6",
+     "per100g": "8.8"
+    },
+    "Salt": {
+     "perServing": "2",
+     "per100g": "1"
+    },
+    "Sodium": {
+     "perServing": "800",
+     "per100g": "400"
+    }
+   }
+  },
+  {
+   "code": "FR003809",
+   "nom": "Amandes chocolatées",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR003809/amandes-chocolatees",
+   "rayons": [
+    "Snacks Sucrés"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "986",
+     "per100g": "2594.7"
+    },
+    "Energy (KCal)": {
+     "perServing": "235",
+     "per100g": "618.4"
+    },
+    "Fat": {
+     "perServing": "17",
+     "per100g": "44.7"
+    },
+    "Saturates": {
+     "perServing": "6.6",
+     "per100g": "17.4"
+    },
+    "Carbohydrates": {
+     "perServing": "15.1",
+     "per100g": "39.7"
+    },
+    "Sugars": {
+     "perServing": "6.5",
+     "per100g": "17.1"
+    },
+    "Protein": {
+     "perServing": "5",
+     "per100g": "13.2"
+    },
+    "Salt": {
+     "perServing": "0.4",
+     "per100g": "1"
+    },
+    "Sodium": {
+     "perServing": "157.6",
+     "per100g": "414.7"
+    }
+   }
+  },
+  {
+   "code": "FR003820",
+   "nom": "Wrap Poulet Caesar",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR003820/wrap-poulet-caesar",
+   "rayons": [
+    "Wraps & Pains Pita "
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "1763",
+     "per100g": "667.6"
+    },
+    "Energy (KCal)": {
+     "perServing": "421",
+     "per100g": "159.4"
+    },
+    "Fat": {
+     "perServing": "17",
+     "per100g": "6.4"
+    },
+    "Saturates": {
+     "perServing": "3.9",
+     "per100g": "1.5"
+    },
+    "Carbohydrates": {
+     "perServing": "40",
+     "per100g": "15.1"
+    },
+    "Sugars": {
+     "perServing": "4.1",
+     "per100g": "1.6"
+    },
+    "Protein": {
+     "perServing": "25",
+     "per100g": "9.5"
+    },
+    "Salt": {
+     "perServing": "1.6",
+     "per100g": "0.6"
+    },
+    "Sodium": {
+     "perServing": "656",
+     "per100g": "248.4"
+    }
+   }
+  },
+  {
+   "code": "FR003825",
+   "nom": "Canelé de Bordeaux*",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR003825/canele-de-bordeaux",
+   "rayons": [
+    "Cookies & Pâtisseries"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "716",
+     "per100g": "1193.3"
+    },
+    "Energy (KCal)": {
+     "perServing": "169",
+     "per100g": "281.7"
+    },
+    "Fat": {
+     "perServing": "1.3",
+     "per100g": "2.2"
+    },
+    "Saturates": {
+     "perServing": "0.8",
+     "per100g": "1.3"
+    },
+    "Carbohydrates": {
+     "perServing": "37",
+     "per100g": "61.7"
+    },
+    "Sugars": {
+     "perServing": "25",
+     "per100g": "41.7"
+    },
+    "Protein": {
+     "perServing": "2.3",
+     "per100g": "3.8"
+    },
+    "Salt": {
+     "perServing": "0.1",
+     "per100g": "0.2"
+    },
+    "Sodium": {
+     "perServing": "37",
+     "per100g": "61.7"
+    }
+   }
+  },
+  {
+   "code": "FR003843",
+   "nom": "Protein Bowl au Saumon fumé",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR003843/protein-bowl-au-saumon-fume",
+   "rayons": [
+    "Salades",
+    "Salades"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "2016",
+     "per100g": "773.9"
+    },
+    "Energy (KCal)": {
+     "perServing": "486",
+     "per100g": "186.6"
+    },
+    "Fat": {
+     "perServing": "39.1",
+     "per100g": "15"
+    },
+    "Saturates": {
+     "perServing": "4.3",
+     "per100g": "1.7"
+    },
+    "Carbohydrates": {
+     "perServing": "5.9",
+     "per100g": "2.3"
+    },
+    "Sugars": {
+     "perServing": "3.6",
+     "per100g": "1.4"
+    },
+    "Protein": {
+     "perServing": "25.8",
+     "per100g": "9.9"
+    },
+    "Salt": {
+     "perServing": "2.6",
+     "per100g": "1"
+    },
+    "Sodium": {
+     "perServing": "1039",
+     "per100g": "398.8"
+    }
+   }
+  },
+  {
+   "code": "FR003852",
+   "nom": "Petit pain au blé, orge maltée, seigle & beurre",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR003852/petit-pain-au-ble-orge-maltee-seigle-and-beurre",
+   "rayons": [
+    "Pains"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "1308",
+     "per100g": "1308"
+    },
+    "Energy (KCal)": {
+     "perServing": "311",
+     "per100g": "311"
+    },
+    "Fat": {
+     "perServing": "8.9",
+     "per100g": "8.9"
+    },
+    "Saturates": {
+     "perServing": "5.9",
+     "per100g": "5.9"
+    },
+    "Carbohydrates": {
+     "perServing": "48.9",
+     "per100g": "48.9"
+    },
+    "Sugars": {
+     "perServing": "1.4",
+     "per100g": "1.4"
+    },
+    "Dietary Fibre": {
+     "perServing": "2.9",
+     "per100g": "2.9"
+    },
+    "Protein": {
+     "perServing": "7.3",
+     "per100g": "7.3"
+    },
+    "Salt": {
+     "perServing": "1.7",
+     "per100g": "1.7"
+    },
+    "Sodium": {
+     "perServing": "685",
+     "per100g": "685"
+    }
+   }
+  },
+  {
+   "code": "FR003878",
+   "nom": "Matcha Latte Glacé",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR003878/matcha-latte-glace",
+   "rayons": [
+    "FR Coffee Subscription",
+    "Boissons Glacées "
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "633",
+     "per100g": "157.5"
+    },
+    "Energy (KCal)": {
+     "perServing": "150",
+     "per100g": "37.3"
+    },
+    "Fat": {
+     "perServing": "2.3",
+     "per100g": "0.6"
+    },
+    "Saturates": {
+     "perServing": "1.8",
+     "per100g": "0.4"
+    },
+    "Carbohydrates": {
+     "perServing": "31.3",
+     "per100g": "7.8"
+    },
+    "Sugars": {
+     "perServing": "16.3",
+     "per100g": "4.1"
+    },
+    "Dietary Fibre": {
+     "perServing": "0.5",
+     "per100g": "0.1"
+    },
+    "Protein": {
+     "perServing": "0.8",
+     "per100g": "0.2"
+    },
+    "Salt": {
+     "perServing": "0.1",
+     "per100g": "0"
+    },
+    "Sodium": {
+     "perServing": "37",
+     "per100g": "9.2"
+    }
+   }
+  },
+  {
+   "code": "FR003881",
+   "nom": "Mocha Glacé",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR003881/mocha-glace",
+   "rayons": [
+    "FR Coffee Subscription",
+    "Boissons Glacées "
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "778",
+     "per100g": "235.8"
+    },
+    "Energy (KCal)": {
+     "perServing": "185",
+     "per100g": "56.1"
+    },
+    "Fat": {
+     "perServing": "5.2",
+     "per100g": "1.6"
+    },
+    "Saturates": {
+     "perServing": "3.3",
+     "per100g": "1"
+    },
+    "Carbohydrates": {
+     "perServing": "24.4",
+     "per100g": "7.4"
+    },
+    "Sugars": {
+     "perServing": "23.4",
+     "per100g": "7.1"
+    },
+    "Dietary Fibre": {
+     "perServing": "1.5",
+     "per100g": "0.5"
+    },
+    "Protein": {
+     "perServing": "9.3",
+     "per100g": "2.8"
+    },
+    "Salt": {
+     "perServing": "0.3",
+     "per100g": "0.1"
+    },
+    "Sodium": {
+     "perServing": "105",
+     "per100g": "31.8"
+    }
+   }
+  },
+  {
+   "code": "FR003909",
+   "nom": "Coco & Myrtille Bowl",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR003909/coco-and-myrtille-bowl",
+   "rayons": [
+    "Pots Desserts & Entremets ",
+    "Petit-déjeuner​"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "1423",
+     "per100g": "814.5"
+    },
+    "Energy (KCal)": {
+     "perServing": "354",
+     "per100g": "202.6"
+    },
+    "Fat": {
+     "perServing": "21.7",
+     "per100g": "12.4"
+    },
+    "Saturates": {
+     "perServing": "17.1",
+     "per100g": "9.8"
+    },
+    "Carbohydrates": {
+     "perServing": "34.5",
+     "per100g": "19.7"
+    },
+    "Sugars": {
+     "perServing": "19.9",
+     "per100g": "11.4"
+    },
+    "Protein": {
+     "perServing": "5.5",
+     "per100g": "3.1"
+    },
+    "Salt": {
+     "perServing": "0.1",
+     "per100g": "0.1"
+    },
+    "Sodium": {
+     "perServing": "55",
+     "per100g": "31.5"
+    }
+   }
+  },
+  {
+   "code": "FR003921",
+   "nom": "Pumpkin Spice Latte",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR003921/pumpkin-spice-latte",
+   "rayons": [
+    "FR Coffee Subscription",
+    "Cafés bio "
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "715",
+     "per100g": "216.7"
+    },
+    "Energy (KCal)": {
+     "perServing": "167",
+     "per100g": "50.6"
+    },
+    "Fat": {
+     "perServing": "4.3",
+     "per100g": "1.3"
+    },
+    "Saturates": {
+     "perServing": "2.7",
+     "per100g": "0.8"
+    },
+    "Carbohydrates": {
+     "perServing": "23.4",
+     "per100g": "7.1"
+    },
+    "Sugars": {
+     "perServing": "23.4",
+     "per100g": "7.1"
+    },
+    "Protein": {
+     "perServing": "8.5",
+     "per100g": "2.6"
+    },
+    "Salt": {
+     "perServing": "0.3",
+     "per100g": "0.1"
+    },
+    "Sodium": {
+     "perServing": "110",
+     "per100g": "33.3"
+    }
+   }
+  },
+  {
+   "code": "FR003935",
+   "nom": "Boisson pétillante Ginger Beer",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR003935/boisson-petillante-ginger-beer",
+   "rayons": [
+    "Eau & Softs"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "498",
+     "per100g": "150.9"
+    },
+    "Energy (KCal)": {
+     "perServing": "129",
+     "per100g": "39.1"
+    },
+    "Fat": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Saturates": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Carbohydrates": {
+     "perServing": "29.7",
+     "per100g": "9"
+    },
+    "Sugars": {
+     "perServing": "29.4",
+     "per100g": "8.9"
+    },
+    "Dietary Fibre": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Protein": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Salt": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Sodium": {
+     "perServing": "0",
+     "per100g": "0"
+    }
+   }
+  },
+  {
+   "code": "FR003941",
+   "nom": "Toastie Jambon, Fromage & Moutarde",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR003941/toastie-jambon-fromage-and-moutarde",
+   "rayons": [
+    "Toasties"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "2308",
+     "per100g": "1125.9"
+    },
+    "Energy (KCal)": {
+     "perServing": "552",
+     "per100g": "269.3"
+    },
+    "Fat": {
+     "perServing": "27",
+     "per100g": "13.2"
+    },
+    "Saturates": {
+     "perServing": "12",
+     "per100g": "5.9"
+    },
+    "Carbohydrates": {
+     "perServing": "40",
+     "per100g": "19.5"
+    },
+    "Sugars": {
+     "perServing": "3.1",
+     "per100g": "1.5"
+    },
+    "Protein": {
+     "perServing": "35",
+     "per100g": "17.1"
+    },
+    "Salt": {
+     "perServing": "3.3",
+     "per100g": "1.6"
+    },
+    "Sodium": {
+     "perServing": "1331",
+     "per100g": "649.3"
+    }
+   }
+  },
+  {
+   "code": "FR003945",
+   "nom": "Limonade Rhubarbe",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR003945/limonade-rhubarbe",
+   "rayons": [
+    "Eau & Softs",
+    "Jus & Boissons Fraîches"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "495",
+     "per100g": "150"
+    },
+    "Energy (KCal)": {
+     "perServing": "118",
+     "per100g": "35.8"
+    },
+    "Fat": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Saturates": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Carbohydrates": {
+     "perServing": "26.7",
+     "per100g": "8.1"
+    },
+    "Sugars": {
+     "perServing": "26.7",
+     "per100g": "8.1"
+    },
+    "Protein": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Salt": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Sodium": {
+     "perServing": "0",
+     "per100g": "0"
+    }
+   }
+  },
+  {
+   "code": "FR003946",
+   "nom": "Boisson pétillante Pomme",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR003946/boisson-petillante-pomme",
+   "rayons": [
+    "Eau & Softs"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "472",
+     "per100g": "143"
+    },
+    "Energy (KCal)": {
+     "perServing": "112",
+     "per100g": "33.9"
+    },
+    "Fat": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Saturates": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Carbohydrates": {
+     "perServing": "26.1",
+     "per100g": "7.9"
+    },
+    "Sugars": {
+     "perServing": "25.1",
+     "per100g": "7.6"
+    },
+    "Protein": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Salt": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Sodium": {
+     "perServing": "0",
+     "per100g": "0"
+    }
+   }
+  },
+  {
+   "code": "FR004207",
+   "nom": "Petit Pot Fromage Blanc 0% & Crème de Marron",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR004207/petit-pot-fromage-blanc-0percent-and-creme-de-marron",
+   "rayons": [
+    "Pots Desserts & Entremets "
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "705",
+     "per100g": "435.2"
+    },
+    "Energy (KCal)": {
+     "perServing": "167",
+     "per100g": "103.1"
+    },
+    "Fat": {
+     "perServing": "0.3",
+     "per100g": "0.2"
+    },
+    "Saturates": {
+     "perServing": "0.1",
+     "per100g": "0.1"
+    },
+    "Carbohydrates": {
+     "perServing": "30.3",
+     "per100g": "18.7"
+    },
+    "Sugars": {
+     "perServing": "24.4",
+     "per100g": "15.1"
+    },
+    "Protein": {
+     "perServing": "10.2",
+     "per100g": "6.3"
+    },
+    "Salt": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Sodium": {
+     "perServing": "0",
+     "per100g": "0"
+    }
+   }
+  },
+  {
+   "code": "FR004252",
+   "nom": "Pastel de Nata",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR004252/pastel-de-nata",
+   "rayons": [
+    "Viennoiseries"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "732",
+     "per100g": "1220"
+    },
+    "Energy (KCal)": {
+     "perServing": "175",
+     "per100g": "291.7"
+    },
+    "Fat": {
+     "perServing": "7.9",
+     "per100g": "13.2"
+    },
+    "Saturates": {
+     "perServing": "4.4",
+     "per100g": "7.3"
+    },
+    "Carbohydrates": {
+     "perServing": "21.1",
+     "per100g": "35.2"
+    },
+    "Sugars": {
+     "perServing": "12",
+     "per100g": "20"
+    },
+    "Protein": {
+     "perServing": "3.3",
+     "per100g": "5.5"
+    },
+    "Salt": {
+     "perServing": "0.4",
+     "per100g": "0.6"
+    },
+    "Sodium": {
+     "perServing": "153",
+     "per100g": "255"
+    }
+   }
+  },
+  {
+   "code": "FR004254",
+   "nom": "Evian",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR004254/evian",
+   "rayons": [
+    "Eau & Softs"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Energy (KCal)": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Fat": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Saturates": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Carbohydrates": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Sugars": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Protein": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Salt": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Sodium": {
+     "perServing": "6.5",
+     "per100g": "1.3"
+    }
+   }
+  },
+  {
+   "code": "FR004277",
+   "nom": "Box Salade Poulet Pesto",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR004277/box-salade-poulet-pesto",
+   "rayons": [
+    "Nos Box à partager"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "2780",
+     "per100g": "869.8"
+    },
+    "Energy (KCal)": {
+     "perServing": "673",
+     "per100g": "210.6"
+    },
+    "Fat": {
+     "perServing": "60.5",
+     "per100g": "18.9"
+    },
+    "Saturates": {
+     "perServing": "8.3",
+     "per100g": "2.6"
+    },
+    "Carbohydrates": {
+     "perServing": "7.8",
+     "per100g": "2.4"
+    },
+    "Sugars": {
+     "perServing": "6.2",
+     "per100g": "1.9"
+    },
+    "Protein": {
+     "perServing": "20.9",
+     "per100g": "6.5"
+    },
+    "Salt": {
+     "perServing": "1.4",
+     "per100g": "0.4"
+    },
+    "Sodium": {
+     "perServing": "552",
+     "per100g": "172.7"
+    }
+   }
+  },
+  {
+   "code": "FR004282",
+   "nom": "Morning Box Viennoiseries (4 recettes)",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR004282/morning-box-viennoiseries-4-recettes",
+   "rayons": [
+    "Nos Box à partager"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "1662",
+     "per100g": "1510.9"
+    },
+    "Energy (KCal)": {
+     "perServing": "397",
+     "per100g": "360.9"
+    },
+    "Fat": {
+     "perServing": "20.1",
+     "per100g": "18.3"
+    },
+    "Saturates": {
+     "perServing": "12.9",
+     "per100g": "11.7"
+    },
+    "Carbohydrates": {
+     "perServing": "46.8",
+     "per100g": "42.5"
+    },
+    "Sugars": {
+     "perServing": "18.3",
+     "per100g": "16.6"
+    },
+    "Protein": {
+     "perServing": "5.9",
+     "per100g": "5.4"
+    },
+    "Salt": {
+     "perServing": "1",
+     "per100g": "0.9"
+    },
+    "Sodium": {
+     "perServing": "400",
+     "per100g": "363.6"
+    }
+   }
+  },
+  {
+   "code": "FR004303",
+   "nom": "Muffin cœur fondant choco-noisette ",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR004303/muffin-coeur-fondant-choco-noisette",
+   "rayons": [
+    "Cookies & Pâtisseries"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "2167",
+     "per100g": "1805.8"
+    },
+    "Energy (KCal)": {
+     "perServing": "518",
+     "per100g": "431.7"
+    },
+    "Fat": {
+     "perServing": "28.3",
+     "per100g": "23.6"
+    },
+    "Saturates": {
+     "perServing": "3.6",
+     "per100g": "3"
+    },
+    "Carbohydrates": {
+     "perServing": "57.7",
+     "per100g": "48.1"
+    },
+    "Sugars": {
+     "perServing": "40.3",
+     "per100g": "33.6"
+    },
+    "Protein": {
+     "perServing": "6.8",
+     "per100g": "5.7"
+    },
+    "Salt": {
+     "perServing": "1",
+     "per100g": "0.8"
+    },
+    "Sodium": {
+     "perServing": "400",
+     "per100g": "333.3"
+    }
+   }
+  },
+  {
+   "code": "FR004306",
+   "nom": "Easy Greens",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR004306/easy-greens",
+   "rayons": [
+    "Jus & Smoothies "
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "296",
+     "per100g": "74"
+    },
+    "Energy (KCal)": {
+     "perServing": "72",
+     "per100g": "18"
+    },
+    "Fat": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Saturates": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Carbohydrates": {
+     "perServing": "17.6",
+     "per100g": "4.4"
+    },
+    "Sugars": {
+     "perServing": "14",
+     "per100g": "3.5"
+    },
+    "Protein": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Salt": {
+     "perServing": "0.2",
+     "per100g": "0.1"
+    },
+    "Sodium": {
+     "perServing": "88",
+     "per100g": "22"
+    }
+   }
+  },
+  {
+   "code": "FR004307",
+   "nom": "Boîte de pastel de Nata",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR004307/boite-de-pastel-de-nata",
+   "rayons": [
+    "Nos Box à partager"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "4392",
+     "per100g": "1220"
+    },
+    "Energy (KCal)": {
+     "perServing": "1050",
+     "per100g": "291.7"
+    },
+    "Fat": {
+     "perServing": "47.4",
+     "per100g": "13.2"
+    },
+    "Saturates": {
+     "perServing": "26.4",
+     "per100g": "7.3"
+    },
+    "Carbohydrates": {
+     "perServing": "126.6",
+     "per100g": "35.2"
+    },
+    "Sugars": {
+     "perServing": "72",
+     "per100g": "20"
+    },
+    "Protein": {
+     "perServing": "19.8",
+     "per100g": "5.5"
+    },
+    "Salt": {
+     "perServing": "2.3",
+     "per100g": "0.6"
+    },
+    "Sodium": {
+     "perServing": "918",
+     "per100g": "255"
+    }
+   }
+  },
+  {
+   "code": "FR004332",
+   "nom": "Fromage blanc 0%, Pomme-Cannelle & Crumble",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR004332/fromage-blanc-0percent-pomme-cannelle-and-crumble",
+   "rayons": [
+    "Petit-déjeuner​"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "1430",
+     "per100g": "621.7"
+    },
+    "Energy (KCal)": {
+     "perServing": "341",
+     "per100g": "148.3"
+    },
+    "Fat": {
+     "perServing": "12.9",
+     "per100g": "5.6"
+    },
+    "Saturates": {
+     "perServing": "9.1",
+     "per100g": "4"
+    },
+    "Carbohydrates": {
+     "perServing": "44.5",
+     "per100g": "19.3"
+    },
+    "Sugars": {
+     "perServing": "31.2",
+     "per100g": "13.6"
+    },
+    "Protein": {
+     "perServing": "10.3",
+     "per100g": "4.5"
+    },
+    "Salt": {
+     "perServing": "0.1",
+     "per100g": "0"
+    },
+    "Sodium": {
+     "perServing": "41",
+     "per100g": "17.8"
+    }
+   }
+  },
+  {
+   "code": "FR004339",
+   "nom": "Cookie Double Choco ",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR004339/cookie-double-choco",
+   "rayons": [
+    "Cookies & Pâtisseries"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "1663",
+     "per100g": "1956.5"
+    },
+    "Energy (KCal)": {
+     "perServing": "397",
+     "per100g": "467.1"
+    },
+    "Fat": {
+     "perServing": "19",
+     "per100g": "22.4"
+    },
+    "Saturates": {
+     "perServing": "6.5",
+     "per100g": "7.6"
+    },
+    "Carbohydrates": {
+     "perServing": "52",
+     "per100g": "61.2"
+    },
+    "Sugars": {
+     "perServing": "32",
+     "per100g": "37.6"
+    },
+    "Protein": {
+     "perServing": "5.4",
+     "per100g": "6.4"
+    },
+    "Salt": {
+     "perServing": "0.7",
+     "per100g": "0.8"
+    },
+    "Sodium": {
+     "perServing": "264",
+     "per100g": "310.6"
+    }
+   }
+  },
+  {
+   "code": "FR004340",
+   "nom": "Cookie Caramel beurre salé & Pécan",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR004340/cookie-caramel-beurre-sale-and-pecan",
+   "rayons": [
+    "Cookies & Pâtisseries"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "1836",
+     "per100g": "2040"
+    },
+    "Energy (KCal)": {
+     "perServing": "439",
+     "per100g": "487.8"
+    },
+    "Fat": {
+     "perServing": "22.5",
+     "per100g": "25"
+    },
+    "Saturates": {
+     "perServing": "4.5",
+     "per100g": "5"
+    },
+    "Carbohydrates": {
+     "perServing": "52.2",
+     "per100g": "58"
+    },
+    "Sugars": {
+     "perServing": "27",
+     "per100g": "30"
+    },
+    "Protein": {
+     "perServing": "5.9",
+     "per100g": "6.6"
+    },
+    "Salt": {
+     "perServing": "0.1",
+     "per100g": "0.1"
+    },
+    "Sodium": {
+     "perServing": "31",
+     "per100g": "34.4"
+    }
+   }
+  },
+  {
+   "code": "FR004356",
+   "nom": "Petit Pot Avocat, Riz noir & Écrevisses",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR004356/petit-pot-avocat-riz-noir-and-ecrevisses",
+   "rayons": [
+    "Petits Pots"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "1418",
+     "per100g": "792.2"
+    },
+    "Energy (KCal)": {
+     "perServing": "341",
+     "per100g": "190.5"
+    },
+    "Fat": {
+     "perServing": "21.4",
+     "per100g": "12"
+    },
+    "Saturates": {
+     "perServing": "3.4",
+     "per100g": "1.9"
+    },
+    "Carbohydrates": {
+     "perServing": "25.4",
+     "per100g": "14.2"
+    },
+    "Sugars": {
+     "perServing": "2.5",
+     "per100g": "1.4"
+    },
+    "Protein": {
+     "perServing": "8.2",
+     "per100g": "4.6"
+    },
+    "Salt": {
+     "perServing": "1.6",
+     "per100g": "0.9"
+    },
+    "Sodium": {
+     "perServing": "659",
+     "per100g": "368.2"
+    }
+   }
+  },
+  {
+   "code": "FR004358",
+   "nom": "Bowl Poulet Pesto aux noix de cajou",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR004358/bowl-poulet-pesto-aux-noix-de-cajou",
+   "rayons": [
+    "Salades",
+    "Salades"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "2629",
+     "per100g": "820"
+    },
+    "Energy (KCal)": {
+     "perServing": "636",
+     "per100g": "198.4"
+    },
+    "Fat": {
+     "perServing": "58",
+     "per100g": "18.1"
+    },
+    "Saturates": {
+     "perServing": "4.4",
+     "per100g": "1.4"
+    },
+    "Carbohydrates": {
+     "perServing": "8.6",
+     "per100g": "2.7"
+    },
+    "Sugars": {
+     "perServing": "6.3",
+     "per100g": "2"
+    },
+    "Protein": {
+     "perServing": "17.8",
+     "per100g": "5.6"
+    },
+    "Salt": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Sodium": {
+     "perServing": "494",
+     "per100g": "154.1"
+    }
+   }
+  },
+  {
+   "code": "FR004359",
+   "nom": "Bowl Avocat, Mozza, Poivrons & Pignons de pin",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR004359/bowl-avocat-mozza-poivrons-and-pignons-de-pin",
+   "rayons": [
+    "Salades"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "2758",
+     "per100g": "859.2"
+    },
+    "Energy (KCal)": {
+     "perServing": "668",
+     "per100g": "208.1"
+    },
+    "Fat": {
+     "perServing": "62.7",
+     "per100g": "19.5"
+    },
+    "Saturates": {
+     "perServing": "9.8",
+     "per100g": "3.1"
+    },
+    "Carbohydrates": {
+     "perServing": "9.8",
+     "per100g": "3.1"
+    },
+    "Sugars": {
+     "perServing": "7.5",
+     "per100g": "2.3"
+    },
+    "Protein": {
+     "perServing": "14",
+     "per100g": "4.4"
+    },
+    "Salt": {
+     "perServing": "1",
+     "per100g": "0.3"
+    },
+    "Sodium": {
+     "perServing": "380",
+     "per100g": "118.4"
+    }
+   }
+  },
+  {
+   "code": "FR004404",
+   "nom": "Eau gazeuse arômatisée Concombre & Menthe",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR004404/eau-gazeuse-aromatisee-concombre-and-menthe",
+   "rayons": [
+    "Eau & Softs"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "3",
+     "per100g": "0.9"
+    },
+    "Energy (KCal)": {
+     "perServing": "1",
+     "per100g": "0.3"
+    },
+    "Fat": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Saturates": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Carbohydrates": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Sugars": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Protein": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Salt": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Sodium": {
+     "perServing": "0",
+     "per100g": "0"
+    }
+   }
+  },
+  {
+   "code": "FR004405",
+   "nom": "Eau gazeuse arômatisée Citron vert & Framboise ",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR004405/eau-gazeuse-aromatisee-citron-vert-and-framboise",
+   "rayons": [
+    "Eau & Softs"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "10",
+     "per100g": "3"
+    },
+    "Energy (KCal)": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Fat": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Saturates": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Carbohydrates": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Sugars": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Protein": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Salt": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Sodium": {
+     "perServing": "0",
+     "per100g": "0"
+    }
+   }
+  },
+  {
+   "code": "FR004409",
+   "nom": "Berries & Cherries - Fraise, Mangue, Cerise",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR004409/berries-and-cherries-fraise-mangue-cerise",
+   "rayons": [
+    "Boissons Glacées "
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "1238",
+     "per100g": "271.5"
+    },
+    "Energy (KCal)": {
+     "perServing": "293",
+     "per100g": "64.3"
+    },
+    "Fat": {
+     "perServing": "1.4",
+     "per100g": "0.3"
+    },
+    "Saturates": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Carbohydrates": {
+     "perServing": "60.2",
+     "per100g": "13.2"
+    },
+    "Sugars": {
+     "perServing": "55.2",
+     "per100g": "12.1"
+    },
+    "Protein": {
+     "perServing": "4.1",
+     "per100g": "0.9"
+    },
+    "Salt": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Sodium": {
+     "perServing": "5",
+     "per100g": "1.1"
+    }
+   }
+  },
+  {
+   "code": "FR004410",
+   "nom": "Peach Me Up - Mangue, Pêche, Ananas  ",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR004410/peach-me-up-mangue-peche-ananas",
+   "rayons": [
+    "Boissons Glacées "
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "952",
+     "per100g": "207"
+    },
+    "Energy (KCal)": {
+     "perServing": "225",
+     "per100g": "48.9"
+    },
+    "Fat": {
+     "perServing": "0.8",
+     "per100g": "0.2"
+    },
+    "Saturates": {
+     "perServing": "0.1",
+     "per100g": "0"
+    },
+    "Carbohydrates": {
+     "perServing": "52",
+     "per100g": "11.3"
+    },
+    "Sugars": {
+     "perServing": "44.6",
+     "per100g": "9.7"
+    },
+    "Protein": {
+     "perServing": "1.2",
+     "per100g": "0.3"
+    },
+    "Salt": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Sodium": {
+     "perServing": "0",
+     "per100g": "0"
+    }
+   }
+  },
+  {
+   "code": "FR004418",
+   "nom": "Petit pot Coco Chia Passion",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR004418/petit-pot-coco-chia-passion",
+   "rayons": [
+    "Pots Desserts & Entremets "
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "658",
+     "per100g": "709.8"
+    },
+    "Energy (KCal)": {
+     "perServing": "158",
+     "per100g": "170.4"
+    },
+    "Fat": {
+     "perServing": "9.3",
+     "per100g": "10"
+    },
+    "Saturates": {
+     "perServing": "6.9",
+     "per100g": "7.4"
+    },
+    "Carbohydrates": {
+     "perServing": "13.5",
+     "per100g": "14.6"
+    },
+    "Sugars": {
+     "perServing": "9.7",
+     "per100g": "10.5"
+    },
+    "Protein": {
+     "perServing": "2.7",
+     "per100g": "2.9"
+    },
+    "Salt": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Sodium": {
+     "perServing": "18",
+     "per100g": "19.4"
+    }
+   }
+  },
+  {
+   "code": "FR004422",
+   "nom": "Muffin aux Myrtilles ",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR004422/muffin-aux-myrtilles",
+   "rayons": [
+    "Cookies & Pâtisseries"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "2119",
+     "per100g": "1630"
+    },
+    "Energy (KCal)": {
+     "perServing": "507",
+     "per100g": "390"
+    },
+    "Fat": {
+     "perServing": "28",
+     "per100g": "21.5"
+    },
+    "Saturates": {
+     "perServing": "4.8",
+     "per100g": "3.7"
+    },
+    "Carbohydrates": {
+     "perServing": "56.7",
+     "per100g": "43.6"
+    },
+    "Sugars": {
+     "perServing": "26.5",
+     "per100g": "20.4"
+    },
+    "Protein": {
+     "perServing": "6.2",
+     "per100g": "4.8"
+    },
+    "Salt": {
+     "perServing": "1",
+     "per100g": "0.8"
+    },
+    "Sodium": {
+     "perServing": "390",
+     "per100g": "300"
+    }
+   }
+  },
+  {
+   "code": "FR004423",
+   "nom": "Bowl Falafel Mezze & Quinoa",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR004423/bowl-falafel-mezze-and-quinoa",
+   "rayons": [
+    "Salades",
+    "Salades"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "2062",
+     "per100g": "623.1"
+    },
+    "Energy (KCal)": {
+     "perServing": "495",
+     "per100g": "149.6"
+    },
+    "Fat": {
+     "perServing": "31.7",
+     "per100g": "9.6"
+    },
+    "Saturates": {
+     "perServing": "2",
+     "per100g": "0.6"
+    },
+    "Carbohydrates": {
+     "perServing": "39",
+     "per100g": "11.8"
+    },
+    "Sugars": {
+     "perServing": "11.5",
+     "per100g": "3.5"
+    },
+    "Protein": {
+     "perServing": "10.7",
+     "per100g": "3.2"
+    },
+    "Salt": {
+     "perServing": "1.5",
+     "per100g": "0.5"
+    },
+    "Sodium": {
+     "perServing": "597",
+     "per100g": "180.4"
+    }
+   }
+  },
+  {
+   "code": "FR004459",
+   "nom": "Poulet Curry Coco & Riz Basmati",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR004459/poulet-curry-coco-and-riz-basmati",
+   "rayons": [
+    "Plats chauds"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "2506",
+     "per100g": "673.7"
+    },
+    "Energy (KCal)": {
+     "perServing": "599",
+     "per100g": "161"
+    },
+    "Fat": {
+     "perServing": "26.5",
+     "per100g": "7.1"
+    },
+    "Saturates": {
+     "perServing": "14.2",
+     "per100g": "3.8"
+    },
+    "Carbohydrates": {
+     "perServing": "54.8",
+     "per100g": "14.7"
+    },
+    "Sugars": {
+     "perServing": "5.2",
+     "per100g": "1.4"
+    },
+    "Protein": {
+     "perServing": "35.3",
+     "per100g": "9.5"
+    },
+    "Salt": {
+     "perServing": "2.3",
+     "per100g": "0.6"
+    },
+    "Sodium": {
+     "perServing": "937",
+     "per100g": "251.9"
+    }
+   }
+  },
+  {
+   "code": "FR004461",
+   "nom": "Poulet Korma & Duo de Riz",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR004461/poulet-korma-and-duo-de-riz",
+   "rayons": [
+    "Plats chauds"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "2420",
+     "per100g": "633.5"
+    },
+    "Energy (KCal)": {
+     "perServing": "580",
+     "per100g": "151.8"
+    },
+    "Fat": {
+     "perServing": "20.3",
+     "per100g": "5.3"
+    },
+    "Saturates": {
+     "perServing": "13",
+     "per100g": "3.4"
+    },
+    "Carbohydrates": {
+     "perServing": "62.8",
+     "per100g": "16.4"
+    },
+    "Sugars": {
+     "perServing": "3.4",
+     "per100g": "0.9"
+    },
+    "Protein": {
+     "perServing": "29.9",
+     "per100g": "7.8"
+    },
+    "Salt": {
+     "perServing": "4.5",
+     "per100g": "1.2"
+    },
+    "Sodium": {
+     "perServing": "1805",
+     "per100g": "472.5"
+    }
+   }
+  },
+  {
+   "code": "FR004462",
+   "nom": "Poulet Tikka Masala, Riz Basmati & Sauvage",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR004462/poulet-tikka-masala-riz-basmati-and-sauvage",
+   "rayons": [
+    "Plats chauds"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "2432",
+     "per100g": "640"
+    },
+    "Energy (KCal)": {
+     "perServing": "575",
+     "per100g": "151.3"
+    },
+    "Fat": {
+     "perServing": "11.3",
+     "per100g": "3"
+    },
+    "Saturates": {
+     "perServing": "3.3",
+     "per100g": "0.9"
+    },
+    "Carbohydrates": {
+     "perServing": "81.1",
+     "per100g": "21.3"
+    },
+    "Sugars": {
+     "perServing": "20.6",
+     "per100g": "5.4"
+    },
+    "Protein": {
+     "perServing": "37.2",
+     "per100g": "9.8"
+    },
+    "Salt": {
+     "perServing": "3.2",
+     "per100g": "0.9"
+    },
+    "Sodium": {
+     "perServing": "1292",
+     "per100g": "340"
+    }
+   }
+  },
+  {
+   "code": "FR004471",
+   "nom": "Carrot Cake",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR004471/carrot-cake",
+   "rayons": [
+    "Cookies & Pâtisseries"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "2530",
+     "per100g": "1686.7"
+    },
+    "Energy (KCal)": {
+     "perServing": "604",
+     "per100g": "402.7"
+    },
+    "Fat": {
+     "perServing": "30.4",
+     "per100g": "20.3"
+    },
+    "Saturates": {
+     "perServing": "9.6",
+     "per100g": "6.4"
+    },
+    "Carbohydrates": {
+     "perServing": "75",
+     "per100g": "50"
+    },
+    "Sugars": {
+     "perServing": "54.2",
+     "per100g": "36.1"
+    },
+    "Protein": {
+     "perServing": "6.1",
+     "per100g": "4.1"
+    },
+    "Salt": {
+     "perServing": "0.8",
+     "per100g": "0.6"
+    },
+    "Sodium": {
+     "perServing": "336",
+     "per100g": "224"
+    }
+   }
+  },
+  {
+   "code": "FR004487",
+   "nom": "Gingerbread Latte",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR004487/gingerbread-latte",
+   "rayons": [
+    "Nos favoris de Noël ✨​",
+    "Cafés bio "
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "1549",
+     "per100g": "461"
+    },
+    "Energy (KCal)": {
+     "perServing": "372",
+     "per100g": "110.7"
+    },
+    "Fat": {
+     "perServing": "23.1",
+     "per100g": "6.9"
+    },
+    "Saturates": {
+     "perServing": "2.1",
+     "per100g": "0.6"
+    },
+    "Carbohydrates": {
+     "perServing": "31.4",
+     "per100g": "9.3"
+    },
+    "Sugars": {
+     "perServing": "31.2",
+     "per100g": "9.3"
+    },
+    "Protein": {
+     "perServing": "9.5",
+     "per100g": "2.8"
+    },
+    "Salt": {
+     "perServing": "0.4",
+     "per100g": "0.1"
+    },
+    "Sodium": {
+     "perServing": "171",
+     "per100g": "50.9"
+    }
+   }
+  },
+  {
+   "code": "FR004491",
+   "nom": "Dirty Chai bio",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR004491/dirty-chai-bio",
+   "rayons": [
+    "Autres boissons chaudes "
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "1526",
+     "per100g": "462.4"
+    },
+    "Energy (KCal)": {
+     "perServing": "359",
+     "per100g": "108.8"
+    },
+    "Fat": {
+     "perServing": "2.8",
+     "per100g": "0.8"
+    },
+    "Saturates": {
+     "perServing": "1.9",
+     "per100g": "0.6"
+    },
+    "Carbohydrates": {
+     "perServing": "77.5",
+     "per100g": "23.5"
+    },
+    "Sugars": {
+     "perServing": "77.5",
+     "per100g": "23.5"
+    },
+    "Protein": {
+     "perServing": "6.1",
+     "per100g": "1.8"
+    },
+    "Salt": {
+     "perServing": "0.3",
+     "per100g": "0.1"
+    },
+    "Sodium": {
+     "perServing": "100",
+     "per100g": "30.3"
+    }
+   }
+  },
+  {
+   "code": "FR004539",
+   "nom": "Losange Saumon fumé & Fromage frais",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR004539/losange-saumon-fume-and-fromage-frais",
+   "rayons": [
+    "Petit-déjeuner​"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "1350",
+     "per100g": "906"
+    },
+    "Energy (KCal)": {
+     "perServing": "320",
+     "per100g": "214.8"
+    },
+    "Fat": {
+     "perServing": "9.4",
+     "per100g": "6.3"
+    },
+    "Saturates": {
+     "perServing": "3.4",
+     "per100g": "2.3"
+    },
+    "Carbohydrates": {
+     "perServing": "41",
+     "per100g": "27.5"
+    },
+    "Sugars": {
+     "perServing": "2.7",
+     "per100g": "1.8"
+    },
+    "Protein": {
+     "perServing": "16.9",
+     "per100g": "11.3"
+    },
+    "Salt": {
+     "perServing": "2.7",
+     "per100g": "1.8"
+    },
+    "Sodium": {
+     "perServing": "1067",
+     "per100g": "716.1"
+    }
+   }
+  },
+  {
+   "code": "FR004570",
+   "nom": "Losange Jambon & Fromage",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR004570/losange-jambon-and-fromage",
+   "rayons": [
+    "Petit-déjeuner​"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "1737",
+     "per100g": "1104.3"
+    },
+    "Energy (KCal)": {
+     "perServing": "414",
+     "per100g": "263.2"
+    },
+    "Fat": {
+     "perServing": "18.2",
+     "per100g": "11.6"
+    },
+    "Saturates": {
+     "perServing": "10.7",
+     "per100g": "6.8"
+    },
+    "Carbohydrates": {
+     "perServing": "40.6",
+     "per100g": "25.8"
+    },
+    "Sugars": {
+     "perServing": "2.3",
+     "per100g": "1.5"
+    },
+    "Protein": {
+     "perServing": "20.5",
+     "per100g": "13"
+    },
+    "Salt": {
+     "perServing": "2.3",
+     "per100g": "1.5"
+    },
+    "Sodium": {
+     "perServing": "939",
+     "per100g": "596.9"
+    }
+   }
+  },
+  {
+   "code": "FR004653",
+   "nom": "Petit Pot Lentilles & Œufs pochés",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR004653/petit-pot-lentilles-and-oeufs-poches",
+   "rayons": [
+    "Petits Pots"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "1224",
+     "per100g": "534.5"
+    },
+    "Energy (KCal)": {
+     "perServing": "293",
+     "per100g": "127.9"
+    },
+    "Fat": {
+     "perServing": "15",
+     "per100g": "6.6"
+    },
+    "Saturates": {
+     "perServing": "3.3",
+     "per100g": "1.4"
+    },
+    "Carbohydrates": {
+     "perServing": "16",
+     "per100g": "7"
+    },
+    "Sugars": {
+     "perServing": "2.9",
+     "per100g": "1.3"
+    },
+    "Dietary Fibre": {
+     "perServing": "5.9",
+     "per100g": "2.6"
+    },
+    "Protein": {
+     "perServing": "17",
+     "per100g": "7.4"
+    },
+    "Salt": {
+     "perServing": "1.1",
+     "per100g": "0.5"
+    },
+    "Sodium": {
+     "perServing": "445",
+     "per100g": "194.3"
+    }
+   }
+  },
+  {
+   "code": "FR004655",
+   "nom": "Petit Pot Lentilles & Saumon fumé",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR004655/petit-pot-lentilles-and-saumon-fume",
+   "rayons": [
+    "Petits Pots"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "996",
+     "per100g": "596.4"
+    },
+    "Energy (KCal)": {
+     "perServing": "239",
+     "per100g": "143.1"
+    },
+    "Fat": {
+     "perServing": "14",
+     "per100g": "8.4"
+    },
+    "Saturates": {
+     "perServing": "2.7",
+     "per100g": "1.6"
+    },
+    "Carbohydrates": {
+     "perServing": "8.5",
+     "per100g": "5.1"
+    },
+    "Sugars": {
+     "perServing": "1.2",
+     "per100g": "0.7"
+    },
+    "Protein": {
+     "perServing": "18",
+     "per100g": "10.8"
+    },
+    "Salt": {
+     "perServing": "1.9",
+     "per100g": "1.1"
+    },
+    "Sodium": {
+     "perServing": "756",
+     "per100g": "452.7"
+    }
+   }
+  },
+  {
+   "code": "FR004657",
+   "nom": "Poulet, Poelée de Légumes à la Coriandre & Quinoa",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR004657/poulet-poelee-de-legumes-a-la-coriandre-and-quinoa",
+   "rayons": [
+    "Plats chauds"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "1667",
+     "per100g": "443.8"
+    },
+    "Energy (KCal)": {
+     "perServing": "398",
+     "per100g": "106"
+    },
+    "Fat": {
+     "perServing": "16",
+     "per100g": "4.3"
+    },
+    "Saturates": {
+     "perServing": "4.3",
+     "per100g": "1.1"
+    },
+    "Carbohydrates": {
+     "perServing": "36",
+     "per100g": "9.6"
+    },
+    "Sugars": {
+     "perServing": "4.5",
+     "per100g": "1.2"
+    },
+    "Protein": {
+     "perServing": "26",
+     "per100g": "6.9"
+    },
+    "Salt": {
+     "perServing": "1.1",
+     "per100g": "0.3"
+    },
+    "Sodium": {
+     "perServing": "459",
+     "per100g": "122.2"
+    }
+   }
+  },
+  {
+   "code": "FR004691",
+   "nom": "Breakfast Pain brioché Omelette & Bacon",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR004691/breakfast-pain-brioche-omelette-and-bacon",
+   "rayons": [
+    "Petit-déjeuner​"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "1683",
+     "per100g": "972.8"
+    },
+    "Energy (KCal)": {
+     "perServing": "401",
+     "per100g": "231.8"
+    },
+    "Fat": {
+     "perServing": "17",
+     "per100g": "9.8"
+    },
+    "Saturates": {
+     "perServing": "6.7",
+     "per100g": "3.9"
+    },
+    "Carbohydrates": {
+     "perServing": "39",
+     "per100g": "22.5"
+    },
+    "Sugars": {
+     "perServing": "6.8",
+     "per100g": "3.9"
+    },
+    "Protein": {
+     "perServing": "22",
+     "per100g": "12.7"
+    },
+    "Salt": {
+     "perServing": "2.6",
+     "per100g": "1.5"
+    },
+    "Sodium": {
+     "perServing": "1028",
+     "per100g": "594.2"
+    }
+   }
+  },
+  {
+   "code": "FR004695",
+   "nom": "Porridge Pret",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR004695/porridge-pret",
+   "rayons": [
+    "Petit-déjeuner​"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "945",
+     "per100g": "315"
+    },
+    "Energy (KCal)": {
+     "perServing": "225",
+     "per100g": "75"
+    },
+    "Fat": {
+     "perServing": "7.8",
+     "per100g": "2.6"
+    },
+    "Saturates": {
+     "perServing": "3.6",
+     "per100g": "1.2"
+    },
+    "Carbohydrates": {
+     "perServing": "29",
+     "per100g": "9.7"
+    },
+    "Sugars": {
+     "perServing": "6.9",
+     "per100g": "2.3"
+    },
+    "Protein": {
+     "perServing": "9",
+     "per100g": "3"
+    },
+    "Salt": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Sodium": {
+     "perServing": "3",
+     "per100g": "1"
+    }
+   }
+  },
+  {
+   "code": "FR004713",
+   "nom": "Croissant au chocolat",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR004713/croissant-au-chocolat",
+   "rayons": [
+    "Viennoiseries"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "1461",
+     "per100g": "1698.8"
+    },
+    "Energy (KCal)": {
+     "perServing": "350",
+     "per100g": "407"
+    },
+    "Fat": {
+     "perServing": "21",
+     "per100g": "24.4"
+    },
+    "Saturates": {
+     "perServing": "12",
+     "per100g": "14"
+    },
+    "Carbohydrates": {
+     "perServing": "33",
+     "per100g": "38.4"
+    },
+    "Sugars": {
+     "perServing": "16",
+     "per100g": "18.6"
+    },
+    "Protein": {
+     "perServing": "5.9",
+     "per100g": "6.9"
+    },
+    "Salt": {
+     "perServing": "0.4",
+     "per100g": "0.5"
+    },
+    "Sodium": {
+     "perServing": "160",
+     "per100g": "186"
+    }
+   }
+  },
+  {
+   "code": "FR004716",
+   "nom": "Chips au sel de mer bio",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR004716/chips-au-sel-de-mer-bio",
+   "rayons": [
+    "Snacks Salés"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "772",
+     "per100g": "1930"
+    },
+    "Energy (KCal)": {
+     "perServing": "184",
+     "per100g": "460"
+    },
+    "Fat": {
+     "perServing": "7.6",
+     "per100g": "19"
+    },
+    "Saturates": {
+     "perServing": "1",
+     "per100g": "2.5"
+    },
+    "Carbohydrates": {
+     "perServing": "27",
+     "per100g": "67.5"
+    },
+    "Sugars": {
+     "perServing": "1",
+     "per100g": "2.5"
+    },
+    "Protein": {
+     "perServing": "2.9",
+     "per100g": "7.3"
+    },
+    "Salt": {
+     "perServing": "0.4",
+     "per100g": "0.9"
+    },
+    "Sodium": {
+     "perServing": "145",
+     "per100g": "362.5"
+    }
+   }
+  },
+  {
+   "code": "FR004717",
+   "nom": "Chips au vinaigre bio",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR004717/chips-au-vinaigre-bio",
+   "rayons": [
+    "Snacks Salés"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "739",
+     "per100g": "1847.5"
+    },
+    "Energy (KCal)": {
+     "perServing": "176",
+     "per100g": "440"
+    },
+    "Fat": {
+     "perServing": "7.2",
+     "per100g": "18"
+    },
+    "Saturates": {
+     "perServing": "0.6",
+     "per100g": "1.5"
+    },
+    "Carbohydrates": {
+     "perServing": "26",
+     "per100g": "65"
+    },
+    "Sugars": {
+     "perServing": "0.5",
+     "per100g": "1.3"
+    },
+    "Protein": {
+     "perServing": "2.7",
+     "per100g": "6.8"
+    },
+    "Salt": {
+     "perServing": "0.3",
+     "per100g": "0.7"
+    },
+    "Sodium": {
+     "perServing": "105",
+     "per100g": "262.5"
+    }
+   }
+  },
+  {
+   "code": "FR004718",
+   "nom": "Chips saveur Onion & Cream bio",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR004718/chips-saveur-onion-and-cream-bio",
+   "rayons": [
+    "Snacks Salés"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "755",
+     "per100g": "1887.5"
+    },
+    "Energy (KCal)": {
+     "perServing": "180",
+     "per100g": "450"
+    },
+    "Fat": {
+     "perServing": "7.2",
+     "per100g": "18"
+    },
+    "Saturates": {
+     "perServing": "0.8",
+     "per100g": "2"
+    },
+    "Carbohydrates": {
+     "perServing": "26",
+     "per100g": "65"
+    },
+    "Sugars": {
+     "perServing": "1.4",
+     "per100g": "3.5"
+    },
+    "Protein": {
+     "perServing": "3.1",
+     "per100g": "7.8"
+    },
+    "Salt": {
+     "perServing": "0.6",
+     "per100g": "1.4"
+    },
+    "Sodium": {
+     "perServing": "225",
+     "per100g": "562.5"
+    }
+   }
+  },
+  {
+   "code": "FR004719",
+   "nom": "Chips au paprika bio",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR004719/chips-au-paprika-bio",
+   "rayons": [
+    "Snacks Salés"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "754",
+     "per100g": "1885"
+    },
+    "Energy (KCal)": {
+     "perServing": "180",
+     "per100g": "450"
+    },
+    "Fat": {
+     "perServing": "7.6",
+     "per100g": "19"
+    },
+    "Saturates": {
+     "perServing": "0.6",
+     "per100g": "1.5"
+    },
+    "Carbohydrates": {
+     "perServing": "27",
+     "per100g": "67.5"
+    },
+    "Sugars": {
+     "perServing": "0.5",
+     "per100g": "1.3"
+    },
+    "Protein": {
+     "perServing": "3",
+     "per100g": "7.5"
+    },
+    "Salt": {
+     "perServing": "0.5",
+     "per100g": "1.3"
+    },
+    "Sodium": {
+     "perServing": "210",
+     "per100g": "525"
+    }
+   }
+  },
+  {
+   "code": "FR004722",
+   "nom": "Baguette Prosciutto Crudo",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR004722/baguette-prosciutto-crudo",
+   "rayons": [
+    "Baguettes"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "2928",
+     "per100g": "1161"
+    },
+    "Energy (KCal)": {
+     "perServing": "692",
+     "per100g": "274.4"
+    },
+    "Fat": {
+     "perServing": "30",
+     "per100g": "11.9"
+    },
+    "Saturates": {
+     "perServing": "5.5",
+     "per100g": "2.2"
+    },
+    "Carbohydrates": {
+     "perServing": "71",
+     "per100g": "28.2"
+    },
+    "Sugars": {
+     "perServing": "5.6",
+     "per100g": "2.2"
+    },
+    "Protein": {
+     "perServing": "32",
+     "per100g": "12.7"
+    },
+    "Salt": {
+     "perServing": "4.1",
+     "per100g": "1.6"
+    },
+    "Sodium": {
+     "perServing": "1653",
+     "per100g": "655.4"
+    }
+   }
+  },
+  {
+   "code": "FR004725",
+   "nom": "Falafel Mezze box",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR004725/falafel-mezze-box",
+   "rayons": [
+    "Nos Box à partager"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "8259",
+     "per100g": "625.7"
+    },
+    "Energy (KCal)": {
+     "perServing": "2168",
+     "per100g": "164.2"
+    },
+    "Fat": {
+     "perServing": "126",
+     "per100g": "9.5"
+    },
+    "Saturates": {
+     "perServing": "8.1",
+     "per100g": "0.6"
+    },
+    "Carbohydrates": {
+     "perServing": "155",
+     "per100g": "11.7"
+    },
+    "Sugars": {
+     "perServing": "46",
+     "per100g": "3.5"
+    },
+    "Protein": {
+     "perServing": "43",
+     "per100g": "3.3"
+    },
+    "Salt": {
+     "perServing": "6",
+     "per100g": "0.5"
+    },
+    "Sodium": {
+     "perServing": "2383",
+     "per100g": "180.5"
+    }
+   }
+  },
+  {
+   "code": "FR004726",
+   "nom": "Box Mix Cookie",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR004726/box-mix-cookie",
+   "rayons": [
+    "Nos Box à partager"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "1713",
+     "per100g": "1903.3"
+    },
+    "Energy (KCal)": {
+     "perServing": "411",
+     "per100g": "456.7"
+    },
+    "Fat": {
+     "perServing": "20",
+     "per100g": "22.2"
+    },
+    "Saturates": {
+     "perServing": "6.8",
+     "per100g": "7.6"
+    },
+    "Carbohydrates": {
+     "perServing": "52",
+     "per100g": "57.8"
+    },
+    "Sugars": {
+     "perServing": "33",
+     "per100g": "36.7"
+    },
+    "Protein": {
+     "perServing": "5.2",
+     "per100g": "5.8"
+    },
+    "Salt": {
+     "perServing": "0.6",
+     "per100g": "0.7"
+    },
+    "Sodium": {
+     "perServing": "242",
+     "per100g": "268.9"
+    }
+   }
+  },
+  {
+   "code": "FR004730",
+   "nom": "Breakfast Pain Brioché Omelette & Fromage",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR004730/breakfast-pain-brioche-omelette-and-fromage",
+   "rayons": [
+    "Petit-déjeuner​"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "1676",
+     "per100g": "1060.8"
+    },
+    "Energy (KCal)": {
+     "perServing": "401",
+     "per100g": "253.8"
+    },
+    "Fat": {
+     "perServing": "21",
+     "per100g": "13.3"
+    },
+    "Saturates": {
+     "perServing": "11",
+     "per100g": "7"
+    },
+    "Carbohydrates": {
+     "perServing": "35",
+     "per100g": "22.2"
+    },
+    "Sugars": {
+     "perServing": "5",
+     "per100g": "3.2"
+    },
+    "Protein": {
+     "perServing": "18",
+     "per100g": "11.4"
+    },
+    "Salt": {
+     "perServing": "1.8",
+     "per100g": "1.1"
+    },
+    "Sodium": {
+     "perServing": "718",
+     "per100g": "454.4"
+    }
+   }
+  },
+  {
+   "code": "FR004763",
+   "nom": "Chocolat noir 70% Valrhona",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR004763/chocolat-noir-70percent-valrhona",
+   "rayons": [
+    "Snacks Sucrés"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "590",
+     "per100g": "2950"
+    },
+    "Energy (KCal)": {
+     "perServing": "142",
+     "per100g": "710"
+    },
+    "Fat": {
+     "perServing": "11",
+     "per100g": "55"
+    },
+    "Saturates": {
+     "perServing": "6.3",
+     "per100g": "31.5"
+    },
+    "Carbohydrates": {
+     "perServing": "8.5",
+     "per100g": "42.5"
+    },
+    "Sugars": {
+     "perServing": "7.5",
+     "per100g": "37.5"
+    },
+    "Protein": {
+     "perServing": "2.2",
+     "per100g": "11"
+    },
+    "Salt": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Sodium": {
+     "perServing": "0",
+     "per100g": "0"
+    }
+   }
+  },
+  {
+   "code": "FR004764",
+   "nom": "Chocolat au lait 40% Valrhona",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR004764/chocolat-au-lait-40percent-valrhona",
+   "rayons": [
+    "Snacks Sucrés"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "610",
+     "per100g": "3050"
+    },
+    "Energy (KCal)": {
+     "perServing": "147",
+     "per100g": "735"
+    },
+    "Fat": {
+     "perServing": "10",
+     "per100g": "50"
+    },
+    "Saturates": {
+     "perServing": "5.7",
+     "per100g": "28.5"
+    },
+    "Carbohydrates": {
+     "perServing": "11",
+     "per100g": "55"
+    },
+    "Sugars": {
+     "perServing": "11",
+     "per100g": "55"
+    },
+    "Protein": {
+     "perServing": "2.1",
+     "per100g": "10.5"
+    },
+    "Salt": {
+     "perServing": "0.1",
+     "per100g": "0.3"
+    },
+    "Sodium": {
+     "perServing": "22",
+     "per100g": "110"
+    }
+   }
+  },
+  {
+   "code": "FR004765",
+   "nom": "Chocolat au lait 36% & Caramel Valrhona",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR004765/chocolat-au-lait-36percent-and-caramel-valrhona",
+   "rayons": [
+    "Snacks Sucrés"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "596",
+     "per100g": "2980"
+    },
+    "Energy (KCal)": {
+     "perServing": "143",
+     "per100g": "715"
+    },
+    "Fat": {
+     "perServing": "9.5",
+     "per100g": "47.5"
+    },
+    "Saturates": {
+     "perServing": "5.8",
+     "per100g": "29"
+    },
+    "Carbohydrates": {
+     "perServing": "12",
+     "per100g": "60"
+    },
+    "Sugars": {
+     "perServing": "12",
+     "per100g": "60"
+    },
+    "Protein": {
+     "perServing": "2",
+     "per100g": "10"
+    },
+    "Salt": {
+     "perServing": "0.1",
+     "per100g": "0.5"
+    },
+    "Sodium": {
+     "perServing": "42",
+     "per100g": "210"
+    }
+   }
+  },
+  {
+   "code": "FR004767",
+   "nom": "Cookie éclats chocolat noir et pointe de sel ",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR004767/cookie-eclats-chocolat-noir-et-pointe-de-sel",
+   "rayons": [
+    "Cookies & Pâtisseries"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "1635",
+     "per100g": "1816.7"
+    },
+    "Energy (KCal)": {
+     "perServing": "391",
+     "per100g": "434.4"
+    },
+    "Fat": {
+     "perServing": "19",
+     "per100g": "21.1"
+    },
+    "Saturates": {
+     "perServing": "11",
+     "per100g": "12.2"
+    },
+    "Carbohydrates": {
+     "perServing": "48",
+     "per100g": "53.3"
+    },
+    "Sugars": {
+     "perServing": "28",
+     "per100g": "31.1"
+    },
+    "Protein": {
+     "perServing": "5",
+     "per100g": "5.6"
+    },
+    "Salt": {
+     "perServing": "0.7",
+     "per100g": "0.7"
+    },
+    "Sodium": {
+     "perServing": "260",
+     "per100g": "288.9"
+    }
+   }
+  },
+  {
+   "code": "FR004819",
+   "nom": "Dahl de Lentilles Veggie",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR004819/dahl-de-lentilles-veggie",
+   "rayons": [
+    "Plats chauds"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "2238",
+     "per100g": "535.4"
+    },
+    "Energy (KCal)": {
+     "perServing": "531",
+     "per100g": "127"
+    },
+    "Fat": {
+     "perServing": "9.6",
+     "per100g": "2.3"
+    },
+    "Saturates": {
+     "perServing": "3.8",
+     "per100g": "0.9"
+    },
+    "Carbohydrates": {
+     "perServing": "85.7",
+     "per100g": "20.5"
+    },
+    "Sugars": {
+     "perServing": "7.2",
+     "per100g": "1.7"
+    },
+    "Protein": {
+     "perServing": "19.7",
+     "per100g": "4.7"
+    },
+    "Salt": {
+     "perServing": "4.6",
+     "per100g": "1.1"
+    },
+    "Sodium": {
+     "perServing": "1829",
+     "per100g": "437.6"
+    }
+   }
+  },
+  {
+   "code": "FR004822",
+   "nom": "Soupe vegan Carotte & Coriandre",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR004822/soupe-vegan-carotte-and-coriandre",
+   "rayons": [
+    "Soupes"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "529",
+     "per100g": "144.9"
+    },
+    "Energy (KCal)": {
+     "perServing": "128",
+     "per100g": "35.1"
+    },
+    "Fat": {
+     "perServing": "4.7",
+     "per100g": "1.3"
+    },
+    "Saturates": {
+     "perServing": "3.3",
+     "per100g": "0.9"
+    },
+    "Carbohydrates": {
+     "perServing": "16.8",
+     "per100g": "4.6"
+    },
+    "Sugars": {
+     "perServing": "15.3",
+     "per100g": "4.2"
+    },
+    "Protein": {
+     "perServing": "1.8",
+     "per100g": "0.5"
+    },
+    "Salt": {
+     "perServing": "2.2",
+     "per100g": "0.6"
+    },
+    "Sodium": {
+     "perServing": "876",
+     "per100g": "240"
+    }
+   }
+  },
+  {
+   "code": "FR004824",
+   "nom": "Soupe vegan Petit Pois & Menthe",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR004824/soupe-vegan-petit-pois-and-menthe",
+   "rayons": [
+    "Soupes"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "814",
+     "per100g": "223"
+    },
+    "Energy (KCal)": {
+     "perServing": "197",
+     "per100g": "54"
+    },
+    "Fat": {
+     "perServing": "9.5",
+     "per100g": "2.6"
+    },
+    "Saturates": {
+     "perServing": "1.1",
+     "per100g": "0.3"
+    },
+    "Carbohydrates": {
+     "perServing": "15.3",
+     "per100g": "4.2"
+    },
+    "Sugars": {
+     "perServing": "11",
+     "per100g": "3"
+    },
+    "Protein": {
+     "perServing": "8.4",
+     "per100g": "2.3"
+    },
+    "Salt": {
+     "perServing": "2.1",
+     "per100g": "0.6"
+    },
+    "Sodium": {
+     "perServing": "847",
+     "per100g": "232.1"
+    }
+   }
+  },
+  {
+   "code": "FR004855",
+   "nom": "Pad Thaï Poulet",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR004855/pad-thai-poulet",
+   "rayons": [
+    "Plats chauds"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "1236",
+     "per100g": "312.4"
+    },
+    "Energy (KCal)": {
+     "perServing": "291",
+     "per100g": "73.5"
+    },
+    "Fat": {
+     "perServing": "7.4",
+     "per100g": "1.9"
+    },
+    "Saturates": {
+     "perServing": "1",
+     "per100g": "0.3"
+    },
+    "Carbohydrates": {
+     "perServing": "34.5",
+     "per100g": "8.7"
+    },
+    "Sugars": {
+     "perServing": "19.3",
+     "per100g": "4.9"
+    },
+    "Protein": {
+     "perServing": "22",
+     "per100g": "5.6"
+    },
+    "Salt": {
+     "perServing": "5.9",
+     "per100g": "1.5"
+    },
+    "Sodium": {
+     "perServing": "2367",
+     "per100g": "598.2"
+    }
+   }
+  },
+  {
+   "code": "FR004897",
+   "nom": "Smoothie Ananas Coco",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR004897/smoothie-ananas-coco",
+   "rayons": [
+    "Jus & Smoothies "
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "768",
+     "per100g": "307.2"
+    },
+    "Energy (KCal)": {
+     "perServing": "183",
+     "per100g": "73.2"
+    },
+    "Fat": {
+     "perServing": "4.5",
+     "per100g": "1.8"
+    },
+    "Saturates": {
+     "perServing": "3.3",
+     "per100g": "1.3"
+    },
+    "Carbohydrates": {
+     "perServing": "32",
+     "per100g": "12.8"
+    },
+    "Sugars": {
+     "perServing": "28",
+     "per100g": "11.2"
+    },
+    "Salt": {
+     "perServing": "0.1",
+     "per100g": "0"
+    },
+    "Sodium": {
+     "perServing": "22.5",
+     "per100g": "9"
+    }
+   }
+  },
+  {
+   "code": "FR004898",
+   "nom": "Part de Cake Citron-Pavot",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR004898/part-de-cake-citron-pavot",
+   "rayons": [
+    "Cookies & Pâtisseries"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "1436",
+     "per100g": "1914.7"
+    },
+    "Energy (KCal)": {
+     "perServing": "344",
+     "per100g": "458.7"
+    },
+    "Fat": {
+     "perServing": "20",
+     "per100g": "26.7"
+    },
+    "Saturates": {
+     "perServing": "3.4",
+     "per100g": "4.5"
+    },
+    "Carbohydrates": {
+     "perServing": "36",
+     "per100g": "48"
+    },
+    "Sugars": {
+     "perServing": "19",
+     "per100g": "25.3"
+    },
+    "Protein": {
+     "perServing": "5.2",
+     "per100g": "6.9"
+    },
+    "Salt": {
+     "perServing": "0.6",
+     "per100g": "0.8"
+    },
+    "Sodium": {
+     "perServing": "246",
+     "per100g": "328"
+    }
+   }
+  },
+  {
+   "code": "FR004912",
+   "nom": "Fusilloni Sauce Bolognaise",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR004912/fusilloni-sauce-bolognaise",
+   "rayons": [
+    "Plats chauds"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "2574",
+     "per100g": "648.4"
+    },
+    "Energy (KCal)": {
+     "perServing": "604",
+     "per100g": "152.1"
+    },
+    "Fat": {
+     "perServing": "24",
+     "per100g": "6"
+    },
+    "Saturates": {
+     "perServing": "6.2",
+     "per100g": "1.6"
+    },
+    "Carbohydrates": {
+     "perServing": "63",
+     "per100g": "15.9"
+    },
+    "Sugars": {
+     "perServing": "8.4",
+     "per100g": "2.1"
+    },
+    "Protein": {
+     "perServing": "31",
+     "per100g": "7.8"
+    },
+    "Salt": {
+     "perServing": "0.2",
+     "per100g": "0"
+    },
+    "Sodium": {
+     "perServing": "71",
+     "per100g": "17.9"
+    }
+   }
+  },
+  {
+   "code": "FR004938",
+   "nom": "Baguette Poulet Bacon",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR004938/baguette-poulet-bacon",
+   "rayons": [
+    "Sandwiches, Baguettes & Wraps  ",
+    "Baguettes"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "2644",
+     "per100g": "1106.3"
+    },
+    "Energy (KCal)": {
+     "perServing": "624",
+     "per100g": "261.1"
+    },
+    "Fat": {
+     "perServing": "21",
+     "per100g": "8.8"
+    },
+    "Saturates": {
+     "perServing": "4.2",
+     "per100g": "1.8"
+    },
+    "Carbohydrates": {
+     "perServing": "72",
+     "per100g": "30.1"
+    },
+    "Sugars": {
+     "perServing": "1.7",
+     "per100g": "0.7"
+    },
+    "Protein": {
+     "perServing": "34",
+     "per100g": "14.2"
+    },
+    "Salt": {
+     "perServing": "2.7",
+     "per100g": "1.1"
+    },
+    "Sodium": {
+     "perServing": "1071",
+     "per100g": "448.1"
+    }
+   }
+  },
+  {
+   "code": "FR004940",
+   "nom": "Baguette Avocat, Concassé d'olives noires de Kalamata & Pignons de pin",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR004940/baguette-avocat-concasse-dolives-noires-de-kalamata-and-pignons-de-pin",
+   "rayons": [
+    "Baguettes"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "2576",
+     "per100g": "986.2"
+    },
+    "Energy (KCal)": {
+     "perServing": "615",
+     "per100g": "235.5"
+    },
+    "Fat": {
+     "perServing": "27",
+     "per100g": "10.3"
+    },
+    "Saturates": {
+     "perServing": "9",
+     "per100g": "3.4"
+    },
+    "Carbohydrates": {
+     "perServing": "74",
+     "per100g": "28.3"
+    },
+    "Sugars": {
+     "perServing": "3.2",
+     "per100g": "1.2"
+    },
+    "Protein": {
+     "perServing": "18",
+     "per100g": "6.9"
+    },
+    "Salt": {
+     "perServing": "2.5",
+     "per100g": "0.9"
+    },
+    "Sodium": {
+     "perServing": "989",
+     "per100g": "378.6"
+    }
+   }
+  },
+  {
+   "code": "FR004941",
+   "nom": "Baguette New-Yorker",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR004941/baguette-new-yorker",
+   "rayons": [
+    "Baguettes"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "2320",
+     "per100g": "946.9"
+    },
+    "Energy (KCal)": {
+     "perServing": "550",
+     "per100g": "224.5"
+    },
+    "Fat": {
+     "perServing": "14",
+     "per100g": "5.7"
+    },
+    "Saturates": {
+     "perServing": "1.4",
+     "per100g": "0.6"
+    },
+    "Carbohydrates": {
+     "perServing": "76",
+     "per100g": "31"
+    },
+    "Sugars": {
+     "perServing": "5",
+     "per100g": "2"
+    },
+    "Protein": {
+     "perServing": "26",
+     "per100g": "10.6"
+    },
+    "Salt": {
+     "perServing": "2.8",
+     "per100g": "1.1"
+    },
+    "Sodium": {
+     "perServing": "1107",
+     "per100g": "451.8"
+    }
+   }
+  },
+  {
+   "code": "FR004960",
+   "nom": "Allongé",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR004960/allonge",
+   "rayons": [
+    "FR Coffee Subscription",
+    "Cafés bio "
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Energy (KCal)": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Fat": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Saturates": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Carbohydrates": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Sugars": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Protein": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Salt": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Sodium": {
+     "perServing": "0",
+     "per100g": "0"
+    }
+   }
+  },
+  {
+   "code": "FR004971",
+   "nom": "Sandwich Toastie Poulet & Chutney d'oignons",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR004971/sandwich-toastie-poulet-and-chutney-doignons",
+   "rayons": [
+    "Toasties"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "2086",
+     "per100g": "1032.7"
+    },
+    "Energy (KCal)": {
+     "perServing": "496",
+     "per100g": "245.5"
+    },
+    "Fat": {
+     "perServing": "18.8",
+     "per100g": "9.3"
+    },
+    "Saturates": {
+     "perServing": "9.3",
+     "per100g": "4.6"
+    },
+    "Carbohydrates": {
+     "perServing": "44.9",
+     "per100g": "22.2"
+    },
+    "Sugars": {
+     "perServing": "8",
+     "per100g": "4"
+    },
+    "Protein": {
+     "perServing": "34.5",
+     "per100g": "17.1"
+    },
+    "Salt": {
+     "perServing": "2.7",
+     "per100g": "1.3"
+    },
+    "Sodium": {
+     "perServing": "1070",
+     "per100g": "529.7"
+    }
+   }
+  },
+  {
+   "code": "FR004978",
+   "nom": "Petit Bowl Avocat & Ecrevisses",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR004978/petit-bowl-avocat-and-ecrevisses",
+   "rayons": [
+    "Salades",
+    "Salades"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "1502",
+     "per100g": "644.9"
+    },
+    "Energy (KCal)": {
+     "perServing": "363",
+     "per100g": "155.9"
+    },
+    "Fat": {
+     "perServing": "32",
+     "per100g": "13.7"
+    },
+    "Saturates": {
+     "perServing": "3.1",
+     "per100g": "1.3"
+    },
+    "Carbohydrates": {
+     "perServing": "4.2",
+     "per100g": "1.8"
+    },
+    "Sugars": {
+     "perServing": "2.5",
+     "per100g": "1.1"
+    },
+    "Protein": {
+     "perServing": "14",
+     "per100g": "6"
+    },
+    "Salt": {
+     "perServing": "2.8",
+     "per100g": "1.2"
+    },
+    "Sodium": {
+     "perServing": "1114",
+     "per100g": "478.3"
+    }
+   }
+  },
+  {
+   "code": "FR004980",
+   "nom": "Eau aromatisée Citron & Gingembre",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR004980/eau-aromatisee-citron-and-gingembre",
+   "rayons": [
+    "Eau & Softs"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "647",
+     "per100g": "129.4"
+    },
+    "Energy (KCal)": {
+     "perServing": "153",
+     "per100g": "30.6"
+    },
+    "Fat": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Saturates": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Carbohydrates": {
+     "perServing": "34.9",
+     "per100g": "7"
+    },
+    "Sugars": {
+     "perServing": "32",
+     "per100g": "6.4"
+    },
+    "Dietary Fibre": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Protein": {
+     "perServing": "0.7",
+     "per100g": "0.1"
+    },
+    "Salt": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Sodium": {
+     "perServing": "0",
+     "per100g": "0"
+    }
+   }
+  },
+  {
+   "code": "FR004983",
+   "nom": "Eau aromatisée Thé Vert & Pêche",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR004983/eau-aromatisee-the-vert-and-peche",
+   "rayons": [
+    "Eau & Softs"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "370",
+     "per100g": "74"
+    },
+    "Energy (KCal)": {
+     "perServing": "88",
+     "per100g": "17.6"
+    },
+    "Fat": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Saturates": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Carbohydrates": {
+     "perServing": "21",
+     "per100g": "4.2"
+    },
+    "Sugars": {
+     "perServing": "21",
+     "per100g": "4.2"
+    },
+    "Dietary Fibre": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Protein": {
+     "perServing": "0.2",
+     "per100g": "0"
+    },
+    "Salt": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Sodium": {
+     "perServing": "0",
+     "per100g": "0"
+    }
+   }
+  },
+  {
+   "code": "FR004988",
+   "nom": "Losange Breakfast Œuf & Avocat",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR004988/losange-breakfast-oeuf-and-avocat",
+   "rayons": [
+    "Petit-déjeuner​"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "1495",
+     "per100g": "891.5"
+    },
+    "Energy (KCal)": {
+     "perServing": "356",
+     "per100g": "212.3"
+    },
+    "Fat": {
+     "perServing": "14",
+     "per100g": "8.3"
+    },
+    "Saturates": {
+     "perServing": "2.5",
+     "per100g": "1.5"
+    },
+    "Carbohydrates": {
+     "perServing": "43",
+     "per100g": "25.6"
+    },
+    "Sugars": {
+     "perServing": "2.3",
+     "per100g": "1.4"
+    },
+    "Protein": {
+     "perServing": "13",
+     "per100g": "7.8"
+    },
+    "Salt": {
+     "perServing": "1.7",
+     "per100g": "1"
+    },
+    "Sodium": {
+     "perServing": "685",
+     "per100g": "408.5"
+    }
+   }
+  },
+  {
+   "code": "FR005004",
+   "nom": "Duo d'Agrumes",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR005004/duo-dagrumes",
+   "rayons": [
+    "Fruits"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "222",
+     "per100g": "148"
+    },
+    "Energy (KCal)": {
+     "perServing": "52",
+     "per100g": "34.7"
+    },
+    "Fat": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Saturates": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Carbohydrates": {
+     "perServing": "11.2",
+     "per100g": "7.5"
+    },
+    "Sugars": {
+     "perServing": "11.2",
+     "per100g": "7.5"
+    },
+    "Dietary Fibre": {
+     "perServing": "2.4",
+     "per100g": "1.6"
+    },
+    "Protein": {
+     "perServing": "1.3",
+     "per100g": "0.9"
+    },
+    "Salt": {
+     "perServing": "0",
+     "per100g": "0"
+    },
+    "Sodium": {
+     "perServing": "4.1",
+     "per100g": "2.7"
+    }
+   }
+  },
+  {
+   "code": "FR005016",
+   "nom": "Croissant aux Amandes",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR005016/croissant-aux-amandes",
+   "rayons": [
+    "Viennoiseries"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "1527",
+     "per100g": "1775.6"
+    },
+    "Energy (KCal)": {
+     "perServing": "366",
+     "per100g": "425.6"
+    },
+    "Fat": {
+     "perServing": "19.4",
+     "per100g": "22.6"
+    },
+    "Saturates": {
+     "perServing": "10.4",
+     "per100g": "12.1"
+    },
+    "Carbohydrates": {
+     "perServing": "39.4",
+     "per100g": "45.8"
+    },
+    "Sugars": {
+     "perServing": "10.4",
+     "per100g": "12.1"
+    },
+    "Dietary Fibre": {
+     "perServing": "0.7",
+     "per100g": "0.8"
+    },
+    "Protein": {
+     "perServing": "7.8",
+     "per100g": "9.1"
+    },
+    "Salt": {
+     "perServing": "0.5",
+     "per100g": "0.6"
+    },
+    "Sodium": {
+     "perServing": "210",
+     "per100g": "244.2"
+    }
+   }
+  },
+  {
+   "code": "FR005045",
+   "nom": "Riz au Lait",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR005045/riz-au-lait",
+   "rayons": [
+    "Pots Desserts & Entremets "
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "1200",
+     "per100g": "774.2"
+    },
+    "Energy (KCal)": {
+     "perServing": "287",
+     "per100g": "185.2"
+    },
+    "Fat": {
+     "perServing": "14.1",
+     "per100g": "9.1"
+    },
+    "Saturates": {
+     "perServing": "9.5",
+     "per100g": "6.1"
+    },
+    "Carbohydrates": {
+     "perServing": "34.7",
+     "per100g": "22.4"
+    },
+    "Sugars": {
+     "perServing": "19.1",
+     "per100g": "12.3"
+    },
+    "Dietary Fibre": {
+     "perServing": "0.6",
+     "per100g": "0.4"
+    },
+    "Protein": {
+     "perServing": "5.3",
+     "per100g": "3.4"
+    },
+    "Salt": {
+     "perServing": "0.2",
+     "per100g": "0.1"
+    },
+    "Sodium": {
+     "perServing": "68",
+     "per100g": "43.9"
+    }
+   }
+  },
+  {
+   "code": "FR005228",
+   "nom": "Pain Brioché Toastie Pastrami & Cheddar",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR005228/pain-brioche-toastie-pastrami-and-cheddar",
+   "rayons": [
+    "Pains briochés toastés"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "1971",
+     "per100g": "1180.2"
+    },
+    "Energy (KCal)": {
+     "perServing": "472",
+     "per100g": "282.6"
+    },
+    "Fat": {
+     "perServing": "28",
+     "per100g": "16.8"
+    },
+    "Saturates": {
+     "perServing": "14",
+     "per100g": "8.4"
+    },
+    "Carbohydrates": {
+     "perServing": "35",
+     "per100g": "21"
+    },
+    "Sugars": {
+     "perServing": "5",
+     "per100g": "3"
+    },
+    "Protein": {
+     "perServing": "21",
+     "per100g": "12.6"
+    },
+    "Salt": {
+     "perServing": "2",
+     "per100g": "1.2"
+    },
+    "Sodium": {
+     "perServing": "815",
+     "per100g": "488"
+    }
+   }
+  },
+  {
+   "code": "FR005265",
+   "nom": "Bowl filet de Saumon, Riz Noir & Sauce Soja et Gingembre",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR005265/bowl-filet-de-saumon-riz-noir-and-sauce-soja-et-gingembre",
+   "rayons": [
+    "Salades",
+    "Salades"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "2019",
+     "per100g": "607.6"
+    },
+    "Energy (KCal)": {
+     "perServing": "480",
+     "per100g": "144.4"
+    },
+    "Fat": {
+     "perServing": "14",
+     "per100g": "4.2"
+    },
+    "Saturates": {
+     "perServing": "3",
+     "per100g": "0.9"
+    },
+    "Carbohydrates": {
+     "perServing": "56",
+     "per100g": "16.9"
+    },
+    "Sugars": {
+     "perServing": "10",
+     "per100g": "3"
+    },
+    "Protein": {
+     "perServing": "29",
+     "per100g": "8.7"
+    },
+    "Salt": {
+     "perServing": "2.6",
+     "per100g": "0.8"
+    },
+    "Sodium": {
+     "perServing": "1040",
+     "per100g": "313"
+    }
+   }
+  },
+  {
+   "code": "FR005266",
+   "nom": "Pinsa Prosciutto Crudo, Mozza & Poivrons",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR005266/pinsa-prosciutto-crudo-mozza-and-poivrons",
+   "rayons": [
+    "Pinsa"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "2497",
+     "per100g": "756.7"
+    },
+    "Energy (KCal)": {
+     "perServing": "598",
+     "per100g": "181.2"
+    },
+    "Fat": {
+     "perServing": "24",
+     "per100g": "7.3"
+    },
+    "Saturates": {
+     "perServing": "11",
+     "per100g": "3.3"
+    },
+    "Carbohydrates": {
+     "perServing": "63",
+     "per100g": "19.1"
+    },
+    "Sugars": {
+     "perServing": "5.3",
+     "per100g": "1.6"
+    },
+    "Protein": {
+     "perServing": "32",
+     "per100g": "9.7"
+    },
+    "Salt": {
+     "perServing": "3.7",
+     "per100g": "1.1"
+    },
+    "Sodium": {
+     "perServing": "1474",
+     "per100g": "446.7"
+    }
+   }
+  },
+  {
+   "code": "FR005409",
+   "nom": "Sandwich de Noël Brie & Cranberry",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR005409/sandwich-de-noel-brie-and-cranberry",
+   "rayons": [
+    "Sandwiches ",
+    "Nos favoris de Noël ✨​"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "2075",
+     "per100g": "1118.6"
+    },
+    "Energy (KCal)": {
+     "perServing": "496",
+     "per100g": "267.4"
+    },
+    "Fat": {
+     "perServing": "22.9",
+     "per100g": "12.3"
+    },
+    "Saturates": {
+     "perServing": "15",
+     "per100g": "8.1"
+    },
+    "Carbohydrates": {
+     "perServing": "51.6",
+     "per100g": "27.8"
+    },
+    "Sugars": {
+     "perServing": "10.5",
+     "per100g": "5.7"
+    },
+    "Protein": {
+     "perServing": "18.9",
+     "per100g": "10.2"
+    },
+    "Salt": {
+     "perServing": "0.9",
+     "per100g": "0.5"
+    },
+    "Sodium": {
+     "perServing": "361",
+     "per100g": "194.6"
+    }
+   }
+  },
+  {
+   "code": "FR005410",
+   "nom": "Baguette de Noël Brie, Prosciutto Crudo, Cranberry & Pignons de pin",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR005410/baguette-de-noel-brie-prosciutto-crudo-cranberry-and-pignons-de-pin",
+   "rayons": [
+    "Nos favoris de Noël ✨​",
+    "Baguettes"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "3371",
+     "per100g": "1248.5"
+    },
+    "Energy (KCal)": {
+     "perServing": "805",
+     "per100g": "298.1"
+    },
+    "Fat": {
+     "perServing": "34.3",
+     "per100g": "12.7"
+    },
+    "Saturates": {
+     "perServing": "16.6",
+     "per100g": "6.1"
+    },
+    "Carbohydrates": {
+     "perServing": "82.3",
+     "per100g": "30.5"
+    },
+    "Sugars": {
+     "perServing": "11.3",
+     "per100g": "4.2"
+    },
+    "Protein": {
+     "perServing": "37.7",
+     "per100g": "14"
+    },
+    "Salt": {
+     "perServing": "3.7",
+     "per100g": "1.4"
+    },
+    "Sodium": {
+     "perServing": "1460",
+     "per100g": "540.7"
+    }
+   }
+  },
+  {
+   "code": "FR005411",
+   "nom": "Losange de Noël Magret de Canard, Pomme, Chèvre & Pignons de pin",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR005411/losange-de-noel-magret-de-canard-pomme-chevre-and-pignons-de-pin",
+   "rayons": [
+    "Baguettes",
+    "Nos favoris de Noël ✨​"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "1432",
+     "per100g": "1084.8"
+    },
+    "Energy (KCal)": {
+     "perServing": "340",
+     "per100g": "257.6"
+    },
+    "Fat": {
+     "perServing": "9.8",
+     "per100g": "7.4"
+    },
+    "Saturates": {
+     "perServing": "3.3",
+     "per100g": "2.5"
+    },
+    "Carbohydrates": {
+     "perServing": "48.2",
+     "per100g": "36.5"
+    },
+    "Sugars": {
+     "perServing": "6.6",
+     "per100g": "5"
+    },
+    "Protein": {
+     "perServing": "14.6",
+     "per100g": "11.1"
+    },
+    "Salt": {
+     "perServing": "1.2",
+     "per100g": "0.9"
+    },
+    "Sodium": {
+     "perServing": "490",
+     "per100g": "371.2"
+    }
+   }
+  },
+  {
+   "code": "FR005412",
+   "nom": "Panettone Chocolat & Caramel",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR005412/panettone-chocolat-and-caramel",
+   "rayons": [
+    "Nos favoris de Noël ✨​",
+    "Cookies & Pâtisseries"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "1214",
+     "per100g": "1517.5"
+    },
+    "Energy (KCal)": {
+     "perServing": "290",
+     "per100g": "362.5"
+    },
+    "Fat": {
+     "perServing": "11.6",
+     "per100g": "14.5"
+    },
+    "Saturates": {
+     "perServing": "7",
+     "per100g": "8.8"
+    },
+    "Carbohydrates": {
+     "perServing": "40.3",
+     "per100g": "50.4"
+    },
+    "Sugars": {
+     "perServing": "16.8",
+     "per100g": "21"
+    },
+    "Protein": {
+     "perServing": "5",
+     "per100g": "6.3"
+    },
+    "Salt": {
+     "perServing": "0.1",
+     "per100g": "0.1"
+    },
+    "Sodium": {
+     "perServing": "44",
+     "per100g": "55"
+    }
+   }
+  },
+  {
+   "code": "FR005413",
+   "nom": "Part de Cake Triple Chocolat Crunchy",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR005413/part-de-cake-triple-chocolat-crunchy",
+   "rayons": [
+    "Cookies & Pâtisseries",
+    "Nos favoris de Noël ✨​"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "1818",
+     "per100g": "1652.7"
+    },
+    "Energy (KCal)": {
+     "perServing": "436",
+     "per100g": "396.4"
+    },
+    "Fat": {
+     "perServing": "27.6",
+     "per100g": "25.1"
+    },
+    "Saturates": {
+     "perServing": "10",
+     "per100g": "9.1"
+    },
+    "Carbohydrates": {
+     "perServing": "40.6",
+     "per100g": "36.9"
+    },
+    "Sugars": {
+     "perServing": "32.9",
+     "per100g": "29.9"
+    },
+    "Protein": {
+     "perServing": "6.3",
+     "per100g": "5.7"
+    },
+    "Salt": {
+     "perServing": "0.8",
+     "per100g": "0.8"
+    },
+    "Sodium": {
+     "perServing": "330",
+     "per100g": "300"
+    }
+   }
+  },
+  {
+   "code": "FR005414",
+   "nom": "Toasted Marshmallow Latte",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR005414/toasted-marshmallow-latte",
+   "rayons": [
+    "Nos favoris de Noël ✨​",
+    "Cafés bio "
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "1555",
+     "per100g": "464.2"
+    },
+    "Energy (KCal)": {
+     "perServing": "373",
+     "per100g": "111.3"
+    },
+    "Fat": {
+     "perServing": "23.1",
+     "per100g": "6.9"
+    },
+    "Saturates": {
+     "perServing": "16.3",
+     "per100g": "4.9"
+    },
+    "Carbohydrates": {
+     "perServing": "31.8",
+     "per100g": "9.5"
+    },
+    "Sugars": {
+     "perServing": "31.8",
+     "per100g": "9.5"
+    },
+    "Protein": {
+     "perServing": "9.5",
+     "per100g": "2.8"
+    },
+    "Salt": {
+     "perServing": "0.4",
+     "per100g": "0.1"
+    },
+    "Sodium": {
+     "perServing": "171",
+     "per100g": "51"
+    }
+   }
+  },
+  {
+   "code": "FR005416",
+   "nom": "Toasted Marshmallow Latte Glacé",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR005416/toasted-marshmallow-latte-glace",
+   "rayons": [
+    "Boissons Glacées ",
+    "Nos favoris de Noël ✨​"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "1555",
+     "per100g": "464.2"
+    },
+    "Energy (KCal)": {
+     "perServing": "373",
+     "per100g": "111.3"
+    },
+    "Fat": {
+     "perServing": "23.1",
+     "per100g": "6.9"
+    },
+    "Saturates": {
+     "perServing": "16.3",
+     "per100g": "4.9"
+    },
+    "Carbohydrates": {
+     "perServing": "31.8",
+     "per100g": "9.5"
+    },
+    "Sugars": {
+     "perServing": "31.8",
+     "per100g": "9.5"
+    },
+    "Protein": {
+     "perServing": "9.5",
+     "per100g": "2.8"
+    },
+    "Salt": {
+     "perServing": "0.4",
+     "per100g": "0.1"
+    },
+    "Sodium": {
+     "perServing": "171",
+     "per100g": "51"
+    }
+   }
+  },
+  {
+   "code": "FR005419",
+   "nom": "Toasted Marshmallow Lait Chocolaté Glacé",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR005419/toasted-marshmallow-lait-chocolate-glace",
+   "rayons": [
+    "Boissons Glacées ",
+    "Nos favoris de Noël ✨​"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "2001",
+     "per100g": "552.8"
+    },
+    "Energy (KCal)": {
+     "perServing": "479",
+     "per100g": "132.3"
+    },
+    "Fat": {
+     "perServing": "24.1",
+     "per100g": "6.7"
+    },
+    "Saturates": {
+     "perServing": "17",
+     "per100g": "4.7"
+    },
+    "Carbohydrates": {
+     "perServing": "51.2",
+     "per100g": "14.1"
+    },
+    "Sugars": {
+     "perServing": "50.1",
+     "per100g": "13.8"
+    },
+    "Protein": {
+     "perServing": "12.1",
+     "per100g": "3.3"
+    },
+    "Salt": {
+     "perServing": "0.4",
+     "per100g": "0.1"
+    },
+    "Sodium": {
+     "perServing": "144",
+     "per100g": "39.8"
+    }
+   }
+  },
+  {
+   "code": "FR005421",
+   "nom": "Gingerbread Latte Glacé",
+   "url": "https://www.pretamanger.fr/fr-FR/products/FR005421/gingerbread-latte-glace",
+   "rayons": [
+    "Boissons Glacées ",
+    "Nos favoris de Noël ✨​"
+   ],
+   "table": {
+    "Energy (KJ)": {
+     "perServing": "1549",
+     "per100g": "461"
+    },
+    "Energy (KCal)": {
+     "perServing": "372",
+     "per100g": "110.7"
+    },
+    "Fat": {
+     "perServing": "23.1",
+     "per100g": "6.9"
+    },
+    "Saturates": {
+     "perServing": "16.3",
+     "per100g": "4.9"
+    },
+    "Carbohydrates": {
+     "perServing": "31.4",
+     "per100g": "9.3"
+    },
+    "Sugars": {
+     "perServing": "31.2",
+     "per100g": "9.3"
+    },
+    "Protein": {
+     "perServing": "9.5",
+     "per100g": "2.8"
+    },
+    "Salt": {
+     "perServing": "0.4",
+     "per100g": "0.1"
+    },
+    "Sodium": {
+     "perServing": "171",
+     "per100g": "50.9"
+    }
+   }
+  }
+ ]
+}

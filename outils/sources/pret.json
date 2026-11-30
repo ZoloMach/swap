@@ -1,0 +1,1586 @@
+[
+ {
+  "nom": "Tarte Patate douce, Comté, Butternut & Noisettes",
+  "cat": "plat",
+  "kcal": 560,
+  "prot": 17.2,
+  "gluc": 42.0,
+  "lip": 36.0,
+  "poids": 200
+ },
+ {
+  "nom": "Spéculoos Latte glacé",
+  "cat": "boisson",
+  "kcal": 192,
+  "prot": 8.9,
+  "gluc": 29.7,
+  "lip": 4.1,
+  "poids": 298
+ },
+ {
+  "nom": "Spéculoos Latte",
+  "cat": "boisson",
+  "kcal": 167,
+  "prot": 8.3,
+  "gluc": 24.6,
+  "lip": 3.9,
+  "poids": 275
+ },
+ {
+  "nom": "Lait Chocolaté Spéculoos Glacé",
+  "cat": "boisson",
+  "kcal": 293,
+  "prot": 11.1,
+  "gluc": 48.6,
+  "lip": 5.0,
+  "poids": 315
+ },
+ {
+  "nom": "Lait Chocolaté Spéculoos",
+  "cat": "boisson",
+  "kcal": 293,
+  "prot": 11.1,
+  "gluc": 48.6,
+  "lip": 5.0,
+  "poids": 315
+ },
+ {
+  "nom": "Hot Baguette Caesar Poulet Bacon",
+  "cat": "sandwich",
+  "kcal": 778,
+  "prot": 42.9,
+  "gluc": 69.3,
+  "lip": 35.0,
+  "poids": 278
+ },
+ {
+  "nom": "Hot Baguette Italian Cheesy",
+  "cat": "sandwich",
+  "kcal": 658,
+  "prot": 29.3,
+  "gluc": 68.9,
+  "lip": 27.5,
+  "poids": 232
+ },
+ {
+  "nom": "Dessert façon Tarte au Citron Meringuée",
+  "cat": "dessert",
+  "kcal": 373,
+  "prot": 4.4,
+  "gluc": 46.3,
+  "lip": 18.8,
+  "poids": 120
+ },
+ {
+  "nom": "Petit Pot Poulet Sweet & Spicy",
+  "cat": "plat",
+  "kcal": 218,
+  "prot": 10.4,
+  "gluc": 15.9,
+  "lip": 12.4,
+  "poids": 123
+ },
+ {
+  "nom": "Brioche Perdue Pomme & Crème de Marron",
+  "cat": "dessert",
+  "kcal": 359,
+  "prot": 6.4,
+  "gluc": 55.7,
+  "lip": 11.7,
+  "poids": 160
+ },
+ {
+  "nom": "Omelette Frittata Champignons rôtis, Tomates séchées & Feta",
+  "cat": "petit-dejeuner",
+  "kcal": 354,
+  "prot": 27.1,
+  "gluc": 8.0,
+  "lip": 23.5,
+  "poids": 326
+ },
+ {
+  "nom": "Omelette Frittata Tomates séchées, Feta & Bacon",
+  "cat": "petit-dejeuner",
+  "kcal": 391,
+  "prot": 31.8,
+  "gluc": 7.9,
+  "lip": 25.5,
+  "poids": 313
+ },
+ {
+  "nom": "Tarti'Pret",
+  "cat": "plat",
+  "kcal": 597,
+  "prot": 23.1,
+  "gluc": 33.5,
+  "lip": 41.0,
+  "poids": 354
+ },
+ {
+  "nom": "Fusilloni & sauce à la truffe aromatisée",
+  "cat": "plat",
+  "kcal": 602,
+  "prot": 12.5,
+  "gluc": 67.7,
+  "lip": 30.6,
+  "poids": 321
+ },
+ {
+  "nom": "Pain brioché Toastie Champignons Sweet & Spicy",
+  "cat": "petit-dejeuner",
+  "kcal": 543,
+  "prot": 13.3,
+  "gluc": 37.0,
+  "lip": 37.6,
+  "poids": 200
+ },
+ {
+  "nom": "Petit Pot façon Banoffee",
+  "cat": "dessert",
+  "kcal": 285,
+  "prot": 3.0,
+  "gluc": 28.0,
+  "lip": 17.6,
+  "poids": 127
+ },
+ {
+  "nom": "Smoothie Tropical Mint - Smoothie Tropical Mint Mangue, Ananas, Noix de Coco, Menthe",
+  "cat": "boisson",
+  "kcal": 220,
+  "prot": 1.2,
+  "gluc": 45.0,
+  "lip": 3.6,
+  "poids": 450
+ },
+ {
+  "nom": "Super Bowl Poulet Green & Red",
+  "cat": "salade",
+  "kcal": 408,
+  "prot": 32.0,
+  "gluc": 15.0,
+  "lip": 23.0,
+  "poids": 327
+ },
+ {
+  "nom": "Pinsa Mortadelle, Mozza & Basilic",
+  "cat": "sandwich",
+  "kcal": 651,
+  "prot": 34.3,
+  "gluc": 55.9,
+  "lip": 31.4,
+  "poids": 266
+ },
+ {
+  "nom": "Frappé Matcha",
+  "cat": "boisson",
+  "kcal": 203,
+  "prot": 9.8,
+  "gluc": 26.0,
+  "lip": 6.7,
+  "poids": 200
+ },
+ {
+  "nom": "Tiramisu",
+  "cat": "dessert",
+  "kcal": 293,
+  "prot": 4.4,
+  "gluc": 30.0,
+  "lip": 17.0,
+  "poids": 100
+ },
+ {
+  "nom": "Soupe façon Bouillon Japonais au Poulet",
+  "cat": "plat",
+  "kcal": 297,
+  "prot": 12.0,
+  "gluc": 20.0,
+  "lip": 18.0,
+  "poids": 367
+ },
+ {
+  "nom": "Sandwich Spicy Tuna",
+  "cat": "sandwich",
+  "kcal": 399,
+  "prot": 23.3,
+  "gluc": 52.0,
+  "lip": 11.0,
+  "poids": 235
+ },
+ {
+  "nom": "Pinsa Mozza, Courgette & Poivron",
+  "cat": "sandwich",
+  "kcal": 610,
+  "prot": 26.0,
+  "gluc": 64.0,
+  "lip": 28.0,
+  "poids": 292
+ },
+ {
+  "nom": "Pain Pita Poulet Façon Grecque",
+  "cat": "sandwich",
+  "kcal": 441,
+  "prot": 34.0,
+  "gluc": 47.0,
+  "lip": 13.0,
+  "poids": 281
+ },
+ {
+  "nom": "Soupe veloutée Champignons de Paris",
+  "cat": "plat",
+  "kcal": 168,
+  "prot": 4.7,
+  "gluc": 11.0,
+  "lip": 11.0,
+  "poids": 365
+ },
+ {
+  "nom": "Soupe vegan à la Tomate",
+  "cat": "plat",
+  "kcal": 110,
+  "prot": 2.9,
+  "gluc": 20.8,
+  "lip": 1.8,
+  "poids": 365
+ },
+ {
+  "nom": "Soupe façon Mexicaine Poulet & Tomate",
+  "cat": "plat",
+  "kcal": 426,
+  "prot": 14.0,
+  "gluc": 20.0,
+  "lip": 32.0,
+  "poids": 367
+ },
+ {
+  "nom": "Barre Pop-Corn*",
+  "cat": "dessert",
+  "kcal": 176,
+  "prot": 1.7,
+  "gluc": 22.0,
+  "lip": 9.0,
+  "poids": 34
+ },
+ {
+  "nom": "Sandwich Slim Pret Cheddar Chutney",
+  "cat": "sandwich",
+  "kcal": 245,
+  "prot": 9.6,
+  "gluc": 25.8,
+  "lip": 10.8,
+  "poids": 122
+ },
+ {
+  "nom": "Mangue & Citron Vert",
+  "cat": "dessert",
+  "kcal": 71,
+  "prot": 0.8,
+  "gluc": 16.5,
+  "lip": 0.3,
+  "poids": 130
+ },
+ {
+  "nom": "Baguette Jambon-Beurre",
+  "cat": "sandwich",
+  "kcal": 574,
+  "prot": 26.1,
+  "gluc": 75.1,
+  "lip": 19.3,
+  "poids": 227
+ },
+ {
+  "nom": "Pain Losange & Beurre",
+  "cat": "petit-dejeuner",
+  "kcal": 236,
+  "prot": 6.4,
+  "gluc": 35.0,
+  "lip": 7.5,
+  "poids": 78
+ },
+ {
+  "nom": "Banane",
+  "cat": "dessert",
+  "kcal": 134,
+  "prot": 1.6,
+  "gluc": 30.8,
+  "lip": 0.4,
+  "poids": 137
+ },
+ {
+  "nom": "Latte",
+  "cat": "boisson",
+  "kcal": 114,
+  "prot": 7.7,
+  "gluc": 11.6,
+  "lip": 4.0,
+  "poids": 259
+ },
+ {
+  "nom": "Pomme",
+  "cat": "dessert",
+  "kcal": 71,
+  "prot": 0.5,
+  "gluc": 16.8,
+  "lip": 0.2,
+  "poids": 150
+ },
+ {
+  "nom": "Love Bar*",
+  "cat": "dessert",
+  "kcal": 329,
+  "prot": 5.1,
+  "gluc": 37.4,
+  "lip": 17.1,
+  "poids": 70
+ },
+ {
+  "nom": "Pret Bar*",
+  "cat": "dessert",
+  "kcal": 279,
+  "prot": 4.1,
+  "gluc": 34.5,
+  "lip": 11.5,
+  "poids": 64
+ },
+ {
+  "nom": "Choc Bar*",
+  "cat": "dessert",
+  "kcal": 380,
+  "prot": 3.5,
+  "gluc": 39.6,
+  "lip": 20.1,
+  "poids": 70
+ },
+ {
+  "nom": "Brownie au chocolat*",
+  "cat": "dessert",
+  "kcal": 300,
+  "prot": 3.8,
+  "gluc": 29.5,
+  "lip": 19.0,
+  "poids": 60
+ },
+ {
+  "nom": "Croissant au beurre",
+  "cat": "petit-dejeuner",
+  "kcal": 304,
+  "prot": 6.3,
+  "gluc": 29.9,
+  "lip": 17.3,
+  "poids": 70
+ },
+ {
+  "nom": "Pain aux raisins",
+  "cat": "petit-dejeuner",
+  "kcal": 356,
+  "prot": 7.0,
+  "gluc": 44.4,
+  "lip": 16.2,
+  "poids": 106
+ },
+ {
+  "nom": "Pain au chocolat",
+  "cat": "petit-dejeuner",
+  "kcal": 284,
+  "prot": 5.0,
+  "gluc": 28.8,
+  "lip": 16.2,
+  "poids": 67
+ },
+ {
+  "nom": "Cookie aux morceaux de Chocolat",
+  "cat": "dessert",
+  "kcal": 458,
+  "prot": 6.6,
+  "gluc": 59.0,
+  "lip": 21.0,
+  "poids": 90
+ },
+ {
+  "nom": "Coca Cola",
+  "cat": "boisson",
+  "kcal": 139,
+  "prot": 0.0,
+  "gluc": 35.0,
+  "lip": 0.0,
+  "poids": 330
+ },
+ {
+  "nom": "Coca Cola Light",
+  "cat": "boisson",
+  "kcal": 1,
+  "prot": 0.0,
+  "gluc": 0.0,
+  "lip": 0.0,
+  "poids": 333
+ },
+ {
+  "nom": "Wrap Avocat & Pignons Toastés",
+  "cat": "sandwich",
+  "kcal": 472,
+  "prot": 12.3,
+  "gluc": 38.8,
+  "lip": 28.4,
+  "poids": 250
+ },
+ {
+  "nom": "Fromage Blanc 0 % Miel & Granola",
+  "cat": "dessert",
+  "kcal": 241,
+  "prot": 10.4,
+  "gluc": 38.6,
+  "lip": 4.4,
+  "poids": 137
+ },
+ {
+  "nom": "Fromage Blanc 0 %, Fruits Rouges & Granola",
+  "cat": "dessert",
+  "kcal": 232,
+  "prot": 12.9,
+  "gluc": 35.4,
+  "lip": 3.7,
+  "poids": 199
+ },
+ {
+  "nom": "Cappuccino",
+  "cat": "boisson",
+  "kcal": 90,
+  "prot": 6.1,
+  "gluc": 9.9,
+  "lip": 2.9,
+  "poids": 204
+ },
+ {
+  "nom": "Mocha",
+  "cat": "boisson",
+  "kcal": 180,
+  "prot": 8.9,
+  "gluc": 24.6,
+  "lip": 4.8,
+  "poids": 269
+ },
+ {
+  "nom": "Macchiato",
+  "cat": "boisson",
+  "kcal": 5,
+  "prot": 0.3,
+  "gluc": 0.5,
+  "lip": 0.2,
+  "poids": 22
+ },
+ {
+  "nom": "Chocolat chaud onctueux",
+  "cat": "boisson",
+  "kcal": 240,
+  "prot": 7.6,
+  "gluc": 40.0,
+  "lip": 5.0,
+  "poids": 200
+ },
+ {
+  "nom": "Thé English Breakfast",
+  "cat": "boisson",
+  "kcal": 14,
+  "prot": 0.9,
+  "gluc": 1.4,
+  "lip": 0.5,
+  "poids": 60
+ },
+ {
+  "nom": "Thé Earl Grey",
+  "cat": "boisson",
+  "kcal": 14,
+  "prot": 0.9,
+  "gluc": 1.4,
+  "lip": 0.5,
+  "poids": 60
+ },
+ {
+  "nom": "Mangue sechée",
+  "cat": "dessert",
+  "kcal": 116,
+  "prot": 0.6,
+  "gluc": 28.5,
+  "lip": 0.3,
+  "poids": 35
+ },
+ {
+  "nom": "Croissant Jambon, Fromage, Tomates & Lardons fumés",
+  "cat": "plat",
+  "kcal": 338,
+  "prot": 12.9,
+  "gluc": 21.2,
+  "lip": 22.1,
+  "poids": 110
+ },
+ {
+  "nom": "Croissant Mozzarella & Tomate",
+  "cat": "plat",
+  "kcal": 322,
+  "prot": 11.4,
+  "gluc": 20.5,
+  "lip": 21.2,
+  "poids": 98
+ },
+ {
+  "nom": "Lait chaud bio",
+  "cat": "boisson",
+  "kcal": 156,
+  "prot": 10.5,
+  "gluc": 16.0,
+  "lip": 5.4,
+  "poids": 340
+ },
+ {
+  "nom": "Café Frappé",
+  "cat": "boisson",
+  "kcal": 214,
+  "prot": 9.5,
+  "gluc": 27.0,
+  "lip": 8.0,
+  "poids": 316
+ },
+ {
+  "nom": "Jus d'orange",
+  "cat": "boisson",
+  "kcal": 120,
+  "prot": 1.5,
+  "gluc": 27.3,
+  "lip": 0.3,
+  "poids": 250
+ },
+ {
+  "nom": "Jus Orange & Fraise",
+  "cat": "boisson",
+  "kcal": 110,
+  "prot": 1.5,
+  "gluc": 24.5,
+  "lip": 0.3,
+  "poids": 250
+ },
+ {
+  "nom": "Smoothie Fruits Rouges",
+  "cat": "boisson",
+  "kcal": 80,
+  "prot": 0.0,
+  "gluc": 20.0,
+  "lip": 0.0,
+  "poids": 250
+ },
+ {
+  "nom": "Smoothie Fruits Exotiques",
+  "cat": "boisson",
+  "kcal": 120,
+  "prot": 0.0,
+  "gluc": 30.0,
+  "lip": 0.3,
+  "poids": 250
+ },
+ {
+  "nom": "Shot Gingembre & Pomme",
+  "cat": "boisson",
+  "kcal": 55,
+  "prot": 0.8,
+  "gluc": 11.4,
+  "lip": 0.3,
+  "poids": 110
+ },
+ {
+  "nom": "Sandwich Saumon fumé",
+  "cat": "sandwich",
+  "kcal": 384,
+  "prot": 22.2,
+  "gluc": 42.2,
+  "lip": 15.1,
+  "poids": 160
+ },
+ {
+  "nom": "Sandwich PRET Cheddar Chutney",
+  "cat": "sandwich",
+  "kcal": 474,
+  "prot": 19.0,
+  "gluc": 50.0,
+  "lip": 21.0,
+  "poids": 262
+ },
+ {
+  "nom": "Chocolat Frappé",
+  "cat": "boisson",
+  "kcal": 387,
+  "prot": 14.5,
+  "gluc": 56.0,
+  "lip": 11.0,
+  "poids": 410
+ },
+ {
+  "nom": "Hot Wrap Poulet & Piment Chipotle",
+  "cat": "plat",
+  "kcal": 457,
+  "prot": 28.4,
+  "gluc": 48.4,
+  "lip": 15.9,
+  "poids": 216
+ },
+ {
+  "nom": "Chai Latte bio",
+  "cat": "boisson",
+  "kcal": 180,
+  "prot": 7.1,
+  "gluc": 29.8,
+  "lip": 3.6,
+  "poids": 330
+ },
+ {
+  "nom": "Americano glacé",
+  "cat": "boisson",
+  "kcal": 1,
+  "prot": 0.0,
+  "gluc": 0.1,
+  "lip": 0.0,
+  "poids": 333
+ },
+ {
+  "nom": "Chai Latte glacé",
+  "cat": "boisson",
+  "kcal": 180,
+  "prot": 7.1,
+  "gluc": 29.8,
+  "lip": 3.6,
+  "poids": 330
+ },
+ {
+  "nom": "Quiche lorraine",
+  "cat": "plat",
+  "kcal": 560,
+  "prot": 20.0,
+  "gluc": 38.0,
+  "lip": 36.0,
+  "poids": 200
+ },
+ {
+  "nom": "Galettes de maïs au chocolat noir",
+  "cat": "dessert",
+  "kcal": 239,
+  "prot": 3.2,
+  "gluc": 32.3,
+  "lip": 10.2,
+  "poids": 50
+ },
+ {
+  "nom": "Latte glacé",
+  "cat": "boisson",
+  "kcal": 120,
+  "prot": 8.6,
+  "gluc": 11.5,
+  "lip": 4.4,
+  "poids": 300
+ },
+ {
+  "nom": "Eau aromatisée Canneberge & Framboise",
+  "cat": "boisson",
+  "kcal": 175,
+  "prot": 0.7,
+  "gluc": 39.3,
+  "lip": 0.1,
+  "poids": 500
+ },
+ {
+  "nom": "Eau aromatisée Mangue & Fruit de la Passion",
+  "cat": "boisson",
+  "kcal": 135,
+  "prot": 1.0,
+  "gluc": 29.9,
+  "lip": 0.1,
+  "poids": 500
+ },
+ {
+  "nom": "Biscuit cœur fondant Choco-Noisettes",
+  "cat": "dessert",
+  "kcal": 357,
+  "prot": 5.1,
+  "gluc": 45.8,
+  "lip": 14.3,
+  "poids": 75
+ },
+ {
+  "nom": "Hot Wrap Falafels, Cheddar & Poivrons",
+  "cat": "plat",
+  "kcal": 644,
+  "prot": 19.5,
+  "gluc": 58.3,
+  "lip": 35.2,
+  "poids": 244
+ },
+ {
+  "nom": "Pain Pita Avocat & Falafels",
+  "cat": "sandwich",
+  "kcal": 529,
+  "prot": 13.0,
+  "gluc": 58.0,
+  "lip": 26.0,
+  "poids": 307
+ },
+ {
+  "nom": "Sandwich Super Club",
+  "cat": "sandwich",
+  "kcal": 420,
+  "prot": 28.8,
+  "gluc": 43.0,
+  "lip": 14.6,
+  "poids": 270
+ },
+ {
+  "nom": "Super Club Slim Pret",
+  "cat": "sandwich",
+  "kcal": 253,
+  "prot": 14.3,
+  "gluc": 20.5,
+  "lip": 13.2,
+  "poids": 127
+ },
+ {
+  "nom": "Fruits secs, Noix & Chocolat",
+  "cat": "dessert",
+  "kcal": 177,
+  "prot": 5.2,
+  "gluc": 12.9,
+  "lip": 11.2,
+  "poids": 35
+ },
+ {
+  "nom": "Roulé à la cannelle",
+  "cat": "petit-dejeuner",
+  "kcal": 489,
+  "prot": 6.8,
+  "gluc": 51.8,
+  "lip": 27.7,
+  "poids": 110
+ },
+ {
+  "nom": "Baguette Saumon fumé, Fromage nature & Aneth",
+  "cat": "sandwich",
+  "kcal": 558,
+  "prot": 29.0,
+  "gluc": 72.4,
+  "lip": 15.9,
+  "poids": 239
+ },
+ {
+  "nom": "Golden Latte",
+  "cat": "boisson",
+  "kcal": 198,
+  "prot": 1.5,
+  "gluc": 39.4,
+  "lip": 3.2,
+  "poids": 285
+ },
+ {
+  "nom": "Lait chocolaté bio",
+  "cat": "boisson",
+  "kcal": 251,
+  "prot": 10.4,
+  "gluc": 37.5,
+  "lip": 6.1,
+  "poids": 280
+ },
+ {
+  "nom": "Sunshine Bowl",
+  "cat": "dessert",
+  "kcal": 277,
+  "prot": 11.3,
+  "gluc": 37.9,
+  "lip": 11.3,
+  "poids": 159
+ },
+ {
+  "nom": "Matcha Latte bio",
+  "cat": "boisson",
+  "kcal": 166,
+  "prot": 0.0,
+  "gluc": 34.5,
+  "lip": 2.5,
+  "poids": 277
+ },
+ {
+  "nom": "Tarte Chèvre Épinards",
+  "cat": "plat",
+  "kcal": 526,
+  "prot": 17.6,
+  "gluc": 36.0,
+  "lip": 34.0,
+  "poids": 200
+ },
+ {
+  "nom": "Amandes chocolatées",
+  "cat": "dessert",
+  "kcal": 235,
+  "prot": 5.0,
+  "gluc": 15.1,
+  "lip": 17.0,
+  "poids": 38
+ },
+ {
+  "nom": "Wrap Poulet Caesar",
+  "cat": "sandwich",
+  "kcal": 421,
+  "prot": 25.0,
+  "gluc": 40.0,
+  "lip": 17.0,
+  "poids": 264
+ },
+ {
+  "nom": "Canelé de Bordeaux*",
+  "cat": "dessert",
+  "kcal": 169,
+  "prot": 2.3,
+  "gluc": 37.0,
+  "lip": 1.3,
+  "poids": 60
+ },
+ {
+  "nom": "Protein Bowl au Saumon fumé",
+  "cat": "salade",
+  "kcal": 486,
+  "prot": 25.8,
+  "gluc": 5.9,
+  "lip": 39.1,
+  "poids": 260
+ },
+ {
+  "nom": "Petit pain au blé, orge maltée, seigle & beurre",
+  "cat": "petit-dejeuner",
+  "kcal": 311,
+  "prot": 7.3,
+  "gluc": 48.9,
+  "lip": 8.9,
+  "poids": 100
+ },
+ {
+  "nom": "Matcha Latte Glacé",
+  "cat": "boisson",
+  "kcal": 150,
+  "prot": 0.8,
+  "gluc": 31.3,
+  "lip": 2.3,
+  "poids": 402
+ },
+ {
+  "nom": "Mocha Glacé",
+  "cat": "boisson",
+  "kcal": 185,
+  "prot": 9.3,
+  "gluc": 24.4,
+  "lip": 5.2,
+  "poids": 330
+ },
+ {
+  "nom": "Coco & Myrtille Bowl",
+  "cat": "dessert",
+  "kcal": 354,
+  "prot": 5.5,
+  "gluc": 34.5,
+  "lip": 21.7,
+  "poids": 175
+ },
+ {
+  "nom": "Pumpkin Spice Latte",
+  "cat": "boisson",
+  "kcal": 167,
+  "prot": 8.5,
+  "gluc": 23.4,
+  "lip": 4.3,
+  "poids": 330
+ },
+ {
+  "nom": "Toastie Jambon, Fromage & Moutarde",
+  "cat": "sandwich",
+  "kcal": 552,
+  "prot": 35.0,
+  "gluc": 40.0,
+  "lip": 27.0,
+  "poids": 205
+ },
+ {
+  "nom": "Limonade Rhubarbe",
+  "cat": "boisson",
+  "kcal": 118,
+  "prot": 0.0,
+  "gluc": 26.7,
+  "lip": 0.0,
+  "poids": 330
+ },
+ {
+  "nom": "Boisson pétillante Pomme",
+  "cat": "boisson",
+  "kcal": 112,
+  "prot": 0.0,
+  "gluc": 26.1,
+  "lip": 0.0,
+  "poids": 330
+ },
+ {
+  "nom": "Petit Pot Fromage Blanc 0% & Crème de Marron",
+  "cat": "dessert",
+  "kcal": 167,
+  "prot": 10.2,
+  "gluc": 30.3,
+  "lip": 0.3,
+  "poids": 162
+ },
+ {
+  "nom": "Pastel de Nata",
+  "cat": "petit-dejeuner",
+  "kcal": 175,
+  "prot": 3.3,
+  "gluc": 21.1,
+  "lip": 7.9,
+  "poids": 60
+ },
+ {
+  "nom": "Box Salade Poulet Pesto",
+  "cat": "plat",
+  "kcal": 673,
+  "prot": 20.9,
+  "gluc": 7.8,
+  "lip": 60.5,
+  "poids": 320
+ },
+ {
+  "nom": "Morning Box Viennoiseries (4 recettes)",
+  "cat": "plat",
+  "kcal": 397,
+  "prot": 5.9,
+  "gluc": 46.8,
+  "lip": 20.1,
+  "poids": 110
+ },
+ {
+  "nom": "Muffin cœur fondant choco-noisette",
+  "cat": "dessert",
+  "kcal": 518,
+  "prot": 6.8,
+  "gluc": 57.7,
+  "lip": 28.3,
+  "poids": 120
+ },
+ {
+  "nom": "Easy Greens",
+  "cat": "boisson",
+  "kcal": 72,
+  "prot": 0.0,
+  "gluc": 17.6,
+  "lip": 0.0,
+  "poids": 400
+ },
+ {
+  "nom": "Boîte de pastel de Nata",
+  "cat": "plat",
+  "kcal": 1050,
+  "prot": 19.8,
+  "gluc": 126.6,
+  "lip": 47.4,
+  "poids": 360
+ },
+ {
+  "nom": "Fromage blanc 0%, Pomme-Cannelle & Crumble",
+  "cat": "petit-dejeuner",
+  "kcal": 341,
+  "prot": 10.3,
+  "gluc": 44.5,
+  "lip": 12.9,
+  "poids": 230
+ },
+ {
+  "nom": "Cookie Double Choco",
+  "cat": "dessert",
+  "kcal": 397,
+  "prot": 5.4,
+  "gluc": 52.0,
+  "lip": 19.0,
+  "poids": 85
+ },
+ {
+  "nom": "Cookie Caramel beurre salé & Pécan",
+  "cat": "dessert",
+  "kcal": 439,
+  "prot": 5.9,
+  "gluc": 52.2,
+  "lip": 22.5,
+  "poids": 90
+ },
+ {
+  "nom": "Petit Pot Avocat, Riz noir & Écrevisses",
+  "cat": "plat",
+  "kcal": 341,
+  "prot": 8.2,
+  "gluc": 25.4,
+  "lip": 21.4,
+  "poids": 179
+ },
+ {
+  "nom": "Bowl Poulet Pesto aux noix de cajou",
+  "cat": "salade",
+  "kcal": 636,
+  "prot": 17.8,
+  "gluc": 8.6,
+  "lip": 58.0,
+  "poids": 321
+ },
+ {
+  "nom": "Bowl Avocat, Mozza, Poivrons & Pignons de pin",
+  "cat": "salade",
+  "kcal": 668,
+  "prot": 14.0,
+  "gluc": 9.8,
+  "lip": 62.7,
+  "poids": 321
+ },
+ {
+  "nom": "Eau gazeuse arômatisée Concombre & Menthe",
+  "cat": "boisson",
+  "kcal": 1,
+  "prot": 0.0,
+  "gluc": 0.0,
+  "lip": 0.0,
+  "poids": 333
+ },
+ {
+  "nom": "Berries & Cherries - Fraise, Mangue, Cerise",
+  "cat": "boisson",
+  "kcal": 293,
+  "prot": 4.1,
+  "gluc": 60.2,
+  "lip": 1.4,
+  "poids": 456
+ },
+ {
+  "nom": "Peach Me Up - Mangue, Pêche, Ananas",
+  "cat": "boisson",
+  "kcal": 225,
+  "prot": 1.2,
+  "gluc": 52.0,
+  "lip": 0.8,
+  "poids": 460
+ },
+ {
+  "nom": "Petit pot Coco Chia Passion",
+  "cat": "dessert",
+  "kcal": 158,
+  "prot": 2.7,
+  "gluc": 13.5,
+  "lip": 9.3,
+  "poids": 93
+ },
+ {
+  "nom": "Muffin aux Myrtilles",
+  "cat": "dessert",
+  "kcal": 507,
+  "prot": 6.2,
+  "gluc": 56.7,
+  "lip": 28.0,
+  "poids": 130
+ },
+ {
+  "nom": "Bowl Falafel Mezze & Quinoa",
+  "cat": "salade",
+  "kcal": 495,
+  "prot": 10.7,
+  "gluc": 39.0,
+  "lip": 31.7,
+  "poids": 331
+ },
+ {
+  "nom": "Poulet Curry Coco & Riz Basmati",
+  "cat": "plat",
+  "kcal": 599,
+  "prot": 35.3,
+  "gluc": 54.8,
+  "lip": 26.5,
+  "poids": 372
+ },
+ {
+  "nom": "Poulet Korma & Duo de Riz",
+  "cat": "plat",
+  "kcal": 580,
+  "prot": 29.9,
+  "gluc": 62.8,
+  "lip": 20.3,
+  "poids": 382
+ },
+ {
+  "nom": "Poulet Tikka Masala, Riz Basmati & Sauvage",
+  "cat": "plat",
+  "kcal": 575,
+  "prot": 37.2,
+  "gluc": 81.1,
+  "lip": 11.3,
+  "poids": 380
+ },
+ {
+  "nom": "Carrot Cake",
+  "cat": "dessert",
+  "kcal": 604,
+  "prot": 6.1,
+  "gluc": 75.0,
+  "lip": 30.4,
+  "poids": 150
+ },
+ {
+  "nom": "Gingerbread Latte",
+  "cat": "boisson",
+  "kcal": 372,
+  "prot": 9.5,
+  "gluc": 31.4,
+  "lip": 23.1,
+  "poids": 336
+ },
+ {
+  "nom": "Dirty Chai bio",
+  "cat": "boisson",
+  "kcal": 359,
+  "prot": 6.1,
+  "gluc": 77.5,
+  "lip": 2.8,
+  "poids": 330
+ },
+ {
+  "nom": "Losange Saumon fumé & Fromage frais",
+  "cat": "petit-dejeuner",
+  "kcal": 320,
+  "prot": 16.9,
+  "gluc": 41.0,
+  "lip": 9.4,
+  "poids": 149
+ },
+ {
+  "nom": "Losange Jambon & Fromage",
+  "cat": "petit-dejeuner",
+  "kcal": 414,
+  "prot": 20.5,
+  "gluc": 40.6,
+  "lip": 18.2,
+  "poids": 157
+ },
+ {
+  "nom": "Petit Pot Lentilles & Œufs pochés",
+  "cat": "plat",
+  "kcal": 293,
+  "prot": 17.0,
+  "gluc": 16.0,
+  "lip": 15.0,
+  "poids": 229
+ },
+ {
+  "nom": "Petit Pot Lentilles & Saumon fumé",
+  "cat": "plat",
+  "kcal": 239,
+  "prot": 18.0,
+  "gluc": 8.5,
+  "lip": 14.0,
+  "poids": 167
+ },
+ {
+  "nom": "Poulet, Poelée de Légumes à la Coriandre & Quinoa",
+  "cat": "plat",
+  "kcal": 398,
+  "prot": 26.0,
+  "gluc": 36.0,
+  "lip": 16.0,
+  "poids": 375
+ },
+ {
+  "nom": "Breakfast Pain brioché Omelette & Bacon",
+  "cat": "petit-dejeuner",
+  "kcal": 401,
+  "prot": 22.0,
+  "gluc": 39.0,
+  "lip": 17.0,
+  "poids": 173
+ },
+ {
+  "nom": "Porridge Pret",
+  "cat": "petit-dejeuner",
+  "kcal": 225,
+  "prot": 9.0,
+  "gluc": 29.0,
+  "lip": 7.8,
+  "poids": 300
+ },
+ {
+  "nom": "Croissant au chocolat",
+  "cat": "petit-dejeuner",
+  "kcal": 350,
+  "prot": 5.9,
+  "gluc": 33.0,
+  "lip": 21.0,
+  "poids": 86
+ },
+ {
+  "nom": "Chips au sel de mer bio",
+  "cat": "accompagnement",
+  "kcal": 184,
+  "prot": 2.9,
+  "gluc": 27.0,
+  "lip": 7.6,
+  "poids": 40
+ },
+ {
+  "nom": "Chips au vinaigre bio",
+  "cat": "accompagnement",
+  "kcal": 176,
+  "prot": 2.7,
+  "gluc": 26.0,
+  "lip": 7.2,
+  "poids": 40
+ },
+ {
+  "nom": "Chips saveur Onion & Cream bio",
+  "cat": "accompagnement",
+  "kcal": 180,
+  "prot": 3.1,
+  "gluc": 26.0,
+  "lip": 7.2,
+  "poids": 40
+ },
+ {
+  "nom": "Chips au paprika bio",
+  "cat": "accompagnement",
+  "kcal": 180,
+  "prot": 3.0,
+  "gluc": 27.0,
+  "lip": 7.6,
+  "poids": 40
+ },
+ {
+  "nom": "Baguette Prosciutto Crudo",
+  "cat": "sandwich",
+  "kcal": 692,
+  "prot": 32.0,
+  "gluc": 71.0,
+  "lip": 30.0,
+  "poids": 252
+ },
+ {
+  "nom": "Box Mix Cookie",
+  "cat": "plat",
+  "kcal": 411,
+  "prot": 5.2,
+  "gluc": 52.0,
+  "lip": 20.0,
+  "poids": 90
+ },
+ {
+  "nom": "Breakfast Pain Brioché Omelette & Fromage",
+  "cat": "petit-dejeuner",
+  "kcal": 401,
+  "prot": 18.0,
+  "gluc": 35.0,
+  "lip": 21.0,
+  "poids": 158
+ },
+ {
+  "nom": "Chocolat noir 70% Valrhona",
+  "cat": "dessert",
+  "kcal": 142,
+  "prot": 2.2,
+  "gluc": 8.5,
+  "lip": 11.0,
+  "poids": 20
+ },
+ {
+  "nom": "Chocolat au lait 40% Valrhona",
+  "cat": "dessert",
+  "kcal": 147,
+  "prot": 2.1,
+  "gluc": 11.0,
+  "lip": 10.0,
+  "poids": 20
+ },
+ {
+  "nom": "Chocolat au lait 36% & Caramel Valrhona",
+  "cat": "dessert",
+  "kcal": 143,
+  "prot": 2.0,
+  "gluc": 12.0,
+  "lip": 9.5,
+  "poids": 20
+ },
+ {
+  "nom": "Cookie éclats chocolat noir et pointe de sel",
+  "cat": "dessert",
+  "kcal": 391,
+  "prot": 5.0,
+  "gluc": 48.0,
+  "lip": 19.0,
+  "poids": 90
+ },
+ {
+  "nom": "Dahl de Lentilles Veggie",
+  "cat": "plat",
+  "kcal": 531,
+  "prot": 19.7,
+  "gluc": 85.7,
+  "lip": 9.6,
+  "poids": 418
+ },
+ {
+  "nom": "Soupe vegan Carotte & Coriandre",
+  "cat": "plat",
+  "kcal": 128,
+  "prot": 1.8,
+  "gluc": 16.8,
+  "lip": 4.7,
+  "poids": 365
+ },
+ {
+  "nom": "Soupe vegan Petit Pois & Menthe",
+  "cat": "plat",
+  "kcal": 197,
+  "prot": 8.4,
+  "gluc": 15.3,
+  "lip": 9.5,
+  "poids": 365
+ },
+ {
+  "nom": "Pad Thaï Poulet",
+  "cat": "plat",
+  "kcal": 291,
+  "prot": 22.0,
+  "gluc": 34.5,
+  "lip": 7.4,
+  "poids": 396
+ },
+ {
+  "nom": "Smoothie Ananas Coco",
+  "cat": "boisson",
+  "kcal": 183,
+  "prot": null,
+  "gluc": 32.0,
+  "lip": 4.5,
+  "poids": 250
+ },
+ {
+  "nom": "Part de Cake Citron-Pavot",
+  "cat": "dessert",
+  "kcal": 344,
+  "prot": 5.2,
+  "gluc": 36.0,
+  "lip": 20.0,
+  "poids": 75
+ },
+ {
+  "nom": "Fusilloni Sauce Bolognaise",
+  "cat": "plat",
+  "kcal": 604,
+  "prot": 31.0,
+  "gluc": 63.0,
+  "lip": 24.0,
+  "poids": 397
+ },
+ {
+  "nom": "Baguette Poulet Bacon",
+  "cat": "sandwich",
+  "kcal": 624,
+  "prot": 34.0,
+  "gluc": 72.0,
+  "lip": 21.0,
+  "poids": 239
+ },
+ {
+  "nom": "Baguette Avocat, Concassé d'olives noires de Kalamata & Pignons de pin",
+  "cat": "sandwich",
+  "kcal": 615,
+  "prot": 18.0,
+  "gluc": 74.0,
+  "lip": 27.0,
+  "poids": 261
+ },
+ {
+  "nom": "Baguette New-Yorker",
+  "cat": "sandwich",
+  "kcal": 550,
+  "prot": 26.0,
+  "gluc": 76.0,
+  "lip": 14.0,
+  "poids": 245
+ },
+ {
+  "nom": "Sandwich Toastie Poulet & Chutney d'oignons",
+  "cat": "sandwich",
+  "kcal": 496,
+  "prot": 34.5,
+  "gluc": 44.9,
+  "lip": 18.8,
+  "poids": 202
+ },
+ {
+  "nom": "Petit Bowl Avocat & Ecrevisses",
+  "cat": "salade",
+  "kcal": 363,
+  "prot": 14.0,
+  "gluc": 4.2,
+  "lip": 32.0,
+  "poids": 233
+ },
+ {
+  "nom": "Eau aromatisée Citron & Gingembre",
+  "cat": "boisson",
+  "kcal": 153,
+  "prot": 0.7,
+  "gluc": 34.9,
+  "lip": 0.0,
+  "poids": 500
+ },
+ {
+  "nom": "Eau aromatisée Thé Vert & Pêche",
+  "cat": "boisson",
+  "kcal": 88,
+  "prot": 0.2,
+  "gluc": 21.0,
+  "lip": 0.0,
+  "poids": 500
+ },
+ {
+  "nom": "Losange Breakfast Œuf & Avocat",
+  "cat": "petit-dejeuner",
+  "kcal": 356,
+  "prot": 13.0,
+  "gluc": 43.0,
+  "lip": 14.0,
+  "poids": 168
+ },
+ {
+  "nom": "Duo d'Agrumes",
+  "cat": "dessert",
+  "kcal": 52,
+  "prot": 1.3,
+  "gluc": 11.2,
+  "lip": 0.0,
+  "poids": 150
+ },
+ {
+  "nom": "Croissant aux Amandes",
+  "cat": "petit-dejeuner",
+  "kcal": 366,
+  "prot": 7.8,
+  "gluc": 39.4,
+  "lip": 19.4,
+  "poids": 86
+ },
+ {
+  "nom": "Riz au Lait",
+  "cat": "dessert",
+  "kcal": 287,
+  "prot": 5.3,
+  "gluc": 34.7,
+  "lip": 14.1,
+  "poids": 155
+ },
+ {
+  "nom": "Pain Brioché Toastie Pastrami & Cheddar",
+  "cat": "petit-dejeuner",
+  "kcal": 472,
+  "prot": 21.0,
+  "gluc": 35.0,
+  "lip": 28.0,
+  "poids": 167
+ },
+ {
+  "nom": "Bowl filet de Saumon, Riz Noir & Sauce Soja et Gingembre",
+  "cat": "salade",
+  "kcal": 480,
+  "prot": 29.0,
+  "gluc": 56.0,
+  "lip": 14.0,
+  "poids": 332
+ },
+ {
+  "nom": "Pinsa Prosciutto Crudo, Mozza & Poivrons",
+  "cat": "sandwich",
+  "kcal": 598,
+  "prot": 32.0,
+  "gluc": 63.0,
+  "lip": 24.0,
+  "poids": 330
+ },
+ {
+  "nom": "Sandwich de Noël Brie & Cranberry",
+  "cat": "sandwich",
+  "kcal": 496,
+  "prot": 18.9,
+  "gluc": 51.6,
+  "lip": 22.9,
+  "poids": 185
+ },
+ {
+  "nom": "Baguette de Noël Brie, Prosciutto Crudo, Cranberry & Pignons de pin",
+  "cat": "sandwich",
+  "kcal": 805,
+  "prot": 37.7,
+  "gluc": 82.3,
+  "lip": 34.3,
+  "poids": 270
+ },
+ {
+  "nom": "Losange de Noël Magret de Canard, Pomme, Chèvre & Pignons de pin",
+  "cat": "sandwich",
+  "kcal": 340,
+  "prot": 14.6,
+  "gluc": 48.2,
+  "lip": 9.8,
+  "poids": 132
+ },
+ {
+  "nom": "Panettone Chocolat & Caramel",
+  "cat": "dessert",
+  "kcal": 290,
+  "prot": 5.0,
+  "gluc": 40.3,
+  "lip": 11.6,
+  "poids": 80
+ },
+ {
+  "nom": "Part de Cake Triple Chocolat Crunchy",
+  "cat": "dessert",
+  "kcal": 436,
+  "prot": 6.3,
+  "gluc": 40.6,
+  "lip": 27.6,
+  "poids": 110
+ },
+ {
+  "nom": "Toasted Marshmallow Latte",
+  "cat": "boisson",
+  "kcal": 373,
+  "prot": 9.5,
+  "gluc": 31.8,
+  "lip": 23.1,
+  "poids": 335
+ },
+ {
+  "nom": "Toasted Marshmallow Latte Glacé",
+  "cat": "boisson",
+  "kcal": 373,
+  "prot": 9.5,
+  "gluc": 31.8,
+  "lip": 23.1,
+  "poids": 335
+ },
+ {
+  "nom": "Toasted Marshmallow Lait Chocolaté Glacé",
+  "cat": "boisson",
+  "kcal": 479,
+  "prot": 12.1,
+  "gluc": 51.2,
+  "lip": 24.1,
+  "poids": 362
+ },
+ {
+  "nom": "Gingerbread Latte Glacé",
+  "cat": "boisson",
+  "kcal": 372,
+  "prot": 9.5,
+  "gluc": 31.4,
+  "lip": 23.1,
+  "poids": 336
+ }
+]

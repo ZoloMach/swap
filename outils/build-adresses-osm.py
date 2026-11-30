@@ -12,7 +12,7 @@ niveau, et l'app le dit.
 Une fiche sans rue n'est pas retenue : un point sur une carte sans adresse ne
 sert a rien quand on cherche ou aller.
 """
-import io, json, os, re, sys, time, urllib.parse, urllib.request
+import io, json, os, re, sys, time, unicodedata, urllib.parse, urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 DEST = os.path.join(HERE, 'sources')
@@ -28,6 +28,9 @@ MARQUES = {
     "Domino's Pizza": 'dominos',
     "Domino's": 'dominos',
     'Subway': 'subway',
+    'Pret A Manger': 'pret',
+    'Pret a Manger': 'pret',
+    'PRET A MANGER': 'pret',
 }
 
 IDF = re.compile(r'^(75|77|78|91|92|93|94|95)')
@@ -58,6 +61,13 @@ def adresse_officielle(lat, lng):
 
 def propre(s):
     return re.sub(r'\s+', ' ', (s or '')).strip()
+
+
+def sans_accent(s):
+    # OpenStreetMap ecrit « Pret A Manger », « Pret a Manger » et « Pret à
+    # Manger » : on compare les noms sur une seule forme.
+    s = unicodedata.normalize('NFD', s or '')
+    return ''.join(c for c in s if unicodedata.category(c) != 'Mn').lower()
 
 
 def charge(chemin):
@@ -100,8 +110,9 @@ def extrait(elements):
         nom = propre(t.get('name')) or propre(t.get('brand'))
         # « McDonald's » tout seul ne distingue pas 82 restaurants : on ajoute
         # la rue, qui est ce qu'on cherche de toute facon.
-        if nom.lower() in ('mcdonald\'s', 'mcdonalds', 'kfc', 'starbucks', "domino's", "domino's pizza", 'subway',
-                           'starbucks coffee', 'five guys'):
+        if sans_accent(nom) in ("mcdonald's", 'mcdonalds', 'kfc', 'starbucks',
+                                "domino's", "domino's pizza", 'subway',
+                                'starbucks coffee', 'five guys', 'pret a manger'):
             nom = '%s %s' % (nom, r)
         sortie.setdefault(cle, []).append(dict(
             nom=nom, adresse=r, cp=cp,

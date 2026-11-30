@@ -78,6 +78,13 @@ SOURCES = {
         document='Carte pokawa.com, calories et macros par recette',
         url='https://pokawa.com/notre-carte/', verifie_le=AUJ,
         controle="energie recoupee avec les macros (4-4-9), poids de portion non publie"),
+    'pret': dict(
+        enseigne='Pret A Manger', niveau='officiel',
+        document='Fiches produit pretamanger.fr, par portion et pour 100 g',
+        url='https://www.pretamanger.fr/fr-FR/', verifie_le=AUJ,
+        controle="les deux colonnes de Pret (portion et 100 g) doivent donner le meme"
+                 " poids par les calories, les proteines, les glucides et les lipides ;"
+                 " quand leurs kJ et leurs kcal se contredisent, les macros tranchent"),
 }
 
 ENSEIGNES = {
@@ -91,6 +98,7 @@ ENSEIGNES = {
     'starbucks':  dict(nom='Starbucks',   couleur='#00704A'),
     'dominos':    dict(nom="Domino's",    couleur='#0078AE'),
     'subway':     dict(nom='Subway',      couleur='#008C15'),
+    'pret':       dict(nom='Pret A Manger', couleur='#8A1538'),
 }
 
 # ── categories ────────────────────────────────────────────────────────────
@@ -117,7 +125,7 @@ REGLES = [
                         r'|double cheese bacon|king bacon|tortilla cheese'),
     ('poulet',          r'poulet|chicken|nugget|tender|wings|krunch|krunchy|crispy|colonel|boxmaster'
                         r'|tower|chili cheese|veggie'),
-    ('sandwich',        r'sandwich|wrap|banh mi|toast|panini|croque|hot dog|cheese dog'
+    ('sandwich',        r'sandwich|wrap|banh mi|toast|panini|croque|hot dog|cheese dog|^blt$'
                         r'|bacon dog|blt|grilled cheese'),
     ('pizza',           r'\bpizza|slizza|calzone|margherita'),
     ('plat',            r'soupe|lasagne|quiche|pâtes|pasta|risotto|barlisotto|polenta|empanada'
@@ -237,6 +245,11 @@ for r in jload('starbucks.json'):
     ajoute('starbucks', r['nom'], r['kcal'], r['prot'], r['gluc'], r['lip'],
            r['poids'], r['cat'])
 
+# ── Pret A Manger (rayon donne par la fiche, poids calcule donc non publie) ─
+for r in jload('pret.json'):
+    ajoute('pret', r['nom'], r['kcal'], r['prot'], r['gluc'], r['lip'],
+           None, r['cat'])
+
 # ── Pokawa (pas de poids publie) ───────────────────────────────────────────────────────────────────
 for r in jload('pokawa.json'):
     ajoute('pokawa', r['nom'], r['kcal'], r['prot'], r['gluc'], r['lip'], None)
@@ -244,7 +257,9 @@ for r in jload('pokawa.json'):
 # ── garde-fou final : energie vs macros ───────────────────────────────────
 garde = []
 for p in produits:
-    if p['gluc'] is None or p['lip'] is None:
+    # Sans proteines publiees, le 4-4-9 n'a rien a recouper : le produit est
+    # deja marque « partiel » et ne servira jamais d'alternative.
+    if p['prot'] is None or p['gluc'] is None or p['lip'] is None:
         continue
     att = 4 * p['prot'] + 4 * p['gluc'] + 9 * p['lip']
     if p['kcal'] > 40 and abs(att - p['kcal']) > max(70, 0.22 * p['kcal']):

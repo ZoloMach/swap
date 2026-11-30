@@ -95,11 +95,13 @@ rien dire.
 
 ## Ce qu'il y a dedans aujourd'hui
 
-**659 produits, 10 enseignes.** Niveau `officiel` partout, sauf Subway qui
-ne publie que ses calories et entre donc en `partiel`.
+**835 produits, 11 enseignes.** Niveau `officiel` partout, sauf Subway, qui ne
+publie que ses calories, et un smoothie de Pret dont les protéines manquent :
+44 lignes en `partiel`.
 
 | Enseigne | Produits | Source | Contrôle passé |
 |---|---:|---|---|
+| Pret A Manger | 176 | fiches produit pretamanger.fr | les deux colonnes (portion et 100 g) doivent donner le même poids par chaque macro ; si leurs kJ et leurs kcal se contredisent, les macros tranchent |
 | Domino's Pizza | 177 | carte de l'app de commande | les deux tableaux doivent donner le même poids par chaque macro |
 | Burger King | 102 | fiches produit burgerking.fr | données structurées de la page recoupées avec le tableau affiché |
 | Starbucks | 78 | brochure « Food Nutritional Information » (PDF) | valeurs /100 g x poids de portion, kJ/kcal à 4,184, puis 4-4-9 |
@@ -111,7 +113,7 @@ ne publie que ses calories et entre donc en `partiel`.
 | KFC | 9 | fiches produit kfc.fr | chaque ligne du tableau doit donner le même poids |
 | Subway | 43 | affiche nutritionnelle novembre 2026 (PDF) | **calories seules** : chaque chiffre de l'affiche doit retrouver son nom, sinon rien n'est publié |
 
-**326 adresses**, avec leurs coordonnées.
+**345 adresses**, avec leurs coordonnées.
 
 | Enseigne | Adresses | Relevées depuis |
 |---|---:|---|
@@ -124,6 +126,7 @@ ne publie que ses calories et entre donc en `partiel`.
 | KFC | 19 | OpenStreetMap + Base Adresse Nationale |
 | Domino's Pizza | 17 | OpenStreetMap + Base Adresse Nationale |
 | Subway | 40 | OpenStreetMap + Base Adresse Nationale |
+| Pret A Manger | 19 | OpenStreetMap + Base Adresse Nationale |
 | Five Guys | 11 | OpenStreetMap + Base Adresse Nationale |
 
 Le filtre par enseigne agit sur les deux listes en même temps : choisir Pokawa
@@ -135,8 +138,8 @@ Et aussi :
   l'objectif, 1,6 ou 2 g de protéines par kilo).
 - Le moteur de swap, en deux temps : **au même comptoir**, puis **en changeant
   d'enseigne**, avec la distance jusqu'à l'autre enseigne.
-- Filtre par enseigne et par catégorie, recherche sur les 641 produits mangeables, classement au rendement
-  protéique sur les 598 dont les protéines sont publiées.
+- Filtre par enseigne et par catégorie, recherche sur les 817 produits mangeables, classement au rendement
+  protéique sur les 773 dont les protéines sont publiées.
 - Le classement par rendement protéique.
 - Carte Leaflet servie depuis le projet, pas depuis un CDN : l'app ne dépend de
   personne pour s'ouvrir. En mode sombre les tuiles sont inversées plutôt que de
@@ -167,6 +170,36 @@ Le but n'est pas d'avoir beaucoup de produits, c'est de n'en avoir aucun de faux
   à 480 kcal là où 100 g x poids donne 410).
 - **Partout** : un produit sans protéines publiées, ou à zéro calorie, n'entre
   pas dans le classement.
+
+### Quand leurs deux chiffres d'énergie se contredisent
+
+**Pret A Manger** publie tout, et deux fois : par portion et pour 100 g, avec
+l'énergie en kJ et en kcal. Trois lectures du même produit, donc trois
+contrôles — le poids, que chaque macro doit retrouver pareil d'une colonne à
+l'autre ; l'énergie contre les macros en 4-4-9 ; et le rapport kJ / kcal à
+4,184.
+
+Ce qui est nouveau, c'est ce qu'on fait quand les deux derniers ne sont pas
+d'accord entre eux. Ça veut dire que c'est **leur** colonne kJ et **leur**
+colonne kcal qui se contredisent. On ne devine pas laquelle est bonne : on
+fait trancher les macros, qui sont un troisième témoin.
+
+- **Coco & Myrtille Bowl** : 354 kcal annoncés, mais leurs kJ en disent 340.
+  Les macros, elles, calculent 355. Les macros confirment les kcal, donc c'est
+  leur colonne kJ qui est fautive — et on ne publie pas de kJ. Le produit entre.
+- **Falafel Mezze box** : 2 168 kcal annoncés, 1 974 d'après leurs kJ,
+  1 926 d'après leurs macros. Cette fois ce sont les deux autres témoins qui
+  s'accordent contre le chiffre qu'on allait publier. La ligne saute.
+- **Boisson pétillante Ginger Beer** : 129 kcal annoncés, 119 des deux autres
+  côtés. Même verdict, la ligne saute.
+
+En dessous de 40 kcal la portion, les arrondis de leur tableau avalent toute
+l'arithmétique : 5 kcal arrondis, c'est déjà 10 % d'incertitude. Pour ces
+produits-là (un macchiato, un thé) il ne reste que l'accord des deux colonnes
+sur le poids, et le script le dit.
+
+Le rayon de chaque produit vient de leur propre carte, pas de son nom : les
+176 lignes sont classées par Pret, pas par nous.
 
 ### L'enseigne qui ne publie que ses calories
 
@@ -378,6 +411,7 @@ outils/parse_fiveguys.py   Five Guys, depuis leur PDF
 outils/parse_starbucks.py  Starbucks, depuis leur PDF
 outils/parse_dominos.py    Domino's, depuis la capture de leur app de commande
 outils/parse_subway.py     Subway, depuis les coordonnées de leur affiche PDF
+outils/parse_pret.py       Pret A Manger, depuis les fiches de pretamanger.fr
 outils/sources/            les JSON vérifiés, un par enseigne + adresses.json
 outils/sources/brut/       les pages relevées sur les sites, pour pouvoir relancer
 ```
