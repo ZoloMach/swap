@@ -1,0 +1,11 @@
+{
+  "name": "Swap",
+  "short_name": "Swap",
+  "description": "Tu allais manger ça. Prends plutôt ça. Macros officielles, rien d'estimé.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F6F7F9",
+  "theme_color": "#5B6CFF",
+  "lang": "fr"
+}

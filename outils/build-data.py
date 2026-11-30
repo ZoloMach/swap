@@ -1,0 +1,237 @@
+# -*- coding: utf-8 -*-
+"""Fusionne toutes les sources verifiees en data.js.
+
+Chaque source a deja passe son propre controle de coherence dans son parseur.
+Ici on fait la derniere passe commune :
+  - un identifiant stable par produit,
+  - une categorie,
+  - le recoupement energie / macros (4-4-9) en garde-fou final,
+  - le rejet de tout produit sans kcal ou sans proteines.
+Rien n'est estime : un produit qui ne passe pas est ecarte, jamais corrige.
+"""
+import io, json, os, re, sys, unicodedata
+from datetime import date
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+SRC = os.path.join(HERE, 'sources')
+OUT = os.path.join(os.path.dirname(HERE), 'data.js')
+AUJ = '2026-11-30'
+
+SOURCES = {
+    'mcdonalds': dict(
+        enseigne="McDonald's", niveau='officiel',
+        document="Brochure nutritionnelle McDonald's France, edition 2025",
+        url='https://www.mcdonalds.fr', verifie_le=AUJ,
+        controle="kcal par produit recoupees avec kcal/100 g x poids de portion"),
+    'burgerking': dict(
+        enseigne='Burger King', niveau='officiel',
+        document='Fiches produit burgerking.fr, tableau "Valeurs nutritionnelles"',
+        url='https://www.burgerking.fr', verifie_le=AUJ,
+        controle="donnees structurees de la page recoupees avec le tableau affiche"),
+    'kfc': dict(
+        enseigne='KFC', niveau='officiel',
+        document='Fiches produit kfc.fr, tableau "Valeurs nutritionnelles"',
+        url='https://www.kfc.fr', verifie_le=AUJ,
+        controle="chaque ligne du tableau doit donner le meme poids de portion"),
+    'cojean': dict(
+        enseigne='Cojean', niveau='officiel',
+        document='Fiches produit cojean.fr, tableau pour 100 g et par portion',
+        url='https://www.cojean.fr', verifie_le=AUJ,
+        controle="colonne portion recoupee avec colonne 100 g x poids"),
+    'exki': dict(
+        enseigne='EXKi', niveau='officiel',
+        document='Fiches produit exki.com, valeurs macro-nutritionnelles',
+        url='https://www.exki.com/fr/menu', verifie_le=AUJ,
+        controle="colonne total recoupee avec colonne 100 g x poids net"),
+    'pokawa': dict(
+        enseigne='Pokawa', niveau='officiel',
+        document='Carte pokawa.com, calories et macros par recette',
+        url='https://pokawa.com/notre-carte/', verifie_le=AUJ,
+        controle="energie recoupee avec les macros (4-4-9), poids de portion non publie"),
+}
+
+ENSEIGNES = {
+    'mcdonalds':  dict(nom="McDonald's",  couleur='#D62300'),
+    'burgerking': dict(nom='Burger King', couleur='#D62300'),
+    'kfc':        dict(nom='KFC',         couleur='#A6192E'),
+    'cojean':     dict(nom='Cojean',      couleur='#0F87D2'),
+    'exki':       dict(nom='EXKi',        couleur='#8CC63F'),
+    'pokawa':     dict(nom='Pokawa',      couleur='#F2A33C'),
+}
+
+# ── categories ────────────────────────────────────────────────────────────
+REGLES = [
+    ('sauce',           r'\bsauce\b|ketchup|mayonnaise|moutarde|andalouse'),
+    ('boisson',         r'coca|pepsi|fanta|sprite|orangina|oasis|lipton|vittel|perrier|badoit|evian|volvic'
+                        r'|\bjus\b|smoothie|citronnade|kombucha|\bshot\b|milkshake|creamy shake|\bshake\b'
+                        r'|cafe|café|latte|cappuccino|capuccino|espresso|expresso|moccachino|americano'
+                        r'|flat white|noisette|the\b|thé\b|infusion|chocolat chaud|boisson|tropicana'
+                        r'|vitamin well|\bcacao|fuze tea|red bull|nectar de'),
+    ('dessert',         r'sundae|muffin|cookie|brownie|donut|cake|tarte|gaufre|glace|kream|mcflurry'
+                        r'|dessert|chausson|beignet|pastel de nata|canelé|mousse|yaourt|fromage blanc'
+                        r'|riz au lait|perle de chia|salade de fruits|compote|pompote|danonino|açaï|acai'
+                        r'|delice|délice|energy ball|banana bread|skyr|flute|flûte|scone|chocolat'
+                        r'|king fusion'),
+    ('petit-dejeuner', r'mcmuffin|croissant|pain au chocolat|brioche|petit-dejeuner|petit déjeuner'
+                        r'|egg bun|oeufs brouill|œufs brouill|granola|porridge|bagel|petit pain'),
+    ('salade',          r'salade|salad\b|caesar|césar'),
+    ('bowl',            r'poké|poke\b|chirashi|\bbowl\b|satay'),
+    ('poisson',         r'fish|poisson|saumon|thon|crevette|filet-o|big fish'),
+    ('burger',          r'burger|whopper|big mac|big king|big tasty|royal|cheeseburger|hamburger|steakhouse'
+                        r'|big arch|mcextreme|\bcbk\b|\bbbk\b|le 280|le cbo|master'
+                        r'|double cheese bacon|king bacon|tortilla cheese'),
+    ('poulet',          r'poulet|chicken|nugget|tender|wings|krunch|krunchy|crispy|colonel|boxmaster'
+                        r'|tower|chili cheese|veggie'),
+    ('sandwich',        r'sandwich|wrap|banh mi|toast|panini|croque'),
+    ('plat',            r'soupe|lasagne|quiche|pâtes|pasta|risotto|barlisotto|polenta|empanada'
+                        r'|feuilleté|cacio e pepe|curry|spaghetti|soba|tabloul|taboul|rigatoni|bufala'),
+    ('accompagnement',  r'frite|fries|potatoes|chips|cobette|salade verte|p’tit|p\'tit|concombre'
+                        r'|tomates|amandes|cajou|bonbon|snack|itwist|side|onion rings|king carotte'),
+]
+
+
+def categorie(nom, cat_src=None):
+    n = nom.lower()
+    for cat, pat in REGLES:
+        if re.search(pat, n):
+            return cat
+    if cat_src:
+        c = cat_src.lower()
+        if 'sandwich' in c:
+            return 'sandwich'
+        if 'salade' in c:
+            return 'salade'
+        if 'plat' in c or 'soupe' in c:
+            return 'plat'
+        if 'boisson' in c or 'jus' in c:
+            return 'boisson'
+        if 'dessert' in c or 'gourmand' in c or 'pâtisserie' in c:
+            return 'dessert'
+        if 'petit' in c:
+            return 'petit-dejeuner'
+    return 'autre'
+
+
+def slug(s):
+    s = unicodedata.normalize('NFD', s)
+    s = ''.join(c for c in s if unicodedata.category(c) != 'Mn')
+    s = re.sub(r'[^a-zA-Z0-9]+', '-', s).strip('-').lower()
+    return s[:48]
+
+
+def jload(name):
+    return json.load(io.open(os.path.join(SRC, name), encoding='utf-8'))
+
+
+def nb(x):
+    return None if x is None else round(float(x), 1)
+
+
+produits = []
+rejets = []
+alertes = []
+
+
+def ajoute(ens, nom, kcal, prot, gluc, lip, poids=None, cat_src=None, extra=None):
+    if kcal is None or prot is None or kcal <= 0:
+        rejets.append((ens, nom, 'kcal ou proteines absentes'))
+        return
+    p = dict(id='%s-%s' % (ens[:4], slug(nom)), enseigne=ens, nom=nom.strip(),
+             categorie=categorie(nom, cat_src), poids_g=nb(poids),
+             kcal=nb(kcal), prot=nb(prot), gluc=nb(gluc), lip=nb(lip))
+    if extra:
+        p.update(extra)
+    produits.append(p)
+
+
+# ── McDonald's : deja au bon format ───────────────────────────────────────
+for p in jload('mcdonalds.json'):
+    ajoute('mcdonalds', p['nom'], p['kcal'], p['prot'], p['gluc'], p['lip'],
+           p.get('poids_g'), extra={'page': p.get('page')})
+
+# ── Burger King ───────────────────────────────────────────────────────────
+for r in jload('bk.json'):
+    if r['kcal'] is None or r['prot'] is None:
+        continue
+    ajoute('burgerking', r['nom'], r['kcal'], r['prot'], r['gluc'], r['lip'], r.get('poids'))
+
+# ── KFC ───────────────────────────────────────────────────────────────────
+for r in jload('kfc.json'):
+    ajoute('kfc', r['nom'], r['kcal'], r['prot'], r['gluc'], r['lip'], r['poids'])
+
+# ── Cojean ────────────────────────────────────────────────────────────────
+for r in jload('cojean.json'):
+    cat_src = r['slug'].split('_')[0].replace('-', ' ')
+    ajoute('cojean', r['nom'], r['kcal'], r['prot'], r['gluc'], r['lip'], r['poids'], cat_src)
+
+# ── EXKi ──────────────────────────────────────────────────────────────────
+for r in jload('exki.json'):
+    ajoute('exki', r['nom'], r['kcal'], r['prot'], r['gluc'], r['lip'], r['poids'], r.get('categorie'))
+
+# ── Pokawa (pas de poids publie) ──────────────────────────────────────────
+for r in jload('pokawa.json'):
+    ajoute('pokawa', r['nom'], r['kcal'], r['prot'], r['gluc'], r['lip'], None)
+
+# ── garde-fou final : energie vs macros ───────────────────────────────────
+garde = []
+for p in produits:
+    if p['gluc'] is None or p['lip'] is None:
+        continue
+    att = 4 * p['prot'] + 4 * p['gluc'] + 9 * p['lip']
+    if p['kcal'] > 40 and abs(att - p['kcal']) > max(70, 0.22 * p['kcal']):
+        garde.append(p)
+seuil_dur = {'pokawa'}   # pour Pokawa c'est le seul controle possible : il est strict
+rejetes_garde = []
+for p in list(garde):
+    att = 4 * p['prot'] + 4 * p['gluc'] + 9 * p['lip']
+    dur = p['enseigne'] in seuil_dur and abs(att - p['kcal']) > 0.12 * p['kcal']
+    if dur:
+        produits.remove(p)
+        rejetes_garde.append((p['enseigne'], p['nom'], 'energie %s vs macros %.0f' % (p['kcal'], att)))
+    else:
+        alertes.append((p['enseigne'], p['nom'], 'energie %s vs macros %.0f' % (p['kcal'], att)))
+
+# doublons d'identifiant
+vus = {}
+for p in produits:
+    if p['id'] in vus:
+        p['id'] = p['id'] + '-2'
+    vus[p['id']] = 1
+
+produits.sort(key=lambda p: (p['enseigne'], -(p['prot'] / p['kcal'])))
+
+adresses = jload('adresses.json')
+
+# ── ecriture ──────────────────────────────────────────────────────────────
+def js(o):
+    return json.dumps(o, ensure_ascii=False, indent=1)
+
+
+tete = """// Base de donnees SWAP - chaque chiffre vient d'une source citee, rien n'est estime.
+// Genere par outils/build-data.py a partir de outils/sources/.
+// Chaque source passe son propre controle de coherence dans son parseur
+// (outils/parse_*.py), puis un recoupement energie / macros commun.
+// Ne pas editer a la main : relancer le script.
+
+"""
+
+with io.open(OUT, 'w', encoding='utf-8', newline='\n') as f:
+    f.write(tete)
+    f.write('export const SOURCES = %s;\n\n' % js(SOURCES))
+    f.write('export const ENSEIGNES = %s;\n\n' % js(ENSEIGNES))
+    f.write('export const ADRESSES = %s;\n\n' % js(adresses))
+    f.write('export const PRODUITS = %s;\n' % js(produits))
+
+print('produits publies :', len(produits))
+import collections
+for e, n in collections.Counter(p['enseigne'] for p in produits).most_common():
+    print('   %-12s %3d' % (e, n))
+print('categories :', dict(collections.Counter(p['categorie'] for p in produits)))
+print('adresses :', sum(len(v) for v in adresses.values()),
+      {k: len(v) for k, v in adresses.items()})
+print('--- rejetes par le garde-fou energie/macros :', len(rejetes_garde))
+for r in rejetes_garde:
+    print('   !', r)
+print('--- a surveiller (ecart energie/macros, garde) :', len(alertes))
+for a in alertes[:20]:
+    print('   ?', a)

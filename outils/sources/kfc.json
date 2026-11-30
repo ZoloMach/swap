@@ -1,0 +1,11 @@
+[
+ {"nom": "Colonel Original®", "k100": 253.0, "kcal": 607.2, "prot": 29.5, "gluc": 56.4, "lip": 30.0, "poids": 240},
+ {"nom": "Colonel Original® Bacon", "k100": 282.7, "kcal": 698.3, "prot": 33.6, "gluc": 77.1, "lip": 27.4, "poids": 247},
+ {"nom": "5 Tenders®", "k100": 275.6, "kcal": 730.3, "prot": 50.6, "gluc": 35.0, "lip": 42.4, "poids": 265},
+ {"nom": "2 Tenders®", "k100": 275.6, "kcal": 292.1, "prot": 20.2, "gluc": 14.0, "lip": 17.0, "poids": 106},
+ {"nom": "8 Hot Wings®", "k100": 368.0, "kcal": 1295.4, "prot": 60.5, "gluc": 46.5, "lip": 96.4, "poids": 352},
+ {"nom": "3 Hot Wings®", "k100": 368.0, "kcal": 485.8, "prot": 22.7, "gluc": 17.4, "lip": 36.2, "poids": 132},
+ {"nom": "Boxmaster® Original", "k100": 234.0, "kcal": 685.6, "prot": 30.1, "gluc": 59.2, "lip": 35.7, "poids": 293},
+ {"nom": "Boxmaster® Spicy", "k100": 242.6, "kcal": 710.8, "prot": 30.8, "gluc": 69.7, "lip": 32.8, "poids": 293},
+ {"nom": "Salade Caesar Parmigiano Tenders®", "k100": 187.0, "kcal": 416.1, "prot": 18.7, "gluc": 32.5, "lip": 22.7, "poids": 223}
+]

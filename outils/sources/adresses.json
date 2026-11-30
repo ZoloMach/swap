@@ -1,0 +1,890 @@
+{
+ "burgerking": [
+  {
+   "nom": "Burger King Paris Lescot",
+   "adresse": "2 Rue Pierre Lescot",
+   "cp": "75001",
+   "ville": "Paris",
+   "lat": 48.861348,
+   "lng": 2.347816
+  },
+  {
+   "nom": "Burger King Paris République",
+   "adresse": "23 Place de la République et 1 Bld Saint Martin",
+   "cp": "75003",
+   "ville": "Paris",
+   "lat": 48.86774,
+   "lng": 2.362089
+  },
+  {
+   "nom": "Burger King Paris Soufflot",
+   "adresse": "63 Boulevard Saint-Michel",
+   "cp": "75005",
+   "ville": "Paris",
+   "lat": 48.847392,
+   "lng": 2.341238
+  },
+  {
+   "nom": "Burger King Paris La Boétie",
+   "adresse": "124 Rue La Boetie",
+   "cp": "75008",
+   "ville": "Paris",
+   "lat": 48.871106,
+   "lng": 2.306379
+  },
+  {
+   "nom": "Burger King Paris Opéra Italiens",
+   "adresse": "36 Boulevard Des Italiens",
+   "cp": "75009",
+   "ville": "Paris",
+   "lat": 48.871288,
+   "lng": 2.33488
+  },
+  {
+   "nom": "Burger King Paris Parvis Saint-Lazare",
+   "adresse": "2 rue d'Amsterdam",
+   "cp": "75009",
+   "ville": "Paris",
+   "lat": 48.875814,
+   "lng": 2.327051
+  },
+  {
+   "nom": "Burger King Paris Place De Clichy",
+   "adresse": "8 Place De Clichy",
+   "cp": "75009",
+   "ville": "Paris",
+   "lat": 48.883496,
+   "lng": 2.328177
+  },
+  {
+   "nom": "Burger King Paris Gare De L'Est",
+   "adresse": "93 Boulevard De Strasbourg",
+   "cp": "75010",
+   "ville": "Paris",
+   "lat": 48.876108,
+   "lng": 2.35749
+  },
+  {
+   "nom": "Burger King Paris Gare Du Nord",
+   "adresse": "9 Bld de Denain et 25 Rue de Dunkerque",
+   "cp": "75010",
+   "ville": "Paris",
+   "lat": 48.879832,
+   "lng": 2.354102
+  },
+  {
+   "nom": "Burger King Paris Bastille",
+   "adresse": "20 Rue De La Roquette",
+   "cp": "75011",
+   "ville": "Paris",
+   "lat": 48.853866,
+   "lng": 2.371021
+  },
+  {
+   "nom": "Burger King Paris Nation",
+   "adresse": "4-6 Avenue Du Trône",
+   "cp": "75012",
+   "ville": "Paris",
+   "lat": 48.847794,
+   "lng": 2.397914
+  },
+  {
+   "nom": "Burger King Paris Porte Dorée",
+   "adresse": "279 Avenue Daumesnil",
+   "cp": "75012",
+   "ville": "Paris",
+   "lat": 48.835853,
+   "lng": 2.406543
+  },
+  {
+   "nom": "Burger King Paris Bnf",
+   "adresse": "1 Rue Balanchine",
+   "cp": "75013",
+   "ville": "Paris",
+   "lat": 48.836507,
+   "lng": 2.374274
+  },
+  {
+   "nom": "Burger King Paris Alésia",
+   "adresse": "78/80 Avenue Du General Leclerc",
+   "cp": "75014",
+   "ville": "Paris",
+   "lat": 48.829064,
+   "lng": 2.32759
+  },
+  {
+   "nom": "Burger King Paris Montparnasse",
+   "adresse": "84 Boulevard Du Montparnasse",
+   "cp": "75014",
+   "ville": "Paris",
+   "lat": 48.842785,
+   "lng": 2.326336
+  },
+  {
+   "nom": "Burger King Paris Beaugrenelle Panoramic",
+   "adresse": "Centre Commercial Beaugrenelle, Immeuble Panoramic, 7 Rue Linois",
+   "cp": "75015",
+   "ville": "Paris",
+   "lat": 48.848257,
+   "lng": 2.282399
+  },
+  {
+   "nom": "Burger King Paris Vaugirard",
+   "adresse": "286-288 Rue De Vaugirard",
+   "cp": "75015",
+   "ville": "Paris",
+   "lat": 48.838749,
+   "lng": 2.298781
+  },
+  {
+   "nom": "Burger King Paris Kennedy",
+   "adresse": "18 avenue Kennedy",
+   "cp": "75016",
+   "ville": "Paris",
+   "lat": 48.856725,
+   "lng": 2.286163
+  },
+  {
+   "nom": "Burger King Paris Porte De Clichy",
+   "adresse": "187 Avenue De Clichy",
+   "cp": "75017",
+   "ville": "Paris",
+   "lat": 48.894132,
+   "lng": 2.313716
+  },
+  {
+   "nom": "Burger King Paris Wagram",
+   "adresse": "7 Avenue de Wagram Angle 16 Rue de Tilsitt",
+   "cp": "75017",
+   "ville": "Paris",
+   "lat": 48.875271,
+   "lng": 2.295817
+  },
+  {
+   "nom": "Burger King Paris Barbès",
+   "adresse": "3 Boulevard De Barbès",
+   "cp": "75018",
+   "ville": "Paris",
+   "lat": 48.884188,
+   "lng": 2.349231
+  },
+  {
+   "nom": "Burger King Paris La Défense",
+   "adresse": "Centre Commercial Les 4 Temps, 15 Parvis De La Defense",
+   "cp": "92092",
+   "ville": "Puteaux La Defense",
+   "lat": 48.890767,
+   "lng": 2.237363
+  },
+  {
+   "nom": "Burger King Boulogne Billancourt Traversière",
+   "adresse": "1 Rue Traversiere - 3 Rue Yves Kermen",
+   "cp": "92100",
+   "ville": "Boulogne",
+   "lat": 48.825369,
+   "lng": 2.247288
+  },
+  {
+   "nom": "Burger King Nanterre Cgr",
+   "adresse": "180 Allee De Corse",
+   "cp": "92200",
+   "ville": "Nanterre",
+   "lat": 48.900153,
+   "lng": 2.213605
+  },
+  {
+   "nom": "Burger King Neuilly-Sur-Seine",
+   "adresse": "107 Avenue Charles De Gaulle",
+   "cp": "92200",
+   "ville": "Neuilly-Sur-Seine",
+   "lat": 48.881104,
+   "lng": 2.270839
+  },
+  {
+   "nom": "Burger King Aubervilliers Millénaire",
+   "adresse": "Zac Canal - Porte D'Aubervilliers, Rue Madeleine Vionnet",
+   "cp": "93300",
+   "ville": "Aubervilliers",
+   "lat": 48.902859,
+   "lng": 2.376453
+  },
+  {
+   "nom": "Burger King Neuilly-Sur-Marne",
+   "adresse": "2 Boulevard Du Maréchal Foch",
+   "cp": "93300",
+   "ville": "Neuilly-Sur-Marne",
+   "lat": 48.853778,
+   "lng": 2.520467
+  },
+  {
+   "nom": "Burger King Clichy Sous Bois",
+   "adresse": "10 Allee De La Fosse Maussoin",
+   "cp": "93390",
+   "ville": "Cliichy Sous Bois",
+   "lat": 48.905898,
+   "lng": 2.531175
+  },
+  {
+   "nom": "Burger King St-Ouen",
+   "adresse": "45 boulevard Jean Jaurès",
+   "cp": "93400",
+   "ville": "Saint-Ouen Sur Seine",
+   "lat": 48.912393,
+   "lng": 2.334662
+  }
+ ],
+ "pokawa": [
+  {
+   "nom": "Pokawa Paris 09 - Chateaudun",
+   "adresse": "31 Rue de Châteaudun",
+   "cp": "75009",
+   "ville": "Paris",
+   "lat": 48.875961,
+   "lng": 2.336909
+  },
+  {
+   "nom": "Pokawa Paris 11 - Oberkampf",
+   "adresse": "56 bis Rue Oberkampf",
+   "cp": "75011",
+   "ville": "Paris",
+   "lat": 48.864753,
+   "lng": 2.37366
+  },
+  {
+   "nom": "Pokawa Paris 13 - BFM",
+   "adresse": "101 Av. de France",
+   "cp": "75013",
+   "ville": "Paris",
+   "lat": 48.829585,
+   "lng": 2.377248
+  },
+  {
+   "nom": "Pokawa Gare Montparnasse",
+   "adresse": "11 Bd de Vaugirard",
+   "cp": "75015",
+   "ville": "Paris",
+   "lat": 48.841237,
+   "lng": 2.319027
+  },
+  {
+   "nom": "Pokawa Paris 15 - Commerce",
+   "adresse": "97 Rue des Entrepreneurs",
+   "cp": "75015",
+   "ville": "Paris",
+   "lat": 48.843815,
+   "lng": 2.292845
+  },
+  {
+   "nom": "Pokawa Paris 17 - Lebon",
+   "adresse": "4 Rue de Tocqueville",
+   "cp": "75017",
+   "ville": "Paris",
+   "lat": 48.88194,
+   "lng": 2.314716
+  },
+  {
+   "nom": "Pokawa Paris 18 - Custine",
+   "adresse": "48 Rue Custine",
+   "cp": "75018",
+   "ville": "Paris",
+   "lat": 48.889319,
+   "lng": 2.345151
+  },
+  {
+   "nom": "Pokawa Portes des Lilas",
+   "adresse": "13 Av. de la Prte des Lilas",
+   "cp": "75019",
+   "ville": "Paris",
+   "lat": 48.878433,
+   "lng": 2.409709
+  },
+  {
+   "nom": "Pokawa Cesson",
+   "adresse": "D306",
+   "cp": "77240",
+   "ville": "Cesson",
+   "lat": 48.584164,
+   "lng": 2.605136
+  },
+  {
+   "nom": "Pokawa Carré Sénart",
+   "adresse": "3 Allée du Préambule",
+   "cp": "77566",
+   "ville": "Lieusaint",
+   "lat": 48.614989,
+   "lng": 2.543471
+  },
+  {
+   "nom": "Pokawa Val d'Europe",
+   "adresse": "14 Cr du Danube",
+   "cp": "77700",
+   "ville": "Serris",
+   "lat": 48.855112,
+   "lng": 2.778053
+  },
+  {
+   "nom": "Pokawa Saint-Germain-en-Laye",
+   "adresse": "20 Rue du Vieux Marché",
+   "cp": "78100",
+   "ville": "Saint-Germain-en-Laye",
+   "lat": 48.896627,
+   "lng": 2.091513
+  },
+  {
+   "nom": "Pokawa Velizy 2",
+   "adresse": "2 Av. de l'Europe",
+   "cp": "78140",
+   "ville": "Vélizy-Villacoublay",
+   "lat": 48.78235,
+   "lng": 2.22021
+  },
+  {
+   "nom": "Pokawa Saint Quentin en Yveline",
+   "adresse": "5 Rue Colbert",
+   "cp": "78180",
+   "ville": "Montigny-le-Bretonneux",
+   "lat": 48.782543,
+   "lng": 2.043526
+  },
+  {
+   "nom": "Pokawa Montesson",
+   "adresse": "280 Avenue Gabriel Péri",
+   "cp": "78360",
+   "ville": "Montesson",
+   "lat": 48.929253,
+   "lng": 2.146024
+  },
+  {
+   "nom": "Pokawa Valvert",
+   "adresse": "4 Rue Marie Laurencin",
+   "cp": "91220",
+   "ville": "Le Plessis-Pâté",
+   "lat": 48.616765,
+   "lng": 2.348411
+  },
+  {
+   "nom": "Pokawa Boulogne-Billancourt",
+   "adresse": "199 Bd Jean Jaurès",
+   "cp": "92100",
+   "ville": "Boulogne-Billancourt",
+   "lat": 48.833281,
+   "lng": 2.243901
+  },
+  {
+   "nom": "Pokawa Issy les Moulineaux",
+   "adresse": "33 Rue Ernest Renan",
+   "cp": "92130",
+   "ville": "Issy-les-Moulineaux",
+   "lat": 48.827196,
+   "lng": 2.280123
+  },
+  {
+   "nom": "Pokawa Antony",
+   "adresse": "8 Rue Velpeau",
+   "cp": "92160",
+   "ville": "Antony",
+   "lat": 48.754675,
+   "lng": 2.301346
+  },
+  {
+   "nom": "Pokawa Meudon",
+   "adresse": "32 Rue de la République",
+   "cp": "92190",
+   "ville": "Meudon",
+   "lat": 48.807907,
+   "lng": 2.235926
+  },
+  {
+   "nom": "Pokawa Qwartz",
+   "adresse": "4 Bd Gallieni",
+   "cp": "92390",
+   "ville": "Villeneuve-la-Garenne",
+   "lat": 48.924816,
+   "lng": 2.328617
+  },
+  {
+   "nom": "Pokawa Courbevoie",
+   "adresse": "59 Rue de Bezons",
+   "cp": "92400",
+   "ville": "Courbevoie",
+   "lat": 48.896529,
+   "lng": 2.24822
+  },
+  {
+   "nom": "Pokawa Rueil-Malmaison",
+   "adresse": "6 Pl. Jean Jaurès",
+   "cp": "92500",
+   "ville": "Rueil-Malmaison",
+   "lat": 48.877853,
+   "lng": 2.178375
+  },
+  {
+   "nom": "Pokawa Colombes",
+   "adresse": "14 Av. Henri Barbusse",
+   "cp": "92700",
+   "ville": "Colombes",
+   "lat": 48.921616,
+   "lng": 2.252421
+  },
+  {
+   "nom": "Pokawa La Défense",
+   "adresse": "41 Pass. de l'Arche",
+   "cp": "92800",
+   "ville": "Puteaux",
+   "lat": 48.89209,
+   "lng": 2.23517
+  },
+  {
+   "nom": "Pokawa Le CNIT",
+   "adresse": "2 Pl. de la Défense",
+   "cp": "92800",
+   "ville": "Puteaux",
+   "lat": 48.892613,
+   "lng": 2.239614
+  },
+  {
+   "nom": "Pokawa Saint-Maur-des-Fossés",
+   "adresse": "14 Pl. de la Louvière",
+   "cp": "94100",
+   "ville": "Saint-Maur-des-Fossés",
+   "lat": 48.805318,
+   "lng": 2.487097
+  },
+  {
+   "nom": "Pokawa Arcueil",
+   "adresse": "Place de la Vache Noire",
+   "cp": "94110",
+   "ville": "Arcueil",
+   "lat": 48.810802,
+   "lng": 2.328629
+  },
+  {
+   "nom": "Pokawa Nogent sur Marne",
+   "adresse": "3 Rue Eugène Galbrun",
+   "cp": "94130",
+   "ville": "Nogent-sur-Marne",
+   "lat": 48.838216,
+   "lng": 2.488358
+  },
+  {
+   "nom": "Pokawa Vincennes",
+   "adresse": "14 Av. de Paris",
+   "cp": "94300",
+   "ville": "Vincennes",
+   "lat": 48.844963,
+   "lng": 2.437118
+  },
+  {
+   "nom": "Pokawa Cergy",
+   "adresse": "3 Rue de la Croix des Maheux",
+   "cp": "95000",
+   "ville": "Cergy",
+   "lat": 49.038434,
+   "lng": 2.081773
+  },
+  {
+   "nom": "Pokawa Aéroville",
+   "adresse": "30 Rue des Buissons",
+   "cp": "95700",
+   "ville": "Roissy-en-France",
+   "lat": 48.991742,
+   "lng": 2.521867
+  }
+ ],
+ "exki": [
+  {
+   "nom": "EXKi Rambuteau",
+   "adresse": "38 Rue du Rambuteau",
+   "cp": "75003",
+   "ville": "Paris",
+   "lat": 48.861488,
+   "lng": 2.353073
+  },
+  {
+   "nom": "EXKi Gare du Nord",
+   "adresse": "18 Rue de Dunkerque",
+   "cp": "75010",
+   "ville": "Paris",
+   "lat": 48.881824,
+   "lng": 2.35453
+  },
+  {
+   "nom": "EXKi rue du 8 mai 1945",
+   "adresse": "rue du 8 mai 1945",
+   "cp": "75010",
+   "ville": "Paris",
+   "lat": 48.877438,
+   "lng": 2.358551
+  },
+  {
+   "nom": "EXKi Bercy",
+   "adresse": "193 Rue de Bercy",
+   "cp": "75012",
+   "ville": "Paris",
+   "lat": 48.843978,
+   "lng": 2.372615
+  },
+  {
+   "nom": "EXKi Avenue de France",
+   "adresse": "116 Avenue de France",
+   "cp": "75013",
+   "ville": "Paris",
+   "lat": 48.830758,
+   "lng": 2.376669
+  },
+  {
+   "nom": "EXKi Gare de Montparnasse",
+   "adresse": "Avenue du Maine 44",
+   "cp": "75015",
+   "ville": "Paris",
+   "lat": 48.841135,
+   "lng": 2.320913
+  },
+  {
+   "nom": "EXKi Tour Ariane",
+   "adresse": "5 Place de la Pyramide",
+   "cp": "92800",
+   "ville": "Puteaux",
+   "lat": 48.889325,
+   "lng": 2.243746
+  },
+  {
+   "nom": "EXKi Orly Aérogare",
+   "adresse": "Orly international",
+   "cp": "94542",
+   "ville": "Orly Sud",
+   "lat": 48.729229,
+   "lng": 2.374589
+  },
+  {
+   "nom": "EXKi Orly Aérogare",
+   "adresse": "Orly OUEST H1",
+   "cp": "94546",
+   "ville": "Orly Ouest",
+   "lat": 48.730731,
+   "lng": 2.360059
+  },
+  {
+   "nom": "EXKi Orly Ouest Aérogare",
+   "adresse": "Orly Ouest",
+   "cp": "94546",
+   "ville": "Orly Ouest",
+   "lat": 48.72915,
+   "lng": 2.357369
+  },
+  {
+   "nom": "EXKi Orly RPDI Orly",
+   "adresse": "Orly 4 RPDI Orly",
+   "cp": "94546",
+   "ville": "Orly",
+   "lat": 48.728222,
+   "lng": 2.371237
+  },
+  {
+   "nom": "EXKi Roissy",
+   "adresse": "Roissy CDG 2F",
+   "cp": "95716",
+   "ville": "Roissy",
+   "lat": 49.003294,
+   "lng": 2.576158
+  },
+  {
+   "nom": "EXKi Roissy",
+   "adresse": "Roissy 2F 1",
+   "cp": "95716",
+   "ville": "Roissy",
+   "lat": 49.005328,
+   "lng": 2.577011
+  },
+  {
+   "nom": "EXKi Roissy CDG",
+   "adresse": "Cdg Terminal 2",
+   "cp": "95716",
+   "ville": "Roissy",
+   "lat": 49.005008,
+   "lng": 2.589689
+  }
+ ],
+ "cojean": [
+  {
+   "nom": "Cojean Amsterdam",
+   "adresse": "54 rue d'Amsterdam",
+   "cp": "",
+   "ville": "",
+   "lat": 48.879514,
+   "lng": 2.327198
+  },
+  {
+   "nom": "Cojean Bac",
+   "adresse": "28 Rue du Bac, 75007 Paris",
+   "cp": "",
+   "ville": "",
+   "lat": 48.857649,
+   "lng": 2.327809
+  },
+  {
+   "nom": "Cojean Beaugrenelle",
+   "adresse": "7 Rue Linois",
+   "cp": "",
+   "ville": "",
+   "lat": 48.848691,
+   "lng": 2.282919
+  },
+  {
+   "nom": "Cojean Belvédère",
+   "adresse": "1-7 Cours Valmy",
+   "cp": "",
+   "ville": "",
+   "lat": 48.892071,
+   "lng": 2.234403
+  },
+  {
+   "nom": "Cojean Bienfaisance",
+   "adresse": "31, rue de la Bienfaisance",
+   "cp": "",
+   "ville": "",
+   "lat": 48.876458,
+   "lng": 2.315787
+  },
+  {
+   "nom": "Cojean Bourse",
+   "adresse": "121 rue Réaumur",
+   "cp": "",
+   "ville": "",
+   "lat": 48.868286,
+   "lng": 2.342008
+  },
+  {
+   "nom": "Cojean CNIT",
+   "adresse": "2, place de La Défense",
+   "cp": "",
+   "ville": "",
+   "lat": 48.892769,
+   "lng": 2.238373
+  },
+  {
+   "nom": "Cojean Carré Michelet",
+   "adresse": "12, Cours Michelet",
+   "cp": "",
+   "ville": "",
+   "lat": 48.887923,
+   "lng": 2.246849
+  },
+  {
+   "nom": "Cojean Choiseul",
+   "adresse": "6 rue de Choiseul",
+   "cp": "",
+   "ville": "",
+   "lat": 48.869352,
+   "lng": 2.336038
+  },
+  {
+   "nom": "Cojean Gaîté",
+   "adresse": "80 avenue du Maine",
+   "cp": "",
+   "ville": "",
+   "lat": 48.839618,
+   "lng": 2.321532
+  },
+  {
+   "nom": "Cojean Grands Boulevards",
+   "adresse": "18, boulevard Poissonnière",
+   "cp": "",
+   "ville": "",
+   "lat": 48.871285,
+   "lng": 2.345597
+  },
+  {
+   "nom": "Cojean Haussmann",
+   "adresse": "17, boulevard Haussmann",
+   "cp": "",
+   "ville": "",
+   "lat": 48.872492,
+   "lng": 2.334965
+  },
+  {
+   "nom": "Cojean Hoche",
+   "adresse": "27, avenue Hoche",
+   "cp": "",
+   "ville": "",
+   "lat": 48.876387,
+   "lng": 2.301738
+  },
+  {
+   "nom": "Cojean Kléber",
+   "adresse": "78 avenue Kléber",
+   "cp": "",
+   "ville": "",
+   "lat": 48.867164,
+   "lng": 2.289914
+  },
+  {
+   "nom": "Cojean Laffitte",
+   "adresse": "27, rue Laffitte",
+   "cp": "",
+   "ville": "",
+   "lat": 48.873882,
+   "lng": 2.337894
+  },
+  {
+   "nom": "Cojean Madeleine",
+   "adresse": "6, rue de Sèze",
+   "cp": "",
+   "ville": "",
+   "lat": 48.870431,
+   "lng": 2.327326
+  },
+  {
+   "nom": "Cojean Marbeuf",
+   "adresse": "19, rue Clément Marot",
+   "cp": "",
+   "ville": "",
+   "lat": 48.868109,
+   "lng": 2.302467
+  },
+  {
+   "nom": "Cojean Mathurins",
+   "adresse": "64, rue des Mathurins",
+   "cp": "",
+   "ville": "",
+   "lat": 48.873579,
+   "lng": 2.321307
+  },
+  {
+   "nom": "Cojean Mendès France",
+   "adresse": "31, avenue Pierre Mendès France",
+   "cp": "",
+   "ville": "",
+   "lat": 48.838883,
+   "lng": 2.369834
+  },
+  {
+   "nom": "Cojean Miromesnil",
+   "adresse": "11, avenue Delcassé",
+   "cp": "",
+   "ville": "",
+   "lat": 48.873318,
+   "lng": 2.314398
+  },
+  {
+   "nom": "Cojean Opéra",
+   "adresse": "26, avenue de l'Opéra",
+   "cp": "",
+   "ville": "",
+   "lat": 48.866853,
+   "lng": 2.33423
+  },
+  {
+   "nom": "Cojean Parvis La Défense",
+   "adresse": "4, place de la Défense",
+   "cp": "",
+   "ville": "",
+   "lat": 48.891506,
+   "lng": 2.24083
+  },
+  {
+   "nom": "Cojean Poincaré",
+   "adresse": "28, avenue Raymond Poincaré",
+   "cp": "",
+   "ville": "",
+   "lat": 48.86547,
+   "lng": 2.286599
+  },
+  {
+   "nom": "Cojean Poncelet-Wagram",
+   "adresse": "1, rue Rennequin",
+   "cp": "",
+   "ville": "",
+   "lat": 48.880501,
+   "lng": 2.299517
+  },
+  {
+   "nom": "Cojean Printemps",
+   "adresse": "64, boulevard Haussmann",
+   "cp": "",
+   "ville": "",
+   "lat": 48.873861,
+   "lng": 2.327422
+  },
+  {
+   "nom": "Cojean Prony",
+   "adresse": "87 rue Jouffroy d'Abbans",
+   "cp": "",
+   "ville": "",
+   "lat": 48.882864,
+   "lng": 2.303379
+  },
+  {
+   "nom": "Cojean Provence",
+   "adresse": "66, rue de Provence",
+   "cp": "",
+   "ville": "",
+   "lat": 48.874376,
+   "lng": 2.333168
+  },
+  {
+   "nom": "Cojean Pyramides",
+   "adresse": "10, rue des Pyramides",
+   "cp": "",
+   "ville": "",
+   "lat": 48.86475,
+   "lng": 2.332991
+  },
+  {
+   "nom": "Cojean Raspail",
+   "adresse": "42, boulevard Raspail",
+   "cp": "",
+   "ville": "",
+   "lat": 48.852327,
+   "lng": 2.326393
+  },
+  {
+   "nom": "Cojean Roosevelt",
+   "adresse": "55, avenue Franklin Delano Roosevelt",
+   "cp": "",
+   "ville": "",
+   "lat": 48.871165,
+   "lng": 2.309892
+  },
+  {
+   "nom": "Cojean Saint-Ouen",
+   "adresse": "1, rue Dora Maar",
+   "cp": "",
+   "ville": "",
+   "lat": 48.904935,
+   "lng": 2.321956
+  },
+  {
+   "nom": "Cojean Surène",
+   "adresse": "11, rue de Surène",
+   "cp": "",
+   "ville": "",
+   "lat": 48.870791,
+   "lng": 2.321039
+  },
+  {
+   "nom": "Cojean Trinité",
+   "adresse": "55, rue de Châteaudun",
+   "cp": "",
+   "ville": "",
+   "lat": 48.876204,
+   "lng": 2.333012
+  },
+  {
+   "nom": "Cojean Victor Hugo",
+   "adresse": "102 Avenue Victor Hugo",
+   "cp": "",
+   "ville": "",
+   "lat": 48.868982,
+   "lng": 2.282825
+  },
+  {
+   "nom": "Cojean Washington",
+   "adresse": "25, rue Washington",
+   "cp": "",
+   "ville": "",
+   "lat": 48.873596,
+   "lng": 2.303653
+  }
+ ]
+}

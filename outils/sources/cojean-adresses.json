@@ -1,0 +1,268 @@
+[
+ {
+  "nom": "Cojean Madeleine",
+  "adresse": "6, rue de Sèze",
+  "arrondissement": "9",
+  "lat": 48.87043129289022,
+  "lng": 2.3273259401321416
+ },
+ {
+  "nom": "Cojean Printemps",
+  "adresse": "64, boulevard Haussmann",
+  "arrondissement": "9",
+  "lat": 48.873860898077155,
+  "lng": 2.3274224996566777
+ },
+ {
+  "nom": "Cojean Marbeuf",
+  "adresse": "19, rue Clément Marot",
+  "arrondissement": "8",
+  "lat": 48.86810947198408,
+  "lng": 2.302467226982117
+ },
+ {
+  "nom": "Cojean Amsterdam",
+  "adresse": "54 rue d'Amsterdam",
+  "arrondissement": "9",
+  "lat": 48.87951386978253,
+  "lng": 2.327197536446902
+ },
+ {
+  "nom": "Cojean Bourse",
+  "adresse": "121 rue Réaumur",
+  "arrondissement": "2",
+  "lat": 48.86828590592648,
+  "lng": 2.3420083522796635
+ },
+ {
+  "nom": "Cojean Belvédère",
+  "adresse": "1-7 Cours Valmy",
+  "arrondissement": "9",
+  "lat": 48.89207056151996,
+  "lng": 2.234403491020203
+ },
+ {
+  "nom": "Cojean Laffitte",
+  "adresse": "27, rue Laffitte",
+  "arrondissement": "9",
+  "lat": 48.87388206774947,
+  "lng": 2.3378938436508183
+ },
+ {
+  "nom": "Cojean Saint-Ouen",
+  "adresse": "1, rue Dora Maar",
+  "arrondissement": "8",
+  "lat": 48.90493538386718,
+  "lng": 2.3219561576843266
+ },
+ {
+  "nom": "Cojean Roosevelt",
+  "adresse": "55, avenue Franklin Delano Roosevelt",
+  "arrondissement": "8",
+  "lat": 48.87116521994458,
+  "lng": 2.30989158153534
+ },
+ {
+  "nom": "Cojean Carré Michelet",
+  "adresse": "12, Cours Michelet",
+  "arrondissement": "6",
+  "lat": 48.88792264330292,
+  "lng": 2.2468489408493046
+ },
+ {
+  "nom": "Cojean Raspail",
+  "adresse": "42, boulevard Raspail",
+  "arrondissement": "6",
+  "lat": 48.85232670403555,
+  "lng": 2.326392531394959
+ },
+ {
+  "nom": "Cojean Trinité",
+  "adresse": "55, rue de Châteaudun",
+  "arrondissement": "9",
+  "lat": 48.876203620786555,
+  "lng": 2.333012223243714
+ },
+ {
+  "nom": "Cojean Mathurins",
+  "adresse": "64, rue des Mathurins",
+  "arrondissement": "8",
+  "lat": 48.87357863492377,
+  "lng": 2.3213070631027226
+ },
+ {
+  "nom": "Cojean Parvis La Défense",
+  "adresse": "4, place de la Défense",
+  "arrondissement": null,
+  "lat": 48.89150623912902,
+  "lng": 2.2408300638198857
+ },
+ {
+  "nom": "Cojean Gaîté",
+  "adresse": "80 avenue du Maine",
+  "arrondissement": "14",
+  "lat": 48.83961781885678,
+  "lng": 2.3215323686599736
+ },
+ {
+  "nom": "Cojean Miromesnil",
+  "adresse": "11, avenue Delcassé",
+  "arrondissement": "8",
+  "lat": 48.873317540089026,
+  "lng": 2.3143976926803593
+ },
+ {
+  "nom": "Cojean Washington",
+  "adresse": "25, rue Washington",
+  "arrondissement": "8",
+  "lat": 48.87359592367385,
+  "lng": 2.3036527633666997
+ },
+ {
+  "nom": "Cojean Provence",
+  "adresse": "66, rue de Provence",
+  "arrondissement": "9",
+  "lat": 48.87437602422686,
+  "lng": 2.3331677913665776
+ },
+ {
+  "nom": "Cojean Grands Boulevards",
+  "adresse": "18, boulevard Poissonnière",
+  "arrondissement": "9",
+  "lat": 48.87128518776629,
+  "lng": 2.34559714794159
+ },
+ {
+  "nom": "Cojean Victor Hugo",
+  "adresse": "102 Avenue Victor Hugo",
+  "arrondissement": "16",
+  "lat": 48.86898205920499,
+  "lng": 2.282824684344138
+ },
+ {
+  "nom": "Cojean Kléber",
+  "adresse": "78 avenue Kléber",
+  "arrondissement": "16",
+  "lat": 48.86716377544917,
+  "lng": 2.28991448879242
+ },
+ {
+  "nom": "Cojean Mendès France",
+  "adresse": "31, avenue Pierre Mendès France",
+  "arrondissement": "13",
+  "lat": 48.83888342915278,
+  "lng": 2.369833588600159
+ },
+ {
+  "nom": "Cojean Poncelet-Wagram",
+  "adresse": "1, rue Rennequin",
+  "arrondissement": "17",
+  "lat": 48.88050067935755,
+  "lng": 2.2995167970657353
+ },
+ {
+  "nom": "Cojean Surène",
+  "adresse": "11, rue de Surène",
+  "arrondissement": "8",
+  "lat": 48.870791200771684,
+  "lng": 2.3210388422012334
+ },
+ {
+  "nom": "Cojean Bac",
+  "adresse": "28 Rue du Bac, 75007 Paris",
+  "arrondissement": "7",
+  "lat": 48.85764935635075,
+  "lng": 2.327808737754822
+ },
+ {
+  "nom": "Cojean Choiseul",
+  "adresse": "6 rue de Choiseul",
+  "arrondissement": "2",
+  "lat": 48.86935155371225,
+  "lng": 2.3360377550125127
+ },
+ {
+  "nom": "Cojean Pyramides",
+  "adresse": "10, rue des Pyramides",
+  "arrondissement": "17",
+  "lat": 48.86475005103492,
+  "lng": 2.3329907655715947
+ },
+ {
+  "nom": "Cojean Prony",
+  "adresse": "87 rue Jouffroy d'Abbans",
+  "arrondissement": "17",
+  "lat": 48.8828642569898,
+  "lng": 2.3033791780471806
+ },
+ {
+  "nom": "Cojean Haussmann",
+  "adresse": "17, boulevard Haussmann",
+  "arrondissement": "9",
+  "lat": 48.87249190691483,
+  "lng": 2.3349648714065556
+ },
+ {
+  "nom": "Cojean Bienfaisance",
+  "adresse": "31, rue de la Bienfaisance",
+  "arrondissement": "8",
+  "lat": 48.876457644366816,
+  "lng": 2.3157870769500737
+ },
+ {
+  "nom": "Cojean Hoche",
+  "adresse": "27, avenue Hoche",
+  "arrondissement": "8",
+  "lat": 48.876387082390565,
+  "lng": 2.3017376661300664
+ },
+ {
+  "nom": "Cojean Poincaré",
+  "adresse": "28, avenue Raymond Poincaré",
+  "arrondissement": "16",
+  "lat": 48.86546994593832,
+  "lng": 2.2865992784500127
+ },
+ {
+  "nom": "Cojean CNIT",
+  "adresse": "2, place de La Défense",
+  "arrondissement": null,
+  "lat": 48.892768901660325,
+  "lng": 2.238373160362244
+ },
+ {
+  "nom": "Cojean Opéra",
+  "adresse": "26, avenue de l'Opéra",
+  "arrondissement": "15",
+  "lat": 48.86685324433086,
+  "lng": 2.334229946136475
+ },
+ {
+  "nom": "Cojean Beaugrenelle",
+  "adresse": "7 Rue Linois",
+  "arrondissement": "15",
+  "lat": 48.84869088016245,
+  "lng": 2.28291928768158
+ },
+ {
+  "nom": null,
+  "adresse": "2, place du Palais-Royal",
+  "arrondissement": null,
+  "lat": 48.86268806294021,
+  "lng": 2.3372994251888786
+ },
+ {
+  "nom": null,
+  "adresse": "Pl. Louis Armand",
+  "arrondissement": null,
+  "lat": 48.8444308642536,
+  "lng": 2.3744202120895443
+ },
+ {
+  "nom": null,
+  "adresse": "1 Cr de Rome",
+  "arrondissement": null,
+  "lat": 48.877189392326834,
+  "lng": 2.323307049625731
+ }
+]

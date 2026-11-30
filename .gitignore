@@ -1,0 +1,7 @@
+# fichiers de travail, pas le projet
+outils/_check.txt
+outils/sources/brut/adresses-rapport.txt
+*.pyc
+__pycache__/
+.DS_Store
+Thumbs.db

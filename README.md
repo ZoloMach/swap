@@ -1,0 +1,268 @@
+# Swap
+
+> Tu es où ? Voilà où manger à côté, et quoi y prendre.
+
+Application pour les gens qui s'entraînent et qui doivent manger dehors sans
+casser leurs macros. L'app te localise, te sort les comptoirs autour de toi dont
+les macros sont connues, et te dit quoi y prendre selon ce qu'il te reste
+aujourd'hui.
+
+## La règle qui ne se négocie pas
+
+**Chaque chiffre vient d'un document officiel de l'enseigne. Rien n'est estimé.**
+
+Trois niveaux de fiabilité :
+
+| Niveau | Source | Dans l'app |
+|---|---|---|
+| `officiel` | table nutritionnelle publiée par l'enseigne | oui |
+| `affiche` | macros affichées par le restaurant sur sa carte | oui, avec badge |
+| `estime` | reconstitué, photo, base communautaire | **non, jamais** |
+
+Un produit dont les macros ne sont pas publiées n'entre pas dans l'app. C'est
+la seule chose qui nous distingue des bases communautaires où un tiers des
+entrées sont fausses, et c'est non négociable : le public visé pèse sa
+nourriture, une erreur et la confiance est perdue.
+
+La même règle vaut pour les distances. L'app affiche une **distance à vol
+d'oiseau**, dite comme telle, parce qu'on ne calcule pas d'itinéraire : annoncer
+« 7 min à pied » quand la Seine est entre les deux serait une estimation. Le lien
+ouvre le vrai itinéraire dans Maps.
+
+## L'écran principal : « Tu es où ? »
+
+1. L'app demande la position, puis **la suit en direct** tant qu'elle est à
+   l'écran. Quand tu marches, l'ordre des comptoirs change tout seul.
+2. Une carte montre les 110 comptoirs, chacun à la couleur de son enseigne, et
+   toi dessus avec le cercle de ce que le GPS sait vraiment.
+3. La liste se classe du plus proche au plus loin, avec la distance et le temps
+   de marche (4,5 km/h).
+4. On touche un comptoir : l'app donne **quoi y prendre** — des repas, classés
+   par ce qui rentre dans les calories restantes puis par rendement protéique.
+5. On touche un plat : il part dans le moteur de swap.
+
+Si la position est refusée, la liste part de Paris et tout le reste fonctionne
+pareil.
+
+### Comment savoir que le suivi tourne vraiment
+
+C'est écrit en haut de l'écran, en permanence :
+
+> ● **Position en direct** · précision 22 m · relèvement il y a 3 s · 5 relèvements depuis l'ouverture
+
+Le point vert bat, le « il y a X s » vieillit sous tes yeux et le compteur de
+relèvements monte à chaque correction du GPS. Si ça se fige, le suivi s'est
+arrêté, et le bandeau le dit : **Suivi en pause**. Le bouton coupe et relance le
+suivi à la main.
+
+Ce qui se passe tout seul :
+
+| Situation | Ce que fait l'app |
+|---|---|
+| Tu passes dans une autre app | le suivi s'arrête, le GPS est rendu au téléphone |
+| Tu reviens sur Swap | le suivi repart, sans rien redemander |
+| Tu fais glisser la carte | elle arrête de te suivre, un bouton **Recentrer** apparaît |
+| Le GPS met trop longtemps | la dernière position connue est gardée, pas effacée |
+| Autorisation déjà donnée | le suivi démarre à l'ouverture, sans question |
+
+**Attention, le point qui va te bloquer :** aucun navigateur ne donne la position
+sur une page qui n'est pas en HTTPS, sauf sur `localhost`. Donc ça marche sur ton
+ordinateur en local, mais **ouvrir l'app depuis ton téléphone sur l'adresse IP du
+PC ne marchera pas**. Il faut la mettre en ligne (GitHub Pages, Cloudflare Pages,
+les deux sont en HTTPS et gratuits). L'app affiche elle-même l'avertissement
+quand elle n'est pas en contexte sécurisé.
+
+Ce que « quoi y prendre » refuse de proposer : une boisson, un dessert, une
+sauce, une barquette de frites, ou un plat à moins de 250 kcal. Ce n'est pas une
+réponse à « je mange quoi ». Et quand une carte vend le même plat en trois
+tailles (Tenders x2, x5, x10), une seule version remonte.
+
+Le moteur de swap garde sa place en dessous, pour quand on a déjà une idée en
+tête, et il profite maintenant de la position : une alternative chez une autre
+enseigne annonce le comptoir le plus proche, sinon « va chez Pokawa » ne veut
+rien dire.
+
+## Ce qu'il y a dedans aujourd'hui
+
+**336 produits, 6 enseignes, niveau `officiel` partout.**
+
+| Enseigne | Produits | Source | Contrôle passé |
+|---|---:|---|---|
+| Burger King | 102 | fiches produit burgerking.fr | données structurées de la page recoupées avec le tableau affiché |
+| Cojean | 74 | fiches produit cojean.fr | colonne portion = colonne 100 g x poids |
+| EXKi | 68 | fiches produit exki.com | colonne total = colonne 100 g x poids net |
+| Pokawa | 52 | carte pokawa.com | énergie recoupée avec les macros (4-4-9) |
+| McDonald's | 31 | brochure nutritionnelle 2025 (PDF) | kcal produit = kcal/100 g x poids |
+| KFC | 9 | fiches produit kfc.fr | chaque ligne du tableau doit donner le même poids |
+
+**110 adresses en Île-de-France**, relevées sur les sites des enseignes, avec
+leurs coordonnées.
+
+| Enseigne | Adresses | Relevées depuis |
+|---|---:|---|
+| Cojean | 35 | liste des boutiques cojean.fr |
+| Pokawa | 32 | fiches restaurant pokawa.com (données structurées) |
+| Burger King | 29 | fiches restaurant burgerking.fr (données structurées) |
+| EXKi | 14 | liste des magasins exki.com |
+| McDonald's | 0 | **pas obtenable**, voir plus bas |
+| KFC | 0 | **pas obtenable**, voir plus bas |
+
+Le filtre par enseigne agit sur les deux listes en même temps : choisir Pokawa
+affiche ses 52 produits et ses 32 adresses, et rien d'autre.
+
+Et aussi :
+
+- Objectifs personnels (Mifflin-St Jeor x activité, écart de 400 kcal selon
+  l'objectif, 1,6 ou 2 g de protéines par kilo).
+- Le moteur de swap, en deux temps : **au même comptoir**, puis **en changeant
+  d'enseigne**, avec la distance jusqu'à l'autre enseigne.
+- Filtre par enseigne et par catégorie, recherche sur les 327 produits mangeables.
+- Le classement par rendement protéique.
+- Carte Leaflet servie depuis le projet, pas depuis un CDN : l'app ne dépend de
+  personne pour s'ouvrir. En mode sombre les tuiles sont inversées plutôt que de
+  balancer un écran blanc dans la figure.
+- Thème clair et sombre, PWA installable.
+
+**Ce que la position devient.** Elle ne part sur aucun serveur à nous : les
+distances sont calculées dans la page, il n'y a pas de serveur. Seule nuance
+depuis la carte : les tuiles viennent d'`openstreetmap.org`, qui voit donc quel
+bout de carte tu regardes, et par conséquent à peu près où tu es. C'est le prix
+d'une carte sans clé d'API ni compte. Si un jour ça gêne, la liste seule suffit
+et la carte peut se couper.
+
+## Ce que le contrôle a écarté
+
+Le but n'est pas d'avoir beaucoup de produits, c'est de n'en avoir aucun de faux.
+
+- **McDonald's** : 5 lignes rejetées, dont deux vraies erreurs de colonne où un
+  burger récupérait les calories des frites.
+- **KFC** : tous les buckets écartés. Leur site publie la même valeur par portion
+  pour le Bucket 10 Tenders, le Bucket 20 Tenders et les 5 Tenders (730,3 kcal),
+  et la même pour 8, 16, 32 et 50 Hot Wings. Les 2 Tenders (292,1) et les
+  5 Tenders (730,3) donnent eux exactement 146 kcal par tender : ce sont les
+  pages bucket qui sont fausses, pas les autres. Rien n'a été corrigé, tout a
+  été écarté. Le reste de la carte KFC manque parce que leur site coupe les
+  requêtes au bout de quelques pages.
+- **EXKi** : 7 produits rejetés pour incohérence (valeurs à zéro, ou un total
+  à 480 kcal là où 100 g x poids donne 410).
+- **Partout** : un produit sans protéines publiées, ou à zéro calorie, n'entre
+  pas dans le classement.
+
+### Les deux listes d'adresses qu'on n'a pas pu lire
+
+Pas un oubli, un échec assumé et affiché à l'écran :
+
+- **McDonald's** : `restaurants.mcdonalds.fr` est protégé par DataDome, qui
+  bloque aussi bien les requêtes directes que le navigateur. La page
+  `mcdonalds.fr/restaurants` se charge mais ne contient qu'une carte interactive,
+  sans liste ni données structurées à lire.
+- **KFC** : les 14 URL de restaurants parisiens sont bien dans leur plan de site,
+  mais les pages ne rendent que le menu de navigation et le pied de page tant
+  que la protection anti-robot est active.
+
+Leurs macros, elles, sont dans l'app. Ce sont seulement leurs adresses qui
+manquent, et l'app le dit plutôt que d'inventer des points sur une carte.
+
+## Coût de fonctionnement
+
+Zéro. Aucun appel à un modèle d'IA quand quelqu'un ouvre l'app : tout est
+précalculé dans `data.js`, et les distances se calculent dans le téléphone.
+Les tuiles de carte viennent d'OpenStreetMap, sans clé ni compte. L'hébergement
+tient sur GitHub Pages ou Cloudflare Pages gratuitement. Le coût ne suit pas le
+nombre de visiteurs, il suit le nombre de produits.
+
+La géolocalisation exige HTTPS. En local, `localhost` suffit ; en ligne, GitHub
+Pages et Cloudflare Pages sont en HTTPS par défaut, donc rien à faire.
+
+## Comment ajouter des données
+
+```powershell
+python outils/build-adresses.py
+```
+
+```powershell
+python outils/build-data.py
+```
+
+`outils/parse_*.py` lit chaque source et écrit son JSON dans `outils/sources/`.
+`outils/build-adresses.py` rassemble les adresses des enseignes, garde
+l'Île-de-France, remet une casse lisible sur les fiches en MAJUSCULES et
+dédoublonne par coordonnées, dans `outils/sources/adresses.json`. Une fiche sans
+nom, sans rue ou sans coordonnées est écartée : sans coordonnées, pas de
+distance, donc pas de place dans l'écran principal.
+`outils/build-data.py` fusionne tous ces JSON en `data.js` : identifiants,
+catégories, dernier recoupement énergie / macros. `data.js` ne s'édite jamais
+à la main.
+
+### Une enseigne qui publie une brochure PDF
+
+```powershell
+python outils/parse-mcdo.py
+```
+
+Le script lit le PDF en mode `layout` (indispensable : les tables sont sur
+deux colonnes), extrait énergie, protéines, glucides et lipides, puis
+**rejette toute ligne incohérente** en recalculant les kcal par produit à
+partir des kcal pour 100 g multipliées par le poids. Au-delà de 8 % d'écart,
+la ligne est écartée plutôt que publiée. C'est ce contrôle qui rend la base
+digne de confiance.
+
+### Un restaurant qui affiche ses macros sur sa carte
+
+À faire sur le terrain, et c'est le vrai actif du projet : une liste d'adresses
+vérifiées ne se scrape pas. Avec l'écran « Tu es où ? », chaque adresse ajoutée
+vaut davantage que dix produits de plus chez une enseigne déjà couverte.
+
+1. Photographier la carte avec les valeurs visibles.
+2. Relever l'adresse **et les coordonnées** (un clic droit sur Google Maps les
+   donne) : sans coordonnées, l'adresse ne peut pas être classée par distance.
+3. Ajouter l'entrée avec `niveau: "affiche"` et la date de relevé.
+4. Garder la photo comme preuve.
+
+Un mail au restaurant marche souvent mieux qu'on croit : un établissement qui
+affiche ses macros le fait pour attirer exactement cette clientèle, donc il
+envoie son tableau volontiers.
+
+## Structure
+
+```
+index.html                 écrans
+app.css                    tokens de design (repris d'Assietto)
+app.js                     position, carte, comptoirs autour, objectifs, swap
+data.js                    la base, générée puis vérifiée - ne pas éditer
+manifest.json              PWA
+vendor/leaflet.js          Leaflet 1.9.4, servi depuis le projet
+vendor/leaflet.css         idem
+outils/build-data.py       fusionne les sources en data.js
+outils/build-adresses.py   fusionne les adresses, filtre l'Île-de-France
+outils/parse-mcdo.py       McDonald's, depuis la brochure PDF officielle
+outils/parse_bk.py         Burger King, depuis les fiches produit
+outils/parse_cojean.py     Cojean
+outils/parse_exki.py       EXKi
+outils/parse_pokawa.py     Pokawa
+outils/sources/            les JSON vérifiés, un par enseigne + adresses.json
+outils/sources/brut/       les pages relevées sur les sites, pour pouvoir relancer
+```
+
+## Design
+
+Repris d'Assietto pour ne pas avoir l'air d'un template généré : Sora pour les
+titres et les chiffres, Plus Jakarta Sans pour le corps, accent indigo
+`#5B6CFF` sur une palette neutre froide, rayons 6/10/16/24, ombres très
+douces, mode sombre écrit dès le départ.
+
+## Ce qui reste à faire
+
+- [ ] **Mettre l'app en ligne en HTTPS**, sans quoi la position ne marchera
+      jamais sur téléphone
+- [ ] Les adresses McDonald's et KFC : leurs sites bloquent la lecture
+      automatique, il faudra une autre source ou un relevé à la main
+- [ ] Le reste de la carte KFC : leur site coupe les requêtes, il faut y
+      retourner lentement
+- [ ] Starbucks France : les valeurs existent sur starbucks.fr mais ne sont
+      chargées qu'après coup, il faut passer par un navigateur
+- [ ] Les petits restaurants indépendants qui affichent leurs macros
+      (travail de terrain, c'est le vrai actif)
+- [ ] Le vrai temps de marche, si on trouve une source d'itinéraires gratuite
+- [ ] Bouton « envoie la photo du menu » pour les signalements, validés à la
+      main avant publication

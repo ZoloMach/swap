@@ -1,0 +1,191 @@
+[
+ {
+  "nom": "Tour Ariane",
+  "lat": 48.889325,
+  "lng": 2.243746,
+  "adresse": "5 Place de la Pyramide",
+  "ville": "Puteaux",
+  "zip": "92800",
+  "pays": "France"
+ },
+ {
+  "nom": "Rambuteau",
+  "lat": 48.861488,
+  "lng": 2.353073,
+  "adresse": "38 Rue du Rambuteau",
+  "ville": "Paris",
+  "zip": "75003",
+  "pays": "France"
+ },
+ {
+  "nom": "CentraleSup\\u00e9lec",
+  "lat": 48.70808,
+  "lng": 2.16295,
+  "adresse": "False",
+  "ville": "Gif-sur-Yvette",
+  "zip": "91190",
+  "pays": "France"
+ },
+ {
+  "nom": "Avenue de France",
+  "lat": 48.8307577,
+  "lng": 2.3766691,
+  "adresse": "116 Avenue de France",
+  "ville": "Paris",
+  "zip": "75013",
+  "pays": "France"
+ },
+ {
+  "nom": "Bercy",
+  "lat": 48.8439778,
+  "lng": 2.3726145,
+  "adresse": "193 Rue de Bercy",
+  "ville": "Paris",
+  "zip": "75012",
+  "pays": "France"
+ },
+ {
+  "nom": "Gare du Nord",
+  "lat": 48.881824,
+  "lng": 2.35453,
+  "adresse": "18 Rue de Dunkerque",
+  "ville": "Paris",
+  "zip": "75010",
+  "pays": "France"
+ },
+ {
+  "nom": "Lyon Saint-Exup\\u00e9ry",
+  "lat": 45.718696,
+  "lng": 5.07941,
+  "adresse": "Terminal 1 hall B",
+  "ville": "Colombier-Saugnieu",
+  "zip": "69125",
+  "pays": "France"
+ },
+ {
+  "nom": "307 Gare de Montparnasse",
+  "lat": 48.841135,
+  "lng": 2.320913,
+  "adresse": "Avenue du Maine 44",
+  "ville": "Paris",
+  "zip": "75015",
+  "pays": "France"
+ },
+ {
+  "nom": "A6, Aire de Merceuil",
+  "lat": 46.96203,
+  "lng": 4.837284,
+  "adresse": "Aire de Beaune-Tailly, Autoroute du Soleil",
+  "ville": "Marceuil",
+  "zip": "21190",
+  "pays": "France"
+ },
+ {
+  "nom": "EXKi Gare de Metz Porte G",
+  "lat": 49.1098703729805,
+  "lng": 6.1773226767058,
+  "adresse": "Place G\\u00e9n\\u00e9ral de Gaulle",
+  "ville": "Metz",
+  "zip": "57000",
+  "pays": "France"
+ },
+ {
+  "nom": "SNCF, 13001 Marseille, France",
+  "lat": 43.3030471801758,
+  "lng": 5.3804125785828,
+  "adresse": "Gare SNCF, 13001 Marseille, France",
+  "ville": "False",
+  "zip": "False",
+  "pays": "France"
+ },
+ {
+  "nom": "Orly RPDI Orly",
+  "lat": 48.7282216716978,
+  "lng": 2.3712365336252,
+  "adresse": "Orly 4 RPDI Orly",
+  "ville": "Orly",
+  "zip": "94546",
+  "pays": "France"
+ },
+ {
+  "nom": "EXKi CDPF 012401",
+  "lat": 48.8774379211629,
+  "lng": 2.3585508764907,
+  "adresse": "rue du 8 mai 1945",
+  "ville": "Paris",
+  "zip": "75010",
+  "pays": "France"
+ },
+ {
+  "nom": "EXKi Aire des Volcans d&#39;Auvergne",
+  "lat": 46.0578355333809,
+  "lng": 3.1119130726972,
+  "adresse": "False",
+  "ville": "Champs",
+  "zip": "63440",
+  "pays": "France"
+ },
+ {
+  "nom": "Roissy",
+  "lat": 49.003294,
+  "lng": 2.576158,
+  "adresse": "Roissy CDG 2F",
+  "ville": "Roissy",
+  "zip": "95716",
+  "pays": "France"
+ },
+ {
+  "nom": "Roissy",
+  "lat": 49.005328,
+  "lng": 2.577011,
+  "adresse": "Roissy 2F 1",
+  "ville": "Roissy",
+  "zip": "95716",
+  "pays": "France"
+ },
+ {
+  "nom": "A\\u00e9roport de Marseille Provence",
+  "lat": 43.4413797140649,
+  "lng": 5.2219874838026,
+  "adresse": "False",
+  "ville": "Marignane",
+  "zip": "13700",
+  "pays": "France"
+ },
+ {
+  "nom": "Orly Ouest A\\u00e9rogare",
+  "lat": 48.7291502882238,
+  "lng": 2.3573690283416,
+  "adresse": "Orly Ouest",
+  "ville": "Orly Ouest",
+  "zip": "94546",
+  "pays": "France"
+ },
+ {
+  "nom": "Orly A\\u00e9rogare",
+  "lat": 48.7307311979719,
+  "lng": 2.360058857161,
+  "adresse": "Orly OUEST H1",
+  "ville": "Orly Ouest",
+  "zip": "94546",
+  "pays": "France"
+ },
+ {
+  "nom": "Roissy CDG",
+  "lat": 49.005008,
+  "lng": 2.589689,
+  "adresse": "CDG TERMINAL 2",
+  "ville": "Roissy",
+  "zip": "95716",
+  "pays": "France"
+ },
+ {
+  "nom": "Orly A\\u00e9rogare",
+  "lat": 48.7292294910426,
+  "lng": 2.3745889104292,
+  "adresse": "Orly international",
+  "ville": "Orly Sud",
+  "zip": "94542",
+  "pays": "France"
+ }
+]
