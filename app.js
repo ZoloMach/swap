@@ -65,6 +65,7 @@ const fmt = (n) => (n === null || n === undefined ? '—'
 const CATEGORIES = [
   ['tout', 'Tout'],
   ['burger', 'Burgers'],
+  ['pizza', 'Pizzas'],
   ['poulet', 'Poulet'],
   ['bowl', 'Bowls'],
   ['salade', 'Salades'],
@@ -491,6 +492,10 @@ const KCAL_REPAS_MIN = 250;
 // ne garde que la meilleure version de chaque famille.
 function famille(nom) {
   return sansAccent(nom)
+    // « Reine (Medium, pâte fine) » et « Reine (Large, pâte fine) » sont la même
+    // pizza en deux tailles : on n'en propose qu'une, celle qui tient dans ce
+    // qui reste. La liste complète reste dans le classement.
+    .replace(/\s*\([^)]*\)\s*$/, '')
     .replace(/\s*x\s*\d+\s*$/, '')
     .replace(/\s+\d+\s*(pieces?|morceaux?|parts?)\s*$/, '')
     .trim();

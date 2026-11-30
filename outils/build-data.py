@@ -48,6 +48,15 @@ SOURCES = {
         document='Guide nutritionnel Five Guys France (PDF du site), edition 2026-09-22',
         url='https://www.fiveguys.fr/informations-nutritionnelles-et-allergies/', verifie_le=AUJ,
         controle='rapport kJ/kcal a 4,184 et recoupement energie/macros (4-4-9)'),
+    'dominos': dict(
+        enseigne="Domino's Pizza", niveau='officiel',
+        document="Carte de l'app de commande, volet \"Infos nutritionnelles & allergenes\""
+                 " (magasin Paris 2, releve le 2026-11-30)",
+        url='https://commande.dominos.fr', verifie_le=AUJ,
+        controle="les deux tableaux de Domino's (produit entier et pour 100 g) doivent"
+                 " donner le meme poids par les calories, les proteines, les glucides"
+                 " et les lipides ; une ligne servie a plusieurs tailles a la fois est"
+                 " ecartee, et une Large doit peser plus qu'une Medium"),
     'starbucks': dict(
         enseigne='Starbucks', niveau='officiel',
         document='Brochure "Food Nutritional Information" Starbucks France, edition Holiday 2026',
@@ -70,6 +79,7 @@ ENSEIGNES = {
     'pokawa':     dict(nom='Pokawa',      couleur='#F2A33C'),
     'fiveguys':   dict(nom='Five Guys',   couleur='#ED1C24'),
     'starbucks':  dict(nom='Starbucks',   couleur='#00704A'),
+    'dominos':    dict(nom="Domino's",    couleur='#0078AE'),
 }
 
 # ── categories ────────────────────────────────────────────────────────────
@@ -98,6 +108,7 @@ REGLES = [
                         r'|tower|chili cheese|veggie'),
     ('sandwich',        r'sandwich|wrap|banh mi|toast|panini|croque|hot dog|cheese dog'
                         r'|bacon dog|blt|grilled cheese'),
+    ('pizza',           r'\bpizza|slizza|calzone|margherita'),
     ('plat',            r'soupe|lasagne|quiche|pâtes|pasta|risotto|barlisotto|polenta|empanada'
                         r'|feuilleté|cacio e pepe|curry|spaghetti|soba|tabloul|taboul|rigatoni|bufala'),
     ('accompagnement',  r'frite|fries|potatoes|chips|cobette|salade verte|p’tit|p\'tit|concombre'
@@ -106,7 +117,7 @@ REGLES = [
 
 
 CATEGORIES = ('sandwich', 'salade', 'bowl', 'burger', 'poulet', 'poisson', 'plat',
-              'petit-dejeuner', 'dessert', 'boisson', 'sauce', 'accompagnement')
+              'pizza', 'petit-dejeuner', 'dessert', 'boisson', 'sauce', 'accompagnement')
 
 
 def categorie(nom, cat_src=None):
@@ -200,6 +211,11 @@ for r in jload('exki.json'):
 # ── Five Guys ──────────────────────────────────────────────────
 for r in jload('fiveguys.json'):
     ajoute('fiveguys', r['nom'], r['kcal'], r['prot'], r['gluc'], r['lip'])
+
+# ── Domino's Pizza (poids non publie par l'enseigne) ──────────────────────
+for r in jload('dominos.json'):
+    ajoute('dominos', r['nom'], r['kcal'], r['prot'], r['gluc'], r['lip'],
+           None, r['cat'])
 
 # ── Starbucks (categorie donnee par les rayons de leur propre brochure) ───
 for r in jload('starbucks.json'):

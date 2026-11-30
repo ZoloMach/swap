@@ -95,19 +95,21 @@ rien dire.
 
 ## Ce qu'il y a dedans aujourd'hui
 
-**336 produits, 6 enseignes, niveau `officiel` partout.**
+**616 produits, 9 enseignes, niveau `officiel` partout.**
 
 | Enseigne | Produits | Source | Contrôle passé |
 |---|---:|---|---|
+| Domino's Pizza | 177 | carte de l'app de commande | les deux tableaux doivent donner le même poids par chaque macro |
 | Burger King | 102 | fiches produit burgerking.fr | données structurées de la page recoupées avec le tableau affiché |
+| Starbucks | 78 | brochure « Food Nutritional Information » (PDF) | valeurs /100 g x poids de portion, kJ/kcal à 4,184, puis 4-4-9 |
 | Cojean | 74 | fiches produit cojean.fr | colonne portion = colonne 100 g x poids |
 | EXKi | 68 | fiches produit exki.com | colonne total = colonne 100 g x poids net |
 | Pokawa | 52 | carte pokawa.com | énergie recoupée avec les macros (4-4-9) |
 | McDonald's | 31 | brochure nutritionnelle 2025 (PDF) | kcal produit = kcal/100 g x poids |
+| Five Guys | 25 | guide nutritionnel Five Guys France (PDF) | rapport kJ/kcal à 4,184 et recoupement 4-4-9 |
 | KFC | 9 | fiches produit kfc.fr | chaque ligne du tableau doit donner le même poids |
 
-**204 adresses**, relevées sur les sites des enseignes, avec
-leurs coordonnées.
+**286 adresses**, avec leurs coordonnées.
 
 | Enseigne | Adresses | Relevées depuis |
 |---|---:|---|
@@ -116,7 +118,10 @@ leurs coordonnées.
 | Burger King | 29 | fiches restaurant burgerking.fr (données structurées) |
 | EXKi | 14 | liste des magasins exki.com |
 | McDonald's | 75 | OpenStreetMap + Base Adresse Nationale |
+| Starbucks | 54 | OpenStreetMap + Base Adresse Nationale |
 | KFC | 19 | OpenStreetMap + Base Adresse Nationale |
+| Domino's Pizza | 17 | OpenStreetMap + Base Adresse Nationale |
+| Five Guys | 11 | OpenStreetMap + Base Adresse Nationale |
 
 Le filtre par enseigne agit sur les deux listes en même temps : choisir Pokawa
 affiche ses 52 produits et ses 32 adresses, et rien d'autre.
@@ -127,7 +132,7 @@ Et aussi :
   l'objectif, 1,6 ou 2 g de protéines par kilo).
 - Le moteur de swap, en deux temps : **au même comptoir**, puis **en changeant
   d'enseigne**, avec la distance jusqu'à l'autre enseigne.
-- Filtre par enseigne et par catégorie, recherche sur les 327 produits mangeables.
+- Filtre par enseigne et par catégorie, recherche sur les 598 produits mangeables.
 - Le classement par rendement protéique.
 - Carte Leaflet servie depuis le projet, pas depuis un CDN : l'app ne dépend de
   personne pour s'ouvrir. En mode sombre les tuiles sont inversées plutôt que de
@@ -158,6 +163,42 @@ Le but n'est pas d'avoir beaucoup de produits, c'est de n'en avoir aucun de faux
   à 480 kcal là où 100 g x poids donne 410).
 - **Partout** : un produit sans protéines publiées, ou à zéro calorie, n'entre
   pas dans le classement.
+
+### Les chiffres qui n'étaient pas où on les cherchait
+
+Deux enseignes ont une page « nutrition » qui ne contient aucun chiffre.
+
+**Starbucks** renvoie vers deux PDF. Celui de la nourriture ne donne pas la
+valeur de la portion : il donne les valeurs pour 100 g et, à côté, le poids de
+la portion. La portion se calcule donc exactement, ce n'est pas une estimation.
+Restaient trois pièges dans leur tableau : des cellules vides qui décalent les
+colonnes, l'espace des milliers qui fait lire « 1 839,0 » comme deux nombres,
+et un poids de portion à 400 g qui donnerait un produit à 1 648 kcal. Pour les
+colonnes décalées, on essaie toutes les façons de replacer les trous et on ne
+garde la ligne que si **une seule** lecture est cohérente ; deux lectures
+possibles, on écarte. Quatre lignes écartées sur 82.
+
+**Domino's** ne publie publiquement que des lettres Nutri-Score, dessinées dans
+un PDF. Les vraies valeurs sont dans l'app de commande, une fois un magasin
+choisi, repliées sous « Infos nutritionnelles & allergènes » de chaque
+produit. Elles y sont complètes, et surtout elles y sont **deux fois** : pour
+100 g, et pour le produit entier. Les deux tableaux se contrôlent donc l'un
+l'autre — le produit entier divisé par les valeurs pour 100 g donne le poids,
+et ce poids doit sortir le même qu'on le calcule depuis les calories, les
+protéines, les glucides ou les lipides.
+
+Ce contrôle a trouvé trois choses dans leur table, et aucune n'est un détail :
+
+- des lignes servies à plusieurs tailles à la fois. Une Medium et une Large ne
+  peuvent pas peser la même chose, et on ne choisit pas à leur place laquelle
+  des deux le chiffre décrit : 26 lignes écartées, dont toute la pâte cheesy ;
+- des Large qui ne pèsent pas plus que la Medium, leur table recopiant une
+  taille sur l'autre. Une Pizza Crousty Large y est donnée à 152 kcal, soit
+  60 g de pizza. 8 lignes écartées ;
+- un Sprite « 1,25 L » dont les chiffres décrivent 33 cl.
+
+Le poids calculé ne sort pas du contrôle : il ne va pas dans l'app. Domino's ne
+publie pas le poids de ses pizzas, donc nous non plus.
 
 ### Les adresses qu'on ne pouvait pas lire, et comment on les a eues
 
@@ -296,12 +337,15 @@ vendor/leaflet.js          Leaflet 1.9.4, servi depuis le projet
 vendor/leaflet.css         idem
 outils/build-data.py       fusionne les sources en data.js
 outils/build-adresses.py   fusionne les adresses, filtre l'Île-de-France
-outils/build-adresses-osm.py  McDonald's et KFC, via OpenStreetMap + BAN
+outils/build-adresses-osm.py  McDonald's, KFC, Starbucks, Domino's, Five Guys, via OpenStreetMap + BAN
 outils/parse-mcdo.py       McDonald's, depuis la brochure PDF officielle
 outils/parse_bk.py         Burger King, depuis les fiches produit
 outils/parse_cojean.py     Cojean
 outils/parse_exki.py       EXKi
 outils/parse_pokawa.py     Pokawa
+outils/parse_fiveguys.py   Five Guys, depuis leur PDF
+outils/parse_starbucks.py  Starbucks, depuis leur PDF
+outils/parse_dominos.py    Domino's, depuis la capture de leur app de commande
 outils/sources/            les JSON vérifiés, un par enseigne + adresses.json
 outils/sources/brut/       les pages relevées sur les sites, pour pouvoir relancer
 ```

@@ -1,0 +1,1418 @@
+[
+ {
+  "nom": "Chèvre-Miel (Medium, pate classique)",
+  "cat": "pizza",
+  "kcal": 1622,
+  "prot": 59,
+  "gluc": 204,
+  "lip": 61
+ },
+ {
+  "nom": "Chèvre-Miel (Medium, pate pan)",
+  "cat": "pizza",
+  "kcal": 1826,
+  "prot": 66,
+  "gluc": 219,
+  "lip": 74
+ },
+ {
+  "nom": "Chèvre-Miel (Medium, pate fine)",
+  "cat": "pizza",
+  "kcal": 1202,
+  "prot": 46,
+  "gluc": 142,
+  "lip": 49
+ },
+ {
+  "nom": "Chèvre-Miel (Large, pate fine)",
+  "cat": "pizza",
+  "kcal": 1556,
+  "prot": 61,
+  "gluc": 175,
+  "lip": 66
+ },
+ {
+  "nom": "Chèvre-Miel (XL, pate fine)",
+  "cat": "pizza",
+  "kcal": 2125,
+  "prot": 85,
+  "gluc": 233,
+  "lip": 92
+ },
+ {
+  "nom": "4 Fromages (Medium, pate classique)",
+  "cat": "pizza",
+  "kcal": 1627,
+  "prot": 74,
+  "gluc": 172,
+  "lip": 69
+ },
+ {
+  "nom": "4 Fromages (Medium, pate pan)",
+  "cat": "pizza",
+  "kcal": 1848,
+  "prot": 79,
+  "gluc": 196,
+  "lip": 81
+ },
+ {
+  "nom": "4 Fromages (Medium, pate fine)",
+  "cat": "pizza",
+  "kcal": 1389,
+  "prot": 66,
+  "gluc": 135,
+  "lip": 63
+ },
+ {
+  "nom": "4 Fromages (Large, pate classique)",
+  "cat": "pizza",
+  "kcal": 2161,
+  "prot": 99,
+  "gluc": 227,
+  "lip": 92
+ },
+ {
+  "nom": "4 Fromages (Large, pate fine)",
+  "cat": "pizza",
+  "kcal": 1853,
+  "prot": 90,
+  "gluc": 171,
+  "lip": 87
+ },
+ {
+  "nom": "4 Fromages (XL, pate fine)",
+  "cat": "pizza",
+  "kcal": 2195,
+  "prot": 106,
+  "gluc": 215,
+  "lip": 98
+ },
+ {
+  "nom": "Savoyarde (Medium, pate classique)",
+  "cat": "pizza",
+  "kcal": 1479,
+  "prot": 55,
+  "gluc": 160,
+  "lip": 66
+ },
+ {
+  "nom": "Savoyarde (Medium, pate pan)",
+  "cat": "pizza",
+  "kcal": 1966,
+  "prot": 72,
+  "gluc": 207,
+  "lip": 92
+ },
+ {
+  "nom": "Savoyarde (Medium, pate fine)",
+  "cat": "pizza",
+  "kcal": 1329,
+  "prot": 51,
+  "gluc": 132,
+  "lip": 64
+ },
+ {
+  "nom": "Savoyarde (Large, pate classique)",
+  "cat": "pizza",
+  "kcal": 1967,
+  "prot": 73,
+  "gluc": 213,
+  "lip": 88
+ },
+ {
+  "nom": "Savoyarde (Large, pate fine)",
+  "cat": "pizza",
+  "kcal": 1742,
+  "prot": 68,
+  "gluc": 167,
+  "lip": 87
+ },
+ {
+  "nom": "Savoyarde (XL, pate fine)",
+  "cat": "pizza",
+  "kcal": 2401,
+  "prot": 94,
+  "gluc": 227,
+  "lip": 121
+ },
+ {
+  "nom": "Reine (Medium, pate classique)",
+  "cat": "pizza",
+  "kcal": 1265,
+  "prot": 54,
+  "gluc": 168,
+  "lip": 39
+ },
+ {
+  "nom": "Reine (Medium, pate pan)",
+  "cat": "pizza",
+  "kcal": 1549,
+  "prot": 63,
+  "gluc": 193,
+  "lip": 55
+ },
+ {
+  "nom": "Reine (Medium, pate fine)",
+  "cat": "pizza",
+  "kcal": 1082,
+  "prot": 49,
+  "gluc": 135,
+  "lip": 36
+ },
+ {
+  "nom": "Reine (Large, pate classique)",
+  "cat": "pizza",
+  "kcal": 1726,
+  "prot": 75,
+  "gluc": 227,
+  "lip": 54
+ },
+ {
+  "nom": "Reine (Large, pate fine)",
+  "cat": "pizza",
+  "kcal": 1422,
+  "prot": 66,
+  "gluc": 171,
+  "lip": 50
+ },
+ {
+  "nom": "Reine (XL, pate fine)",
+  "cat": "pizza",
+  "kcal": 1771,
+  "prot": 84,
+  "gluc": 209,
+  "lip": 63
+ },
+ {
+  "nom": "Authentique Raclette (Medium, pate classique)",
+  "cat": "pizza",
+  "kcal": 1574,
+  "prot": 60,
+  "gluc": 175,
+  "lip": 68
+ },
+ {
+  "nom": "Authentique Raclette (Medium, pate pan)",
+  "cat": "pizza",
+  "kcal": 1948,
+  "prot": 72,
+  "gluc": 213,
+  "lip": 87
+ },
+ {
+  "nom": "Authentique Raclette (Medium, pate fine)",
+  "cat": "pizza",
+  "kcal": 1440,
+  "prot": 56,
+  "gluc": 147,
+  "lip": 67
+ },
+ {
+  "nom": "Authentique Raclette (Large, pate classique)",
+  "cat": "pizza",
+  "kcal": 2083,
+  "prot": 79,
+  "gluc": 233,
+  "lip": 89
+ },
+ {
+  "nom": "Authentique Raclette (Large, pate fine)",
+  "cat": "pizza",
+  "kcal": 1821,
+  "prot": 72,
+  "gluc": 181,
+  "lip": 87
+ },
+ {
+  "nom": "Authentique Raclette (XL, pate fine)",
+  "cat": "pizza",
+  "kcal": 2477,
+  "prot": 100,
+  "gluc": 239,
+  "lip": 121
+ },
+ {
+  "nom": "Originale Pepperoni (Medium, pate classique)",
+  "cat": "pizza",
+  "kcal": 1319,
+  "prot": 53,
+  "gluc": 163,
+  "lip": 48
+ },
+ {
+  "nom": "Originale Pepperoni (Medium, pate pan)",
+  "cat": "pizza",
+  "kcal": 1447,
+  "prot": 54,
+  "gluc": 174,
+  "lip": 57
+ },
+ {
+  "nom": "Originale Pepperoni (Medium, pate fine)",
+  "cat": "pizza",
+  "kcal": 1129,
+  "prot": 47,
+  "gluc": 130,
+  "lip": 45
+ },
+ {
+  "nom": "Originale Pepperoni (Large, pate classique)",
+  "cat": "pizza",
+  "kcal": 1833,
+  "prot": 74,
+  "gluc": 222,
+  "lip": 69
+ },
+ {
+  "nom": "Originale Pepperoni (Large, pate fine)",
+  "cat": "pizza",
+  "kcal": 1524,
+  "prot": 65,
+  "gluc": 165,
+  "lip": 64
+ },
+ {
+  "nom": "Originale Pepperoni (XL, pate fine)",
+  "cat": "pizza",
+  "kcal": 2043,
+  "prot": 89,
+  "gluc": 214,
+  "lip": 89
+ },
+ {
+  "nom": "Cheesy Crush (Medium, pate classique)",
+  "cat": "pizza",
+  "kcal": 1998,
+  "prot": 89,
+  "gluc": 180,
+  "lip": 100
+ },
+ {
+  "nom": "Cheesy Crush (Medium, pate pan)",
+  "cat": "pizza",
+  "kcal": 2231,
+  "prot": 93,
+  "gluc": 231,
+  "lip": 100
+ },
+ {
+  "nom": "Cheesy Crush (Medium, pate fine)",
+  "cat": "pizza",
+  "kcal": 1840,
+  "prot": 85,
+  "gluc": 150,
+  "lip": 98
+ },
+ {
+  "nom": "Cheesy Crush (Large, pate classique)",
+  "cat": "pizza",
+  "kcal": 2745,
+  "prot": 124,
+  "gluc": 248,
+  "lip": 136
+ },
+ {
+  "nom": "Cheesy Crush (Large, pate fine)",
+  "cat": "pizza",
+  "kcal": 2449,
+  "prot": 116,
+  "gluc": 192,
+  "lip": 133
+ },
+ {
+  "nom": "Cheesy Crush (XL, pate fine)",
+  "cat": "pizza",
+  "kcal": 3503,
+  "prot": 167,
+  "gluc": 269,
+  "lip": 191
+ },
+ {
+  "nom": "Cannibale (Medium, pate classique)",
+  "cat": "pizza",
+  "kcal": 1424,
+  "prot": 62,
+  "gluc": 181,
+  "lip": 48
+ },
+ {
+  "nom": "Cannibale (Medium, pate pan)",
+  "cat": "pizza",
+  "kcal": 1908,
+  "prot": 79,
+  "gluc": 232,
+  "lip": 71
+ },
+ {
+  "nom": "Cannibale (Medium, pate fine)",
+  "cat": "pizza",
+  "kcal": 1270,
+  "prot": 58,
+  "gluc": 153,
+  "lip": 46
+ },
+ {
+  "nom": "Cannibale (Large, pate classique)",
+  "cat": "pizza",
+  "kcal": 1902,
+  "prot": 84,
+  "gluc": 239,
+  "lip": 65
+ },
+ {
+  "nom": "Cannibale (Large, pate fine)",
+  "cat": "pizza",
+  "kcal": 1647,
+  "prot": 78,
+  "gluc": 190,
+  "lip": 62
+ },
+ {
+  "nom": "Cannibale (XL, pate fine)",
+  "cat": "pizza",
+  "kcal": 2606,
+  "prot": 124,
+  "gluc": 297,
+  "lip": 99
+ },
+ {
+  "nom": "Nordique (Medium, pate classique)",
+  "cat": "pizza",
+  "kcal": 1206,
+  "prot": 50,
+  "gluc": 148,
+  "lip": 44
+ },
+ {
+  "nom": "Nordique (Medium, pate pan)",
+  "cat": "pizza",
+  "kcal": 1698,
+  "prot": 67,
+  "gluc": 200,
+  "lip": 67
+ },
+ {
+  "nom": "Nordique (Medium, pate fine)",
+  "cat": "pizza",
+  "kcal": 1068,
+  "prot": 47,
+  "gluc": 122,
+  "lip": 42
+ },
+ {
+  "nom": "Nordique (Large, pate classique)",
+  "cat": "pizza",
+  "kcal": 1621,
+  "prot": 67,
+  "gluc": 200,
+  "lip": 59
+ },
+ {
+  "nom": "Nordique (Large, pate fine)",
+  "cat": "pizza",
+  "kcal": 1366,
+  "prot": 61,
+  "gluc": 151,
+  "lip": 56
+ },
+ {
+  "nom": "Nordique (XL, pate fine)",
+  "cat": "pizza",
+  "kcal": 1885,
+  "prot": 85,
+  "gluc": 205,
+  "lip": 78
+ },
+ {
+  "nom": "Margherita (Medium, pate classique)",
+  "cat": "pizza",
+  "kcal": 1221,
+  "prot": 48,
+  "gluc": 166,
+  "lip": 38
+ },
+ {
+  "nom": "Margherita (Medium, pate pan)",
+  "cat": "pizza",
+  "kcal": 1366,
+  "prot": 51,
+  "gluc": 175,
+  "lip": 49
+ },
+ {
+  "nom": "Margherita (Medium, pate fine)",
+  "cat": "pizza",
+  "kcal": 1025,
+  "prot": 43,
+  "gluc": 131,
+  "lip": 35
+ },
+ {
+  "nom": "Margherita (Large, pate classique)",
+  "cat": "pizza",
+  "kcal": 1657,
+  "prot": 65,
+  "gluc": 225,
+  "lip": 52
+ },
+ {
+  "nom": "Margherita (Large, pate fine)",
+  "cat": "pizza",
+  "kcal": 1352,
+  "prot": 57,
+  "gluc": 168,
+  "lip": 47
+ },
+ {
+  "nom": "Margherita (XL, pate fine)",
+  "cat": "pizza",
+  "kcal": 1757,
+  "prot": 76,
+  "gluc": 211,
+  "lip": 64
+ },
+ {
+  "nom": "Chick'n Raclette (Medium, pate classique)",
+  "cat": "pizza",
+  "kcal": 1272,
+  "prot": 58,
+  "gluc": 149,
+  "lip": 47
+ },
+ {
+  "nom": "Chick'n Raclette (Medium, pate pan)",
+  "cat": "pizza",
+  "kcal": 1748,
+  "prot": 75,
+  "gluc": 199,
+  "lip": 70
+ },
+ {
+  "nom": "Chick'n Raclette (Medium, pate fine)",
+  "cat": "pizza",
+  "kcal": 1130,
+  "prot": 55,
+  "gluc": 122,
+  "lip": 45
+ },
+ {
+  "nom": "Chick'n Raclette (Large, pate classique)",
+  "cat": "pizza",
+  "kcal": 1709,
+  "prot": 78,
+  "gluc": 200,
+  "lip": 63
+ },
+ {
+  "nom": "Chick'n Raclette (Large, pate fine)",
+  "cat": "pizza",
+  "kcal": 1368,
+  "prot": 68,
+  "gluc": 142,
+  "lip": 57
+ },
+ {
+  "nom": "Chick'n Raclette (XL, pate fine)",
+  "cat": "pizza",
+  "kcal": 1976,
+  "prot": 98,
+  "gluc": 203,
+  "lip": 83
+ },
+ {
+  "nom": "Extravaganzza (Medium, pate classique)",
+  "cat": "pizza",
+  "kcal": 1676,
+  "prot": 76,
+  "gluc": 181,
+  "lip": 68
+ },
+ {
+  "nom": "Extravaganzza (Medium, pate pan)",
+  "cat": "pizza",
+  "kcal": 2144,
+  "prot": 91,
+  "gluc": 233,
+  "lip": 90
+ },
+ {
+  "nom": "Extravaganzza (Medium, pate fine)",
+  "cat": "pizza",
+  "kcal": 1550,
+  "prot": 72,
+  "gluc": 159,
+  "lip": 67
+ },
+ {
+  "nom": "Extravaganzza (Large, pate classique)",
+  "cat": "pizza",
+  "kcal": 2315,
+  "prot": 106,
+  "gluc": 245,
+  "lip": 97
+ },
+ {
+  "nom": "Extravaganzza (Large, pate fine)",
+  "cat": "pizza",
+  "kcal": 2089,
+  "prot": 102,
+  "gluc": 195,
+  "lip": 96
+ },
+ {
+  "nom": "Extravaganzza (XL, pate fine)",
+  "cat": "pizza",
+  "kcal": 2844,
+  "prot": 139,
+  "gluc": 262,
+  "lip": 133
+ },
+ {
+  "nom": "Campagnarde (Medium, pate classique)",
+  "cat": "pizza",
+  "kcal": 1323,
+  "prot": 64,
+  "gluc": 137,
+  "lip": 56
+ },
+ {
+  "nom": "Campagnarde (Medium, pate pan)",
+  "cat": "pizza",
+  "kcal": 1394,
+  "prot": 62,
+  "gluc": 145,
+  "lip": 61
+ },
+ {
+  "nom": "Campagnarde (Medium, pate fine)",
+  "cat": "pizza",
+  "kcal": 1318,
+  "prot": 67,
+  "gluc": 124,
+  "lip": 60
+ },
+ {
+  "nom": "Spéciale Bolo (Medium, pate classique)",
+  "cat": "pizza",
+  "kcal": 1425,
+  "prot": 54,
+  "gluc": 202,
+  "lip": 41
+ },
+ {
+  "nom": "Spéciale Bolo (Medium, pate pan)",
+  "cat": "pizza",
+  "kcal": 1749,
+  "prot": 68,
+  "gluc": 219,
+  "lip": 64
+ },
+ {
+  "nom": "Spéciale Bolo (Medium, pate fine)",
+  "cat": "pizza",
+  "kcal": 1118,
+  "prot": 48,
+  "gluc": 140,
+  "lip": 38
+ },
+ {
+  "nom": "Spéciale Bolo (Large, pate classique)",
+  "cat": "pizza",
+  "kcal": 1714,
+  "prot": 71,
+  "gluc": 226,
+  "lip": 55
+ },
+ {
+  "nom": "Spéciale Bolo (Large, pate fine)",
+  "cat": "pizza",
+  "kcal": 1456,
+  "prot": 64,
+  "gluc": 175,
+  "lip": 52
+ },
+ {
+  "nom": "Bacon Groovy (Medium, pate classique)",
+  "cat": "pizza",
+  "kcal": 1375,
+  "prot": 58,
+  "gluc": 170,
+  "lip": 49
+ },
+ {
+  "nom": "Bacon Groovy (Medium, pate pan)",
+  "cat": "pizza",
+  "kcal": 1846,
+  "prot": 74,
+  "gluc": 219,
+  "lip": 72
+ },
+ {
+  "nom": "Bacon Groovy (Medium, pate fine)",
+  "cat": "pizza",
+  "kcal": 1223,
+  "prot": 54,
+  "gluc": 141,
+  "lip": 47
+ },
+ {
+  "nom": "Bacon Groovy (Large, pate classique)",
+  "cat": "pizza",
+  "kcal": 1871,
+  "prot": 79,
+  "gluc": 230,
+  "lip": 68
+ },
+ {
+  "nom": "Bacon Groovy (Large, pate fine)",
+  "cat": "pizza",
+  "kcal": 1630,
+  "prot": 74,
+  "gluc": 182,
+  "lip": 65
+ },
+ {
+  "nom": "Bacon Groovy (XL, pate fine)",
+  "cat": "pizza",
+  "kcal": 2273,
+  "prot": 104,
+  "gluc": 249,
+  "lip": 93
+ },
+ {
+  "nom": "Ultimate Meat (Medium, pate classique)",
+  "cat": "pizza",
+  "kcal": 1953,
+  "prot": 89,
+  "gluc": 208,
+  "lip": 83
+ },
+ {
+  "nom": "Ultimate Meat (Medium, pate pan)",
+  "cat": "pizza",
+  "kcal": 2398,
+  "prot": 103,
+  "gluc": 254,
+  "lip": 105
+ },
+ {
+  "nom": "Ultimate Meat (Medium, pate fine)",
+  "cat": "pizza",
+  "kcal": 1783,
+  "prot": 85,
+  "gluc": 176,
+  "lip": 80
+ },
+ {
+  "nom": "Ultimate Meat (Large, pate classique)",
+  "cat": "pizza",
+  "kcal": 2648,
+  "prot": 122,
+  "gluc": 274,
+  "lip": 115
+ },
+ {
+  "nom": "Ultimate Meat (Large, pate fine)",
+  "cat": "pizza",
+  "kcal": 2354,
+  "prot": 115,
+  "gluc": 218,
+  "lip": 112
+ },
+ {
+  "nom": "Ultimate Meat (XL, pate fine)",
+  "cat": "pizza",
+  "kcal": 3322,
+  "prot": 163,
+  "gluc": 300,
+  "lip": 160
+ },
+ {
+  "nom": "Classique Jambon (Medium, pate classique)",
+  "cat": "pizza",
+  "kcal": 1220,
+  "prot": 52,
+  "gluc": 163,
+  "lip": 38
+ },
+ {
+  "nom": "Classique Jambon (Medium, pate pan)",
+  "cat": "pizza",
+  "kcal": 1368,
+  "prot": 57,
+  "gluc": 158,
+  "lip": 54
+ },
+ {
+  "nom": "Classique Jambon (Medium, pate fine)",
+  "cat": "pizza",
+  "kcal": 1036,
+  "prot": 46,
+  "gluc": 130,
+  "lip": 35
+ },
+ {
+  "nom": "Classique Jambon (Large, pate classique)",
+  "cat": "pizza",
+  "kcal": 1672,
+  "prot": 71,
+  "gluc": 221,
+  "lip": 52
+ },
+ {
+  "nom": "Classique Jambon (Large, pate fine)",
+  "cat": "pizza",
+  "kcal": 1401,
+  "prot": 60,
+  "gluc": 185,
+  "lip": 44
+ },
+ {
+  "nom": "Classique Jambon (XL, pate fine)",
+  "cat": "pizza",
+  "kcal": 1822,
+  "prot": 85,
+  "gluc": 216,
+  "lip": 65
+ },
+ {
+  "nom": "Peppina (Medium, pate classique)",
+  "cat": "pizza",
+  "kcal": 1262,
+  "prot": 47,
+  "gluc": 171,
+  "lip": 40
+ },
+ {
+  "nom": "Peppina (Medium, pate pan)",
+  "cat": "pizza",
+  "kcal": 1568,
+  "prot": 57,
+  "gluc": 198,
+  "lip": 57
+ },
+ {
+  "nom": "Peppina (Medium, pate fine)",
+  "cat": "pizza",
+  "kcal": 1084,
+  "prot": 42,
+  "gluc": 138,
+  "lip": 37
+ },
+ {
+  "nom": "Peppina (Large, pate classique)",
+  "cat": "pizza",
+  "kcal": 1568,
+  "prot": 59,
+  "gluc": 211,
+  "lip": 50
+ },
+ {
+  "nom": "Peppina (Large, pate fine)",
+  "cat": "pizza",
+  "kcal": 1403,
+  "prot": 56,
+  "gluc": 173,
+  "lip": 50
+ },
+ {
+  "nom": "Peppina (XL, pate fine)",
+  "cat": "pizza",
+  "kcal": 1810,
+  "prot": 73,
+  "gluc": 220,
+  "lip": 66
+ },
+ {
+  "nom": "Pizza Crousty (Medium, pate classique)",
+  "cat": "pizza",
+  "kcal": 1598,
+  "prot": 62,
+  "gluc": 213,
+  "lip": 53
+ },
+ {
+  "nom": "Pizza Crousty (Medium, pate pan)",
+  "cat": "pizza",
+  "kcal": 1853,
+  "prot": 68,
+  "gluc": 263,
+  "lip": 56
+ },
+ {
+  "nom": "Pizza Crousty (Medium, pate fine)",
+  "cat": "pizza",
+  "kcal": 1541,
+  "prot": 62,
+  "gluc": 195,
+  "lip": 55
+ },
+ {
+  "nom": "Pizza Crousty (Large, pate fine)",
+  "cat": "pizza",
+  "kcal": 1910,
+  "prot": 79,
+  "gluc": 236,
+  "lip": 70
+ },
+ {
+  "nom": "Chicken BBQ (Medium, pate classique)",
+  "cat": "pizza",
+  "kcal": 1228,
+  "prot": 52,
+  "gluc": 180,
+  "lip": 32
+ },
+ {
+  "nom": "Chicken BBQ (Medium, pate pan)",
+  "cat": "pizza",
+  "kcal": 1955,
+  "prot": 78,
+  "gluc": 263,
+  "lip": 63
+ },
+ {
+  "nom": "Chicken BBQ (Medium, pate fine)",
+  "cat": "pizza",
+  "kcal": 1085,
+  "prot": 48,
+  "gluc": 152,
+  "lip": 30
+ },
+ {
+  "nom": "Chicken BBQ (Large, pate classique)",
+  "cat": "pizza",
+  "kcal": 1654,
+  "prot": 70,
+  "gluc": 239,
+  "lip": 44
+ },
+ {
+  "nom": "Chicken BBQ (Large, pate fine)",
+  "cat": "pizza",
+  "kcal": 1385,
+  "prot": 63,
+  "gluc": 188,
+  "lip": 41
+ },
+ {
+  "nom": "Chicken BBQ (XL, pate fine)",
+  "cat": "pizza",
+  "kcal": 1922,
+  "prot": 89,
+  "gluc": 257,
+  "lip": 57
+ },
+ {
+  "nom": "Algérienne (Medium, pate classique)",
+  "cat": "pizza",
+  "kcal": 1601,
+  "prot": 66,
+  "gluc": 183,
+  "lip": 65
+ },
+ {
+  "nom": "Algérienne (Medium, pate pan)",
+  "cat": "pizza",
+  "kcal": 2107,
+  "prot": 83,
+  "gluc": 236,
+  "lip": 89
+ },
+ {
+  "nom": "Algérienne (Medium, pate fine)",
+  "cat": "pizza",
+  "kcal": 1544,
+  "prot": 66,
+  "gluc": 163,
+  "lip": 67
+ },
+ {
+  "nom": "Algérienne (Large, pate classique)",
+  "cat": "pizza",
+  "kcal": 2182,
+  "prot": 89,
+  "gluc": 247,
+  "lip": 89
+ },
+ {
+  "nom": "Algérienne (Large, pate fine)",
+  "cat": "pizza",
+  "kcal": 1961,
+  "prot": 85,
+  "gluc": 199,
+  "lip": 89
+ },
+ {
+  "nom": "Algérienne (XL, pate fine)",
+  "cat": "pizza",
+  "kcal": 2582,
+  "prot": 113,
+  "gluc": 258,
+  "lip": 118
+ },
+ {
+  "nom": "Orientale (Medium, pate classique)",
+  "cat": "pizza",
+  "kcal": 1526,
+  "prot": 58,
+  "gluc": 198,
+  "lip": 53
+ },
+ {
+  "nom": "Orientale (Medium, pate pan)",
+  "cat": "pizza",
+  "kcal": 1708,
+  "prot": 63,
+  "gluc": 210,
+  "lip": 65
+ },
+ {
+  "nom": "Orientale (Medium, pate fine)",
+  "cat": "pizza",
+  "kcal": 1084,
+  "prot": 43,
+  "gluc": 132,
+  "lip": 41
+ },
+ {
+  "nom": "Orientale (Large, pate fine)",
+  "cat": "pizza",
+  "kcal": 1482,
+  "prot": 60,
+  "gluc": 174,
+  "lip": 58
+ },
+ {
+  "nom": "Orientale (XL, pate fine)",
+  "cat": "pizza",
+  "kcal": 1910,
+  "prot": 78,
+  "gluc": 220,
+  "lip": 76
+ },
+ {
+  "nom": "Kick’N Spicy (Medium, pate classique)",
+  "cat": "pizza",
+  "kcal": 1849,
+  "prot": 70,
+  "gluc": 204,
+  "lip": 80
+ },
+ {
+  "nom": "Kick’N Spicy (Medium, pate pan)",
+  "cat": "pizza",
+  "kcal": 2349,
+  "prot": 87,
+  "gluc": 257,
+  "lip": 104
+ },
+ {
+  "nom": "Kick’N Spicy (Medium, pate fine)",
+  "cat": "pizza",
+  "kcal": 1811,
+  "prot": 71,
+  "gluc": 186,
+  "lip": 84
+ },
+ {
+  "nom": "Kick’N Spicy (Large, pate classique)",
+  "cat": "pizza",
+  "kcal": 2532,
+  "prot": 96,
+  "gluc": 277,
+  "lip": 111
+ },
+ {
+  "nom": "Kick’N Spicy (Large, pate fine)",
+  "cat": "pizza",
+  "kcal": 2326,
+  "prot": 92,
+  "gluc": 229,
+  "lip": 112
+ },
+ {
+  "nom": "Kick’N Spicy (XL, pate fine)",
+  "cat": "pizza",
+  "kcal": 3068,
+  "prot": 123,
+  "gluc": 299,
+  "lip": 148
+ },
+ {
+  "nom": "Indienne (Medium, pate classique)",
+  "cat": "pizza",
+  "kcal": 1273,
+  "prot": 58,
+  "gluc": 152,
+  "lip": 46
+ },
+ {
+  "nom": "Indienne (Medium, pate pan)",
+  "cat": "pizza",
+  "kcal": 1754,
+  "prot": 74,
+  "gluc": 203,
+  "lip": 69
+ },
+ {
+  "nom": "Indienne (Medium, pate fine)",
+  "cat": "pizza",
+  "kcal": 1129,
+  "prot": 55,
+  "gluc": 124,
+  "lip": 44
+ },
+ {
+  "nom": "Indienne (Large, pate classique)",
+  "cat": "pizza",
+  "kcal": 1704,
+  "prot": 75,
+  "gluc": 205,
+  "lip": 62
+ },
+ {
+  "nom": "Indienne (Large, pate fine)",
+  "cat": "pizza",
+  "kcal": 1444,
+  "prot": 72,
+  "gluc": 151,
+  "lip": 59
+ },
+ {
+  "nom": "Indienne (XL, pate fine)",
+  "cat": "pizza",
+  "kcal": 2001,
+  "prot": 100,
+  "gluc": 209,
+  "lip": 82
+ },
+ {
+  "nom": "Pepperoni Party (Medium, pate classique)",
+  "cat": "pizza",
+  "kcal": 1524,
+  "prot": 66,
+  "gluc": 156,
+  "lip": 68
+ },
+ {
+  "nom": "Pepperoni Party (Medium, pate pan)",
+  "cat": "pizza",
+  "kcal": 2165,
+  "prot": 94,
+  "gluc": 208,
+  "lip": 103
+ },
+ {
+  "nom": "Pepperoni Party (Medium, pate fine)",
+  "cat": "pizza",
+  "kcal": 1380,
+  "prot": 62,
+  "gluc": 128,
+  "lip": 67
+ },
+ {
+  "nom": "Pepperoni Party (Large, pate classique)",
+  "cat": "pizza",
+  "kcal": 2122,
+  "prot": 93,
+  "gluc": 210,
+  "lip": 98
+ },
+ {
+  "nom": "Pepperoni Party (Large, pate fine)",
+  "cat": "pizza",
+  "kcal": 1857,
+  "prot": 86,
+  "gluc": 160,
+  "lip": 94
+ },
+ {
+  "nom": "Pepperoni Party (XL, pate fine)",
+  "cat": "pizza",
+  "kcal": 2649,
+  "prot": 125,
+  "gluc": 219,
+  "lip": 138
+ },
+ {
+  "nom": "Hawaïenne (Medium, pate classique)",
+  "cat": "pizza",
+  "kcal": 1249,
+  "prot": 56,
+  "gluc": 174,
+  "lip": 34
+ },
+ {
+  "nom": "Hawaïenne (Medium, pate pan)",
+  "cat": "pizza",
+  "kcal": 1406,
+  "prot": 59,
+  "gluc": 182,
+  "lip": 46
+ },
+ {
+  "nom": "Hawaïenne (Medium, pate fine)",
+  "cat": "pizza",
+  "kcal": 1008,
+  "prot": 48,
+  "gluc": 133,
+  "lip": 29
+ },
+ {
+  "nom": "Hawaïenne (Large, pate classique)",
+  "cat": "pizza",
+  "kcal": 1685,
+  "prot": 77,
+  "gluc": 230,
+  "lip": 47
+ },
+ {
+  "nom": "Hawaïenne (Large, pate fine)",
+  "cat": "pizza",
+  "kcal": 1401,
+  "prot": 69,
+  "gluc": 179,
+  "lip": 43
+ },
+ {
+  "nom": "Hawaïenne (XL, pate fine)",
+  "cat": "pizza",
+  "kcal": 1831,
+  "prot": 91,
+  "gluc": 230,
+  "lip": 57
+ },
+ {
+  "nom": "Cheesy Bread",
+  "cat": "accompagnement",
+  "kcal": 639,
+  "prot": 20,
+  "gluc": 80,
+  "lip": 25
+ },
+ {
+  "nom": "Cheesy Bread Raclette",
+  "cat": "accompagnement",
+  "kcal": 651,
+  "prot": 23,
+  "gluc": 73,
+  "lip": 29
+ },
+ {
+  "nom": "Cheesy Crunch",
+  "cat": "accompagnement",
+  "kcal": 384,
+  "prot": 17,
+  "gluc": 31,
+  "lip": 21
+ },
+ {
+  "nom": "Buffalo Wings - 8 pièces",
+  "cat": "poulet",
+  "kcal": 554,
+  "prot": 50,
+  "gluc": 11,
+  "lip": 34
+ },
+ {
+  "nom": "Kick'n chicken",
+  "cat": "poulet",
+  "kcal": 467,
+  "prot": 36,
+  "gluc": 34,
+  "lip": 20
+ },
+ {
+  "nom": "Chickenito's",
+  "cat": "poulet",
+  "kcal": 442,
+  "prot": 34,
+  "gluc": 32,
+  "lip": 20
+ },
+ {
+  "nom": "Frites Moyennes",
+  "cat": "accompagnement",
+  "kcal": 432,
+  "prot": 5.4,
+  "gluc": 68,
+  "lip": 14
+ },
+ {
+  "nom": "Frites Petites",
+  "cat": "accompagnement",
+  "kcal": 259,
+  "prot": 3.3,
+  "gluc": 41,
+  "lip": 8.2
+ },
+ {
+  "nom": "Box Full Meat",
+  "cat": "pizza",
+  "kcal": 2068,
+  "prot": 75,
+  "gluc": 248,
+  "lip": 82
+ },
+ {
+  "nom": "Box Cheese & Meat",
+  "cat": "pizza",
+  "kcal": 1807,
+  "prot": 62,
+  "gluc": 232,
+  "lip": 67
+ },
+ {
+  "nom": "Box Mixte",
+  "cat": "pizza",
+  "kcal": 1903,
+  "prot": 62,
+  "gluc": 250,
+  "lip": 69
+ },
+ {
+  "nom": "Slizza Spéciale Bolo",
+  "cat": "pizza",
+  "kcal": 673,
+  "prot": 24,
+  "gluc": 86,
+  "lip": 25
+ },
+ {
+  "nom": "Slizza Crousty",
+  "cat": "pizza",
+  "kcal": 760,
+  "prot": 27,
+  "gluc": 101,
+  "lip": 27
+ },
+ {
+  "nom": "Slizza Veggie",
+  "cat": "pizza",
+  "kcal": 600,
+  "prot": 18,
+  "gluc": 82,
+  "lip": 21
+ },
+ {
+  "nom": "Slizza Raclette",
+  "cat": "pizza",
+  "kcal": 701,
+  "prot": 25,
+  "gluc": 80,
+  "lip": 30
+ },
+ {
+  "nom": "Slizza Jambon",
+  "cat": "pizza",
+  "kcal": 656,
+  "prot": 25,
+  "gluc": 82,
+  "lip": 24
+ },
+ {
+  "nom": "Slizza Cheesy Garlic",
+  "cat": "pizza",
+  "kcal": 674,
+  "prot": 20,
+  "gluc": 80,
+  "lip": 29
+ },
+ {
+  "nom": "Slizza Pepperoni",
+  "cat": "pizza",
+  "kcal": 739,
+  "prot": 27,
+  "gluc": 81,
+  "lip": 33
+ },
+ {
+  "nom": "Slizza 3 fromages",
+  "cat": "pizza",
+  "kcal": 587,
+  "prot": 20,
+  "gluc": 73,
+  "lip": 23
+ },
+ {
+  "nom": "Sauce Algérienne",
+  "cat": "sauce",
+  "kcal": 115,
+  "prot": 0,
+  "gluc": 4.3,
+  "lip": 11
+ },
+ {
+  "nom": "Sauce Ketchup",
+  "cat": "sauce",
+  "kcal": 25,
+  "prot": 0,
+  "gluc": 5.8,
+  "lip": 0
+ },
+ {
+  "nom": "Sauce Sweet & Spicy",
+  "cat": "sauce",
+  "kcal": 47,
+  "prot": 0,
+  "gluc": 12,
+  "lip": 0
+ },
+ {
+  "nom": "Sauce Curry Mangue",
+  "cat": "sauce",
+  "kcal": 83,
+  "prot": 0,
+  "gluc": 4.5,
+  "lip": 7
+ },
+ {
+  "nom": "Sauce Barbecue",
+  "cat": "sauce",
+  "kcal": 33,
+  "prot": 0,
+  "gluc": 7.8,
+  "lip": 0
+ },
+ {
+  "nom": "Oasis Pomme Cassis Framboise - 33cl",
+  "cat": "boisson",
+  "kcal": 99,
+  "prot": 0,
+  "gluc": 25,
+  "lip": 0
+ },
+ {
+  "nom": "Monster Energy - 50cl",
+  "cat": "boisson",
+  "kcal": 188,
+  "prot": 0,
+  "gluc": 47,
+  "lip": 0
+ },
+ {
+  "nom": "Schweppes Agrumes - 33cl",
+  "cat": "boisson",
+  "kcal": 75,
+  "prot": 0,
+  "gluc": 19,
+  "lip": 0
+ },
+ {
+  "nom": "Fanta Mangue Fruit du Dragon - 33cl",
+  "cat": "boisson",
+  "kcal": 79,
+  "prot": 0,
+  "gluc": 20,
+  "lip": 0
+ },
+ {
+  "nom": "Desperados Original 33cl",
+  "cat": "boisson",
+  "kcal": 74,
+  "prot": 0,
+  "gluc": 18,
+  "lip": 0
+ }
+]

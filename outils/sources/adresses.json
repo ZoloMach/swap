@@ -2325,5 +2325,160 @@
    "lng": -95.509322,
    "source": "osm"
   }
+ ],
+ "dominos": [
+  {
+   "nom": "Domino's 52 Avenue Philippe Auguste",
+   "adresse": "52 Avenue Philippe Auguste",
+   "cp": "",
+   "ville": "",
+   "lat": 48.852797,
+   "lng": 2.393442,
+   "source": "osm"
+  },
+  {
+   "nom": "Domino's 14 Rue Saint-Marc",
+   "adresse": "14 Rue Saint-Marc",
+   "cp": "75002",
+   "ville": "Paris",
+   "lat": 48.870449,
+   "lng": 2.340683,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Domino's 118 Boulevard de Magenta",
+   "adresse": "118 Boulevard de Magenta",
+   "cp": "75010",
+   "ville": "Paris",
+   "lat": 48.879193,
+   "lng": 2.353722,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Domino's 204 Rue de Charenton",
+   "adresse": "204 Rue de Charenton",
+   "cp": "75012",
+   "ville": "Paris",
+   "lat": 48.841488,
+   "lng": 2.386874,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Domino's 40bis Rue de Tolbiac",
+   "adresse": "40bis Rue de Tolbiac",
+   "cp": "75013",
+   "ville": "Paris",
+   "lat": 48.828175,
+   "lng": 2.372056,
+   "source": "osm"
+  },
+  {
+   "nom": "Domino's 2 Rue Boulitte",
+   "adresse": "2 Rue Boulitte",
+   "cp": "75014",
+   "ville": "Paris",
+   "lat": 48.82849,
+   "lng": 2.316391,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Domino's 27 Rue Cambronne",
+   "adresse": "27 Rue Cambronne",
+   "cp": "75015",
+   "ville": "Paris",
+   "lat": 48.845865,
+   "lng": 2.302083,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Domino's 1 Rue Bosio",
+   "adresse": "1 Rue Bosio",
+   "cp": "75016",
+   "ville": "Paris",
+   "lat": 48.84895,
+   "lng": 2.265099,
+   "source": "osm"
+  },
+  {
+   "nom": "Domino's 58 Rue Legendre",
+   "adresse": "58 Rue Legendre",
+   "cp": "75017",
+   "ville": "Paris",
+   "lat": 48.885215,
+   "lng": 2.316201,
+   "source": "osm"
+  },
+  {
+   "nom": "Domino's 8 Rue Lebon",
+   "adresse": "8 Rue Lebon",
+   "cp": "75017",
+   "ville": "Paris",
+   "lat": 48.880829,
+   "lng": 2.292374,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Domino's 68 Rue Damrémont",
+   "adresse": "68 Rue Damrémont",
+   "cp": "75018",
+   "ville": "Paris",
+   "lat": 48.89103,
+   "lng": 2.334746,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Domino's Pizza 61 Rue Stephenson",
+   "adresse": "61 Rue Stephenson",
+   "cp": "75018",
+   "ville": "Paris",
+   "lat": 48.890271,
+   "lng": 2.355706,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Domino's 170 Avenue Jean Jaurès",
+   "adresse": "170 Avenue Jean Jaurès",
+   "cp": "75019",
+   "ville": "Paris",
+   "lat": 48.887461,
+   "lng": 2.388745,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Domino's 391 Rue des Pyrénées",
+   "adresse": "391 Rue des Pyrénées",
+   "cp": "75020",
+   "ville": "Paris",
+   "lat": 48.873735,
+   "lng": 2.387129,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Domino's 73 Rue d'Avron",
+   "adresse": "73 Rue d'Avron",
+   "cp": "75020",
+   "ville": "Paris",
+   "lat": 48.852431,
+   "lng": 2.403897,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Domino's 8 Rue Faustin Hélie",
+   "adresse": "8 Rue Faustin Hélie",
+   "cp": "75116",
+   "ville": "Paris",
+   "lat": 48.85949,
+   "lng": 2.276139,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "Domino's 1828 Lamar Avenue",
+   "adresse": "1828 Lamar Avenue",
+   "cp": "75460",
+   "ville": "Paris",
+   "lat": 33.661026,
+   "lng": -95.537415,
+   "source": "osm"
+  }
  ]
 }
