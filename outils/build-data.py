@@ -133,12 +133,17 @@ alertes = []
 
 
 def ajoute(ens, nom, kcal, prot, gluc, lip, poids=None, cat_src=None, extra=None):
-    if kcal is None or prot is None or kcal <= 0:
-        rejets.append((ens, nom, 'kcal ou proteines absentes'))
+    # Sans calories, un produit ne dit rien du tout : on l'ecarte.
+    # Sans proteines, il dit encore quelque chose (ce que ca coute), donc on le
+    # garde, mais marque : l'app ne s'en servira jamais comme alternative.
+    if kcal is None or kcal <= 0:
+        rejets.append((ens, nom, 'calories absentes'))
         return
     p = dict(id='%s-%s' % (ens[:4], slug(nom)), enseigne=ens, nom=nom.strip(),
              categorie=categorie(nom, cat_src), poids_g=nb(poids),
              kcal=nb(kcal), prot=nb(prot), gluc=nb(gluc), lip=nb(lip))
+    if p['prot'] is None:
+        p['partiel'] = True
     if extra:
         p.update(extra)
     produits.append(p)
@@ -222,7 +227,9 @@ with io.open(OUT, 'w', encoding='utf-8', newline='\n') as f:
     f.write('export const ADRESSES = %s;\n\n' % js(adresses))
     f.write('export const PRODUITS = %s;\n' % js(produits))
 
-print('produits publies :', len(produits))
+partiels = [p for p in produits if p.get('partiel')]
+print('produits publies :', len(produits),
+      '(dont %d sans proteines publiees)' % len(partiels))
 import collections
 for e, n in collections.Counter(p['enseigne'] for p in produits).most_common():
     print('   %-12s %3d' % (e, n))

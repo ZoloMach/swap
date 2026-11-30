@@ -886,5 +886,855 @@
    "lat": 48.873596,
    "lng": 2.303653
   }
+ ],
+ "mcdonalds": [
+  {
+   "nom": "McDonald's 10 Place de Clichy",
+   "adresse": "10 Place de Clichy",
+   "cp": "",
+   "ville": "",
+   "lat": 48.88353,
+   "lng": 2.32828,
+   "source": "osm"
+  },
+  {
+   "nom": "McDonald's 234 Avenue de Versailles",
+   "adresse": "234 Avenue de Versailles",
+   "cp": "",
+   "ville": "",
+   "lat": 48.838315,
+   "lng": 2.257823,
+   "source": "osm"
+  },
+  {
+   "nom": "McDonald's 65 Boulevard Saint-Michel",
+   "adresse": "65 Boulevard Saint-Michel",
+   "cp": "",
+   "ville": "",
+   "lat": 48.84711,
+   "lng": 2.341005,
+   "source": "osm"
+  },
+  {
+   "nom": "McDonald's Rue du Renard",
+   "adresse": "Rue du Renard",
+   "cp": "",
+   "ville": "Paris",
+   "lat": 48.857933,
+   "lng": 2.351487,
+   "source": "osm"
+  },
+  {
+   "nom": "McDonald's 1 Rue de l'Échelle",
+   "adresse": "1 Rue de l'Échelle",
+   "cp": "75001",
+   "ville": "Paris",
+   "lat": 48.863425,
+   "lng": 2.333698,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "McDonald's 11 Place du Carrousel",
+   "adresse": "11 Place du Carrousel",
+   "cp": "75001",
+   "ville": "Paris",
+   "lat": 48.862451,
+   "lng": 2.334758,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "McDonald's 116 Rue de Rivoli",
+   "adresse": "116 Rue de Rivoli",
+   "cp": "75001",
+   "ville": "Paris",
+   "lat": 48.859345,
+   "lng": 2.346111,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "McDonald's 14 Rue Berger",
+   "adresse": "14 Rue Berger",
+   "cp": "75001",
+   "ville": "Paris",
+   "lat": 48.861012,
+   "lng": 2.348219,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "McDonald's 17 Rue de l'Arc en Ciel",
+   "adresse": "17 Rue de l'Arc en Ciel",
+   "cp": "75001",
+   "ville": "Paris",
+   "lat": 48.861955,
+   "lng": 2.345887,
+   "source": "osm"
+  },
+  {
+   "nom": "McDonald's 2 Allée Blaise Cendrars",
+   "adresse": "2 Allée Blaise Cendrars",
+   "cp": "75001",
+   "ville": "Paris",
+   "lat": 48.862302,
+   "lng": 2.343892,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "McDonald's 7 Boulevard de la Madeleine",
+   "adresse": "7 Boulevard de la Madeleine",
+   "cp": "75001",
+   "ville": "Paris",
+   "lat": 48.869559,
+   "lng": 2.326985,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "McDonald's 141 Boulevard de Sébastopol",
+   "adresse": "141 Boulevard de Sébastopol",
+   "cp": "75002",
+   "ville": "Paris",
+   "lat": 48.869153,
+   "lng": 2.353897,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "McDonald's 23 Rue des Petits Carreaux",
+   "adresse": "23 Rue des Petits Carreaux",
+   "cp": "75002",
+   "ville": "Paris",
+   "lat": 48.867268,
+   "lng": 2.347157,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "McDonald's 19 Place de la République",
+   "adresse": "19 Place de la République",
+   "cp": "75003",
+   "ville": "Paris",
+   "lat": 48.867606,
+   "lng": 2.362361,
+   "source": "osm"
+  },
+  {
+   "nom": "McDonald's 2 Boulevard de l'Hôpital",
+   "adresse": "2 Boulevard de l'Hôpital",
+   "cp": "75005",
+   "ville": "Paris",
+   "lat": 48.843065,
+   "lng": 2.363704,
+   "source": "osm"
+  },
+  {
+   "nom": "McDonald's 55 Rue de la Harpe",
+   "adresse": "55 Rue de la Harpe",
+   "cp": "75005",
+   "ville": "Paris",
+   "lat": 48.85142,
+   "lng": 2.343755,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "McDonald's 167 Rue de Rennes",
+   "adresse": "167 Rue de Rennes",
+   "cp": "75006",
+   "ville": "Paris",
+   "lat": 48.844502,
+   "lng": 2.324733,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "McDonald's 119 Rue Saint-Lazare",
+   "adresse": "119 Rue Saint-Lazare",
+   "cp": "75008",
+   "ville": "Paris",
+   "lat": 48.875276,
+   "lng": 2.325579,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "McDonald's 140 Avenue des Champs Élysées",
+   "adresse": "140 Avenue des Champs Élysées",
+   "cp": "75008",
+   "ville": "Paris",
+   "lat": 48.87292,
+   "lng": 2.299097,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "McDonald's 2 Cour du Havre",
+   "adresse": "2 Cour du Havre",
+   "cp": "75008",
+   "ville": "Paris",
+   "lat": 48.876219,
+   "lng": 2.326464,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "McDonald's 82 Avenue des Champs Élysées",
+   "adresse": "82 Avenue des Champs Élysées",
+   "cp": "75008",
+   "ville": "Paris",
+   "lat": 48.871452,
+   "lng": 2.304102,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "McDonald's 1 Rue du Faubourg Poissonnière",
+   "adresse": "1 Rue du Faubourg Poissonnière",
+   "cp": "75009",
+   "ville": "Paris",
+   "lat": 48.870959,
+   "lng": 2.347719,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "McDonald's 20 Boulevard Montmartre",
+   "adresse": "20 Boulevard Montmartre",
+   "cp": "75009",
+   "ville": "Paris",
+   "lat": 48.872138,
+   "lng": 2.340269,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "McDonald's 34 Boulevard des Italiens",
+   "adresse": "34 Boulevard des Italiens",
+   "cp": "75009",
+   "ville": "Paris",
+   "lat": 48.871313,
+   "lng": 2.335084,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "McDonald's 38 Rue Cadet",
+   "adresse": "38 Rue Cadet",
+   "cp": "75009",
+   "ville": "Paris",
+   "lat": 48.876156,
+   "lng": 2.344161,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "McDonald's 73 Rue de Caumartin",
+   "adresse": "73 Rue de Caumartin",
+   "cp": "75009",
+   "ville": "Paris",
+   "lat": 48.875456,
+   "lng": 2.32838,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "McDonald's 92 Rue de Provence",
+   "adresse": "92 Rue de Provence",
+   "cp": "75009",
+   "ville": "Paris",
+   "lat": 48.874296,
+   "lng": 2.330016,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "M Originals",
+   "adresse": "145 Rue du Faubourg Saint-Martin",
+   "cp": "75010",
+   "ville": "Paris",
+   "lat": 48.876671,
+   "lng": 2.360307,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "McDonald's 29 Rue du Faubourg du Temple",
+   "adresse": "29 Rue du Faubourg du Temple",
+   "cp": "75010",
+   "ville": "Paris",
+   "lat": 48.868959,
+   "lng": 2.367679,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "McDonald's 4 Rue de Compiègne",
+   "adresse": "4 Rue de Compiègne",
+   "cp": "75010",
+   "ville": "Paris",
+   "lat": 48.879979,
+   "lng": 2.353805,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "McDonald's 84 Boulevard de Magenta",
+   "adresse": "84 Boulevard de Magenta",
+   "cp": "75010",
+   "ville": "Paris",
+   "lat": 48.876305,
+   "lng": 2.356371,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "McDonald's 1 Boulevard de Belleville",
+   "adresse": "1 Boulevard de Belleville",
+   "cp": "75011",
+   "ville": "Paris",
+   "lat": 48.867044,
+   "lng": 2.382423,
+   "source": "osm"
+  },
+  {
+   "nom": "McDonald's 134 Rue de la Roquette",
+   "adresse": "134 Rue de la Roquette",
+   "cp": "75011",
+   "ville": "Paris",
+   "lat": 48.857481,
+   "lng": 2.380283,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "McDonald's 4 Boulevard Richard Lenoir",
+   "adresse": "4 Boulevard Richard Lenoir",
+   "cp": "75011",
+   "ville": "Paris",
+   "lat": 48.854048,
+   "lng": 2.369996,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "McDonald's 88B Avenue Parmentier",
+   "adresse": "88B Avenue Parmentier",
+   "cp": "75011",
+   "ville": "Paris",
+   "lat": 48.86548,
+   "lng": 2.374746,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "McDonald's 116 Boulevard Diderot",
+   "adresse": "116 Boulevard Diderot",
+   "cp": "75012",
+   "ville": "Paris",
+   "lat": 48.847179,
+   "lng": 2.386684,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "McDonald's 282 Avenue Daumesnil",
+   "adresse": "282 Avenue Daumesnil",
+   "cp": "75012",
+   "ville": "Paris",
+   "lat": 48.835478,
+   "lng": 2.40608,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "McDonald's 80 Rue Traversière",
+   "adresse": "80 Rue Traversière",
+   "cp": "75012",
+   "ville": "Paris",
+   "lat": 48.851121,
+   "lng": 2.376231,
+   "source": "osm"
+  },
+  {
+   "nom": "McDonald's Originals",
+   "adresse": "19 Rue de Châlon",
+   "cp": "75012",
+   "ville": "Paris",
+   "lat": 48.84451,
+   "lng": 2.376039,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "McDonald's 11 Avenue de Choisy",
+   "adresse": "11 Avenue de Choisy",
+   "cp": "75013",
+   "ville": "Paris",
+   "lat": 48.82069,
+   "lng": 2.363939,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "McDonald's 2 Boulevard Arago",
+   "adresse": "2 Boulevard Arago",
+   "cp": "75013",
+   "ville": "Paris",
+   "lat": 48.836666,
+   "lng": 2.350696,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "McDonald's 211-213 Boulevard Vincent Auriol",
+   "adresse": "211-213 Boulevard Vincent Auriol",
+   "cp": "75013",
+   "ville": "",
+   "lat": 48.830722,
+   "lng": 2.356688,
+   "source": "osm"
+  },
+  {
+   "nom": "McDonald's 82 Avenue d'Italie",
+   "adresse": "82 Avenue d'Italie",
+   "cp": "75013",
+   "ville": "Paris",
+   "lat": 48.825995,
+   "lng": 2.357014,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "McDonald's 91 Rue de Tolbiac",
+   "adresse": "91 Rue de Tolbiac",
+   "cp": "75013",
+   "ville": "Paris",
+   "lat": 48.826927,
+   "lng": 2.366661,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "McDonald's 27 Rue du Départ",
+   "adresse": "27 Rue du Départ",
+   "cp": "75014",
+   "ville": "Paris",
+   "lat": 48.841578,
+   "lng": 2.322454,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "McDonald's 5 Avenue du Général Leclerc",
+   "adresse": "5 Avenue du Général Leclerc",
+   "cp": "75014",
+   "ville": "Paris",
+   "lat": 48.833201,
+   "lng": 2.331804,
+   "source": "osm"
+  },
+  {
+   "nom": "McDonald's 71 Avenue du Général Leclerc",
+   "adresse": "71 Avenue du Général Leclerc",
+   "cp": "75014",
+   "ville": "Paris",
+   "lat": 48.828399,
+   "lng": 2.327685,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "McDonald's 1 Rue du Commerce",
+   "adresse": "1 Rue du Commerce",
+   "cp": "75015",
+   "ville": "Paris",
+   "lat": 48.84884,
+   "lng": 2.297779,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "McDonald's 192 Rue de la Convention",
+   "adresse": "192 Rue de la Convention",
+   "cp": "75015",
+   "ville": "Paris",
+   "lat": 48.837467,
+   "lng": 2.295601,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "McDonald's 21 Boulevard de Vaugirard",
+   "adresse": "21 Boulevard de Vaugirard",
+   "cp": "75015",
+   "ville": "Paris",
+   "lat": 48.841306,
+   "lng": 2.318898,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "McDonald's 79 Rue Lecourbe",
+   "adresse": "79 Rue Lecourbe",
+   "cp": "75015",
+   "ville": "Paris",
+   "lat": 48.843167,
+   "lng": 2.304949,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "McDonald's Rue Linois",
+   "adresse": "Rue Linois",
+   "cp": "75015",
+   "ville": "",
+   "lat": 48.846906,
+   "lng": 2.285017,
+   "source": "osm"
+  },
+  {
+   "nom": "McDonald's 45 Rue de l'Annonciation",
+   "adresse": "45 Rue de l'Annonciation",
+   "cp": "75016",
+   "ville": "Paris",
+   "lat": 48.857612,
+   "lng": 2.277682,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "McDonald's 145 Avenue de Villiers",
+   "adresse": "145 Avenue de Villiers",
+   "cp": "75017",
+   "ville": "Paris",
+   "lat": 48.885445,
+   "lng": 2.292082,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "McDonald's 2 Rue Troyon",
+   "adresse": "2 Rue Troyon",
+   "cp": "75017",
+   "ville": "Paris",
+   "lat": 48.875599,
+   "lng": 2.296062,
+   "source": "osm"
+  },
+  {
+   "nom": "McDonald's 277 Boulevard Pereire",
+   "adresse": "277 Boulevard Pereire",
+   "cp": "75017",
+   "ville": "Paris",
+   "lat": 48.877682,
+   "lng": 2.284676,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "McDonald's 61 Avenue de Clichy",
+   "adresse": "61 Avenue de Clichy",
+   "cp": "75017",
+   "ville": "Paris",
+   "lat": 48.887523,
+   "lng": 2.325214,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "McDonald's 2 Rue d'Orsel",
+   "adresse": "2 Rue d'Orsel",
+   "cp": "75018",
+   "ville": "Paris",
+   "lat": 48.883963,
+   "lng": 2.346716,
+   "source": "osm"
+  },
+  {
+   "nom": "McDonald's 20 Boulevard de Clichy",
+   "adresse": "20 Boulevard de Clichy",
+   "cp": "75018",
+   "ville": "Paris",
+   "lat": 48.88256,
+   "lng": 2.337756,
+   "source": "osm"
+  },
+  {
+   "nom": "McDonald's 4 Place Albert Kahn",
+   "adresse": "4 Place Albert Kahn",
+   "cp": "75018",
+   "ville": "Paris",
+   "lat": 48.895943,
+   "lng": 2.346573,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "McDonald's 6 Rue de la Chapelle",
+   "adresse": "6 Rue de la Chapelle",
+   "cp": "75018",
+   "ville": "Paris",
+   "lat": 48.890612,
+   "lng": 2.360236,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "McDonald's 77 Boulevard Ornano",
+   "adresse": "77 Boulevard Ornano",
+   "cp": "75018",
+   "ville": "Paris",
+   "lat": 48.897258,
+   "lng": 2.344596,
+   "source": "osm"
+  },
+  {
+   "nom": "McDonald's 1 Avenue Simón Bolívar",
+   "adresse": "1 Avenue Simón Bolívar",
+   "cp": "75019",
+   "ville": "Paris",
+   "lat": 48.873835,
+   "lng": 2.384842,
+   "source": "osm"
+  },
+  {
+   "nom": "McDonald's 1 Boulevard Sérurier",
+   "adresse": "1 Boulevard Sérurier",
+   "cp": "75019",
+   "ville": "Paris",
+   "lat": 48.877229,
+   "lng": 2.406267,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "McDonald's 2 Avenue Secrétan",
+   "adresse": "2 Avenue Secrétan",
+   "cp": "75019",
+   "ville": "Paris",
+   "lat": 48.882231,
+   "lng": 2.370637,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "McDonald's 208 Avenue Jean Jaurès",
+   "adresse": "208 Avenue Jean Jaurès",
+   "cp": "75019",
+   "ville": "Paris",
+   "lat": 48.888521,
+   "lng": 2.392791,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "McDonald's 3 Allée Darius Milhaud",
+   "adresse": "3 Allée Darius Milhaud",
+   "cp": "75019",
+   "ville": "Paris",
+   "lat": 48.883318,
+   "lng": 2.385442,
+   "source": "osm"
+  },
+  {
+   "nom": "McDonald's 4 Terrasse du Parc",
+   "adresse": "4 Terrasse du Parc",
+   "cp": "75019",
+   "ville": "Paris",
+   "lat": 48.896621,
+   "lng": 2.387119,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "McDonald's 93 Avenue de Flandre",
+   "adresse": "93 Avenue de Flandre",
+   "cp": "75019",
+   "ville": "Paris",
+   "lat": 48.889835,
+   "lng": 2.375218,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "McDonald's 111 Cours de Vincennes",
+   "adresse": "111 Cours de Vincennes",
+   "cp": "75020",
+   "ville": "Paris",
+   "lat": 48.847475,
+   "lng": 2.410792,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "McDonald's 150 Rue d'Avron",
+   "adresse": "150 Rue d'Avron",
+   "cp": "75020",
+   "ville": "Paris",
+   "lat": 48.853343,
+   "lng": 2.410345,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "McDonald's 5 Place de la Porte de Bagnolet",
+   "adresse": "5 Place de la Porte de Bagnolet",
+   "cp": "75020",
+   "ville": "Paris",
+   "lat": 48.864649,
+   "lng": 2.408344,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "McDonald's 7 Place Gambetta",
+   "adresse": "7 Place Gambetta",
+   "cp": "75020",
+   "ville": "Paris",
+   "lat": 48.864759,
+   "lng": 2.397913,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "McDonald's 1 Place Jean Monnet",
+   "adresse": "1 Place Jean Monnet",
+   "cp": "75116",
+   "ville": "Paris",
+   "lat": 48.867843,
+   "lng": 2.281356,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "McDonald's 3825 Lamar Avenue",
+   "adresse": "3825 Lamar Avenue",
+   "cp": "75462",
+   "ville": "Paris",
+   "lat": 33.662289,
+   "lng": -95.50632,
+   "source": "osm"
+  }
+ ],
+ "kfc": [
+  {
+   "nom": "KFC 10 Place de Clichy",
+   "adresse": "10 Place de Clichy",
+   "cp": "",
+   "ville": "",
+   "lat": 48.883594,
+   "lng": 2.328396,
+   "source": "osm"
+  },
+  {
+   "nom": "KFC 1 Allée Jules Supervielle",
+   "adresse": "1 Allée Jules Supervielle",
+   "cp": "75001",
+   "ville": "Paris",
+   "lat": 48.862278,
+   "lng": 2.34448,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "KFC 31-35 Boulevard de Sébastopol",
+   "adresse": "31-35 Boulevard de Sébastopol",
+   "cp": "75001",
+   "ville": "Paris",
+   "lat": 48.860757,
+   "lng": 2.349172,
+   "source": "osm"
+  },
+  {
+   "nom": "KFC 21 Place de la République",
+   "adresse": "21 Place de la République",
+   "cp": "75003",
+   "ville": "Paris",
+   "lat": 48.867695,
+   "lng": 2.362218,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "KFC 5 Boulevard Beaumarchais",
+   "adresse": "5 Boulevard Beaumarchais",
+   "cp": "75004",
+   "ville": "Paris",
+   "lat": 48.854242,
+   "lng": 2.368554,
+   "source": "osm"
+  },
+  {
+   "nom": "KFC 35 Boulevard Saint-Michel",
+   "adresse": "35 Boulevard Saint-Michel",
+   "cp": "75005",
+   "ville": "Paris",
+   "lat": 48.849694,
+   "lng": 2.34256,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "KFC 117 Rue Saint-Lazare",
+   "adresse": "117 Rue Saint-Lazare",
+   "cp": "75008",
+   "ville": "Paris",
+   "lat": 48.875296,
+   "lng": 2.325758,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "KFC 20 Boulevard Montmartre",
+   "adresse": "20 Boulevard Montmartre",
+   "cp": "75009",
+   "ville": "",
+   "lat": 48.872078,
+   "lng": 2.340523,
+   "source": "osm"
+  },
+  {
+   "nom": "KFC 1 Rue d'Alsace",
+   "adresse": "1 Rue d'Alsace",
+   "cp": "75010",
+   "ville": "Paris",
+   "lat": 48.876523,
+   "lng": 2.35741,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "KFC 15 Rue de Dunkerque",
+   "adresse": "15 Rue de Dunkerque",
+   "cp": "75010",
+   "ville": "Paris",
+   "lat": 48.879552,
+   "lng": 2.356325,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "KFC Boulevard Saint-Denis",
+   "adresse": "Boulevard Saint-Denis",
+   "cp": "75010",
+   "ville": "Paris",
+   "lat": 48.869569,
+   "lng": 2.354069,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "KFC 211-213 Boulevard Vincent Auriol",
+   "adresse": "211-213 Boulevard Vincent Auriol",
+   "cp": "75013",
+   "ville": "",
+   "lat": 48.830771,
+   "lng": 2.356794,
+   "source": "osm"
+  },
+  {
+   "nom": "KFC 76 Avenue d'Italie",
+   "adresse": "76 Avenue d'Italie",
+   "cp": "75013",
+   "ville": "Paris",
+   "lat": 48.826285,
+   "lng": 2.356969,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "KFC 4 Avenue Jean Moulin",
+   "adresse": "4 Avenue Jean Moulin",
+   "cp": "75014",
+   "ville": "Paris",
+   "lat": 48.827741,
+   "lng": 2.326174,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "KFC 349 Rue de Vaugirard",
+   "adresse": "349 Rue de Vaugirard",
+   "cp": "75015",
+   "ville": "Paris",
+   "lat": 48.837025,
+   "lng": 2.296272,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "KFC 16 Boulevard de Clichy",
+   "adresse": "16 Boulevard de Clichy",
+   "cp": "75018",
+   "ville": "Paris",
+   "lat": 48.882505,
+   "lng": 2.338093,
+   "source": "osm"
+  },
+  {
+   "nom": "KFC 35 Boulevard Ney",
+   "adresse": "35 Boulevard Ney",
+   "cp": "75018",
+   "ville": "Paris",
+   "lat": 48.89774,
+   "lng": 2.344114,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "KFC 46 Place du Château Rouge",
+   "adresse": "46 Place du Château Rouge",
+   "cp": "75018",
+   "ville": "Paris",
+   "lat": 48.887223,
+   "lng": 2.349889,
+   "source": "osm+ban"
+  },
+  {
+   "nom": "KFC 152 Boulevard de Ménilmontant",
+   "adresse": "152 Boulevard de Ménilmontant",
+   "cp": "75020",
+   "ville": "Paris",
+   "lat": 48.867061,
+   "lng": 2.383616,
+   "source": "osm+ban"
+  }
  ]
 }

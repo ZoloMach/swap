@@ -20,7 +20,15 @@ Trois niveaux de fiabilité :
 |---|---|---|
 | `officiel` | table nutritionnelle publiée par l'enseigne | oui |
 | `affiche` | macros affichées par le restaurant sur sa carte | oui, avec badge |
+| `partiel` | l'enseigne ne publie que les calories | oui, marqué, jamais conseillé |
 | `estime` | reconstitué, photo, base communautaire | **non, jamais** |
+
+Le niveau `partiel` est arrivé parce que beaucoup d'enseignes publient les
+calories sans les protéines. Ces produits entrent dans la base : ils disent
+encore ce que ça coûte. Mais ils ne sont **jamais** proposés comme alternative,
+ne comptent pas dans le classement protéines et portent toujours la mention
+« ne publie que les calories ». Promettre un gain de protéines qu'on n'a pas
+mesuré, ce serait exactement ce qu'on refuse.
 
 Un produit dont les macros ne sont pas publiées n'entre pas dans l'app. C'est
 la seule chose qui nous distingue des bases communautaires où un tiers des
@@ -98,7 +106,7 @@ rien dire.
 | McDonald's | 31 | brochure nutritionnelle 2025 (PDF) | kcal produit = kcal/100 g x poids |
 | KFC | 9 | fiches produit kfc.fr | chaque ligne du tableau doit donner le même poids |
 
-**110 adresses en Île-de-France**, relevées sur les sites des enseignes, avec
+**204 adresses**, relevées sur les sites des enseignes, avec
 leurs coordonnées.
 
 | Enseigne | Adresses | Relevées depuis |
@@ -107,8 +115,8 @@ leurs coordonnées.
 | Pokawa | 32 | fiches restaurant pokawa.com (données structurées) |
 | Burger King | 29 | fiches restaurant burgerking.fr (données structurées) |
 | EXKi | 14 | liste des magasins exki.com |
-| McDonald's | 0 | **pas obtenable**, voir plus bas |
-| KFC | 0 | **pas obtenable**, voir plus bas |
+| McDonald's | 75 | OpenStreetMap + Base Adresse Nationale |
+| KFC | 19 | OpenStreetMap + Base Adresse Nationale |
 
 Le filtre par enseigne agit sur les deux listes en même temps : choisir Pokawa
 affiche ses 52 produits et ses 32 adresses, et rien d'autre.
@@ -151,20 +159,28 @@ Le but n'est pas d'avoir beaucoup de produits, c'est de n'en avoir aucun de faux
 - **Partout** : un produit sans protéines publiées, ou à zéro calorie, n'entre
   pas dans le classement.
 
-### Les deux listes d'adresses qu'on n'a pas pu lire
+### Les adresses qu'on ne pouvait pas lire, et comment on les a eues
 
-Pas un oubli, un échec assumé et affiché à l'écran :
+`restaurants.mcdonalds.fr` est protégé par DataDome et bloque autant les
+requêtes directes que le navigateur. Le site de KFC ne rend que son menu de
+navigation sous protection anti-robot. Leurs listes de restaurants sont donc
+inaccessibles.
 
-- **McDonald's** : `restaurants.mcdonalds.fr` est protégé par DataDome, qui
-  bloque aussi bien les requêtes directes que le navigateur. La page
-  `mcdonalds.fr/restaurants` se charge mais ne contient qu'une carte interactive,
-  sans liste ni données structurées à lire.
-- **KFC** : les 14 URL de restaurants parisiens sont bien dans leur plan de site,
-  mais les pages ne rendent que le menu de navigation et le pied de page tant
-  que la protection anti-robot est active.
+On est passé par deux sources publiques, pour la géographie seulement :
 
-Leurs macros, elles, sont dans l'app. Ce sont seulement leurs adresses qui
-manquent, et l'app le dit plutôt que d'inventer des points sur une carte.
+1. **OpenStreetMap**, via l'API Overpass, donne les enseignes de Paris avec
+   leurs coordonnées. C'est une carte ouverte tenue par des contributeurs, pas
+   la liste officielle de l'enseigne. Pour des macros, on n'en voudrait pas.
+   Pour un point sur une carte, c'est vérifiable, c'est déjà le fond de carte
+   de l'app, et une adresse fausse se voit tout de suite sur le terrain.
+2. **La Base Adresse Nationale** (`api-adresse.data.gouv.fr`), le fichier
+   officiel des adresses françaises, complète la rue quand OpenStreetMap n'a
+   que des coordonnées. Seuls 19 McDonald's sur 82 avaient une rue ; la BAN en
+   a rendu 75. Au-delà de 40 m entre le point et l'adresse trouvée, on écarte
+   plutôt que de trancher : 4 McDonald's sont tombés là-dedans.
+
+Quand on a la liste officielle de l'enseigne (Burger King, Pokawa, EXKi,
+Cojean), elle gagne toujours. OpenStreetMap ne sert que là où on n'a rien.
 
 ## Coût de fonctionnement
 
@@ -280,6 +296,7 @@ vendor/leaflet.js          Leaflet 1.9.4, servi depuis le projet
 vendor/leaflet.css         idem
 outils/build-data.py       fusionne les sources en data.js
 outils/build-adresses.py   fusionne les adresses, filtre l'Île-de-France
+outils/build-adresses-osm.py  McDonald's et KFC, via OpenStreetMap + BAN
 outils/parse-mcdo.py       McDonald's, depuis la brochure PDF officielle
 outils/parse_bk.py         Burger King, depuis les fiches produit
 outils/parse_cojean.py     Cojean
@@ -298,8 +315,13 @@ douces, mode sombre écrit dès le départ.
 
 ## Ce qui reste à faire
 
-- [ ] Les adresses McDonald's et KFC : leurs sites bloquent la lecture
-      automatique, il faudra une autre source ou un relevé à la main
+- [ ] **La grande base** : OpenStreetMap recense 14 845 lieux de restauration
+      à Paris, dont 735 appartenant à 154 enseignes identifiées. C'est la
+      feuille de route : voir lesquelles publient leurs macros, dans l'ordre
+      de leur présence réelle dans la rue
+- [ ] Les plats dont seul le poids de viande est annoncé (Hippopotamus et
+      compagnie) : calculer les protéines depuis la table Ciqual de l'ANSES,
+      publier la viande seule et jamais un total de plat sous-estimé
 - [ ] Le reste de la carte KFC : leur site coupe les requêtes, il faut y
       retourner lentement
 - [ ] Starbucks France : les valeurs existent sur starbucks.fr mais ne sont

@@ -517,3 +517,9 @@ main { max-width: 560px; margin: 0 auto; padding: 18px; }
   font-size: 12px; line-height: 1.5;
 }
 [data-theme="dark"] .horsligne { background: rgba(226,85,99,.12); }
+
+
+.macro.partiel {
+  color: var(--warning); font-weight: 600;
+}
+.trouve .partiel, .plat .partiel { color: var(--warning); }

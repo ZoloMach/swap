@@ -53,6 +53,11 @@ function objectifs(p) {
 /* ── Utilitaires produits ─────────────────────────────────────────────── */
 
 const densite = (p) => (p.prot / p.kcal) * 100;          // g de proteines pour 100 kcal
+
+// Un produit « partiel » n'a que ses calories de publiees. Il reste utile pour
+// dire ce qu'on allait manger, mais il ne peut jamais etre propose comme
+// meilleur choix : on ne promet pas un gain de proteines qu'on n'a pas mesure.
+const complet = (p) => p.prot !== null && p.prot !== undefined;
 const sansAccent = (s) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
 const fmt = (n) => (n === null || n === undefined ? '—'
   : Number.isInteger(n) ? n : n.toFixed(1).replace('.', ','));
@@ -118,6 +123,9 @@ const KCAL_PAR_G_PROT = 20;
 
 function scoreSwap(depart, cible) {
   const kcalEconomisees = depart.kcal - cible.kcal;
+  // Depart sans proteines publiees : on ne peut comparer que les calories, et
+  // on prefere quand meme ce qui en apporte le plus pour le meme prix.
+  if (!complet(depart)) return kcalEconomisees + cible.prot * KCAL_PAR_G_PROT * 0.5;
   const protPerdues = Math.max(0, depart.prot - cible.prot);
   return kcalEconomisees - protPerdues * KCAL_PAR_G_PROT;
 }
@@ -126,6 +134,7 @@ function alternatives(p, { memeEnseigne, combien = 3 }) {
   const r = reste();
   return PRODUITS
     .filter(mangeable)
+    .filter(complet)
     .filter((x) => x.id !== p.id)
     .filter((x) => (memeEnseigne ? x.enseigne === p.enseigne : x.enseigne !== p.enseigne))
     .filter((x) => x.kcal < p.kcal - 20)
@@ -138,6 +147,13 @@ function alternatives(p, { memeEnseigne, combien = 3 }) {
 /* ── Rendu : le swap ──────────────────────────────────────────────────── */
 
 function ligneMacros(p) {
+  if (!complet(p)) {
+    return `<div class="macros">
+      <span class="macro"><b>${Math.round(p.kcal)}</b> kcal</span>
+      ${p.poids_g ? `<span class="macro">${Math.round(p.poids_g)} g</span>` : ''}
+      <span class="macro partiel">${ENSEIGNES[p.enseigne].nom} ne publie que les calories</span>
+    </div>`;
+  }
   return `<div class="macros">
     <span class="macro"><b>${Math.round(p.kcal)}</b> kcal</span>
     <span class="macro"><b>${fmt(p.prot)}</b> g protéines</span>
@@ -154,8 +170,9 @@ function pastille(cle) {
 
 function blocAlt(a, { depart, meilleur }) {
   const dk = Math.round(a.produit.kcal - depart.kcal);
-  const dp = +(a.produit.prot - depart.prot).toFixed(1);
-  const classDp = dp > 0 ? 'good' : dp < 0 ? 'bad' : 'flat';
+  // Si le depart n'a pas de proteines publiees, on ne peut pas annoncer d'ecart.
+  const dp = complet(depart) ? +(a.produit.prot - depart.prot).toFixed(1) : null;
+  const classDp = dp === null ? 'flat' : dp > 0 ? 'good' : dp < 0 ? 'bad' : 'flat';
   const r = reste();
   // Quand on sait où il est, une alternative d'une autre enseigne annonce le
   // comptoir le plus proche : sinon « va chez Pokawa » ne veut rien dire.
@@ -177,7 +194,9 @@ function blocAlt(a, { depart, meilleur }) {
     </div>
     <div class="deltas">
       <span class="delta good">${dk} kcal</span>
-      <span class="delta ${classDp}">${dp > 0 ? '+' : ''}${fmt(dp)} g protéines</span>
+      <span class="delta ${classDp}">${dp === null
+        ? `${fmt(a.produit.prot)} g protéines`
+        : `${dp > 0 ? '+' : ''}${fmt(dp)} g protéines`}</span>
     </div>
     ${ligneMacros(a.produit)}
     ${fit}
@@ -202,9 +221,9 @@ function rendreSwap() {
     <span class="depart-lab">Tu allais prendre</span>
     <div class="depart-nom">${choisi.nom} ${pastille(choisi.enseigne)}</div>
     ${ligneMacros(choisi)}
-    <div class="macros" style="margin-top:6px">
+    ${complet(choisi) ? `<div class="macros" style="margin-top:6px">
       <span class="macro">Rendement : <b>${d.toFixed(1).replace('.', ',')}</b> g de protéines pour 100 kcal</span>
-    </div>
+    </div>` : ''}
   </div>`;
 
   const ici = alternatives(choisi, { memeEnseigne: true });
@@ -242,6 +261,7 @@ function selectionEnseigne() {
 function rendreClassement() {
   const r = reste();
   const liste = selectionEnseigne()
+    .filter(complet)
     .filter((p) => filtre === 'tout' || p.categorie === filtre)
     .sort((a, b) => densite(b) - densite(a));
 
@@ -328,7 +348,7 @@ function rendreTrouves() {
   box.innerHTML = res.length
     ? res.map((p) => `<button class="trouve" data-id="${p.id}" type="button">
          <span>${p.nom} ${pastille(p.enseigne)}</span>
-         <small>${Math.round(p.kcal)} kcal · ${fmt(p.prot)} g P</small>
+         <small>${Math.round(p.kcal)} kcal${complet(p) ? ` · ${fmt(p.prot)} g P` : ' · protéines non publiées'}</small>
        </button>`).join('')
     : `<div class="vide">Rien sous ce nom. Un produit dont les macros ne sont pas
        publiées n'entre pas dans l'app : c'est la règle.</div>`;
@@ -483,7 +503,7 @@ function quoiPrendreIci(cle, combien) {
     .map((p) => ({ p, rentre: r ? p.kcal <= r.kcal : null }))
     .sort((x, y) => (y.rentre === true) - (x.rentre === true) || densite(y.p) - densite(x.p));
 
-  const carte = PRODUITS.filter(mangeable).filter((p) => p.enseigne === cle);
+  const carte = PRODUITS.filter(mangeable).filter(complet).filter((p) => p.enseigne === cle);
   const repas = carte.filter((p) => !PAS_UN_REPAS.has(p.categorie) && p.kcal >= KCAL_REPAS_MIN);
   // Si l'enseigne ne vend rien d'assez consistant, on ne bloque pas : on reprend
   // sa carte telle qu'elle est, sans rien inventer.
