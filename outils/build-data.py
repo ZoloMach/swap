@@ -29,10 +29,14 @@ SOURCES = {
         url='https://www.burgerking.fr', verifie_le=AUJ,
         controle="donnees structurees de la page recoupees avec le tableau affiche"),
     'kfc': dict(
-        enseigne='KFC', niveau='officiel',
-        document='Fiches produit kfc.fr, tableau "Valeurs nutritionnelles"',
-        url='https://www.kfc.fr', verifie_le=AUJ,
-        controle="chaque ligne du tableau doit donner le meme poids de portion"),
+        enseigne='KFC', niveau='officiel',  # table servie par leur carte
+        document='Table nutritionnelle complete servie par la carte kfc.fr,'
+                 ' pour 100 g et par portion',
+        url='https://www.kfc.fr/notre-carte', verifie_le=AUJ,
+        controle="les calories, les proteines, les glucides et les lipides doivent tous"
+                 " donner le meme poids de portion (8 %), rapport kJ/kcal a 4,184 sur les"
+                 " deux colonnes, recoupement energie/macros (4-4-9), et un grand format"
+                 " doit peser plus que le petit qu il contient"),
     'cojean': dict(
         enseigne='Cojean', niveau='officiel',
         document='Fiches produit cojean.fr, tableau pour 100 g et par portion',
@@ -69,10 +73,14 @@ SOURCES = {
                  " ecartee, et une Large doit peser plus qu'une Medium"),
     'starbucks': dict(
         enseigne='Starbucks', niveau='officiel',
-        document='Brochure "Food Nutritional Information" Starbucks France, edition Holiday 2026',
-        url='https://www.starbucks.fr/nutrition', verifie_le=AUJ,
-        controle='valeurs /100 g x poids de portion publie, rapport kJ/kcal a 4,184'
-                 ' et recoupement energie/macros (4-4-9)'),
+        document='Brochure "Food Nutritional Information" Starbucks France (Holiday 2026)'
+                 ' pour la nourriture, carte starbucks.fr pour les boissons',
+        url='https://www.starbucks.fr/menu', verifie_le=AUJ,
+        controle='nourriture : valeurs /100 g x poids de portion publie, rapport kJ/kcal'
+                 ' a 4,184 et recoupement energie/macros (4-4-9). Boissons : leur tableau'
+                 ' est lu de deux facons, directe et decalee d un cran, et une seule doit'
+                 ' tenir ; dans une famille, un grand gobelet ne peut pas faire moins de'
+                 ' calories qu un petit'),
     'pokawa': dict(
         enseigne='Pokawa', niveau='officiel',
         document='Carte pokawa.com, calories et macros par recette',
@@ -114,7 +122,8 @@ REGLES = [
                         r'|dessert|chausson|beignet|pastel de nata|canelé|mousse|yaourt|fromage blanc'
                         r'|riz au lait|perle de chia|salade de fruits|compote|pompote|danonino|açaï|acai'
                         r'|delice|délice|energy ball|banana bread|skyr|flute|flûte|scone|chocolat'
-                        r'|king fusion'),
+                        r'|king fusion|naan au nutella|brookie|chamallow|mochi'
+                        r'|pom.potes|ultimate'),
     ('petit-dejeuner', r'mcmuffin|croissant|pain au chocolat|brioche|petit-dejeuner|petit déjeuner'
                         r'|egg bun|oeufs brouill|œufs brouill|granola|porridge|bagel|petit pain'),
     ('salade',          r'salade|salad\b|caesar|césar'),
@@ -122,16 +131,19 @@ REGLES = [
     ('poisson',         r'fish|poisson|saumon|thon|crevette|filet-o|big fish'),
     ('burger',          r'burger|whopper|big mac|big king|big tasty|royal|cheeseburger|hamburger|steakhouse'
                         r'|big arch|mcextreme|\bcbk\b|\bbbk\b|le 280|le cbo|master'
-                        r'|double cheese bacon|king bacon|tortilla cheese'),
+                        r'|double cheese bacon|king bacon|tortilla cheese'
+                        r'|legends|double stacker|double down|texas grilled|original cheese'
+                        r'|kentucky bbq'),
     ('poulet',          r'poulet|chicken|nugget|tender|wings|krunch|krunchy|crispy|colonel|boxmaster'
                         r'|tower|chili cheese|veggie'),
     ('sandwich',        r'sandwich|wrap|banh mi|toast|panini|croque|hot dog|cheese dog|^blt$'
-                        r'|bacon dog|blt|grilled cheese'),
+                        r'|bacon dog|\bblt\b|grilled cheese|hot-dog|tacos'),
     ('pizza',           r'\bpizza|slizza|calzone|margherita'),
     ('plat',            r'soupe|lasagne|quiche|pâtes|pasta|risotto|barlisotto|polenta|empanada'
                         r'|feuilleté|cacio e pepe|curry|spaghetti|soba|tabloul|taboul|rigatoni|bufala'),
     ('accompagnement',  r'frite|fries|potatoes|chips|cobette|salade verte|p’tit|p\'tit|concombre'
-                        r'|tomates|amandes|cajou|bonbon|snack|itwist|side|onion rings|king carotte'),
+                        r'|tomates|amandes|cajou|bonbon|snack|itwist|side|onion rings|king carotte'
+                        r'|crousti|creamy cheetos|rostis|r.stis'),
 ]
 
 
@@ -244,6 +256,11 @@ for r in jload('dominos.json'):
 for r in jload('starbucks.json'):
     ajoute('starbucks', r['nom'], r['kcal'], r['prot'], r['gluc'], r['lip'],
            r['poids'], r['cat'])
+
+# ── Starbucks, les boissons (par portion, depuis leur carte ; pas de poids) ─
+for r in jload('starbucks-boissons.json'):
+    ajoute('starbucks', r['nom'], r['kcal'], r['prot'], r['gluc'], r['lip'],
+           None, r['cat'])
 
 # ── Pret A Manger (rayon donne par la fiche, poids calcule donc non publie) ─
 for r in jload('pret.json'):

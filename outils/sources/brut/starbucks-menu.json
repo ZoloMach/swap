@@ -1,0 +1,3660 @@
+{
+ "source": "carte starbucks.fr, fiches produit de leur interface de commande",
+ "releve_le": "2026-12-01",
+ "produits": [
+  {
+   "id": "151325",
+   "titre": "TeavanaTM - Iced Matcha Green Tea Latte",
+   "interne": "FRA GR Iced Matcha Green Tea Latte MOP",
+   "nutrition": {
+    "carbohydrates": "10,9g",
+    "saturatedFat": "12,1g",
+    "fiber": "8,8g",
+    "salt": "77,70g",
+    "energy2": "4Kcal",
+    "energy1": "122KJ",
+    "protein": "0,2g",
+    "fat": "2,5g",
+    "fibre": "8,8g",
+    "sugar": "1,3g",
+    "servingSize": "Grande"
+   }
+  },
+  {
+   "id": "151575",
+   "titre": "Blonde Espresso Roast Capsules",
+   "interne": "FRA BLONDE CLUSTER S8 MOP",
+   "nutrition": {}
+  },
+  {
+   "id": "151707",
+   "titre": "TeavanaTM - English Breakfast Tea",
+   "interne": "FRA GR ENG BRKFST TEA MOP",
+   "nutrition": {
+    "carbohydrates": "0,0g",
+    "saturatedFat": "0,0g",
+    "fiber": "0,8g",
+    "salt": "1,20g",
+    "energy2": "0Kcal",
+    "energy1": "5KJ",
+    "protein": "0,0g",
+    "fat": "0,0g",
+    "fibre": "0,8g",
+    "sugar": "0,0g",
+    "servingSize": "Grande"
+   }
+  },
+  {
+   "id": "151781",
+   "titre": "Frappuccino<sup>®</sup> - Crème Caramel",
+   "interne": "FRA GR Caramel Crm Frappuccino MOP",
+   "nutrition": {
+    "carbohydrates": "40,2g",
+    "saturatedFat": "41,4g",
+    "fiber": "5,7g",
+    "salt": "0,00g",
+    "energy2": "18Kcal",
+    "energy1": "358KJ",
+    "protein": "0,6g",
+    "fat": "13,0g",
+    "fibre": "5,7g",
+    "sugar": "0,0g",
+    "servingSize": "Grande"
+   }
+  },
+  {
+   "id": "152043",
+   "titre": "Pièce en Chocolat",
+   "interne": "FRA Starbucks Gold Coin MOP",
+   "nutrition": {
+    "carbohydrates": "60,0g",
+    "saturatedFat": "16,6g",
+    "fiber": "3,0g",
+    "salt": "0,12g",
+    "energy2": "521Kcal",
+    "energy1": "2180KJ",
+    "protein": "6,1g",
+    "fat": "28,0g",
+    "fibre": "3,0g",
+    "sugar": "59,0g"
+   }
+  },
+  {
+   "id": "152121",
+   "titre": "TeavanaTM - Iced Chai Tea Latte",
+   "interne": "FRA GR Iced Chai Tea Latte MOP",
+   "nutrition": {
+    "carbohydrates": "29,2g",
+    "saturatedFat": "29,3g",
+    "fiber": "7,4g",
+    "salt": "52,40g",
+    "energy2": "3Kcal",
+    "energy1": "180KJ",
+    "protein": "0,2g",
+    "fat": "3,5g",
+    "fibre": "7,4g",
+    "sugar": "0,3g",
+    "servingSize": "Grande"
+   }
+  },
+  {
+   "id": "152233",
+   "titre": "Frappuccino<sup>®</sup> - Crème Chocolat",
+   "interne": "FRA GR CHOC CRM FRAPP MOP",
+   "nutrition": {
+    "carbohydrates": "36,9g",
+    "saturatedFat": "38,2g",
+    "fiber": "7,1g",
+    "salt": "0,00g",
+    "energy2": "18Kcal",
+    "energy1": "346KJ",
+    "protein": "0,5g",
+    "fat": "12,5g",
+    "fibre": "7,1g",
+    "sugar": "1,1g",
+    "servingSize": "Grande"
+   }
+  },
+  {
+   "id": "152337",
+   "titre": "Café Filtre",
+   "interne": "FRA GR COW FILTER MOP",
+   "nutrition": {
+    "carbohydrates": "0,4g",
+    "saturatedFat": "2,6g",
+    "fiber": "1,3g",
+    "salt": "254,60g",
+    "energy2": "1Kcal",
+    "energy1": "31KJ",
+    "protein": "0,0g",
+    "fat": "0,4g",
+    "fibre": "1,3g",
+    "sugar": "2,2g",
+    "servingSize": "Grande"
+   }
+  },
+  {
+   "id": "152347",
+   "titre": "Chocolat Viennois Classique Glacé",
+   "interne": "FRA GR Iced Classic Hot Chocolate MOP",
+   "nutrition": {
+    "carbohydrates": "34,1g",
+    "saturatedFat": "35,6g",
+    "fiber": "13,1g",
+    "salt": "0,00g",
+    "energy2": "18Kcal",
+    "energy1": "366KJ",
+    "protein": "0,3g",
+    "fat": "14,2g",
+    "fibre": "13,1g",
+    "sugar": "2,7g",
+    "servingSize": "Grande"
+   }
+  },
+  {
+   "id": "152367",
+   "titre": "Colombia Capsules",
+   "interne": "FRA COLOMBIA CLUSTER S8 MOP",
+   "nutrition": {}
+  },
+  {
+   "id": "152437",
+   "titre": "Espresso Roast Capsules",
+   "interne": "FRA ESPRESSO CLUSTER S8 MOP",
+   "nutrition": {}
+  },
+  {
+   "id": "152483",
+   "titre": "Pike Place<sup>®</sup> Roast Capsules",
+   "interne": "FRA PIKE PLACE CLUSTER S8 MOP",
+   "nutrition": {}
+  },
+  {
+   "id": "152509",
+   "titre": "Espresso Roast Decaf Capsules",
+   "interne": "FRA DECAF ESPRESSO CLUSTER S8 MOP",
+   "nutrition": {}
+  },
+  {
+   "id": "152609",
+   "titre": "TeavanaTM - Earl Grey Tea",
+   "interne": "FRA GR EARL GREY TEA MOP",
+   "nutrition": {
+    "carbohydrates": "0,0g",
+    "saturatedFat": "0,0g",
+    "fiber": "0,7g",
+    "salt": "1,10g",
+    "energy2": "0Kcal",
+    "energy1": "4KJ",
+    "protein": "0,0g",
+    "fat": "0,0g",
+    "fibre": "0,7g",
+    "sugar": "0,0g",
+    "servingSize": "Grande"
+   }
+  },
+  {
+   "id": "152731",
+   "titre": "Frappuccino<sup>®</sup> - Vanille",
+   "interne": "FRA GR VANILLA  CRM FR MOP",
+   "nutrition": {
+    "carbohydrates": "33,5g",
+    "saturatedFat": "34,3g",
+    "fiber": "5,5g",
+    "salt": "0,00g",
+    "energy2": "17Kcal",
+    "energy1": "312KJ",
+    "protein": "0,5g",
+    "fat": "11,9g",
+    "fibre": "5,5g",
+    "sugar": "0,0g",
+    "servingSize": "Grande"
+   }
+  },
+  {
+   "id": "152759",
+   "titre": "TeavanaTM - Matcha Green Tea Latte",
+   "interne": "FRA GR Matcha Green Tea Latte MOP",
+   "nutrition": {
+    "carbohydrates": "12,7g",
+    "saturatedFat": "13,6g",
+    "fiber": "10,0g",
+    "salt": "52,50g",
+    "energy2": "4Kcal",
+    "energy1": "137KJ",
+    "protein": "0,2g",
+    "fat": "3,0g",
+    "fibre": "10,0g",
+    "sugar": "0,9g",
+    "servingSize": "Grande"
+   }
+  },
+  {
+   "id": "152791",
+   "titre": "TeavanaTM - Chai Tea Latte",
+   "interne": "FRA GR Chai Tea Latte MOP",
+   "nutrition": {
+    "carbohydrates": "29,3g",
+    "saturatedFat": "29,4g",
+    "fiber": "7,4g",
+    "salt": "52,40g",
+    "energy2": "3Kcal",
+    "energy1": "181KJ",
+    "protein": "0,2g",
+    "fat": "3,6g",
+    "fibre": "7,4g",
+    "sugar": "0,3g",
+    "servingSize": "Grande"
+   }
+  },
+  {
+   "id": "153171",
+   "titre": "TeavanaTM - Emperor's Cloud Mist Tea",
+   "interne": "FRA GR EMPEROR CL MI MOP",
+   "nutrition": {
+    "carbohydrates": "0,0g",
+    "saturatedFat": "0,0g",
+    "fiber": "0,6g",
+    "salt": "0,90g",
+    "energy2": "0Kcal",
+    "energy1": "4KJ",
+    "protein": "0,0g",
+    "fat": "0,0g",
+    "fibre": "0,6g",
+    "sugar": "0,0g",
+    "servingSize": "Grande"
+   }
+  },
+  {
+   "id": "153203",
+   "titre": "Chocolat Viennois Classique",
+   "interne": "FRA GR CLASSIC HOT CHOCOLATE MOP",
+   "nutrition": {
+    "carbohydrates": "34,0g",
+    "saturatedFat": "35,4g",
+    "fiber": "13,9g",
+    "salt": "0,00g",
+    "energy2": "12Kcal",
+    "energy1": "311KJ",
+    "protein": "0,3g",
+    "fat": "9,8g",
+    "fibre": "13,9g",
+    "sugar": "2,7g",
+    "servingSize": "Grande"
+   }
+  },
+  {
+   "id": "153319",
+   "titre": "Frappuccino<sup>®</sup> - Cookie & Cream",
+   "interne": "FRA GR COOKIES & CREAM FRAPPUCCINO MOP",
+   "nutrition": {
+    "carbohydrates": "36,4g",
+    "saturatedFat": "43,0g",
+    "fiber": "7,1g",
+    "salt": "0,00g",
+    "energy2": "20Kcal",
+    "energy1": "387KJ",
+    "protein": "0,7g",
+    "fat": "14,1g",
+    "fibre": "7,1g",
+    "sugar": "0,4g",
+    "servingSize": "Grande"
+   }
+  },
+  {
+   "id": "154367",
+   "titre": "Vittel 750 ml",
+   "interne": "FRA Vittel 75cl MOP",
+   "nutrition": {}
+  },
+  {
+   "id": "154373",
+   "titre": "Fairtrade Espresso",
+   "interne": "FRA ESP 250G WB WE 12/CS ESPRESSO MOP",
+   "nutrition": {}
+  },
+  {
+   "id": "154461",
+   "titre": "Cinnamon Roll Cuit sur place",
+   "interne": "FRA Cinnamon Roll MOP",
+   "nutrition": {
+    "carbohydrates": "57,0g",
+    "saturatedFat": "6,7g",
+    "fiber": "2,0g",
+    "salt": "0,88g",
+    "energy2": "384Kcal",
+    "energy1": "1617KJ",
+    "protein": "5,9g",
+    "fat": "14,6g",
+    "fibre": "2,0g",
+    "sugar": "28,7g"
+   }
+  },
+  {
+   "id": "154503",
+   "titre": "Toastie 5 Fromages",
+   "interne": "FRA Five Cheese Toastie MOP",
+   "nutrition": {
+    "carbohydrates": "25,4g",
+    "saturatedFat": "9,6g",
+    "fiber": "0,0g",
+    "salt": "1,86g",
+    "energy2": "375Kcal",
+    "energy1": "1570KJ",
+    "protein": "17,7g",
+    "fat": "16,1g",
+    "fibre": "0,0g",
+    "sugar": "3,3g"
+   }
+  },
+  {
+   "id": "154507",
+   "titre": "Toastie Jambon Fromage",
+   "interne": "FRA Ham & Cheese Toastie MOP",
+   "nutrition": {
+    "carbohydrates": "25,2g",
+    "saturatedFat": "9,6g",
+    "fiber": "0,0g",
+    "salt": "2,40g",
+    "energy2": "401Kcal",
+    "energy1": "1676KJ",
+    "protein": "23,7g",
+    "fat": "16,5g",
+    "fibre": "0,0g",
+    "sugar": "3,5g"
+   }
+  },
+  {
+   "id": "154535",
+   "titre": "Fairtrade Espresso Decaf",
+   "interne": "FRA DES 250G WB WE12/CS DCF ESPRES MOP",
+   "nutrition": {}
+  },
+  {
+   "id": "154553",
+   "titre": "16Oz YAH France Tumbler",
+   "interne": "FRA 16OZ YAH France Tumbler MOP",
+   "nutrition": {}
+  },
+  {
+   "id": "154591",
+   "titre": "Sugar Donut",
+   "interne": "FRA Sugar Donut MOP",
+   "nutrition": {
+    "carbohydrates": "45,0g",
+    "saturatedFat": "12,0g",
+    "fiber": "1,0g",
+    "salt": "0,64g",
+    "energy2": "450Kcal",
+    "energy1": "1839KJ",
+    "protein": "6,2g",
+    "fat": "26,0g",
+    "fibre": "1,0g",
+    "sugar": "15,0g",
+    "servingSize": "1839"
+   }
+  },
+  {
+   "id": "154685",
+   "titre": "Sandwich Poulet & Cheddar",
+   "interne": "FRA Sandwich Poulet & Cheddar MOP",
+   "nutrition": {
+    "fat": "16,0g",
+    "salt": "1,66g",
+    "sugar": "1,0g",
+    "energy1": "1194KJ",
+    "energy2": "286Kcal",
+    "protein": "11,8g",
+    "saturatedFat": "4,0g",
+    "carbohydrates": "24,0g"
+   }
+  },
+  {
+   "id": "154699",
+   "titre": "Brownie au Chocolat",
+   "interne": "FRA Brownie Chocolat Display MOP",
+   "nutrition": {
+    "carbohydrates": "30,1g",
+    "saturatedFat": "12,0g",
+    "fiber": "2,2g",
+    "salt": "0,36g",
+    "energy2": "338Kcal",
+    "energy1": "1407KJ",
+    "protein": "4,6g",
+    "fat": "21,6g",
+    "fibre": "2,2g",
+    "sugar": "26,6g"
+   }
+  },
+  {
+   "id": "154705",
+   "titre": "Sandwich Tomates & Mozzarella ",
+   "interne": "FRA Sandwich Tomates & Mozzarella  MOP",
+   "nutrition": {
+    "fat": "11,0g",
+    "salt": "1,30g",
+    "sugar": "3,0g",
+    "energy1": "1084KJ",
+    "energy2": "259Kcal",
+    "protein": "9,4g",
+    "saturatedFat": "5,4g",
+    "carbohydrates": "30,0g"
+   }
+  },
+  {
+   "id": "154795",
+   "titre": "Refresha Very Berry",
+   "interne": "FRA GR Berry Hibiscus Refresha MOP",
+   "nutrition": {
+    "carbohydrates": "22,0g",
+    "saturatedFat": "0,1g",
+    "fiber": "1,1g",
+    "salt": "0,01g",
+    "energy2": "96Kcal",
+    "energy1": "402KJ",
+    "protein": "0,5g",
+    "fat": "0,5g",
+    "fibre": "1,1g",
+    "sugar": "22,0g",
+    "servingSize": "Grande"
+   }
+  },
+  {
+   "id": "154887",
+   "titre": "Refresha Cool Lime",
+   "interne": "FRA GR Cool Lime Starbucks Refresha MOP",
+   "nutrition": {
+    "carbohydrates": "17,4g",
+    "saturatedFat": "18,1g",
+    "fiber": "0,3g",
+    "salt": "49,00g",
+    "energy2": "0Kcal",
+    "energy1": "75KJ",
+    "protein": "0,0g",
+    "fat": "0,0g",
+    "fibre": "0,3g",
+    "sugar": "0,4g",
+    "servingSize": "Grande"
+   }
+  },
+  {
+   "id": "154899",
+   "titre": "Vittel 500 ml",
+   "interne": "FRA Vittel 50cl MOP",
+   "nutrition": {}
+  },
+  {
+   "id": "155105",
+   "titre": "Donut Blanc",
+   "interne": "FRA White Chocolate Marble Donut MOP",
+   "nutrition": {
+    "carbohydrates": "45,0g",
+    "saturatedFat": "17,0g",
+    "fiber": "1,1g",
+    "salt": "1,00g",
+    "energy2": "453Kcal",
+    "energy1": "1895KJ",
+    "protein": "5,0g",
+    "fat": "28,0g",
+    "fibre": "1,1g",
+    "sugar": "21,0g"
+   }
+  },
+  {
+   "id": "155119",
+   "titre": "Trio de Pancakes",
+   "interne": "FRA 3 Pancakes MOP",
+   "nutrition": {
+    "carbohydrates": "36,0g",
+    "saturatedFat": "3,0g",
+    "fiber": "0,9g",
+    "salt": "1,09g",
+    "energy2": "298Kcal",
+    "energy1": "1242KJ",
+    "protein": "6,7g",
+    "fat": "14,0g",
+    "fibre": "0,9g",
+    "sugar": "14,2g"
+   }
+  },
+  {
+   "id": "155211",
+   "titre": "France You Are Here Mug 14Oz City Mug",
+   "interne": "FRA FRANCE YOU ARE HERE MUG 14OZ MOP",
+   "nutrition": {}
+  },
+  {
+   "id": "155393",
+   "titre": "TeavanaTM - Peach Iced Tea",
+   "interne": "FRA GR PEACH ICED TEA MOP",
+   "nutrition": {
+    "carbohydrates": "16,9g",
+    "saturatedFat": "17,3g",
+    "fiber": "0,1g",
+    "salt": "1,00g",
+    "energy2": "0Kcal",
+    "energy1": "72KJ",
+    "protein": "0,0g",
+    "fat": "0,0g",
+    "fibre": "0,1g",
+    "sugar": "0,1g",
+    "servingSize": "Grande"
+   }
+  },
+  {
+   "id": "158165",
+   "titre": "Paille chocolat biscuit",
+   "interne": "FRA Cookie Straw MOP",
+   "nutrition": {
+    "carbohydrates": "76,0g",
+    "saturatedFat": "7,6g",
+    "fiber": "1,5g",
+    "salt": "0,38g",
+    "energy2": "452Kcal",
+    "energy1": "1902KJ",
+    "protein": "6,9g",
+    "fat": "13,0g",
+    "fibre": "1,5g",
+    "sugar": "47,0g"
+   }
+  },
+  {
+   "id": "158231",
+   "titre": "Gaufre au Caramel",
+   "interne": "FRA Large Caramel Waffles MOP",
+   "nutrition": {
+    "carbohydrates": "62,0g",
+    "saturatedFat": "12,0g",
+    "fiber": "1,5g",
+    "salt": "0,58g",
+    "energy2": "452Kcal",
+    "energy1": "1894KJ",
+    "protein": "3,0g",
+    "fat": "21,0g",
+    "fibre": "1,5g",
+    "sugar": "35,0g"
+   }
+  },
+  {
+   "id": "158251",
+   "titre": "Biscuit Shortbread x 2",
+   "interne": "FRA All Butter Shortbread Biscuits MOP",
+   "nutrition": {}
+  },
+  {
+   "id": "158435",
+   "titre": "Gingerbread Latte",
+   "interne": "FRA GR Gingerbread Latte MOP",
+   "nutrition": {
+    "carbohydrates": "30,0g",
+    "fiber": "0,5g",
+    "salt": "0,28g",
+    "energy2": "244Kcal",
+    "energy1": "1026KJ",
+    "saturatedFat": "6,5g",
+    "caffeine": "89,1mg",
+    "protein": "9,4g",
+    "fat": "9,5g",
+    "fibre": "0,5g",
+    "sugar": "29,0g",
+    "servingSize": "Grande"
+   }
+  },
+  {
+   "id": "158439",
+   "titre": "Iced Toffee Nut Latte",
+   "interne": "FRA GR Iced Toffee Nut Latte MOP",
+   "nutrition": {
+    "carbohydrates": "26,2g",
+    "fiber": "0,3g",
+    "salt": "0,60g",
+    "energy2": "174Kcal",
+    "energy1": "735KJ",
+    "saturatedFat": "2,5g",
+    "caffeine": "89,1mg",
+    "protein": "8,3g",
+    "fat": "4,0g",
+    "fibre": "0,3g",
+    "sugar": "25,3g",
+    "servingSize": "Grande"
+   }
+  },
+  {
+   "id": "158457",
+   "titre": "Toffee Nut Latte",
+   "interne": "FRA GR Toffee Nut Latte MOP",
+   "nutrition": {
+    "carbohydrates": "28,6g",
+    "fiber": "0,3g",
+    "salt": "0,64g",
+    "energy2": "238Kcal",
+    "energy1": "1001KJ",
+    "saturatedFat": "6,5g",
+    "caffeine": "89,1mg",
+    "protein": "9,5g",
+    "fat": "9,5g",
+    "fibre": "0,3g",
+    "sugar": "27,8g",
+    "servingSize": "Grande"
+   }
+  },
+  {
+   "id": "158515",
+   "titre": "Iced Gingerbread Latte",
+   "interne": "FRA GR Iced Gingerbread Latte MOP",
+   "nutrition": {
+    "carbohydrates": "27,6g",
+    "fiber": "0,5g",
+    "salt": "0,25g",
+    "energy2": "180Kcal",
+    "energy1": "760KJ",
+    "saturatedFat": "2,5g",
+    "caffeine": "89,1mg",
+    "protein": "8,3g",
+    "fat": "4,0g",
+    "fibre": "0,5g",
+    "sugar": "26,6g",
+    "servingSize": "Grande"
+   }
+  },
+  {
+   "id": "161289",
+   "titre": "Cookie Blanc & Macadamia",
+   "interne": "FRA Cookie Blanc & Macadamia MOP",
+   "nutrition": {
+    "carbohydrates": "57,2g",
+    "saturatedFat": "11,2g",
+    "fiber": "6,1g",
+    "energy2": "465Kcal",
+    "energy1": "1948KJ",
+    "protein": "0,8g",
+    "fat": "23,3g",
+    "fibre": "6,1g",
+    "sugar": "34,8g"
+   }
+  },
+  {
+   "id": "161555",
+   "titre": "Refresha Dragon Mango",
+   "interne": "FRA GR Mango Dragonfruit Starbucks Refresha MOP",
+   "nutrition": {
+    "carbohydrates": "23,4g",
+    "fiber": "0,3g",
+    "salt": "0,00g",
+    "energy2": "96Kcal",
+    "energy1": "409KJ",
+    "saturatedFat": "0,0g",
+    "caffeine": "11,1mg",
+    "protein": "0,4g",
+    "fat": "0,0g",
+    "fibre": "0,3g",
+    "sugar": "23,2g",
+    "servingSize": "Grande"
+   }
+  },
+  {
+   "id": "186567",
+   "titre": "Egg & bacon muffin 130g",
+   "interne": "FRA Egg and bacon muffin 130g MOP",
+   "nutrition": {
+    "fat": "15,0g",
+    "salt": "0,95g",
+    "sugar": "0,6g",
+    "energy1": "1131KJ",
+    "energy2": "270Kcal",
+    "protein": "13,0g",
+    "saturatedFat": "7,3g",
+    "carbohydrates": "20,0g"
+   }
+  },
+  {
+   "id": "218345",
+   "titre": "Bottle SS Splash Green 18oz",
+   "interne": "FRA  BOTTLE SS Splash Green 18oz MOP",
+   "nutrition": {}
+  },
+  {
+   "id": "226927",
+   "titre": "Toffee Nut Capsules",
+   "interne": "FRA STARBUCKS TOFFEE NUT CAPSULE MOP",
+   "nutrition": {}
+  },
+  {
+   "id": "240670",
+   "titre": "Bottle - 19 Oz Ss Rub Black",
+   "interne": "FRA Bottle SS Orbit Rubberized Black 19oz MOP",
+   "nutrition": {}
+  },
+  {
+   "id": "248441",
+   "titre": "Caramel Nespresso<sup>®</sup> Capsules",
+   "interne": "FRA CARAMEL CAPS MOP",
+   "nutrition": {}
+  },
+  {
+   "id": "248443",
+   "titre": "Vanille Nespresso<sup>®</sup> Capsules",
+   "interne": "FRA VANILLA CAPS MOP",
+   "nutrition": {}
+  },
+  {
+   "id": "252348",
+   "titre": "Pistachio Square",
+   "interne": "FRA Pistachio Square MOP",
+   "nutrition": {
+    "carbohydrates": "41,0g",
+    "saturatedFat": "6,9g",
+    "fiber": "2,3g",
+    "salt": "0,29g",
+    "energy2": "381Kcal",
+    "energy1": "1598KJ",
+    "protein": "7,7g",
+    "fat": "20,0g",
+    "fibre": "2,3g",
+    "sugar": "23,0g"
+   }
+  },
+  {
+   "id": "252396",
+   "titre": "Cookie And Cream Cakepop",
+   "interne": "FRA Cookie and Cream Cakepop MOP",
+   "nutrition": {
+    "carbohydrates": "55,0g",
+    "saturatedFat": "15,0g",
+    "fiber": "0,5g",
+    "salt": "0,62g",
+    "energy2": "490Kcal",
+    "energy1": "2049KJ",
+    "protein": "4,4g",
+    "fat": "28,0g",
+    "fibre": "0,5g",
+    "sugar": "41,0g"
+   }
+  },
+  {
+   "id": "252400",
+   "titre": "Birthday Cakepop",
+   "interne": "FRA Birthday Cakepop MOP",
+   "nutrition": {
+    "carbohydrates": "55,0g",
+    "saturatedFat": "14,0g",
+    "fiber": "0,5g",
+    "salt": "0,63g",
+    "energy2": "501Kcal",
+    "energy1": "2093KJ",
+    "protein": "4,9g",
+    "fat": "29,0g",
+    "fibre": "0,5g",
+    "sugar": "25,0g"
+   }
+  },
+  {
+   "id": "357329",
+   "titre": "Cookie pépites",
+   "interne": "Chocolate chunk Cookie (BIS) MOP",
+   "nutrition": {
+    "fat": "20,8g",
+    "salt": "0,51g",
+    "sugar": "38,5g",
+    "energy1": "1906KJ",
+    "energy2": "455Kcal",
+    "protein": "6,3g",
+    "saturatedFat": "9,2g",
+    "carbohydrates": "60,0g"
+   }
+  },
+  {
+   "id": "357331",
+   "titre": "Water Sparkling Perrier Lemon 50cl",
+   "interne": "Water Sparkling Perrier Lemon 50cl MOP",
+   "nutrition": {}
+  },
+  {
+   "id": "357381",
+   "titre": "Egg and avocado muffin",
+   "interne": "Egg and Avocado Muffin - 125g MOP",
+   "nutrition": {
+    "fat": "12,0g",
+    "salt": "0,96g",
+    "sugar": "1,1g",
+    "energy1": "980KJ",
+    "energy2": "234Kcal",
+    "protein": "9,9g",
+    "saturatedFat": "4,5g",
+    "carbohydrates": "21,7g"
+   }
+  },
+  {
+   "id": "357411",
+   "titre": "Carrot Cake",
+   "interne": "Carrot Loaf Cake MOP",
+   "nutrition": {
+    "carbohydrates": "51,0g",
+    "saturatedFat": "3,3g",
+    "fiber": "3,3g",
+    "salt": "0,73g",
+    "energy2": "390Kcal",
+    "energy1": "1634KJ",
+    "protein": "4,4g",
+    "fat": "18,0g",
+    "fibre": "3,3g",
+    "sugar": "31,0g"
+   }
+  },
+  {
+   "id": "357423",
+   "titre": "Water Sparkling Perrier 50cl",
+   "interne": "Water Sparkling Perrier 50cl MOP",
+   "nutrition": {}
+  },
+  {
+   "id": "357443",
+   "titre": "Cake Citron",
+   "interne": "Lemon Loaf Cake MOP",
+   "nutrition": {
+    "carbohydrates": "45,0g",
+    "saturatedFat": "5,4g",
+    "fiber": "1,6g",
+    "salt": "0,66g",
+    "energy2": "386Kcal",
+    "energy1": "1615KJ",
+    "protein": "5,7g",
+    "fat": "20,0g",
+    "fibre": "1,6g",
+    "sugar": "28,0g"
+   }
+  },
+  {
+   "id": "359968",
+   "titre": "Pistachio Pyramid",
+   "interne": "Pistachio Pyramid MOP",
+   "nutrition": {
+    "carbohydrates": "39,0g",
+    "saturatedFat": "9,8g",
+    "fiber": "1,8g",
+    "salt": "0,53g",
+    "energy2": "415Kcal",
+    "energy1": "1733KJ",
+    "protein": "7,7g",
+    "fat": "25,0g",
+    "fibre": "1,8g",
+    "sugar": "15,0g",
+    "servingSize": "85"
+   }
+  },
+  {
+   "id": "359996",
+   "titre": "Hazelnut Pyramid",
+   "interne": "Hazelnut Pyramid MOP",
+   "nutrition": {
+    "carbohydrates": "45,0g",
+    "saturatedFat": "7,6g",
+    "fiber": "1,8g",
+    "salt": "0,47g",
+    "energy2": "397Kcal",
+    "energy1": "1658KJ",
+    "protein": "6,0g",
+    "fat": "21,0g",
+    "fibre": "1,8g",
+    "sugar": "21,0g",
+    "servingSize": "85"
+   }
+  },
+  {
+   "id": "360024",
+   "titre": "Mini dinde",
+   "interne": "Mini turkey MOP",
+   "nutrition": {
+    "fat": "9,0g",
+    "salt": "1,75g",
+    "sugar": "1,0g",
+    "energy1": "938KJ",
+    "energy2": "223Kcal",
+    "protein": "14,6g",
+    "servingSize": "70",
+    "saturatedFat": "5,2g",
+    "carbohydrates": "19,9g"
+   }
+  },
+  {
+   "id": "360040",
+   "titre": "Ristretto Shot Nespresso",
+   "interne": "RISTRETTO SHOT Nespresso MOP",
+   "nutrition": {}
+  },
+  {
+   "id": "364585",
+   "titre": "Mermaid candy 50g",
+   "interne": "Mermaid candy 50g MOP",
+   "nutrition": {
+    "carbohydrates": "0,5g",
+    "saturatedFat": "335,0g",
+    "fiber": "83,0g",
+    "caffeine": "0,5mg",
+    "salt": "1,40g",
+    "energy2": "4Kcal",
+    "protein": "70,0g",
+    "fat": "1422,0g",
+    "fibre": "83,0g",
+    "sugar": "0,1g"
+   }
+  },
+  {
+   "id": "372291",
+   "titre": "Orange Juice",
+   "interne": "Orange Juice 33cl MOP",
+   "nutrition": {
+    "carbohydrates": "8,0g",
+    "saturatedFat": "0,0g",
+    "fiber": "0,0g",
+    "salt": "0,00g",
+    "energy2": "35Kcal",
+    "energy1": "148KJ",
+    "protein": "0,6g",
+    "fat": "0,0g",
+    "fibre": "0,0g",
+    "sugar": "8,0g",
+    "servingSize": "148"
+   }
+  },
+  {
+   "id": "372294",
+   "titre": "Very Berry smoothie",
+   "interne": "Very Berry Smoothie 33cl MOP",
+   "nutrition": {
+    "carbohydrates": "12,0g",
+    "saturatedFat": "0,1g",
+    "fiber": "1,0g",
+    "salt": "0,01g",
+    "energy2": "53Kcal",
+    "energy1": "226KJ",
+    "protein": "0,8g",
+    "fat": "0,5g",
+    "fibre": "1,0g",
+    "sugar": "12,0g",
+    "servingSize": "226"
+   }
+  },
+  {
+   "id": "372343",
+   "titre": "Apple Juice",
+   "interne": "Apple Juice 33cl MOP",
+   "nutrition": {
+    "carbohydrates": "10,0g",
+    "saturatedFat": "0,0g",
+    "fiber": "0,1g",
+    "salt": "0,00g",
+    "energy2": "40Kcal",
+    "energy1": "170KJ",
+    "protein": "0,1g",
+    "fat": "0,0g",
+    "fibre": "0,1g",
+    "sugar": "10,0g",
+    "servingSize": "170"
+   }
+  },
+  {
+   "id": "372366",
+   "titre": "Turkey Toastie",
+   "interne": "Turkey Toastie - 200g MOP",
+   "nutrition": {
+    "fat": "9,8g",
+    "salt": "1,32g",
+    "sugar": "1,2g",
+    "energy1": "957KJ",
+    "energy2": "228Kcal",
+    "protein": "15,0g",
+    "servingSize": "957",
+    "saturatedFat": "5,3g",
+    "carbohydrates": "19,0g"
+   }
+  },
+  {
+   "id": "372776",
+   "titre": "Caffè Latte",
+   "interne": "FRS GR LATTE MOP ",
+   "nutrition": {
+    "carbohydrates": "15,0g",
+    "fiber": "0,3g",
+    "salt": "0,32g",
+    "energy2": "151Kcal",
+    "energy1": "636KJ",
+    "saturatedFat": "5,2g",
+    "caffeine": "89,1mg",
+    "protein": "10,9g",
+    "fat": "5,2g",
+    "fibre": "0,3g",
+    "sugar": "14,2g",
+    "servingSize": "Grande"
+   }
+  },
+  {
+   "id": "373674",
+   "titre": "Iced Latte",
+   "interne": "FRA GR ICED LATTE FRS MOP",
+   "nutrition": {
+    "carbohydrates": "11,9g",
+    "saturatedFat": "12,7g",
+    "fiber": "9,2g",
+    "salt": "89,10g",
+    "energy2": "4Kcal",
+    "energy1": "128KJ",
+    "protein": "0,2g",
+    "fat": "4,3g",
+    "fibre": "9,2g",
+    "sugar": "0,3g",
+    "servingSize": "Grande"
+   }
+  },
+  {
+   "id": "373680",
+   "titre": "Caramel Macchiato",
+   "interne": "FRA GR CARML MACCHIATO FRS MOP",
+   "nutrition": {
+    "carbohydrates": "27,6g",
+    "saturatedFat": "28,9g",
+    "fiber": "10,9g",
+    "salt": "89,10g",
+    "energy2": "6Kcal",
+    "energy1": "214KJ",
+    "protein": "0,3g",
+    "fat": "5,6g",
+    "fibre": "10,9g",
+    "sugar": "0,3g",
+    "servingSize": "Grande"
+   }
+  },
+  {
+   "id": "373686",
+   "titre": "Iced Caramel Macchiato",
+   "interne": "FRA GR ICD CARML MACCH FRS MOP",
+   "nutrition": {
+    "carbohydrates": "26,6g",
+    "saturatedFat": "27,9g",
+    "fiber": "9,6g",
+    "salt": "89,10g",
+    "energy2": "5Kcal",
+    "energy1": "201KJ",
+    "protein": "0,3g",
+    "fat": "5,1g",
+    "fibre": "9,6g",
+    "sugar": "0,3g",
+    "servingSize": "Grande"
+   }
+  },
+  {
+   "id": "373692",
+   "titre": "Mocha Blanc",
+   "interne": "FRA GR WHITE MOCHA FRS MOP",
+   "nutrition": {
+    "carbohydrates": "45,4g",
+    "saturatedFat": "46,2g",
+    "fiber": "11,3g",
+    "salt": "89,10g",
+    "energy2": "12Kcal",
+    "energy1": "345KJ",
+    "protein": "0,5g",
+    "fat": "10,5g",
+    "fibre": "11,3g",
+    "sugar": "0,3g",
+    "servingSize": "Grande"
+   }
+  },
+  {
+   "id": "373725",
+   "titre": "Iced Mocha Blanc",
+   "interne": "FRA GR ICD WHT MOCHA FRS MOP",
+   "nutrition": {
+    "carbohydrates": "45,7g",
+    "saturatedFat": "46,5g",
+    "fiber": "10,6g",
+    "salt": "89,10g",
+    "energy2": "19Kcal",
+    "energy1": "401KJ",
+    "protein": "0,4g",
+    "fat": "14,9g",
+    "fibre": "10,6g",
+    "sugar": "0,3g",
+    "servingSize": "Grande"
+   }
+  },
+  {
+   "id": "373739",
+   "titre": "Mocha",
+   "interne": "FRA GR MOCHA FRS MOP",
+   "nutrition": {
+    "carbohydrates": "30,1g",
+    "saturatedFat": "32,2g",
+    "fiber": "12,0g",
+    "salt": "89,10g",
+    "energy2": "11Kcal",
+    "energy1": "283KJ",
+    "protein": "0,2g",
+    "fat": "8,8g",
+    "fibre": "12,0g",
+    "sugar": "2,8g",
+    "servingSize": "Grande"
+   }
+  },
+  {
+   "id": "373746",
+   "titre": "Iced Mocha",
+   "interne": "FRA GR ICED MOCHA FRS MOP",
+   "nutrition": {
+    "carbohydrates": "30,7g",
+    "saturatedFat": "32,9g",
+    "fiber": "11,6g",
+    "salt": "89,10g",
+    "energy2": "17Kcal",
+    "energy1": "342KJ",
+    "protein": "0,2g",
+    "fat": "13,3g",
+    "fibre": "11,6g",
+    "sugar": "2,8g",
+    "servingSize": "Grande"
+   }
+  },
+  {
+   "id": "373754",
+   "titre": "Americano",
+   "interne": "FRA GR AMERICANO FRS MOP",
+   "nutrition": {
+    "carbohydrates": "0,1g",
+    "saturatedFat": "1,4g",
+    "fiber": "0,6g",
+    "salt": "133,70g",
+    "energy2": "0Kcal",
+    "energy1": "11KJ",
+    "protein": "0,0g",
+    "fat": "0,1g",
+    "fibre": "0,6g",
+    "sugar": "0,4g",
+    "servingSize": "Grande"
+   }
+  },
+  {
+   "id": "373759",
+   "titre": "Cappuccino",
+   "interne": "FRA GR CAPPUCCINO FRS MOP",
+   "nutrition": {
+    "carbohydrates": "12,1g",
+    "saturatedFat": "12,9g",
+    "fiber": "9,4g",
+    "salt": "89,10g",
+    "energy2": "4Kcal",
+    "energy1": "130KJ",
+    "protein": "0,2g",
+    "fat": "4,4g",
+    "fibre": "9,4g",
+    "sugar": "0,3g",
+    "servingSize": "Grande"
+   }
+  },
+  {
+   "id": "374234",
+   "titre": "Frappuccino<sup>®</sup> - Café Caramel",
+   "interne": "FRA GR Caramel Frappuccino FRS MOP",
+   "nutrition": {
+    "carbohydrates": "43,8g",
+    "saturatedFat": "45,4g",
+    "fiber": "4,9g",
+    "salt": "30,80g",
+    "energy2": "17Kcal",
+    "energy1": "362KJ",
+    "protein": "0,5g",
+    "fat": "12,2g",
+    "fibre": "4,9g",
+    "sugar": "0,2g",
+    "servingSize": "Grande"
+   }
+  },
+  {
+   "id": "374337",
+   "titre": "Sumatra",
+   "interne": "SUM 250G WB WE 12/CS SUMATRA MOP",
+   "nutrition": {}
+  },
+  {
+   "id": "374340",
+   "titre": "Caffè Verona<sup>®</sup>",
+   "interne": "VER 250G WB WE 12/CS VERONA MOP",
+   "nutrition": {}
+  },
+  {
+   "id": "374347",
+   "titre": "Kenya",
+   "interne": "KEN 250G WB WE 12/CS KENYA MOP",
+   "nutrition": {}
+  },
+  {
+   "id": "374389",
+   "titre": "Iced Americano",
+   "interne": "FRA GR ICD AMERICANO FRS MOP",
+   "nutrition": {
+    "carbohydrates": "0,1g",
+    "saturatedFat": "1,4g",
+    "fiber": "0,6g",
+    "salt": "133,70g",
+    "energy2": "0Kcal",
+    "energy1": "11KJ",
+    "protein": "0,0g",
+    "fat": "0,1g",
+    "fibre": "0,6g",
+    "sugar": "0,4g",
+    "servingSize": "Grande"
+   }
+  },
+  {
+   "id": "374395",
+   "titre": "FRA TRIPLE MACCHIATO FRS MOP",
+   "interne": "FRA TRIPLE MACCHIATO FRS MOP",
+   "nutrition": {}
+  },
+  {
+   "id": "374423",
+   "titre": "Frappuccino<sup>®</sup> - Café",
+   "interne": " FRA GR COFFEE FRAPP FRS MOP",
+   "nutrition": {
+    "carbohydrates": "32,9g",
+    "saturatedFat": "33,9g",
+    "fiber": "4,8g",
+    "salt": "31,40g",
+    "energy2": "15Kcal",
+    "energy1": "299KJ",
+    "protein": "0,5g",
+    "fat": "11,1g",
+    "fibre": "4,8g",
+    "sugar": "0,2g",
+    "servingSize": "Grande"
+   }
+  },
+  {
+   "id": "374432",
+   "titre": "Frappuccino<sup>®</sup> - Mocha",
+   "interne": "FRA GR MOCHA FRAPP FRS MOP",
+   "nutrition": {
+    "carbohydrates": "37,6g",
+    "saturatedFat": "39,0g",
+    "fiber": "5,8g",
+    "salt": "30,00g",
+    "energy2": "16Kcal",
+    "energy1": "330KJ",
+    "protein": "0,5g",
+    "fat": "11,4g",
+    "fibre": "5,8g",
+    "sugar": "1,0g",
+    "servingSize": "Grande"
+   }
+  },
+  {
+   "id": "374441",
+   "titre": "FRA TRIPLE ESPRESSO FRS MOP",
+   "interne": "FRA TRIPLE ESPRESSO FRS MOP",
+   "nutrition": {}
+  },
+  {
+   "id": "385575",
+   "titre": "Toffee Nut Matcha Latte",
+   "interne": "Grande Toffee Nut Matcha Latte MOP",
+   "nutrition": {
+    "carbohydrates": "31,3g",
+    "fiber": "1,2g",
+    "salt": "0,72g",
+    "energy2": "274Kcal",
+    "energy1": "1152KJ",
+    "saturatedFat": "7,3g",
+    "caffeine": "83,3mg",
+    "protein": "12,4g",
+    "fat": "10,8g",
+    "fibre": "1,2g",
+    "sugar": "31,3g",
+    "servingSize": "Grande"
+   }
+  },
+  {
+   "id": "385676",
+   "titre": "Gingerbread Matcha Latte",
+   "interne": "Grande Gingerbread Matcha Latte MOP",
+   "nutrition": {
+    "carbohydrates": "32,0g",
+    "fiber": "1,5g",
+    "salt": "0,38g",
+    "energy2": "277Kcal",
+    "energy1": "1166KJ",
+    "saturatedFat": "7,3g",
+    "caffeine": "83,3mg",
+    "protein": "12,5g",
+    "fat": "10,8g",
+    "fibre": "1,5g",
+    "sugar": "31,3g",
+    "servingSize": "Grande"
+   }
+  },
+  {
+   "id": "392924",
+   "titre": "Creamy Protein Stracciatella",
+   "interne": "Creamy Protein Stracciatella MOP",
+   "nutrition": {
+    "fat": "1,0g",
+    "salt": "0,17g",
+    "sugar": "11,0g",
+    "energy1": "342KJ",
+    "energy2": "81Kcal",
+    "protein": "8,0g",
+    "saturatedFat": "0,1g",
+    "carbohydrates": "11,0g"
+   }
+  },
+  {
+   "id": "392927",
+   "titre": "Creamy Protein Pistachio",
+   "interne": "Creamy Protein Pistachio MOP",
+   "nutrition": {
+    "fat": "2,0g",
+    "salt": "0,19g",
+    "sugar": "14,0g",
+    "energy1": "466KJ",
+    "energy2": "110Kcal",
+    "protein": "8,0g",
+    "saturatedFat": "0,8g",
+    "carbohydrates": "14,0g"
+   }
+  },
+  {
+   "id": "392929",
+   "titre": "Egg Cheese",
+   "interne": "Egg Cheese MOP",
+   "nutrition": {
+    "carbohydrates": "1,9g",
+    "saturatedFat": "13,0g",
+    "fiber": "0,4g",
+    "salt": "0,65g",
+    "energy2": "313Kcal",
+    "energy1": "1292KJ",
+    "protein": "11,0g",
+    "fat": "29,0g",
+    "fibre": "0,4g",
+    "sugar": "1,6g"
+   }
+  },
+  {
+   "id": "392931",
+   "titre": "Egg Bacon",
+   "interne": "Egg Bacon MOP",
+   "nutrition": {
+    "carbohydrates": "1,9g",
+    "saturatedFat": "12,0g",
+    "fiber": "0,0g",
+    "salt": "0,82g",
+    "energy2": "300Kcal",
+    "energy1": "1238KJ",
+    "protein": "10,0g",
+    "fat": "28,0g",
+    "fibre": "0,0g",
+    "sugar": "1,6g"
+   }
+  },
+  {
+   "id": "393005",
+   "titre": "Chocolate Hazelnut Capsule",
+   "interne": "Chocolate Hazelnut Capsules MOP",
+   "nutrition": {}
+  },
+  {
+   "id": "393094",
+   "titre": "Iconic Core Mug 12oz",
+   "interne": "ICONIC CORE MUG 12OZ - MOP",
+   "nutrition": {}
+  },
+  {
+   "id": "393098",
+   "titre": "Vito Tumbler 16oz",
+   "interne": "VITO TUMBLER 16OZ - MOP",
+   "nutrition": {}
+  },
+  {
+   "id": "393100",
+   "titre": "Odyssey Cold Cup 16oz",
+   "interne": "ODYSSEY COLD CUP 16OZ - MOP",
+   "nutrition": {}
+  },
+  {
+   "id": "404715",
+   "titre": "Yaourt à boire fraise",
+   "interne": "Yaourt à boire fraise MOP",
+   "nutrition": {}
+  },
+  {
+   "id": "404733",
+   "titre": "Fruit crush",
+   "interne": "Fruit Crush MOP",
+   "nutrition": {}
+  },
+  {
+   "id": "404757",
+   "titre": "Choco banana bread",
+   "interne": "Choco Banana Bread MOP",
+   "nutrition": {
+    "carbohydrates": "42,0g",
+    "saturatedFat": "7,8g",
+    "fiber": "2,9g",
+    "salt": "0,89g",
+    "energy2": "420Kcal",
+    "energy1": "1754KJ",
+    "protein": "5,4g",
+    "fat": "25,0g",
+    "fibre": "2,9g",
+    "sugar": "29,0g"
+   }
+  },
+  {
+   "id": "404763",
+   "titre": "Cheesecake Banane Caramel",
+   "interne": "Banana Cheesecake MOP",
+   "nutrition": {
+    "carbohydrates": "37,0g",
+    "saturatedFat": "12,0g",
+    "fiber": "3,6g",
+    "salt": "0,40g",
+    "energy2": "355Kcal",
+    "energy1": "1484KJ",
+    "protein": "5,1g",
+    "fat": "20,0g",
+    "fibre": "3,6g",
+    "sugar": "27,0g"
+   }
+  },
+  {
+   "id": "404783",
+   "titre": "Cheesecake nature",
+   "interne": "Plain Cheesecake MOP",
+   "nutrition": {
+    "carbohydrates": "33,0g",
+    "saturatedFat": "12,0g",
+    "fiber": "3,3g",
+    "salt": "0,30g",
+    "energy2": "338Kcal",
+    "energy1": "1412KJ",
+    "protein": "5,0g",
+    "fat": "20,0g",
+    "fibre": "3,3g",
+    "sugar": "23,0g"
+   }
+  },
+  {
+   "id": "404800",
+   "titre": "Cheesecake Framboise",
+   "interne": "Raspberry Cheesecake MOP",
+   "nutrition": {
+    "carbohydrates": "39,0g",
+    "saturatedFat": "12,0g",
+    "fiber": "4,0g",
+    "salt": "0,40g",
+    "energy2": "364Kcal",
+    "energy1": "1521KJ",
+    "protein": "5,1g",
+    "fat": "20,0g",
+    "fibre": "4,0g",
+    "sugar": "28,0g"
+   }
+  },
+  {
+   "id": "411337",
+   "titre": "Guatemala Antigua MOP",
+   "interne": "Guatemala Antigua MOP",
+   "nutrition": {}
+  },
+  {
+   "id": "411339",
+   "titre": "Ethiopia",
+   "interne": "Ethiopia MOP",
+   "nutrition": {}
+  },
+  {
+   "id": "411343",
+   "titre": "Blonde Espresso Roast 250 gr",
+   "interne": "BEB 250g WB 12/CS WE Blonde FY25 MOP",
+   "nutrition": {}
+  },
+  {
+   "id": "411348",
+   "titre": "Colombia Narino",
+   "interne": "Colombia Narino MOP",
+   "nutrition": {}
+  },
+  {
+   "id": "411349",
+   "titre": "Pike Place<sup>®</sup> Roast",
+   "interne": "Pike Place Roast MOP",
+   "nutrition": {}
+  },
+  {
+   "id": "417169",
+   "titre": "Carrot Cake",
+   "interne": "TEST Carrot loaf MOP",
+   "nutrition": {
+    "fat": "21,0g",
+    "salt": "0,70g",
+    "sugar": "34,0g",
+    "energy1": "1711KJ",
+    "energy2": "409Kcal",
+    "protein": "5,3g",
+    "saturatedFat": "4,6g",
+    "carbohydrates": "50,0g"
+   }
+  },
+  {
+   "id": "417171",
+   "titre": "Banana Bread",
+   "interne": "TEST Banana loaf MOP",
+   "nutrition": {
+    "fat": "22,0g",
+    "salt": "0,70g",
+    "sugar": "20,0g",
+    "energy1": "1613KJ",
+    "energy2": "386Kcal",
+    "protein": "7,1g",
+    "saturatedFat": "4,6g",
+    "carbohydrates": "40,0g"
+   }
+  },
+  {
+   "id": "417173",
+   "titre": "Cake Citron",
+   "interne": "TEST Lemon MOP",
+   "nutrition": {
+    "fat": "15,0g",
+    "salt": "0,50g",
+    "sugar": "27,0g",
+    "energy1": "1440KJ",
+    "energy2": "343Kcal",
+    "protein": "6,0g",
+    "saturatedFat": "4,4g",
+    "carbohydrates": "46,0g"
+   }
+  },
+  {
+   "id": "417174",
+   "titre": "Pain au chocolat au levain",
+   "interne": "New Pain au chocolat MOP",
+   "nutrition": {
+    "carbohydrates": "43,0g",
+    "saturatedFat": "15,0g",
+    "fiber": "2,9g",
+    "salt": "0,85g",
+    "energy2": "405Kcal",
+    "energy1": "1693KJ",
+    "protein": "8,3g",
+    "fat": "22,0g",
+    "fibre": "2,9g",
+    "sugar": "12,0g",
+    "servingSize": "90"
+   }
+  },
+  {
+   "id": "417177",
+   "titre": "Croissant au levain",
+   "interne": "New Butter Croissant MOP",
+   "nutrition": {
+    "carbohydrates": "40,0g",
+    "saturatedFat": "15,0g",
+    "fiber": "2,3g",
+    "salt": "1,00g",
+    "energy2": "398Kcal",
+    "energy1": "1662KJ",
+    "protein": "8,0g",
+    "fat": "22,0g",
+    "fibre": "2,3g",
+    "sugar": "6,6g",
+    "servingSize": "70"
+   }
+  },
+  {
+   "id": "417290",
+   "titre": "Half Bagel",
+   "interne": "Half Bagel MOP",
+   "nutrition": {
+    "carbohydrates": "56,0g",
+    "saturatedFat": "5,5g",
+    "fiber": "2,5g",
+    "salt": "0,86g",
+    "energy2": "340Kcal",
+    "energy1": "1434KJ",
+    "protein": "11,0g",
+    "fat": "7,0g",
+    "fibre": "2,5g",
+    "sugar": "13,0g",
+    "servingSize": "70"
+   }
+  },
+  {
+   "id": "417299",
+   "titre": "Primi Focaccia",
+   "interne": "Primi Focaccia - 175g MOP",
+   "nutrition": {
+    "fat": "13,0g",
+    "salt": "1,63g",
+    "sugar": "0,9g",
+    "energy1": "982KJ",
+    "energy2": "235Kcal",
+    "protein": "11,3g",
+    "servingSize": "175",
+    "saturatedFat": "4,8g",
+    "carbohydrates": "18,0g"
+   }
+  },
+  {
+   "id": "417302",
+   "titre": "Chicken cajun Toastie",
+   "interne": "Chicken cajun Toastie - 165g MOP",
+   "nutrition": {
+    "fat": "7,6g",
+    "salt": "1,34g",
+    "sugar": "4,1g",
+    "energy1": "924KJ",
+    "energy2": "220Kcal",
+    "protein": "12,0g",
+    "servingSize": "165",
+    "saturatedFat": "3,0g",
+    "carbohydrates": "24,0g"
+   }
+  },
+  {
+   "id": "417340",
+   "titre": "Mini Salmon",
+   "interne": "Mini Salmon MOP",
+   "nutrition": {
+    "fat": "13,3g",
+    "salt": "1,54g",
+    "sugar": "5,0g",
+    "energy1": "1165KJ",
+    "energy2": "277Kcal",
+    "protein": "13,1g",
+    "servingSize": "50",
+    "saturatedFat": "4,9g",
+    "carbohydrates": "25,9g"
+   }
+  },
+  {
+   "id": "417351",
+   "titre": "Glazed cinnamon roll",
+   "interne": "Glazed cinnamon roll MOP",
+   "nutrition": {
+    "carbohydrates": "55,0g",
+    "saturatedFat": "6,0g",
+    "fiber": "1,8g",
+    "salt": "0,82g",
+    "energy2": "347Kcal",
+    "energy1": "1461KJ",
+    "protein": "7,2g",
+    "fat": "11,0g",
+    "fibre": "1,8g",
+    "sugar": "26,0g",
+    "servingSize": "120"
+   }
+  },
+  {
+   "id": "417365",
+   "titre": "Veggie Foccaccia",
+   "interne": "Veggie Focaccia - 135g MOP",
+   "nutrition": {
+    "fat": "11,0g",
+    "salt": "0,68g",
+    "sugar": "4,8g",
+    "energy1": "1009KJ",
+    "energy2": "241Kcal",
+    "protein": "7,7g",
+    "servingSize": "135",
+    "saturatedFat": "4,8g",
+    "carbohydrates": "28,0g"
+   }
+  },
+  {
+   "id": "417416",
+   "titre": "Ham & Cheese Croissant Brioche",
+   "interne": "Ham & cheese croissant brioche - 190g MOP",
+   "nutrition": {
+    "fat": "8,4g",
+    "salt": "1,19g",
+    "sugar": "9,0g",
+    "energy1": "1229KJ",
+    "energy2": "291Kcal",
+    "protein": "11,3g",
+    "servingSize": "120",
+    "saturatedFat": "4,4g",
+    "carbohydrates": "41,9g"
+   }
+  },
+  {
+   "id": "417417",
+   "titre": "Tiramisu",
+   "interne": "Tiramisu - 90g MOP",
+   "nutrition": {
+    "fat": "17,0g",
+    "salt": "0,10g",
+    "sugar": "17,0g",
+    "energy1": "1052KJ",
+    "energy2": "253Kcal",
+    "protein": "5,0g",
+    "servingSize": "90",
+    "saturatedFat": "10,0g",
+    "carbohydrates": "20,0g"
+   }
+  },
+  {
+   "id": "422657",
+   "titre": "Caramel Butter Vanilla Hot Chocolate",
+   "interne": "GR Butterscotch Vanilla Hot Chocolate MOP",
+   "nutrition": {
+    "carbohydrates": "13,8g",
+    "fiber": "0,6g",
+    "salt": "0,00g",
+    "energy2": "102Kcal",
+    "energy1": "428KJ",
+    "saturatedFat": "2,3g",
+    "caffeine": "0,0mg",
+    "protein": "3,1g",
+    "fat": "3,5g",
+    "fibre": "0,6g",
+    "sugar": "12,4g",
+    "servingSize": "Grande"
+   }
+  },
+  {
+   "id": "422790",
+   "titre": "Caramel Butter Vanilla Iced Chocolate",
+   "interne": "GR Iced Butterscotch Vanilla Chocolate MOP",
+   "nutrition": {
+    "carbohydrates": "13,8g",
+    "fiber": "0,6g",
+    "salt": "0,00g",
+    "energy2": "102Kcal",
+    "energy1": "428KJ",
+    "saturatedFat": "2,3g",
+    "caffeine": "0,0mg",
+    "protein": "3,1g",
+    "fat": "3,5g",
+    "fibre": "0,6g",
+    "sugar": "12,4g",
+    "servingSize": "Grande"
+   }
+  },
+  {
+   "id": "425277",
+   "titre": "SS Tumbler Spiral Holiday Red 16oz",
+   "interne": "SS Tumbler Spiral Holiday Red 16oz MOP",
+   "nutrition": {}
+  },
+  {
+   "id": "425295",
+   "titre": "Mug w/ Lid Freddie 10oz",
+   "interne": "Mug w/ Lid Freddie 10oz MOP",
+   "nutrition": {}
+  },
+  {
+   "id": "425296",
+   "titre": "Bearista donut",
+   "interne": "Bearista donut MOP",
+   "nutrition": {
+    "fat": "14,8g",
+    "salt": "0,68g",
+    "sugar": "6,8g",
+    "energy1": "952KJ",
+    "energy2": "228Kcal",
+    "protein": "4,1g",
+    "saturatedFat": "7,9g",
+    "carbohydrates": "19,0g"
+   }
+  },
+  {
+   "id": "425298",
+   "titre": "Cookie Toffeenut",
+   "interne": "Cookie Toffeenut (BIS) MOP",
+   "nutrition": {
+    "fat": "25,9g",
+    "salt": "0,83g",
+    "sugar": "30,2g",
+    "energy1": "2141KJ",
+    "energy2": "513Kcal",
+    "protein": "7,6g",
+    "saturatedFat": "6,5g",
+    "carbohydrates": "62,6g"
+   }
+  },
+  {
+   "id": "425314",
+   "titre": "Brown bear cakepop",
+   "interne": "Brown bear cakepop MOP",
+   "nutrition": {
+    "carbohydrates": "20,3g",
+    "saturatedFat": "5,2g",
+    "fiber": "0,3g",
+    "salt": "0,18g",
+    "energy2": "172Kcal",
+    "energy1": "707KJ",
+    "protein": "1,3g",
+    "fat": "9,1g",
+    "fibre": "0,3g",
+    "sugar": "14,3g"
+   }
+  },
+  {
+   "id": "425321",
+   "titre": "Christmas Blonde 2026 - 250g",
+   "interne": "Christmas Blonde 2026 250g MOP",
+   "nutrition": {}
+  },
+  {
+   "id": "425327",
+   "titre": "Star Red Velvet Muffin",
+   "interne": "Star Red Velevt Muffin MOP",
+   "nutrition": {
+    "carbohydrates": "58,5g",
+    "saturatedFat": "6,6g",
+    "fiber": "1,4g",
+    "salt": "0,59g",
+    "energy2": "501Kcal",
+    "energy1": "2098KJ",
+    "protein": "6,1g",
+    "fat": "27,3g",
+    "fibre": "1,4g",
+    "sugar": "33,8g"
+   }
+  },
+  {
+   "id": "425330",
+   "titre": "Reusable Cold Cup Santa Paws 24oz",
+   "interne": "Reusable Cold Cup Santa Paws 24oz MOP",
+   "nutrition": {}
+  },
+  {
+   "id": "425340",
+   "titre": "Hot Choco Muffin",
+   "interne": "Hot Choco Muffin MOP",
+   "nutrition": {
+    "carbohydrates": "68,3g",
+    "saturatedFat": "11,2g",
+    "fiber": "4,5g",
+    "salt": "0,67g",
+    "energy2": "607Kcal",
+    "energy1": "2541KJ",
+    "protein": "7,0g",
+    "fat": "33,0g",
+    "fibre": "4,5g",
+    "sugar": "47,8g"
+   }
+  },
+  {
+   "id": "425342",
+   "titre": "Caramel butter vanilla loaf",
+   "interne": "Butterscotch loaf MOP",
+   "nutrition": {
+    "carbohydrates": "44,0g",
+    "saturatedFat": "8,0g",
+    "fiber": "1,7g",
+    "salt": "0,51g",
+    "energy2": "411Kcal",
+    "energy1": "1715KJ",
+    "protein": "6,1g",
+    "fat": "23,0g",
+    "fibre": "1,7g",
+    "sugar": "29,0g"
+   }
+  },
+  {
+   "id": "425351",
+   "titre": "SS Cold Cup Sleek Santa Paws 16oz",
+   "interne": "SS Cold Cup Sleek Santa Paws 16oz MOP",
+   "nutrition": {}
+  },
+  {
+   "id": "425354",
+   "titre": "Mug Hanging Puppy 12oz",
+   "interne": "Mug Hanging Puppy 12oz MOP",
+   "nutrition": {}
+  },
+  {
+   "id": "425358",
+   "titre": "Mug Star Alfie Peep Red 14oz",
+   "interne": "Mug Star Alfie Peep Red 14oz MOP",
+   "nutrition": {}
+  },
+  {
+   "id": "425361",
+   "titre": "Mix nuts",
+   "interne": "Mix nuts MOP",
+   "nutrition": {
+    "carbohydrates": "6,0g",
+    "saturatedFat": "1,9g",
+    "fiber": "1,6g",
+    "salt": "0,01g",
+    "energy2": "118Kcal",
+    "energy1": "489KJ",
+    "protein": "3,0g",
+    "fat": "9,0g",
+    "fibre": "1,6g",
+    "sugar": "5,4g"
+   }
+  },
+  {
+   "id": "425363",
+   "titre": "Christmas Espresso Roast 2026 - 250g",
+   "interne": "Christmas Espresso Roast 2026 250g MOP",
+   "nutrition": {}
+  },
+  {
+   "id": "425364",
+   "titre": "Hello Dolly",
+   "interne": "Hello Dollie MOP",
+   "nutrition": {
+    "fat": "26,8g",
+    "salt": "0,75g",
+    "sugar": "25,2g",
+    "energy1": "1769KJ",
+    "energy2": "424Kcal",
+    "protein": "4,3g",
+    "saturatedFat": "12,6g",
+    "carbohydrates": "40,3g"
+   }
+  },
+  {
+   "id": "425380",
+   "titre": "Christmas Blend 2026 - 250g",
+   "interne": "Christmas Blend 2026 250g MOP",
+   "nutrition": {}
+  },
+  {
+   "id": "425382",
+   "titre": "Matcha Cherry Muffin",
+   "interne": "Matcha Cherry Muffin MOP",
+   "nutrition": {
+    "carbohydrates": "65,0g",
+    "saturatedFat": "4,8g",
+    "fiber": "2,4g",
+    "salt": "0,54g",
+    "energy2": "495Kcal",
+    "energy1": "2077KJ",
+    "protein": "5,3g",
+    "fat": "23,4g",
+    "fibre": "2,4g",
+    "sugar": "39,0g"
+   }
+  },
+  {
+   "id": "153547",
+   "titre": "TeavanaTM - Iced Matcha Green Tea Latte",
+   "interne": "FRA TL Iced Matcha Green Tea Latte MOP",
+   "nutrition": {
+    "carbohydrates": "7,6g",
+    "saturatedFat": "8,5g",
+    "fiber": "6,2g",
+    "salt": "51,40g",
+    "energy2": "2Kcal",
+    "energy1": "85KJ",
+    "protein": "0,1g",
+    "fat": "1,8g",
+    "fibre": "6,2g",
+    "sugar": "0,8g",
+    "servingSize": "Tall"
+   }
+  },
+  {
+   "id": "151365",
+   "titre": "TeavanaTM - Iced Matcha Green Tea Latte",
+   "interne": "FRA VT Iced Matcha Green Tea Latte MOP",
+   "nutrition": {
+    "carbohydrates": "12,4g",
+    "saturatedFat": "14,1g",
+    "fiber": "10,2g",
+    "salt": "103,80g",
+    "energy2": "4Kcal",
+    "energy1": "142KJ",
+    "protein": "0,2g",
+    "fat": "2,9g",
+    "fibre": "10,2g",
+    "sugar": "1,7g",
+    "servingSize": "Venti"
+   }
+  },
+  {
+   "id": "151657",
+   "titre": "English Breakfast Tea",
+   "interne": "FRA SH ENG BRKFST TEA MOP",
+   "nutrition": {
+    "carbohydrates": "0,0g",
+    "fiber": "0,0g",
+    "salt": "0,00g",
+    "energy2": "0Kcal",
+    "energy1": "0KJ",
+    "saturatedFat": "0,0g",
+    "caffeine": "0,0mg",
+    "protein": "0,0g",
+    "fat": "0,0g",
+    "fibre": "0,0g",
+    "sugar": "0,0g",
+    "servingSize": "Short"
+   }
+  },
+  {
+   "id": "151679",
+   "titre": "TeavanaTM - English Breakfast Tea",
+   "interne": "FRA TL ENG BRKFST TEA MOP",
+   "nutrition": {
+    "carbohydrates": "0,0g",
+    "saturatedFat": "0,0g",
+    "fiber": "0,8g",
+    "salt": "1,20g",
+    "energy2": "0Kcal",
+    "energy1": "5KJ",
+    "protein": "0,0g",
+    "fat": "0,0g",
+    "fibre": "0,8g",
+    "sugar": "0,0g",
+    "servingSize": "Tall"
+   }
+  },
+  {
+   "id": "151729",
+   "titre": "TeavanaTM - English Breakfast Tea",
+   "interne": "FRA VT ENG BRKFST TEA MOP",
+   "nutrition": {
+    "carbohydrates": "0,1g",
+    "saturatedFat": "0,1g",
+    "fiber": "1,7g",
+    "salt": "2,40g",
+    "energy2": "0Kcal",
+    "energy1": "10KJ",
+    "protein": "0,0g",
+    "fat": "0,1g",
+    "fibre": "1,7g",
+    "sugar": "0,0g",
+    "servingSize": "Venti"
+   }
+  },
+  {
+   "id": "151687",
+   "titre": "Frappuccino<sup>®</sup> - Crème Caramel",
+   "interne": "FRA TL Caramel Crm Frappuccino MOP",
+   "nutrition": {
+    "carbohydrates": "29,9g",
+    "saturatedFat": "30,9g",
+    "fiber": "4,1g",
+    "salt": "0,00g",
+    "energy2": "14Kcal",
+    "energy1": "270KJ",
+    "protein": "0,4g",
+    "fat": "9,9g",
+    "fibre": "4,1g",
+    "sugar": "0,0g",
+    "servingSize": "Tall"
+   }
+  },
+  {
+   "id": "151739",
+   "titre": "Frappuccino<sup>®</sup> - Crème Caramel",
+   "interne": "FRA VT Caramel Crm Frappuccino MOP",
+   "nutrition": {
+    "carbohydrates": "49,2g",
+    "saturatedFat": "50,6g",
+    "fiber": "6,3g",
+    "salt": "0,00g",
+    "energy2": "19Kcal",
+    "energy1": "405KJ",
+    "protein": "0,7g",
+    "fat": "13,5g",
+    "fibre": "6,3g",
+    "sugar": "0,0g",
+    "servingSize": "Venti"
+   }
+  },
+  {
+   "id": "152151",
+   "titre": "TeavanaTM - Iced Chai Tea Latte",
+   "interne": "FRA TL Iced Chai Tea Latte MOP",
+   "nutrition": {
+    "carbohydrates": "21,7g",
+    "saturatedFat": "21,7g",
+    "fiber": "5,3g",
+    "salt": "39,30g",
+    "energy2": "2Kcal",
+    "energy1": "132KJ",
+    "protein": "0,1g",
+    "fat": "2,6g",
+    "fibre": "5,3g",
+    "sugar": "0,2g",
+    "servingSize": "Tall"
+   }
+  },
+  {
+   "id": "152979",
+   "titre": "TeavanaTM - Iced Chai Tea Latte",
+   "interne": "FRA VT Iced Chai Tea Latte MOP",
+   "nutrition": {
+    "carbohydrates": "35,0g",
+    "saturatedFat": "35,1g",
+    "fiber": "8,0g",
+    "salt": "65,50g",
+    "energy2": "4Kcal",
+    "energy1": "209KJ",
+    "protein": "0,2g",
+    "fat": "3,9g",
+    "fibre": "8,0g",
+    "sugar": "0,3g",
+    "servingSize": "Venti"
+   }
+  },
+  {
+   "id": "151799",
+   "titre": "Frappuccino<sup>®</sup> - Crème Chocolat",
+   "interne": "FRA TL CHOC CRM FRAPP MOP",
+   "nutrition": {
+    "carbohydrates": "26,5g",
+    "saturatedFat": "27,4g",
+    "fiber": "5,2g",
+    "salt": "0,00g",
+    "energy2": "13Kcal",
+    "energy1": "253KJ",
+    "protein": "0,4g",
+    "fat": "9,3g",
+    "fibre": "5,2g",
+    "sugar": "0,8g",
+    "servingSize": "Tall"
+   }
+  },
+  {
+   "id": "152149",
+   "titre": "Frappuccino<sup>®</sup> - Crème Chocolat",
+   "interne": "FRA VT CHOC CRM FRAPP MOP",
+   "nutrition": {
+    "carbohydrates": "44,2g",
+    "saturatedFat": "45,7g",
+    "fiber": "7,9g",
+    "salt": "0,00g",
+    "energy2": "18Kcal",
+    "energy1": "384KJ",
+    "protein": "0,6g",
+    "fat": "12,9g",
+    "fibre": "7,9g",
+    "sugar": "1,3g",
+    "servingSize": "Venti"
+   }
+  },
+  {
+   "id": "152285",
+   "titre": "Café Filtre",
+   "interne": "FRA SH COW FILTER MOP",
+   "nutrition": {
+    "carbohydrates": "0,0g",
+    "fiber": "0,0g",
+    "salt": "0,00g",
+    "energy2": "1Kcal",
+    "energy1": "5KJ",
+    "saturatedFat": "0,0g",
+    "caffeine": "266,0mg",
+    "protein": "0,1g",
+    "fat": "0,0g",
+    "fibre": "0,0g",
+    "sugar": "0,0g",
+    "servingSize": "Short"
+   }
+  },
+  {
+   "id": "152299",
+   "titre": "Café Filtre",
+   "interne": "FRA TL COW FILTER MOP",
+   "nutrition": {
+    "carbohydrates": "0,4g",
+    "saturatedFat": "2,2g",
+    "fiber": "1,1g",
+    "salt": "209,80g",
+    "energy2": "1Kcal",
+    "energy1": "25KJ",
+    "protein": "0,0g",
+    "fat": "0,4g",
+    "fibre": "1,1g",
+    "sugar": "1,8g",
+    "servingSize": "Tall"
+   }
+  },
+  {
+   "id": "152389",
+   "titre": "Café Filtre",
+   "interne": "FRA VT COW FILTER MOP",
+   "nutrition": {
+    "carbohydrates": "0,6g",
+    "saturatedFat": "3,4g",
+    "fiber": "1,7g",
+    "salt": "324,20g",
+    "energy2": "1Kcal",
+    "energy1": "39KJ",
+    "protein": "0,0g",
+    "fat": "0,6g",
+    "fibre": "1,7g",
+    "sugar": "2,8g",
+    "servingSize": "Venti"
+   }
+  },
+  {
+   "id": "151439",
+   "titre": "Chocolat Viennois Classique Glacé",
+   "interne": "FRA TL Iced Classic Hot Chocolate MOP",
+   "nutrition": {
+    "carbohydrates": "25,3g",
+    "saturatedFat": "26,4g",
+    "fiber": "9,4g",
+    "salt": "0,00g",
+    "energy2": "13Kcal",
+    "energy1": "271KJ",
+    "protein": "0,2g",
+    "fat": "10,5g",
+    "fibre": "9,4g",
+    "sugar": "2,1g",
+    "servingSize": "Tall"
+   }
+  },
+  {
+   "id": "152319",
+   "titre": "Chocolat Viennois Classique Glacé",
+   "interne": "FRA VT Iced Classic Hot Chocolate MOP",
+   "nutrition": {
+    "carbohydrates": "39,4g",
+    "saturatedFat": "41,2g",
+    "fiber": "14,3g",
+    "salt": "0,00g",
+    "energy2": "19Kcal",
+    "energy1": "401KJ",
+    "protein": "0,3g",
+    "fat": "14,7g",
+    "fibre": "14,3g",
+    "sugar": "3,4g",
+    "servingSize": "Venti"
+   }
+  },
+  {
+   "id": "151683",
+   "titre": "Earl Grey Tea",
+   "interne": "FRA SH EARL GREY TEA MOP",
+   "nutrition": {
+    "carbohydrates": "0,0g",
+    "fiber": "0,0g",
+    "salt": "0,00g",
+    "energy2": "0Kcal",
+    "energy1": "0KJ",
+    "saturatedFat": "0,0g",
+    "caffeine": "15,0mg",
+    "protein": "0,0g",
+    "fat": "0,0g",
+    "fibre": "0,0g",
+    "sugar": "0,0g",
+    "servingSize": "Short"
+   }
+  },
+  {
+   "id": "151661",
+   "titre": "TeavanaTM - Earl Grey Tea",
+   "interne": "FRA TL EARL GREY TEA MOP",
+   "nutrition": {
+    "carbohydrates": "0,0g",
+    "saturatedFat": "0,0g",
+    "fiber": "0,7g",
+    "salt": "1,10g",
+    "energy2": "0Kcal",
+    "energy1": "4KJ",
+    "protein": "0,0g",
+    "fat": "0,0g",
+    "fibre": "0,7g",
+    "sugar": "0,0g",
+    "servingSize": "Tall"
+   }
+  },
+  {
+   "id": "151755",
+   "titre": "TeavanaTM - Earl Grey Tea",
+   "interne": "FRA VT EARL GREY TEA MOP",
+   "nutrition": {
+    "carbohydrates": "0,0g",
+    "saturatedFat": "0,1g",
+    "fiber": "1,4g",
+    "salt": "2,10g",
+    "energy2": "0Kcal",
+    "energy1": "8KJ",
+    "protein": "0,0g",
+    "fat": "0,0g",
+    "fibre": "1,4g",
+    "sugar": "0,0g",
+    "servingSize": "Venti"
+   }
+  },
+  {
+   "id": "152449",
+   "titre": "Frappuccino<sup>®</sup> - Vanille",
+   "interne": "FRA TL VANILLA CRM FR MOP",
+   "nutrition": {
+    "carbohydrates": "23,8g",
+    "saturatedFat": "24,3g",
+    "fiber": "4,0g",
+    "salt": "0,00g",
+    "energy2": "12Kcal",
+    "energy1": "228KJ",
+    "protein": "0,3g",
+    "fat": "8,9g",
+    "fibre": "4,0g",
+    "sugar": "0,0g",
+    "servingSize": "Tall"
+   }
+  },
+  {
+   "id": "153429",
+   "titre": "Frappuccino<sup>®</sup> - Vanille",
+   "interne": "FRA VT Vanilla Crm Frappuccino MOP",
+   "nutrition": {
+    "carbohydrates": "41,9g",
+    "saturatedFat": "42,8g",
+    "fiber": "6,1g",
+    "salt": "0,00g",
+    "energy2": "17Kcal",
+    "energy1": "354KJ",
+    "protein": "0,6g",
+    "fat": "12,3g",
+    "fibre": "6,1g",
+    "sugar": "0,0g",
+    "servingSize": "Venti"
+   }
+  },
+  {
+   "id": "152637",
+   "titre": "TeavanaTM - Matcha Green Tea Latte",
+   "interne": "FRA TL Matcha Green Tea Latte MOP",
+   "nutrition": {
+    "carbohydrates": "7,8g",
+    "saturatedFat": "8,2g",
+    "fiber": "6,1g",
+    "salt": "25,60g",
+    "energy2": "2Kcal",
+    "energy1": "83KJ",
+    "protein": "0,1g",
+    "fat": "1,8g",
+    "fibre": "6,1g",
+    "sugar": "0,4g",
+    "servingSize": "Tall"
+   }
+  },
+  {
+   "id": "152921",
+   "titre": "TeavanaTM - Matcha Green Tea Latte",
+   "interne": "FRA VT Matcha Green Tea Latte MOP",
+   "nutrition": {
+    "carbohydrates": "15,2g",
+    "saturatedFat": "16,4g",
+    "fiber": "12,0g",
+    "salt": "76,20g",
+    "energy2": "5Kcal",
+    "energy1": "166KJ",
+    "protein": "0,3g",
+    "fat": "3,6g",
+    "fibre": "12,0g",
+    "sugar": "1,2g",
+    "servingSize": "Venti"
+   }
+  },
+  {
+   "id": "152857",
+   "titre": "Chai Tea Latte",
+   "interne": "FRA SH Chai Tea Latte MOP",
+   "nutrition": {
+    "carbohydrates": "21,1g",
+    "fiber": "1,2g",
+    "salt": "0,11g",
+    "energy2": "117Kcal",
+    "energy1": "495KJ",
+    "saturatedFat": "1,1g",
+    "caffeine": "46,0mg",
+    "protein": "3,6g",
+    "fat": "1,8g",
+    "fibre": "1,2g",
+    "sugar": "21,1g",
+    "servingSize": "Short"
+   }
+  },
+  {
+   "id": "152825",
+   "titre": "TeavanaTM - Chai Tea Latte",
+   "interne": "FRA TL Chai Tea Latte MOP",
+   "nutrition": {
+    "carbohydrates": "21,4g",
+    "saturatedFat": "21,4g",
+    "fiber": "5,1g",
+    "salt": "39,30g",
+    "energy2": "2Kcal",
+    "energy1": "129KJ",
+    "protein": "0,1g",
+    "fat": "2,5g",
+    "fibre": "5,1g",
+    "sugar": "0,2g",
+    "servingSize": "Tall"
+   }
+  },
+  {
+   "id": "151431",
+   "titre": "TeavanaTM - Chai Tea Latte",
+   "interne": "FRA VT Chai Tea Latte MOP",
+   "nutrition": {
+    "carbohydrates": "36,7g",
+    "saturatedFat": "36,8g",
+    "fiber": "9,3g",
+    "salt": "65,50g",
+    "energy2": "4Kcal",
+    "energy1": "227KJ",
+    "protein": "0,3g",
+    "fat": "4,5g",
+    "fibre": "9,3g",
+    "sugar": "0,3g",
+    "servingSize": "Venti"
+   }
+  },
+  {
+   "id": "153209",
+   "titre": "Emperor Clouds & Mist Tea",
+   "interne": "FRA SH EMPEROR CL MI MOP",
+   "nutrition": {
+    "carbohydrates": "0,0g",
+    "fiber": "0,0g",
+    "salt": "0,00g",
+    "energy2": "0Kcal",
+    "energy1": "0KJ",
+    "saturatedFat": "0,0g",
+    "caffeine": "40,0mg",
+    "protein": "0,0g",
+    "fat": "0,0g",
+    "fibre": "0,0g",
+    "sugar": "0,0g",
+    "servingSize": "Short"
+   }
+  },
+  {
+   "id": "153201",
+   "titre": "TeavanaTM - Emperor's Cloud Mist Tea",
+   "interne": "FRA TL EMPEROR CL MI MOP",
+   "nutrition": {
+    "carbohydrates": "0,0g",
+    "saturatedFat": "0,0g",
+    "fiber": "0,6g",
+    "salt": "0,90g",
+    "energy2": "0Kcal",
+    "energy1": "4KJ",
+    "protein": "0,0g",
+    "fat": "0,0g",
+    "fibre": "0,6g",
+    "sugar": "0,0g",
+    "servingSize": "Tall"
+   }
+  },
+  {
+   "id": "151653",
+   "titre": "TeavanaTM - Emperor's Cloud Mist Tea",
+   "interne": "FRA VT EMPEROR CL MI MOP",
+   "nutrition": {
+    "carbohydrates": "0,0g",
+    "saturatedFat": "0,0g",
+    "fiber": "1,3g",
+    "salt": "1,80g",
+    "energy2": "0Kcal",
+    "energy1": "7KJ",
+    "protein": "0,0g",
+    "fat": "0,0g",
+    "fibre": "1,3g",
+    "sugar": "0,0g",
+    "servingSize": "Venti"
+   }
+  },
+  {
+   "id": "153195",
+   "titre": "Chocolat Viennois Classique",
+   "interne": "FRA SH CLASSIC HOT CHOCOLATE MOP",
+   "nutrition": {
+    "carbohydrates": "14,6g",
+    "fiber": "1,1g",
+    "salt": "0,12g",
+    "energy2": "152Kcal",
+    "energy1": "637KJ",
+    "saturatedFat": "5,8g",
+    "caffeine": "11,0mg",
+    "protein": "3,9g",
+    "fat": "8,5g",
+    "fibre": "1,1g",
+    "sugar": "14,0g",
+    "servingSize": "Short"
+   }
+  },
+  {
+   "id": "153213",
+   "titre": "Chocolat Viennois Classique",
+   "interne": "FRA TL CLASSIC HOT CHOCOLATE MOP",
+   "nutrition": {
+    "carbohydrates": "26,1g",
+    "saturatedFat": "27,2g",
+    "fiber": "10,5g",
+    "salt": "0,00g",
+    "energy2": "10Kcal",
+    "energy1": "247KJ",
+    "protein": "0,2g",
+    "fat": "8,2g",
+    "fibre": "10,5g",
+    "sugar": "2,1g",
+    "servingSize": "Tall"
+   }
+  },
+  {
+   "id": "153177",
+   "titre": "Chocolat Viennois Classique",
+   "interne": "FRA VT Classic Hot Chocolate MOP",
+   "nutrition": {
+    "carbohydrates": "42,6g",
+    "saturatedFat": "44,4g",
+    "fiber": "17,7g",
+    "salt": "0,00g",
+    "energy2": "14Kcal",
+    "energy1": "385KJ",
+    "protein": "0,4g",
+    "fat": "11,8g",
+    "fibre": "17,7g",
+    "sugar": "3,3g",
+    "servingSize": "Venti"
+   }
+  },
+  {
+   "id": "153265",
+   "titre": "Frappuccino<sup>®</sup> - Cookie & Cream",
+   "interne": "FRA TL COOKIES & CREAM FRAPPUCCINO MOP",
+   "nutrition": {
+    "carbohydrates": "26,9g",
+    "saturatedFat": "31,8g",
+    "fiber": "5,3g",
+    "salt": "0,00g",
+    "energy2": "15Kcal",
+    "energy1": "289KJ",
+    "protein": "0,5g",
+    "fat": "10,7g",
+    "fibre": "5,3g",
+    "sugar": "0,3g",
+    "servingSize": "Tall"
+   }
+  },
+  {
+   "id": "153345",
+   "titre": "Frappuccino<sup>®</sup> - Cookie & Cream",
+   "interne": "FRA VT COOKIES & CREAM FRAPPUCCINO MOP",
+   "nutrition": {
+    "carbohydrates": "45,0g",
+    "saturatedFat": "53,3g",
+    "fiber": "8,1g",
+    "salt": "0,00g",
+    "energy2": "22Kcal",
+    "energy1": "446KJ",
+    "protein": "0,9g",
+    "fat": "15,1g",
+    "fibre": "8,1g",
+    "sugar": "0,5g",
+    "servingSize": "Venti"
+   }
+  },
+  {
+   "id": "154783",
+   "titre": "Refresha Very Berry",
+   "interne": "FRA TL Berry Hibiscus Refresha MOP",
+   "nutrition": {
+    "carbohydrates": "17,1g",
+    "saturatedFat": "0,1g",
+    "fiber": "1,1g",
+    "salt": "0,01g",
+    "energy2": "76Kcal",
+    "energy1": "318KJ",
+    "protein": "0,5g",
+    "fat": "0,4g",
+    "fibre": "1,1g",
+    "sugar": "17,1g",
+    "servingSize": "Tall"
+   }
+  },
+  {
+   "id": "154451",
+   "titre": "Refresha Very Berry",
+   "interne": "FRA VT Berry Hibiscus Refresha MOP",
+   "nutrition": {
+    "carbohydrates": "27,0g",
+    "saturatedFat": "0,2g",
+    "fiber": "1,1g",
+    "salt": "0,02g",
+    "energy2": "117Kcal",
+    "energy1": "490KJ",
+    "protein": "0,6g",
+    "fat": "0,5g",
+    "fibre": "1,1g",
+    "sugar": "27,0g",
+    "servingSize": "Venti"
+   }
+  },
+  {
+   "id": "154869",
+   "titre": "Refresha Cool Lime",
+   "interne": "FRA TL Cool Lime Starbucks Refresha MOP",
+   "nutrition": {
+    "carbohydrates": "12,2g",
+    "saturatedFat": "12,7g",
+    "fiber": "0,2g",
+    "salt": "34,10g",
+    "energy2": "0Kcal",
+    "energy1": "53KJ",
+    "protein": "0,0g",
+    "fat": "0,0g",
+    "fibre": "0,2g",
+    "sugar": "0,4g",
+    "servingSize": "Tall"
+   }
+  },
+  {
+   "id": "154493",
+   "titre": "Refresha Cool Lime",
+   "interne": "FRA VT Cool Lime Starbucks Refresha MOP",
+   "nutrition": {
+    "carbohydrates": "21,3g",
+    "saturatedFat": "22,0g",
+    "fiber": "0,3g",
+    "salt": "60,10g",
+    "energy2": "0Kcal",
+    "energy1": "91KJ",
+    "protein": "0,0g",
+    "fat": "0,0g",
+    "fibre": "0,3g",
+    "sugar": "0,4g",
+    "servingSize": "Venti"
+   }
+  },
+  {
+   "id": "155389",
+   "titre": "TeavanaTM - Peach Iced Tea",
+   "interne": "FRA TL PEACH ICED TEA MOP",
+   "nutrition": {
+    "carbohydrates": "12,0g",
+    "saturatedFat": "12,3g",
+    "fiber": "0,1g",
+    "salt": "0,60g",
+    "energy2": "0Kcal",
+    "energy1": "51KJ",
+    "protein": "0,0g",
+    "fat": "0,0g",
+    "fibre": "0,1g",
+    "sugar": "0,1g",
+    "servingSize": "Tall"
+   }
+  },
+  {
+   "id": "155363",
+   "titre": "TeavanaTM - Peach Iced Tea",
+   "interne": "FRA VT PEACH ICED TEA MOP",
+   "nutrition": {
+    "carbohydrates": "19,2g",
+    "saturatedFat": "19,7g",
+    "fiber": "0,1g",
+    "salt": "1,10g",
+    "energy2": "0Kcal",
+    "energy1": "82KJ",
+    "protein": "0,0g",
+    "fat": "0,0g",
+    "fibre": "0,1g",
+    "sugar": "0,1g",
+    "servingSize": "Venti"
+   }
+  },
+  {
+   "id": "158429",
+   "titre": "Gingerbread Latte",
+   "interne": "FRA TL Gingerbread Latte MOP",
+   "nutrition": {
+    "carbohydrates": "22,5g",
+    "fiber": "0,3g",
+    "salt": "0,21g",
+    "energy2": "193Kcal",
+    "energy1": "810KJ",
+    "saturatedFat": "5,7g",
+    "caffeine": "44,5mg",
+    "protein": "7,0g",
+    "fat": "8,3g",
+    "fibre": "0,3g",
+    "sugar": "22,0g",
+    "servingSize": "Tall"
+   }
+  },
+  {
+   "id": "158433",
+   "titre": "Gingerbread Latte",
+   "interne": "FRA VT Gingerbread Latte MOP",
+   "nutrition": {
+    "carbohydrates": "37,9g",
+    "fiber": "0,6g",
+    "salt": "0,37g",
+    "energy2": "303Kcal",
+    "energy1": "1272KJ",
+    "saturatedFat": "7,6g",
+    "caffeine": "89,1mg",
+    "protein": "12,3g",
+    "fat": "11,2g",
+    "fibre": "0,6g",
+    "sugar": "36,8g",
+    "servingSize": "Venti"
+   }
+  },
+  {
+   "id": "158441",
+   "titre": "Iced Toffee Nut Latte",
+   "interne": "FRA TL Iced Toffee Nut Latte MOP",
+   "nutrition": {
+    "carbohydrates": "19,5g",
+    "fiber": "0,1g",
+    "salt": "0,45g",
+    "energy2": "128Kcal",
+    "energy1": "540KJ",
+    "saturatedFat": "1,8g",
+    "caffeine": "44,5mg",
+    "protein": "6,0g",
+    "fat": "2,9g",
+    "fibre": "0,1g",
+    "sugar": "19,1g",
+    "servingSize": "Tall"
+   }
+  },
+  {
+   "id": "158443",
+   "titre": "Iced Toffee Nut Latte",
+   "interne": "FRA VT Iced Toffee Nut Latte MOP",
+   "nutrition": {
+    "carbohydrates": "30,7g",
+    "fiber": "0,3g",
+    "salt": "0,71g",
+    "energy2": "200Kcal",
+    "energy1": "842KJ",
+    "saturatedFat": "2,8g",
+    "caffeine": "89,1mg",
+    "protein": "9,2g",
+    "fat": "4,4g",
+    "fibre": "0,3g",
+    "sugar": "29,8g",
+    "servingSize": "Venti"
+   }
+  },
+  {
+   "id": "158461",
+   "titre": "Toffee Nut Latte",
+   "interne": "FRA TL Toffee Nut Latte MOP",
+   "nutrition": {
+    "carbohydrates": "23,3g",
+    "fiber": "0,1g",
+    "salt": "0,52g",
+    "energy2": "205Kcal",
+    "energy1": "861KJ",
+    "saturatedFat": "6,1g",
+    "caffeine": "44,5mg",
+    "protein": "8,1g",
+    "fat": "8,8g",
+    "fibre": "0,1g",
+    "sugar": "22,9g",
+    "servingSize": "Tall"
+   }
+  },
+  {
+   "id": "158463",
+   "titre": "Toffee Nut Latte",
+   "interne": "FRA VT Toffee Nut Latte MOP",
+   "nutrition": {
+    "carbohydrates": "37,2g",
+    "fiber": "0,3g",
+    "salt": "0,84g",
+    "energy2": "308Kcal",
+    "energy1": "1294KJ",
+    "saturatedFat": "8,0g",
+    "caffeine": "89,1mg",
+    "protein": "13,3g",
+    "fat": "11,7g",
+    "fibre": "0,3g",
+    "sugar": "36,3g",
+    "servingSize": "Venti"
+   }
+  },
+  {
+   "id": "158445",
+   "titre": "Iced Gingerbread Latte",
+   "interne": "FRA TL Iced Gingerbread Latte MOP",
+   "nutrition": {
+    "carbohydrates": "19,1g",
+    "fiber": "0,3g",
+    "salt": "0,15g",
+    "energy2": "119Kcal",
+    "energy1": "503KJ",
+    "saturatedFat": "1,6g",
+    "caffeine": "44,5mg",
+    "protein": "5,1g",
+    "fat": "2,4g",
+    "fibre": "0,3g",
+    "sugar": "18,5g",
+    "servingSize": "Tall"
+   }
+  },
+  {
+   "id": "158521",
+   "titre": "Iced Gingerbread Latte",
+   "interne": "FRA VT Iced Gingerbread Latte MOP",
+   "nutrition": {
+    "carbohydrates": "31,1g",
+    "fiber": "0,6g",
+    "salt": "0,24g",
+    "energy2": "191Kcal",
+    "energy1": "807KJ",
+    "saturatedFat": "2,4g",
+    "caffeine": "89,1mg",
+    "protein": "7,9g",
+    "fat": "3,8g",
+    "fibre": "0,6g",
+    "sugar": "30,0g",
+    "servingSize": "Venti"
+   }
+  },
+  {
+   "id": "161551",
+   "titre": "Refresha Dragon Mango",
+   "interne": "FRA TL Mango Dragonfruit Starbucks Refresha MOP",
+   "nutrition": {
+    "carbohydrates": "17,3g",
+    "fiber": "0,2g",
+    "salt": "0,00g",
+    "energy2": "71Kcal",
+    "energy1": "301KJ",
+    "saturatedFat": "0,0g",
+    "caffeine": "8,4mg",
+    "protein": "0,3g",
+    "fat": "0,0g",
+    "fibre": "0,2g",
+    "sugar": "17,1g",
+    "servingSize": "Tall"
+   }
+  },
+  {
+   "id": "161553",
+   "titre": "Refresha Dragon Mango",
+   "interne": "FRA VT Mango Dragonfruit Starbucks Refresha MOP",
+   "nutrition": {
+    "carbohydrates": "29,7g",
+    "fiber": "0,4g",
+    "salt": "0,00g",
+    "energy2": "122Kcal",
+    "energy1": "519KJ",
+    "saturatedFat": "0,0g",
+    "caffeine": "13,9mg",
+    "protein": "0,5g",
+    "fat": "0,0g",
+    "fibre": "0,4g",
+    "sugar": "29,4g",
+    "servingSize": "Venti"
+   }
+  },
+  {
+   "id": "372772",
+   "titre": "Caffè Latte",
+   "interne": "FRS SH LATTE MOP",
+   "nutrition": {
+    "carbohydrates": "8,7g",
+    "fiber": "0,0g",
+    "salt": "0,16g",
+    "energy2": "85Kcal",
+    "energy1": "357KJ",
+    "saturatedFat": "1,8g",
+    "caffeine": "75,0mg",
+    "protein": "6,1g",
+    "fat": "2,9g",
+    "fibre": "0,0g",
+    "sugar": "7,7g",
+    "servingSize": "Short"
+   }
+  },
+  {
+   "id": "372774",
+   "titre": "Caffè Latte",
+   "interne": "FRS TL LATTE MOP",
+   "nutrition": {
+    "carbohydrates": "12,3g",
+    "fiber": "0,3g",
+    "salt": "0,26g",
+    "energy2": "124Kcal",
+    "energy1": "519KJ",
+    "saturatedFat": "4,2g",
+    "caffeine": "89,1mg",
+    "protein": "8,9g",
+    "fat": "4,3g",
+    "fibre": "0,3g",
+    "sugar": "11,5g",
+    "servingSize": "Tall"
+   }
+  },
+  {
+   "id": "372778",
+   "titre": "Caffè Latte",
+   "interne": "FRS VT LATTE MOP ",
+   "nutrition": {
+    "carbohydrates": "20,3g",
+    "fiber": "0,4g",
+    "salt": "0,43g",
+    "energy2": "204Kcal",
+    "energy1": "858KJ",
+    "saturatedFat": "6,9g",
+    "caffeine": "133,7mg",
+    "protein": "14,7g",
+    "fat": "7,1g",
+    "fibre": "0,4g",
+    "sugar": "19,1g",
+    "servingSize": "Venti"
+   }
+  },
+  {
+   "id": "373671",
+   "titre": "Iced Latte",
+   "interne": " FRA TL ICED LATTE FRS MOP",
+   "nutrition": {
+    "carbohydrates": "7,5g",
+    "saturatedFat": "8,3g",
+    "fiber": "5,9g",
+    "salt": "89,10g",
+    "energy2": "2Kcal",
+    "energy1": "83KJ",
+    "protein": "0,1g",
+    "fat": "2,7g",
+    "fibre": "5,9g",
+    "sugar": "0,3g",
+    "servingSize": "Tall"
+   }
+  },
+  {
+   "id": "373675",
+   "titre": "Iced Latte",
+   "interne": "FRA VT Iced Latte FRS MOP",
+   "nutrition": {
+    "carbohydrates": "11,8g",
+    "saturatedFat": "13,0g",
+    "fiber": "9,3g",
+    "salt": "133,70g",
+    "energy2": "4Kcal",
+    "energy1": "130KJ",
+    "protein": "0,2g",
+    "fat": "4,3g",
+    "fibre": "9,3g",
+    "sugar": "0,4g",
+    "servingSize": "Venti"
+   }
+  },
+  {
+   "id": "373683",
+   "titre": "FRA SH CARML MACCHIATO FRS MOP",
+   "interne": "FRA SH CARML MACCHIATO FRS MOP",
+   "nutrition": {}
+  },
+  {
+   "id": "373677",
+   "titre": "Caramel Macchiato",
+   "interne": "FRA TL CARML MACCHIATO FRS MOP",
+   "nutrition": {
+    "carbohydrates": "21,0g",
+    "saturatedFat": "22,2g",
+    "fiber": "8,5g",
+    "salt": "89,10g",
+    "energy2": "4Kcal",
+    "energy1": "167KJ",
+    "protein": "0,2g",
+    "fat": "4,5g",
+    "fibre": "8,5g",
+    "sugar": "0,3g",
+    "servingSize": "Tall"
+   }
+  },
+  {
+   "id": "373682",
+   "titre": "FRA VT CARML MACCHIATO FRS MOP",
+   "interne": "FRA VT CARML MACCHIATO FRS MOP",
+   "nutrition": {
+    "carbohydrates": "35,2g",
+    "saturatedFat": "37,0g",
+    "fiber": "14,0g",
+    "salt": "133,70g",
+    "energy2": "7Kcal",
+    "energy1": "273KJ",
+    "protein": "0,4g",
+    "fat": "7,1g",
+    "fibre": "14,0g",
+    "sugar": "0,4g"
+   }
+  },
+  {
+   "id": "373684",
+   "titre": "Iced Caramel Macchiato",
+   "interne": "FRA TL ICD CARML MACCH FRS MOP",
+   "nutrition": {
+    "carbohydrates": "19,1g",
+    "saturatedFat": "20,4g",
+    "fiber": "6,6g",
+    "salt": "89,10g",
+    "energy2": "4Kcal",
+    "energy1": "146KJ",
+    "protein": "0,2g",
+    "fat": "3,7g",
+    "fibre": "6,6g",
+    "sugar": "0,3g",
+    "servingSize": "Tall"
+   }
+  },
+  {
+   "id": "373688",
+   "titre": "Caramel Macchiato",
+   "interne": " FRA VT ICD CARML MACCH FRS MOP",
+   "nutrition": {
+    "carbohydrates": "30,4g",
+    "saturatedFat": "32,2g",
+    "fiber": "10,0g",
+    "salt": "133,70g",
+    "energy2": "5Kcal",
+    "energy1": "222KJ",
+    "protein": "0,3g",
+    "fat": "5,2g",
+    "fibre": "10,0g",
+    "sugar": "0,4g",
+    "servingSize": "Venti"
+   }
+  },
+  {
+   "id": "373696",
+   "titre": "FRA SH WHITE MOCHA FRS MOP",
+   "interne": "FRA SH WHITE MOCHA FRS MOP",
+   "nutrition": {}
+  },
+  {
+   "id": "373690",
+   "titre": "Mocha Blanc",
+   "interne": " FRA TL WHITE MOCHA FRS MOP",
+   "nutrition": {
+    "carbohydrates": "33,6g",
+    "saturatedFat": "34,4g",
+    "fiber": "8,1g",
+    "salt": "89,10g",
+    "energy2": "10Kcal",
+    "energy1": "265KJ",
+    "protein": "0,3g",
+    "fat": "8,5g",
+    "fibre": "8,1g",
+    "sugar": "0,3g",
+    "servingSize": "Tall"
+   }
+  },
+  {
+   "id": "373695",
+   "titre": "Mocha Blanc",
+   "interne": "FRA VT WHITE MOCHA FRS MOP",
+   "nutrition": {
+    "carbohydrates": "55,9g",
+    "saturatedFat": "57,1g",
+    "fiber": "13,7g",
+    "salt": "133,70g",
+    "energy2": "14Kcal",
+    "energy1": "417KJ",
+    "protein": "0,6g",
+    "fat": "12,2g",
+    "fibre": "13,7g",
+    "sugar": "0,5g",
+    "servingSize": "Venti"
+   }
+  },
+  {
+   "id": "373724",
+   "titre": "Iced Mocha Blanc",
+   "interne": "FRA TL ICD WHT MOCHA FRS MOP",
+   "nutrition": {
+    "carbohydrates": "32,8g",
+    "saturatedFat": "33,7g",
+    "fiber": "7,0g",
+    "salt": "89,10g",
+    "energy2": "13Kcal",
+    "energy1": "288KJ",
+    "protein": "0,3g",
+    "fat": "10,7g",
+    "fibre": "7,0g",
+    "sugar": "0,3g",
+    "servingSize": "Tall"
+   }
+  },
+  {
+   "id": "373727",
+   "titre": "Iced Mocha Blanc",
+   "interne": "FRA VT Iced White Mocha FRS MOP",
+   "nutrition": {
+    "carbohydrates": "53,0g",
+    "saturatedFat": "54,2g",
+    "fiber": "10,7g",
+    "salt": "133,70g",
+    "energy2": "19Kcal",
+    "energy1": "438KJ",
+    "protein": "0,5g",
+    "fat": "15,3g",
+    "fibre": "10,7g",
+    "sugar": "0,5g",
+    "servingSize": "Venti"
+   }
+  },
+  {
+   "id": "373738",
+   "titre": "FRA SH MOCHA FRS MOP",
+   "interne": "FRA SH MOCHA FRS MOP",
+   "nutrition": {}
+  },
+  {
+   "id": "373735",
+   "titre": "Mocha",
+   "interne": "FRA TL MOCHA FRS MOP",
+   "nutrition": {
+    "carbohydrates": "23,2g",
+    "saturatedFat": "25,0g",
+    "fiber": "9,4g",
+    "salt": "89,10g",
+    "energy2": "9Kcal",
+    "energy1": "230KJ",
+    "protein": "0,2g",
+    "fat": "7,6g",
+    "fibre": "9,4g",
+    "sugar": "2,2g",
+    "servingSize": "Tall"
+   }
+  },
+  {
+   "id": "373741",
+   "titre": "Mocha",
+   "interne": " FRA VT MOCHA FRS MOP",
+   "nutrition": {
+    "carbohydrates": "38,8g",
+    "saturatedFat": "41,7g",
+    "fiber": "16,1g",
+    "salt": "133,70g",
+    "energy2": "13Kcal",
+    "energy1": "360KJ",
+    "protein": "0,3g",
+    "fat": "10,8g",
+    "fibre": "16,1g",
+    "sugar": "3,6g",
+    "servingSize": "Venti"
+   }
+  },
+  {
+   "id": "373744",
+   "titre": "Iced Mocha",
+   "interne": "FRA TL ICED MOCHA FRS MOP",
+   "nutrition": {
+    "carbohydrates": "21,7g",
+    "saturatedFat": "23,6g",
+    "fiber": "7,8g",
+    "salt": "89,10g",
+    "energy2": "12Kcal",
+    "energy1": "246KJ",
+    "protein": "0,1g",
+    "fat": "9,6g",
+    "fibre": "7,8g",
+    "sugar": "2,2g",
+    "servingSize": "Tall"
+   }
+  },
+  {
+   "id": "373747",
+   "titre": "Iced Mocha",
+   "interne": "FRA VT Iced Mocha FRS MOP",
+   "nutrition": {
+    "carbohydrates": "34,1g",
+    "saturatedFat": "37,0g",
+    "fiber": "11,8g",
+    "salt": "133,70g",
+    "energy2": "17Kcal",
+    "energy1": "363KJ",
+    "protein": "0,2g",
+    "fat": "13,3g",
+    "fibre": "11,8g",
+    "sugar": "3,6g",
+    "servingSize": "Venti"
+   }
+  },
+  {
+   "id": "373750",
+   "titre": "FRA SH AMERICANO FRS MOP",
+   "interne": "FRA SH AMERICANO FRS MOP",
+   "nutrition": {}
+  },
+  {
+   "id": "373751",
+   "titre": "Americano",
+   "interne": "FRA TL AMERICANO FRS MOP",
+   "nutrition": {
+    "carbohydrates": "0,1g",
+    "saturatedFat": "0,9g",
+    "fiber": "0,4g",
+    "salt": "89,10g",
+    "energy2": "0Kcal",
+    "energy1": "7KJ",
+    "protein": "0,0g",
+    "fat": "0,0g",
+    "fibre": "0,4g",
+    "sugar": "0,3g",
+    "servingSize": "Tall"
+   }
+  },
+  {
+   "id": "373755",
+   "titre": "FRA VT AMERICANO FRS MOP",
+   "interne": "FRA VT AMERICANO FRS MOP",
+   "nutrition": {
+    "carbohydrates": "0,2g",
+    "saturatedFat": "1,8g",
+    "fiber": "0,8g",
+    "salt": "178,20g",
+    "energy2": "0Kcal",
+    "energy1": "14KJ",
+    "protein": "0,0g",
+    "fat": "0,1g",
+    "fibre": "0,8g",
+    "sugar": "0,5g"
+   }
+  },
+  {
+   "id": "373757",
+   "titre": "FRA SH CAPPUCCINO FRS MOP",
+   "interne": "FRA SH CAPPUCCINO FRS MOP",
+   "nutrition": {}
+  },
+  {
+   "id": "373758",
+   "titre": "Cappuccino",
+   "interne": "FRA TL CAPPUCCINO FRS MOP",
+   "nutrition": {
+    "carbohydrates": "9,5g",
+    "saturatedFat": "10,3g",
+    "fiber": "7,4g",
+    "salt": "89,10g",
+    "energy2": "3Kcal",
+    "energy1": "103KJ",
+    "protein": "0,2g",
+    "fat": "3,4g",
+    "fibre": "7,4g",
+    "sugar": "0,3g",
+    "servingSize": "Tall"
+   }
+  },
+  {
+   "id": "373760",
+   "titre": "Cappuccino",
+   "interne": "FRA VT CAPPUCCINO FRS MOP",
+   "nutrition": {
+    "carbohydrates": "15,6g",
+    "saturatedFat": "16,8g",
+    "fiber": "12,1g",
+    "salt": "133,70g",
+    "energy2": "5Kcal",
+    "energy1": "169KJ",
+    "protein": "0,3g",
+    "fat": "5,7g",
+    "fibre": "12,1g",
+    "sugar": "0,4g",
+    "servingSize": "Venti"
+   }
+  },
+  {
+   "id": "374231",
+   "titre": "Frappuccino<sup>®</sup> - Café Caramel",
+   "interne": "FRA TL Caramel Frappuccino FRS MOP",
+   "nutrition": {
+    "carbohydrates": "34,2g",
+    "saturatedFat": "35,4g",
+    "fiber": "3,8g",
+    "salt": "23,10g",
+    "energy2": "13Kcal",
+    "energy1": "282KJ",
+    "protein": "0,4g",
+    "fat": "9,5g",
+    "fibre": "3,8g",
+    "sugar": "0,1g",
+    "servingSize": "Tall"
+   }
+  },
+  {
+   "id": "374235",
+   "titre": "Frappuccino<sup>®</sup> - Café Caramel",
+   "interne": " FRA VT Caramel Frappuccino FRS MOP",
+   "nutrition": {
+    "carbohydrates": "52,8g",
+    "saturatedFat": "54,7g",
+    "fiber": "5,1g",
+    "salt": "39,50g",
+    "energy2": "18Kcal",
+    "energy1": "403KJ",
+    "protein": "0,7g",
+    "fat": "12,3g",
+    "fibre": "5,1g",
+    "sugar": "0,2g",
+    "servingSize": "Venti"
+   }
+  },
+  {
+   "id": "374388",
+   "titre": "Iced Americano",
+   "interne": "FRA TL ICD AMERICANO FRS MOP",
+   "nutrition": {
+    "carbohydrates": "0,1g",
+    "saturatedFat": "0,9g",
+    "fiber": "0,4g",
+    "salt": "89,10g",
+    "energy2": "0Kcal",
+    "energy1": "7KJ",
+    "protein": "0,0g",
+    "fat": "0,0g",
+    "fibre": "0,4g",
+    "sugar": "0,3g",
+    "servingSize": "Tall"
+   }
+  },
+  {
+   "id": "374391",
+   "titre": "Americano",
+   "interne": "FRA VT Iced Americano FRS MOP",
+   "nutrition": {
+    "carbohydrates": "0,2g",
+    "saturatedFat": "1,8g",
+    "fiber": "0,8g",
+    "salt": "178,20g",
+    "energy2": "0Kcal",
+    "energy1": "14KJ",
+    "protein": "0,0g",
+    "fat": "0,1g",
+    "fibre": "0,8g",
+    "sugar": "0,5g",
+    "servingSize": "Venti"
+   }
+  },
+  {
+   "id": "374393",
+   "titre": "FRA SOLO MACCHIATO FRS MOP",
+   "interne": "FRA SOLO MACCHIATO FRS MOP",
+   "nutrition": {}
+  },
+  {
+   "id": "374394",
+   "titre": " FRA DOPPIO MACCHIATO FRS MOP",
+   "interne": " FRA DOPPIO MACCHIATO FRS MOP",
+   "nutrition": {}
+  },
+  {
+   "id": "374396",
+   "titre": "FRA QUAD Macchiato FRS MOP",
+   "interne": "FRA QUAD Macchiato FRS MOP",
+   "nutrition": {}
+  },
+  {
+   "id": "374422",
+   "titre": "Frappuccino<sup>®</sup> - Café",
+   "interne": "FRA TL COFFEE FRAPP FRS MOP",
+   "nutrition": {
+    "carbohydrates": "24,4g",
+    "saturatedFat": "25,1g",
+    "fiber": "3,6g",
+    "salt": "23,00g",
+    "energy2": "12Kcal",
+    "energy1": "225KJ",
+    "protein": "0,4g",
+    "fat": "8,4g",
+    "fibre": "3,6g",
+    "sugar": "0,1g",
+    "servingSize": "Tall"
+   }
+  },
+  {
+   "id": "374426",
+   "titre": "Frappuccino<sup>®</sup> - Café",
+   "interne": "FRA VT Coffee Frappuccino FRS MOP",
+   "nutrition": {
+    "carbohydrates": "39,4g",
+    "saturatedFat": "40,7g",
+    "fiber": "4,9g",
+    "salt": "39,50g",
+    "energy2": "16Kcal",
+    "energy1": "328KJ",
+    "protein": "0,6g",
+    "fat": "11,1g",
+    "fibre": "4,9g",
+    "sugar": "0,2g",
+    "servingSize": "Venti"
+   }
+  },
+  {
+   "id": "374429",
+   "titre": "Frappuccino<sup>®</sup> - Mocha",
+   "interne": "FRA TL MOCHA FRAPP FRS MOP",
+   "nutrition": {
+    "carbohydrates": "28,5g",
+    "saturatedFat": "29,5g",
+    "fiber": "4,5g",
+    "salt": "22,60g",
+    "energy2": "12Kcal",
+    "energy1": "251KJ",
+    "protein": "0,4g",
+    "fat": "8,7g",
+    "fibre": "4,5g",
+    "sugar": "0,7g",
+    "servingSize": "Tall"
+   }
+  },
+  {
+   "id": "374434",
+   "titre": "Frappuccino<sup>®</sup> - Mocha",
+   "interne": "FRA VT Mocha Frappuccino FRS MOP",
+   "nutrition": {
+    "carbohydrates": "47,0g",
+    "saturatedFat": "48,9g",
+    "fiber": "6,5g",
+    "salt": "39,30g",
+    "energy2": "16Kcal",
+    "energy1": "377KJ",
+    "protein": "0,6g",
+    "fat": "11,6g",
+    "fibre": "6,5g",
+    "sugar": "1,3g",
+    "servingSize": "Venti"
+   }
+  },
+  {
+   "id": "374438",
+   "titre": " FRA SOLO ESPRESSO FRS MOP",
+   "interne": " FRA SOLO ESPRESSO FRS MOP",
+   "nutrition": {}
+  },
+  {
+   "id": "374440",
+   "titre": " FRA DOPPIO ESPRESSO FRS MOP",
+   "interne": " FRA DOPPIO ESPRESSO FRS MOP",
+   "nutrition": {}
+  },
+  {
+   "id": "374443",
+   "titre": "FRA QUAD Espresso FRS MOP",
+   "interne": "FRA QUAD Espresso FRS MOP",
+   "nutrition": {}
+  },
+  {
+   "id": "385627",
+   "titre": "Toffee Nut Matcha Latte",
+   "interne": "Tall Toffee Nut Matcha Latte MOP",
+   "nutrition": {
+    "carbohydrates": "25,1g",
+    "fiber": "0,8g",
+    "salt": "0,57g",
+    "energy2": "229Kcal",
+    "energy1": "961KJ",
+    "saturatedFat": "6,6g",
+    "caffeine": "55,8mg",
+    "protein": "10,1g",
+    "fat": "9,6g",
+    "fibre": "0,8g",
+    "sugar": "25,1g",
+    "servingSize": "Tall"
+   }
+  },
+  {
+   "id": "385720",
+   "titre": "Toffee Nut Matcha Latte",
+   "interne": "Venti Toffee Nut Matcha Latte MOP",
+   "nutrition": {
+    "carbohydrates": "39,7g",
+    "fiber": "1,6g",
+    "salt": "0,91g",
+    "energy2": "344Kcal",
+    "energy1": "1446KJ",
+    "saturatedFat": "8,7g",
+    "caffeine": "110,5mg",
+    "protein": "16,4g",
+    "fat": "13,0g",
+    "fibre": "1,6g",
+    "sugar": "39,7g",
+    "servingSize": "Venti"
+   }
+  },
+  {
+   "id": "385731",
+   "titre": "Gingerbread Matcha Latte",
+   "interne": "Tall Gingerbread Matcha Latte MOP",
+   "nutrition": {
+    "carbohydrates": "25,3g",
+    "fiber": "1,0g",
+    "salt": "0,31g",
+    "energy2": "230Kcal",
+    "energy1": "966KJ",
+    "saturatedFat": "6,6g",
+    "caffeine": "55,8mg",
+    "protein": "10,1g",
+    "fat": "9,6g",
+    "fibre": "1,0g",
+    "sugar": "24,8g",
+    "servingSize": "Tall"
+   }
+  },
+  {
+   "id": "385620",
+   "titre": "Gingerbread Matcha Latte",
+   "interne": "Venti Gingerbread Matcha Latte MOP",
+   "nutrition": {
+    "carbohydrates": "40,9g",
+    "fiber": "1,9g",
+    "salt": "0,50g",
+    "energy2": "350Kcal",
+    "energy1": "1470KJ",
+    "saturatedFat": "8,7g",
+    "caffeine": "110,5mg",
+    "protein": "16,4g",
+    "fat": "13,0g",
+    "fibre": "1,9g",
+    "sugar": "40,1g",
+    "servingSize": "Venti"
+   }
+  },
+  {
+   "id": "422711",
+   "titre": "Caramel Butter Vanilla Hot Chocolate",
+   "interne": "SH Butterscotch Vanilla Hot Chocolate MOP",
+   "nutrition": {
+    "carbohydrates": "16,7g",
+    "fiber": "0,8g",
+    "salt": "0,00g",
+    "energy2": "127Kcal",
+    "energy1": "535KJ",
+    "saturatedFat": "3,4g",
+    "caffeine": "0,0mg",
+    "protein": "3,0g",
+    "fat": "5,0g",
+    "fibre": "0,8g",
+    "sugar": "14,9g",
+    "servingSize": "Short"
+   }
+  },
+  {
+   "id": "422686",
+   "titre": "Caramel Butter Vanilla Hot Chocolate",
+   "interne": "TL Butterscotch Vanilla Hot Chocolate MOP",
+   "nutrition": {
+    "carbohydrates": "13,5g",
+    "fiber": "0,6g",
+    "salt": "0,00g",
+    "energy2": "104Kcal",
+    "energy1": "439KJ",
+    "saturatedFat": "2,5g",
+    "caffeine": "0,0mg",
+    "protein": "3,1g",
+    "fat": "3,8g",
+    "fibre": "0,6g",
+    "sugar": "12,2g",
+    "servingSize": "Tall"
+   }
+  },
+  {
+   "id": "422636",
+   "titre": "Caramel Butter Vanilla Hot Chocolate",
+   "interne": "VT Butterscotch Vanilla Hot Chocolate MOP",
+   "nutrition": {
+    "carbohydrates": "12,9g",
+    "fiber": "0,5g",
+    "salt": "0,00g",
+    "energy2": "96Kcal",
+    "energy1": "403KJ",
+    "saturatedFat": "2,2g",
+    "caffeine": "0,0mg",
+    "protein": "3,1g",
+    "fat": "3,3g",
+    "fibre": "0,5g",
+    "sugar": "11,7g",
+    "servingSize": "Venti"
+   }
+  },
+  {
+   "id": "422817",
+   "titre": "Caramel Butter Vanilla Iced Chocolate",
+   "interne": "TL Iced Butterscotch Vanilla Chocolate MOP",
+   "nutrition": {
+    "carbohydrates": "13,5g",
+    "fiber": "0,6g",
+    "salt": "0,00g",
+    "energy2": "104Kcal",
+    "energy1": "439KJ",
+    "saturatedFat": "2,5g",
+    "caffeine": "0,0mg",
+    "protein": "3,1g",
+    "fat": "3,8g",
+    "fibre": "0,6g",
+    "sugar": "12,2g",
+    "servingSize": "Tall"
+   }
+  },
+  {
+   "id": "422765",
+   "titre": "Caramel Butter Vanilla Iced Chocolate",
+   "interne": "VT Iced Butterscotch Vanilla Chocolate MOP",
+   "nutrition": {
+    "carbohydrates": "12,9g",
+    "fiber": "0,5g",
+    "salt": "0,00g",
+    "energy2": "96Kcal",
+    "energy1": "403KJ",
+    "saturatedFat": "2,2g",
+    "caffeine": "0,0mg",
+    "protein": "3,1g",
+    "fat": "3,3g",
+    "fibre": "0,5g",
+    "sugar": "11,7g",
+    "servingSize": "Venti"
+   }
+  }
+ ]
+}

@@ -1,11 +1,2002 @@
 [
- {"nom": "Colonel Original®", "k100": 253.0, "kcal": 607.2, "prot": 29.5, "gluc": 56.4, "lip": 30.0, "poids": 240},
- {"nom": "Colonel Original® Bacon", "k100": 282.7, "kcal": 698.3, "prot": 33.6, "gluc": 77.1, "lip": 27.4, "poids": 247},
- {"nom": "5 Tenders®", "k100": 275.6, "kcal": 730.3, "prot": 50.6, "gluc": 35.0, "lip": 42.4, "poids": 265},
- {"nom": "2 Tenders®", "k100": 275.6, "kcal": 292.1, "prot": 20.2, "gluc": 14.0, "lip": 17.0, "poids": 106},
- {"nom": "8 Hot Wings®", "k100": 368.0, "kcal": 1295.4, "prot": 60.5, "gluc": 46.5, "lip": 96.4, "poids": 352},
- {"nom": "3 Hot Wings®", "k100": 368.0, "kcal": 485.8, "prot": 22.7, "gluc": 17.4, "lip": 36.2, "poids": 132},
- {"nom": "Boxmaster® Original", "k100": 234.0, "kcal": 685.6, "prot": 30.1, "gluc": 59.2, "lip": 35.7, "poids": 293},
- {"nom": "Boxmaster® Spicy", "k100": 242.6, "kcal": 710.8, "prot": 30.8, "gluc": 69.7, "lip": 32.8, "poids": 293},
- {"nom": "Salade Caesar Parmigiano Tenders®", "k100": 187.0, "kcal": 416.1, "prot": 18.7, "gluc": 32.5, "lip": 22.7, "poids": 223}
+ {
+  "nom": "Legends Chèvre",
+  "k100": 245.0,
+  "kcal": 605.2,
+  "prot": 35.1,
+  "gluc": 51.6,
+  "lip": 27.7,
+  "poids": 247,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "Crispy Burger Chicken Spicy",
+  "k100": 249.0,
+  "kcal": 381.0,
+  "prot": 18.2,
+  "gluc": 42.7,
+  "lip": 14.7,
+  "poids": 153,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "Boxmaster® Original",
+  "k100": 234.0,
+  "kcal": 685.6,
+  "prot": 30.1,
+  "gluc": 59.2,
+  "lip": 35.7,
+  "poids": 293,
+  "nutriscore": "C"
+ },
+ {
+  "nom": "Boxmaster® Zinger",
+  "k100": 242.6,
+  "kcal": 710.8,
+  "prot": 30.8,
+  "gluc": 69.7,
+  "lip": 32.8,
+  "poids": 293,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "Boxmaster® Maxx Original",
+  "k100": 242.0,
+  "kcal": 962.0,
+  "prot": 43.0,
+  "gluc": 85.0,
+  "lip": 48.0,
+  "poids": 398,
+  "nutriscore": "C"
+ },
+ {
+  "nom": "Boxmaster Veggie",
+  "k100": 241.0,
+  "kcal": 636.2,
+  "prot": 22.2,
+  "gluc": 70.8,
+  "lip": 30.9,
+  "poids": 264,
+  "nutriscore": "C"
+ },
+ {
+  "nom": "El Tex-Mex Boxmaster Salsa Guacamole",
+  "k100": 226.4,
+  "kcal": 710.9,
+  "prot": 31.1,
+  "gluc": 68.5,
+  "lip": 33.3,
+  "poids": 314,
+  "nutriscore": "C"
+ },
+ {
+  "nom": "El Tex-Mex Boxmaster Spicy Guacamole",
+  "k100": 225.7,
+  "kcal": 697.4,
+  "prot": 30.9,
+  "gluc": 67.7,
+  "lip": 32.4,
+  "poids": 309,
+  "nutriscore": "C"
+ },
+ {
+  "nom": "Boxmaster Tartiflette",
+  "k100": 259.4,
+  "kcal": 752.3,
+  "prot": 35.1,
+  "gluc": 57.7,
+  "lip": 41.2,
+  "poids": 290,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "Extra Cheddar & Bacon Boxmaster",
+  "k100": 273.0,
+  "kcal": 773.2,
+  "prot": 35.1,
+  "gluc": 77.3,
+  "lip": 35.1,
+  "poids": 283,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "Massive Boxmaster",
+  "k100": 237.2,
+  "kcal": 884.8,
+  "prot": 37.7,
+  "gluc": 88.4,
+  "lip": 40.3,
+  "poids": 373,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "Double Boxmaster",
+  "k100": 247.2,
+  "kcal": 1117.3,
+  "prot": 51.1,
+  "gluc": 89.5,
+  "lip": 59.7,
+  "poids": 452,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "Sundae Oasis Tropical",
+  "k100": 172.7,
+  "kcal": 210.7,
+  "prot": 2.1,
+  "gluc": 40.3,
+  "lip": 4.0,
+  "poids": 122,
+  "nutriscore": "E"
+ },
+ {
+  "nom": "Mini Sundae Oasis",
+  "k100": 183.1,
+  "kcal": 135.5,
+  "prot": 1.3,
+  "gluc": 24.5,
+  "lip": 3.2,
+  "poids": 74,
+  "nutriscore": "E"
+ },
+ {
+  "nom": "Tower® Original",
+  "k100": 259.0,
+  "kcal": 754.0,
+  "prot": 34.0,
+  "gluc": 71.0,
+  "lip": 36.0,
+  "poids": 291,
+  "nutriscore": "C"
+ },
+ {
+  "nom": "Tower Original",
+  "k100": 263.0,
+  "kcal": 723.0,
+  "prot": 30.0,
+  "gluc": 64.0,
+  "lip": 38.0,
+  "poids": 275,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "Tower® Zinger",
+  "k100": 256.0,
+  "kcal": 730.0,
+  "prot": 34.0,
+  "gluc": 69.0,
+  "lip": 34.0,
+  "poids": 285,
+  "nutriscore": "C"
+ },
+ {
+  "nom": "Tower Spicy",
+  "k100": 272.0,
+  "kcal": 770.0,
+  "prot": 24.0,
+  "gluc": 78.0,
+  "lip": 39.0,
+  "poids": 283,
+  "nutriscore": "C"
+ },
+ {
+  "nom": "Tower Raclette",
+  "k100": 254.0,
+  "kcal": 818.0,
+  "prot": 42.0,
+  "gluc": 66.0,
+  "lip": 41.0,
+  "poids": 322,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "Tower Cheese & Bacon",
+  "k100": 272.7,
+  "kcal": 706.3,
+  "prot": 29.5,
+  "gluc": 78.5,
+  "lip": 29.3,
+  "poids": 259,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "Tower BBQ & Bacon",
+  "k100": 255.0,
+  "kcal": 663.0,
+  "prot": 32.8,
+  "gluc": 73.8,
+  "lip": 27.6,
+  "poids": 260,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "Tower Raclette Bacon",
+  "k100": 265.0,
+  "kcal": 795.0,
+  "prot": 38.7,
+  "gluc": 65.4,
+  "lip": 43.2,
+  "poids": 300,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "Tower Tartiflette & Bacon",
+  "k100": 278.2,
+  "kcal": 848.5,
+  "prot": 40.0,
+  "gluc": 63.1,
+  "lip": 46.4,
+  "poids": 305,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "Tower Cheese & Bacon Veggie",
+  "k100": 250.4,
+  "kcal": 683.6,
+  "prot": 30.0,
+  "gluc": 72.9,
+  "lip": 27.8,
+  "poids": 273,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "Tower® Raclette & Bacon ​",
+  "k100": 265.6,
+  "kcal": 749.0,
+  "prot": 40.0,
+  "gluc": 61.8,
+  "lip": 36.7,
+  "poids": 282,
+  "nutriscore": "E"
+ },
+ {
+  "nom": "Colonel Original®",
+  "k100": 253.0,
+  "kcal": 607.2,
+  "prot": 29.5,
+  "gluc": 56.4,
+  "lip": 30.0,
+  "poids": 240,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "Colonel Original Veggie",
+  "k100": 253.0,
+  "kcal": 584.4,
+  "prot": 24.0,
+  "gluc": 62.1,
+  "lip": 28.6,
+  "poids": 231,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "Colonel Original® Bacon",
+  "k100": 282.7,
+  "kcal": 698.3,
+  "prot": 33.6,
+  "gluc": 77.1,
+  "lip": 27.4,
+  "poids": 247,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "Texas Grilled",
+  "k100": 247.0,
+  "kcal": 654.4,
+  "prot": 42.4,
+  "gluc": 41.7,
+  "lip": 32.6,
+  "poids": 265,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "Kentucky Burger Spicy BBQ",
+  "k100": 284.0,
+  "kcal": 778.0,
+  "prot": 44.1,
+  "gluc": 55.6,
+  "lip": 40.9,
+  "poids": 274,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "Colonel Fish",
+  "k100": 256.0,
+  "kcal": 514.6,
+  "prot": 19.7,
+  "gluc": 56.3,
+  "lip": 23.9,
+  "poids": 201,
+  "nutriscore": "C"
+ },
+ {
+  "nom": "The Wrapper Orinal",
+  "k100": 275.0,
+  "kcal": 981.0,
+  "prot": 43.0,
+  "gluc": 79.0,
+  "lip": 53.0,
+  "poids": 357,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "Crispy Club Wrap Bacon",
+  "k100": 244.0,
+  "kcal": 663.0,
+  "prot": 29.0,
+  "gluc": 53.0,
+  "lip": 35.0,
+  "poids": 272,
+  "nutriscore": "C"
+ },
+ {
+  "nom": "Original Cheese",
+  "k100": 272.0,
+  "kcal": 576.6,
+  "prot": 34.1,
+  "gluc": 54.7,
+  "lip": 25.4,
+  "poids": 212,
+  "nutriscore": "C"
+ },
+ {
+  "nom": "Legends Emmental",
+  "k100": 265.0,
+  "kcal": 675.8,
+  "prot": 35.7,
+  "gluc": 53.0,
+  "lip": 34.4,
+  "poids": 255,
+  "nutriscore": "C"
+ },
+ {
+  "nom": "Legends Comté",
+  "k100": 252.0,
+  "kcal": 617.4,
+  "prot": 31.9,
+  "gluc": 60.3,
+  "lip": 28.7,
+  "poids": 245,
+  "nutriscore": "C"
+ },
+ {
+  "nom": "Grilled Cheese Raclette",
+  "k100": 246.0,
+  "kcal": 600.2,
+  "prot": 32.5,
+  "gluc": 51.5,
+  "lip": 30.5,
+  "poids": 244,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "Legends Comté AOP",
+  "k100": 259.5,
+  "kcal": 687.7,
+  "prot": 35.8,
+  "gluc": 55.7,
+  "lip": 34.7,
+  "poids": 265,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "Legends triple comté bacon",
+  "k100": 284.9,
+  "kcal": 866.1,
+  "prot": 47.7,
+  "gluc": 60.8,
+  "lip": 46.5,
+  "poids": 304,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "Kentucky BBQ et bacon",
+  "k100": 295.4,
+  "kcal": 806.4,
+  "prot": 42.6,
+  "gluc": 69.3,
+  "lip": 38.2,
+  "poids": 273,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "Double Kentucky Burger",
+  "k100": 275.6,
+  "kcal": 1011.5,
+  "prot": 65.0,
+  "gluc": 89.5,
+  "lip": 42.6,
+  "poids": 367,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "Mexican Wrapper Salsa Nachos",
+  "k100": 199.0,
+  "kcal": 556.2,
+  "prot": 27.1,
+  "gluc": 67.9,
+  "lip": 21.0,
+  "poids": 279,
+  "nutriscore": "B"
+ },
+ {
+  "nom": "Mexican Wrapper Spicy Nachos",
+  "k100": 223.0,
+  "kcal": 587.6,
+  "prot": 26.1,
+  "gluc": 69.8,
+  "lip": 23.7,
+  "poids": 263,
+  "nutriscore": "B"
+ },
+ {
+  "nom": "Legends Chèvre Affiné & Bacon",
+  "k100": 247.9,
+  "kcal": 686.7,
+  "prot": 37.9,
+  "gluc": 58.2,
+  "lip": 32.4,
+  "poids": 277,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "Legends Fourme d'Ambert",
+  "k100": 247.1,
+  "kcal": 677.1,
+  "prot": 37.8,
+  "gluc": 54.5,
+  "lip": 32.6,
+  "poids": 274,
+  "nutriscore": "C"
+ },
+ {
+  "nom": "Colonel Bacon Veggie",
+  "k100": 264.6,
+  "kcal": 672.1,
+  "prot": 29.5,
+  "gluc": 61.7,
+  "lip": 32.0,
+  "poids": 254,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "Legends Tomme Igp",
+  "k100": 259.3,
+  "kcal": 687.1,
+  "prot": 39.5,
+  "gluc": 55.4,
+  "lip": 33.1,
+  "poids": 265,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "Crispy Wrap",
+  "k100": 211.0,
+  "kcal": 474.8,
+  "prot": 26.3,
+  "gluc": 52.9,
+  "lip": 18.5,
+  "poids": 225,
+  "nutriscore": "C"
+ },
+ {
+  "nom": "Legends Extra Tomme Igp",
+  "k100": 268.4,
+  "kcal": 818.6,
+  "prot": 47.9,
+  "gluc": 55.5,
+  "lip": 43.9,
+  "poids": 305,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "Kentucky Veggie Burger",
+  "k100": 270.7,
+  "kcal": 698.4,
+  "prot": 34.6,
+  "gluc": 71.0,
+  "lip": 28.6,
+  "poids": 258,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "Wrapper Raclette & Bacon",
+  "k100": 304.9,
+  "kcal": 878.1,
+  "prot": 36.3,
+  "gluc": 76.6,
+  "lip": 45.8,
+  "poids": 288,
+  "nutriscore": "E"
+ },
+ {
+  "nom": "Legends Extra Chèvre",
+  "k100": 253.2,
+  "kcal": 716.6,
+  "prot": 41.6,
+  "gluc": 53.2,
+  "lip": 36.2,
+  "poids": 283,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "Krunchy®",
+  "k100": 288.0,
+  "kcal": 334.1,
+  "prot": 16.9,
+  "gluc": 34.3,
+  "lip": 13.9,
+  "poids": 116,
+  "nutriscore": "C"
+ },
+ {
+  "nom": "Krunchy Fish",
+  "k100": 276.0,
+  "kcal": 278.8,
+  "prot": 11.9,
+  "gluc": 34.7,
+  "lip": 10.0,
+  "poids": 101,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "Double Krunch Fish",
+  "k100": 236.94496,
+  "kcal": 486.4,
+  "prot": 24.9,
+  "gluc": 60.7,
+  "lip": 15.2,
+  "poids": 205,
+  "nutriscore": "C"
+ },
+ {
+  "nom": "Double Tacos",
+  "k100": 188.0,
+  "kcal": 1265.0,
+  "prot": 48.0,
+  "gluc": 139.0,
+  "lip": 56.4,
+  "poids": 673,
+  "nutriscore": null
+ },
+ {
+  "nom": "Crispy Deal",
+  "k100": 238.0,
+  "kcal": 490.3,
+  "prot": 24.7,
+  "gluc": 58.7,
+  "lip": 18.1,
+  "poids": 206,
+  "nutriscore": "C"
+ },
+ {
+  "nom": "Crispy Deal Fish",
+  "k100": 204.0,
+  "kcal": 350.9,
+  "prot": 22.4,
+  "gluc": 34.9,
+  "lip": 13.9,
+  "poids": 172,
+  "nutriscore": "B"
+ },
+ {
+  "nom": "Double Tenders Bbq",
+  "k100": 268.2,
+  "kcal": 568.6,
+  "prot": 25.7,
+  "gluc": 56.8,
+  "lip": 25.4,
+  "poids": 212,
+  "nutriscore": "C"
+ },
+ {
+  "nom": "Double Tacos Salsa Guacamole",
+  "k100": 244.4,
+  "kcal": 738.1,
+  "prot": 32.9,
+  "gluc": 71.3,
+  "lip": 33.8,
+  "poids": 302,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "Double Tacos Spicy Guacamole",
+  "k100": 250.9,
+  "kcal": 757.7,
+  "prot": 30.8,
+  "gluc": 76.7,
+  "lip": 34.7,
+  "poids": 302,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "Crispy Tacos Cheese & Tenders",
+  "k100": 282.3,
+  "kcal": 1086.9,
+  "prot": 46.6,
+  "gluc": 94.3,
+  "lip": 55.8,
+  "poids": 385,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "Crispy Tacos Spicy & Tenders",
+  "k100": 266.9,
+  "kcal": 1027.6,
+  "prot": 46.6,
+  "gluc": 100.9,
+  "lip": 46.6,
+  "poids": 385,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "Crispy Burger Chicken",
+  "k100": 251.4,
+  "kcal": 384.6,
+  "prot": 19.2,
+  "gluc": 39.6,
+  "lip": 15.9,
+  "poids": 153,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "Crispy Burger Fish",
+  "k100": 241.6,
+  "kcal": 381.7,
+  "prot": 17.1,
+  "gluc": 47.7,
+  "lip": 13.3,
+  "poids": 158,
+  "nutriscore": "C"
+ },
+ {
+  "nom": "Crispy Burger Fish Spicy",
+  "k100": 235.5,
+  "kcal": 372.1,
+  "prot": 15.8,
+  "gluc": 53.2,
+  "lip": 10.0,
+  "poids": 158,
+  "nutriscore": "C"
+ },
+ {
+  "nom": "Burger Tanjiro Original",
+  "k100": 258.7,
+  "kcal": 654.5,
+  "prot": 30.1,
+  "gluc": 55.4,
+  "lip": 33.6,
+  "poids": 253,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "Burger Tanjiro Spicy",
+  "k100": 261.8,
+  "kcal": 649.3,
+  "prot": 36.5,
+  "gluc": 51.6,
+  "lip": 31.7,
+  "poids": 248,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "Burger Nezuko Original",
+  "k100": 236.3,
+  "kcal": 597.8,
+  "prot": 34.2,
+  "gluc": 64.3,
+  "lip": 21.5,
+  "poids": 253,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "Burger Nezuko Spicy",
+  "k100": 267.1,
+  "kcal": 654.4,
+  "prot": 38.7,
+  "gluc": 62.7,
+  "lip": 26.2,
+  "poids": 245,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "Extra Cheddar Burger",
+  "k100": 248.9,
+  "kcal": 779.1,
+  "prot": 35.4,
+  "gluc": 79.8,
+  "lip": 34.1,
+  "poids": 313,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "Extra Cheddar Burger Veggie",
+  "k100": 238.0,
+  "kcal": 744.9,
+  "prot": 29.1,
+  "gluc": 82.0,
+  "lip": 31.3,
+  "poids": 313,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "Crousty Tenders Sweet",
+  "k100": 231.9,
+  "kcal": 1233.7,
+  "prot": 34.0,
+  "gluc": 113.8,
+  "lip": 70.8,
+  "poids": 532,
+  "nutriscore": "C"
+ },
+ {
+  "nom": "Crousty Tenders Sweet XL",
+  "k100": 258.0,
+  "kcal": 1604.8,
+  "prot": 63.4,
+  "gluc": 117.6,
+  "lip": 97.0,
+  "poids": 622,
+  "nutriscore": "C"
+ },
+ {
+  "nom": "Crousty Tenders Spicy",
+  "k100": 230.7,
+  "kcal": 1227.3,
+  "prot": 35.6,
+  "gluc": 108.5,
+  "lip": 71.8,
+  "poids": 532,
+  "nutriscore": "C"
+ },
+ {
+  "nom": "Hot Dog Classic",
+  "k100": 302.0,
+  "kcal": 673.5,
+  "prot": 32.1,
+  "gluc": 68.7,
+  "lip": 31.2,
+  "poids": 223,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "Cripsy Tenders® Hot Dog Cheesy",
+  "k100": 285.0,
+  "kcal": 669.8,
+  "prot": 30.1,
+  "gluc": 64.9,
+  "lip": 32.9,
+  "poids": 235,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "Hot Dog Cheese et Bacon",
+  "k100": 322.0,
+  "kcal": 756.7,
+  "prot": 35.0,
+  "gluc": 65.8,
+  "lip": 40.2,
+  "poids": 235,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "Crispy Naan Cream & Cheese",
+  "k100": 236.7,
+  "kcal": 596.5,
+  "prot": 28.2,
+  "gluc": 61.0,
+  "lip": 25.5,
+  "poids": 252,
+  "nutriscore": "C"
+ },
+ {
+  "nom": "Crispy Naan Spicy Tandoori",
+  "k100": 257.6,
+  "kcal": 656.9,
+  "prot": 29.8,
+  "gluc": 62.7,
+  "lip": 30.6,
+  "poids": 255,
+  "nutriscore": "C"
+ },
+ {
+  "nom": "Crispy Naan Cream & Cheese Veggie",
+  "k100": 218.8,
+  "kcal": 529.5,
+  "prot": 21.3,
+  "gluc": 51.5,
+  "lip": 22.7,
+  "poids": 242,
+  "nutriscore": "A"
+ },
+ {
+  "nom": "Crispy Naan Spicy Tikka",
+  "k100": 228.0,
+  "kcal": 574.6,
+  "prot": 28.7,
+  "gluc": 58.5,
+  "lip": 23.7,
+  "poids": 252,
+  "nutriscore": "C"
+ },
+ {
+  "nom": "Crispy Sandwich",
+  "k100": 183.87,
+  "kcal": 587.8,
+  "prot": 33.0,
+  "gluc": 65.3,
+  "lip": 19.5,
+  "poids": 320,
+  "nutriscore": "C"
+ },
+ {
+  "nom": "Crispy Sandwich Veggie",
+  "k100": 183.9,
+  "kcal": 538.8,
+  "prot": 24.6,
+  "gluc": 64.5,
+  "lip": 17.3,
+  "poids": 293,
+  "nutriscore": "C"
+ },
+ {
+  "nom": "Massive Burger",
+  "k100": 215.3,
+  "kcal": 807.4,
+  "prot": 59.3,
+  "gluc": 63.4,
+  "lip": 34.1,
+  "poids": 375,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "Mini Hot-Dogs Bbq",
+  "k100": 291.1,
+  "kcal": 299.8,
+  "prot": 14.2,
+  "gluc": 31.2,
+  "lip": 12.5,
+  "poids": 103,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "Mini Hot-Dogs Cheesy Tex-Mex",
+  "k100": 305.6,
+  "kcal": 314.8,
+  "prot": 14.1,
+  "gluc": 32.7,
+  "lip": 13.6,
+  "poids": 103,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "Saucy Burger",
+  "k100": 239.9,
+  "kcal": 650.1,
+  "prot": 31.4,
+  "gluc": 65.6,
+  "lip": 27.9,
+  "poids": 271,
+  "nutriscore": "E"
+ },
+ {
+  "nom": "Saucy Boxmaster",
+  "k100": 229.0,
+  "kcal": 721.4,
+  "prot": 28.4,
+  "gluc": 73.1,
+  "lip": 33.4,
+  "poids": 315,
+  "nutriscore": "E"
+ },
+ {
+  "nom": "Itwist® Cheese",
+  "k100": 238.0,
+  "kcal": 333.0,
+  "prot": 15.0,
+  "gluc": 31.0,
+  "lip": 15.0,
+  "poids": 140,
+  "nutriscore": "C"
+ },
+ {
+  "nom": "Itwist",
+  "k100": 244.0,
+  "kcal": 275.7,
+  "prot": 12.3,
+  "gluc": 28.6,
+  "lip": 12.9,
+  "poids": 113,
+  "nutriscore": "C"
+ },
+ {
+  "nom": "El Tex-Mex Boxmaster Original",
+  "k100": 234.0,
+  "kcal": 685.6,
+  "prot": 30.1,
+  "gluc": 59.2,
+  "lip": 35.7,
+  "poids": 293,
+  "nutriscore": "C"
+ },
+ {
+  "nom": "El Tex-Mex Boxmaster Spicy",
+  "k100": 245.0,
+  "kcal": 701.0,
+  "prot": 26.8,
+  "gluc": 62.1,
+  "lip": 37.5,
+  "poids": 286,
+  "nutriscore": "C"
+ },
+ {
+  "nom": "Colonel Original Fish",
+  "k100": 263.0,
+  "kcal": 541.8,
+  "prot": 21.6,
+  "gluc": 59.5,
+  "lip": 25.1,
+  "poids": 206,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "Double Stacker Cheese & Bacon",
+  "k100": 248.0,
+  "kcal": 943.0,
+  "prot": 65.0,
+  "gluc": 60.0,
+  "lip": 48.0,
+  "poids": 380,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "Crousti'Kream Twix",
+  "k100": 213.0,
+  "kcal": 357.8,
+  "prot": 4.2,
+  "gluc": 60.8,
+  "lip": 11.1,
+  "poids": 168,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "Double Down Original Bacon®",
+  "k100": 296.0,
+  "kcal": 722.2,
+  "prot": 46.4,
+  "gluc": 37.1,
+  "lip": 42.5,
+  "poids": 244,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "3 Hot Wings®",
+  "k100": 368.0,
+  "kcal": 485.8,
+  "prot": 22.7,
+  "gluc": 17.4,
+  "lip": 36.2,
+  "poids": 132,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "8 Hot Wings®",
+  "k100": 368.0,
+  "kcal": 1295.4,
+  "prot": 60.5,
+  "gluc": 46.5,
+  "lip": 96.4,
+  "poids": 352,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "2 Tenders®",
+  "k100": 275.6,
+  "kcal": 292.1,
+  "prot": 20.2,
+  "gluc": 14.0,
+  "lip": 17.0,
+  "poids": 106,
+  "nutriscore": "C"
+ },
+ {
+  "nom": "Tenders Cheese & Bacon",
+  "k100": 308.9,
+  "kcal": 420.1,
+  "prot": 24.5,
+  "gluc": 17.3,
+  "lip": 27.6,
+  "poids": 136,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "5 Tenders®",
+  "k100": 275.6,
+  "kcal": 730.3,
+  "prot": 50.6,
+  "gluc": 35.0,
+  "lip": 42.4,
+  "poids": 265,
+  "nutriscore": "C"
+ },
+ {
+  "nom": "2 Tenders Bbq & Bacon",
+  "k100": 305.4,
+  "kcal": 415.3,
+  "prot": 25.7,
+  "gluc": 24.5,
+  "lip": 23.4,
+  "poids": 136,
+  "nutriscore": null
+ },
+ {
+  "nom": "Burger Delamama Classic",
+  "k100": 270.5,
+  "kcal": 727.6,
+  "prot": 32.8,
+  "gluc": 65.6,
+  "lip": 35.8,
+  "poids": 269,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "Burger Delamama Double Cheese & Bacon",
+  "k100": 281.6,
+  "kcal": 839.2,
+  "prot": 40.8,
+  "gluc": 70.0,
+  "lip": 42.9,
+  "poids": 298,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "Burger Delamama Veggie",
+  "k100": 262.7,
+  "kcal": 672.5,
+  "prot": 26.9,
+  "gluc": 63.7,
+  "lip": 32.5,
+  "poids": 256,
+  "nutriscore": "C"
+ },
+ {
+  "nom": "2 Fish",
+  "k100": 195.0,
+  "kcal": 191.0,
+  "prot": 17.0,
+  "gluc": 18.0,
+  "lip": 6.0,
+  "poids": 98,
+  "nutriscore": "A"
+ },
+ {
+  "nom": "Bucket 10 Wings Saveurs Rôties Aux Herbes",
+  "k100": 226.0,
+  "kcal": 678.0,
+  "prot": 75.3,
+  "gluc": 1.5,
+  "lip": 40.8,
+  "poids": 300,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "Country wings x3",
+  "k100": 232.0,
+  "kcal": 201.8,
+  "prot": 24.5,
+  "gluc": 1.9,
+  "lip": 10.9,
+  "poids": 87,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "Country wings x7",
+  "k100": 232.0,
+  "kcal": 471.0,
+  "prot": 57.2,
+  "gluc": 4.5,
+  "lip": 25.4,
+  "poids": 203,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "4 Wings Saveurs Roties Aux Herbes",
+  "k100": 226.0,
+  "kcal": 271.2,
+  "prot": 30.1,
+  "gluc": 0.6,
+  "lip": 16.3,
+  "poids": 120,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "Legends fourme ambert bacon",
+  "k100": 262.8,
+  "kcal": 751.6,
+  "prot": 38.0,
+  "gluc": 62.6,
+  "lip": 37.8,
+  "poids": 286,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "Bucket 50 Hot Wings®",
+  "k100": 368.0,
+  "kcal": 1295.4,
+  "prot": 60.5,
+  "gluc": 46.5,
+  "lip": 96.4,
+  "poids": 352,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "Bucket 32 Hot Wings®",
+  "k100": 368.0,
+  "kcal": 1295.4,
+  "prot": 60.5,
+  "gluc": 46.5,
+  "lip": 96.4,
+  "poids": 352,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "Country wings x14",
+  "k100": 232.0,
+  "kcal": 941.9,
+  "prot": 114.5,
+  "gluc": 8.9,
+  "lip": 50.8,
+  "poids": 406,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "Bucket Saucy Tenders x10",
+  "k100": 214.1,
+  "kcal": 642.3,
+  "prot": 44.1,
+  "gluc": 49.5,
+  "lip": 27.9,
+  "poids": 300,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "Bucket 7 Tenders® + 7 Hot Wings®",
+  "k100": 321.8,
+  "kcal": 1078.0,
+  "prot": 61.9,
+  "gluc": 44.8,
+  "lip": 71.9,
+  "poids": 335,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "Bucket 16 Tenders® + 16 Hot Wings®",
+  "k100": 321.8,
+  "kcal": 1232.0,
+  "prot": 70.8,
+  "gluc": 51.2,
+  "lip": 82.1,
+  "poids": 383,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "Bucket 10 Wings® Saveurs Rôties Aux Herbes+ 8 Hot Wings®",
+  "k100": 297.0,
+  "kcal": 986.7,
+  "prot": 67.9,
+  "gluc": 24.0,
+  "lip": 68.6,
+  "poids": 332,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "Moyenne Frite",
+  "k100": 226.0,
+  "kcal": 226.0,
+  "prot": 4.0,
+  "gluc": 33.7,
+  "lip": 9.2,
+  "poids": 100,
+  "nutriscore": "C"
+ },
+ {
+  "nom": "Grande Frite",
+  "k100": 226.0,
+  "kcal": 316.4,
+  "prot": 5.6,
+  "gluc": 47.2,
+  "lip": 12.9,
+  "poids": 140,
+  "nutriscore": "C"
+ },
+ {
+  "nom": "Kentucky Fries®",
+  "k100": 280.0,
+  "kcal": 509.6,
+  "prot": 9.5,
+  "gluc": 57.5,
+  "lip": 28.4,
+  "poids": 182,
+  "nutriscore": "B"
+ },
+ {
+  "nom": "Texan Fries",
+  "k100": 187.0,
+  "kcal": 369.0,
+  "prot": 10.0,
+  "gluc": 46.0,
+  "lip": 17.0,
+  "poids": 197,
+  "nutriscore": null
+ },
+ {
+  "nom": "Cobette®",
+  "k100": 92.0,
+  "kcal": 130.6,
+  "prot": 5.0,
+  "gluc": 16.9,
+  "lip": 3.7,
+  "poids": 142,
+  "nutriscore": "A"
+ },
+ {
+  "nom": "Winter Fries",
+  "k100": 311.0,
+  "kcal": 566.0,
+  "prot": 14.2,
+  "gluc": 57.3,
+  "lip": 32.4,
+  "poids": 182,
+  "nutriscore": "C"
+ },
+ {
+  "nom": "Kentucky Fries Bbq & Bacon​",
+  "k100": 270.1,
+  "kcal": 491.6,
+  "prot": 10.6,
+  "gluc": 55.7,
+  "lip": 24.2,
+  "poids": 182,
+  "nutriscore": "C"
+ },
+ {
+  "nom": "Petite Salade",
+  "k100": 29.0,
+  "kcal": 12.2,
+  "prot": 0.9,
+  "gluc": 0.9,
+  "lip": 0.3,
+  "poids": 42,
+  "nutriscore": "A"
+ },
+ {
+  "nom": "Creamy Cheetos",
+  "k100": 288.0,
+  "kcal": 524.2,
+  "prot": 10.6,
+  "gluc": 55.5,
+  "lip": 27.7,
+  "poids": 182,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "Creamy Cheetos Fries Bacon",
+  "k100": 288.0,
+  "kcal": 524.2,
+  "prot": 10.6,
+  "gluc": 55.5,
+  "lip": 27.7,
+  "poids": 182,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "Kentucky Fries Sauce Creamy",
+  "k100": 275.3,
+  "kcal": 501.0,
+  "prot": 12.6,
+  "gluc": 54.1,
+  "lip": 24.9,
+  "poids": 182,
+  "nutriscore": "C"
+ },
+ {
+  "nom": "Kentucky Curly Fries",
+  "k100": 279.7,
+  "kcal": 453.1,
+  "prot": 9.1,
+  "gluc": 41.0,
+  "lip": 26.7,
+  "poids": 162,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "Kentucky Curly Fries Avec Bacon",
+  "k100": 279.7,
+  "kcal": 453.1,
+  "prot": 9.1,
+  "gluc": 41.0,
+  "lip": 26.7,
+  "poids": 162,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "Onion rings x5",
+  "k100": 259.7,
+  "kcal": 194.8,
+  "prot": 5.6,
+  "gluc": 20.2,
+  "lip": 9.7,
+  "poids": 75,
+  "nutriscore": "C"
+ },
+ {
+  "nom": "Onion rings x10",
+  "k100": 259.7,
+  "kcal": 389.6,
+  "prot": 11.1,
+  "gluc": 40.4,
+  "lip": 19.4,
+  "poids": 150,
+  "nutriscore": "C"
+ },
+ {
+  "nom": "Mini Röstis Raclette & Bacon",
+  "k100": 252.8,
+  "kcal": 644.6,
+  "prot": 10.7,
+  "gluc": 67.8,
+  "lip": 35.7,
+  "poids": 255,
+  "nutriscore": "E"
+ },
+ {
+  "nom": "Crousti raclette x3",
+  "k100": 331.0,
+  "kcal": 198.6,
+  "prot": 6.5,
+  "gluc": 18.8,
+  "lip": 11.1,
+  "poids": 60,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "Crousti raclette x10",
+  "k100": 331.0,
+  "kcal": 662.0,
+  "prot": 21.6,
+  "gluc": 62.8,
+  "lip": 37.0,
+  "poids": 200,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "Crousti Fromage Mozzarella X3",
+  "k100": 341.1,
+  "kcal": 204.7,
+  "prot": 9.1,
+  "gluc": 15.3,
+  "lip": 11.6,
+  "poids": 60,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "Crousti Fromage Mozzarella X10",
+  "k100": 341.1,
+  "kcal": 682.2,
+  "prot": 30.2,
+  "gluc": 51.0,
+  "lip": 38.6,
+  "poids": 200,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "Crousti Fromage Mac & Cheese X3",
+  "k100": 297.9,
+  "kcal": 160.9,
+  "prot": 5.2,
+  "gluc": 17.2,
+  "lip": 7.6,
+  "poids": 54,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "Crousti Fromage Mac & Cheese X10",
+  "k100": 297.9,
+  "kcal": 536.2,
+  "prot": 17.3,
+  "gluc": 57.2,
+  "lip": 25.4,
+  "poids": 180,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "Crousti Fromage Cheddar X3",
+  "k100": 305.5,
+  "kcal": 165.0,
+  "prot": 4.5,
+  "gluc": 16.8,
+  "lip": 8.6,
+  "poids": 54,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "Crousti Fromage Cheddar X10",
+  "k100": 305.5,
+  "kcal": 549.8,
+  "prot": 14.9,
+  "gluc": 56.0,
+  "lip": 28.6,
+  "poids": 180,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "Crousti Chevre x3",
+  "k100": 303.2,
+  "kcal": 163.7,
+  "prot": 5.0,
+  "gluc": 15.9,
+  "lip": 8.7,
+  "poids": 54,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "Crousti Chevre x10",
+  "k100": 303.2,
+  "kcal": 545.8,
+  "prot": 16.6,
+  "gluc": 53.1,
+  "lip": 29.2,
+  "poids": 180,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "Crousti comté x3",
+  "k100": 344.0,
+  "kcal": 206.4,
+  "prot": 6.0,
+  "gluc": 20.3,
+  "lip": 11.6,
+  "poids": 60,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "Crousti comté x10",
+  "k100": 344.0,
+  "kcal": 688.0,
+  "prot": 20.0,
+  "gluc": 67.8,
+  "lip": 38.6,
+  "poids": 200,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "Sauce 2HOT4U",
+  "k100": 144.0,
+  "kcal": 33.1,
+  "prot": 0.2,
+  "gluc": 7.8,
+  "lip": 0.5,
+  "poids": 23,
+  "nutriscore": null
+ },
+ {
+  "nom": "Sauce Creamy Curry",
+  "k100": 401.0,
+  "kcal": 92.2,
+  "prot": 1.0,
+  "gluc": 4.4,
+  "lip": 8.3,
+  "poids": 23,
+  "nutriscore": null
+ },
+ {
+  "nom": "Sauce Salsa",
+  "k100": 95.0,
+  "kcal": 21.9,
+  "prot": 0.3,
+  "gluc": 4.8,
+  "lip": 0.5,
+  "poids": 23,
+  "nutriscore": null
+ },
+ {
+  "nom": "Sundae Nature",
+  "k100": 148.0,
+  "kcal": 148.0,
+  "prot": 2.8,
+  "gluc": 24.0,
+  "lip": 5.0,
+  "poids": 100,
+  "nutriscore": "C"
+ },
+ {
+  "nom": "Sundae Chocolat-Noisette",
+  "k100": 226.0,
+  "kcal": 275.7,
+  "prot": 3.5,
+  "gluc": 34.3,
+  "lip": 14.4,
+  "poids": 122,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "Sundae Fraise",
+  "k100": 164.9,
+  "kcal": 201.2,
+  "prot": 2.7,
+  "gluc": 36.2,
+  "lip": 4.8,
+  "poids": 122,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "Mini Sundae Chocolat noisette",
+  "k100": 226.0,
+  "kcal": 137.9,
+  "prot": 1.7,
+  "gluc": 17.1,
+  "lip": 7.2,
+  "poids": 61,
+  "nutriscore": "C"
+ },
+ {
+  "nom": "Mini Sundae Fraise",
+  "k100": 158.4,
+  "kcal": 112.5,
+  "prot": 1.7,
+  "gluc": 19.7,
+  "lip": 2.8,
+  "poids": 71,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "Sundae Caramel",
+  "k100": 169.0,
+  "kcal": 206.2,
+  "prot": 2.6,
+  "gluc": 36.2,
+  "lip": 5.6,
+  "poids": 122,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "Mini Sundae Caramel",
+  "k100": 169.0,
+  "kcal": 103.1,
+  "prot": 1.3,
+  "gluc": 18.1,
+  "lip": 2.8,
+  "poids": 61,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "Sundae Citron Yuzu",
+  "k100": 166.9,
+  "kcal": 278.7,
+  "prot": 3.2,
+  "gluc": 50.9,
+  "lip": 6.2,
+  "poids": 167,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "P'tite Pomme à Croquer (origine France)",
+  "k100": 53.0,
+  "kcal": 42.4,
+  "prot": 0.2,
+  "gluc": 8.8,
+  "lip": 0.1,
+  "poids": 80,
+  "nutriscore": "A"
+ },
+ {
+  "nom": "Pom'Potes® Bio",
+  "k100": 61.0,
+  "kcal": 54.9,
+  "prot": 0.5,
+  "gluc": 10.8,
+  "lip": 0.5,
+  "poids": 90,
+  "nutriscore": "A"
+ },
+ {
+  "nom": "Cookie Double choco",
+  "k100": 466.0,
+  "kcal": 326.2,
+  "prot": 3.4,
+  "gluc": 42.6,
+  "lip": 15.5,
+  "poids": 70,
+  "nutriscore": "E"
+ },
+ {
+  "nom": "Moelleux au Chocolat",
+  "k100": 425.0,
+  "kcal": 361.0,
+  "prot": 5.0,
+  "gluc": 37.0,
+  "lip": 22.0,
+  "poids": 85,
+  "nutriscore": null
+ },
+ {
+  "nom": "Brookie",
+  "k100": 452.0,
+  "kcal": 397.8,
+  "prot": 5.9,
+  "gluc": 43.9,
+  "lip": 21.4,
+  "poids": 88,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "Danonino®",
+  "k100": 69.0,
+  "kcal": 69.0,
+  "prot": 3.0,
+  "gluc": 11.0,
+  "lip": 2.0,
+  "poids": 100,
+  "nutriscore": "B"
+ },
+ {
+  "nom": "Muffin Nutella®",
+  "k100": 445.0,
+  "kcal": 414.0,
+  "prot": 3.5,
+  "gluc": 46.7,
+  "lip": 23.4,
+  "poids": 93,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "Nutella Muffin",
+  "k100": 445.0,
+  "kcal": 413.9,
+  "prot": 3.5,
+  "gluc": 46.7,
+  "lip": 23.4,
+  "poids": 93,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "Muffin Choco",
+  "k100": 398.0,
+  "kcal": 437.8,
+  "prot": 5.7,
+  "gluc": 47.3,
+  "lip": 25.3,
+  "poids": 110,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "Muffin Choco Noisette",
+  "k100": 398.0,
+  "kcal": 437.8,
+  "prot": 5.7,
+  "gluc": 47.0,
+  "lip": 25.3,
+  "poids": 110,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "Brownie Choco Pecan",
+  "k100": 466.0,
+  "kcal": 363.5,
+  "prot": 4.4,
+  "gluc": 34.3,
+  "lip": 22.6,
+  "poids": 78,
+  "nutriscore": "E"
+ },
+ {
+  "nom": "Donut Nutella",
+  "k100": 442.0,
+  "kcal": 265.2,
+  "prot": 4.9,
+  "gluc": 32.0,
+  "lip": 12.8,
+  "poids": 60,
+  "nutriscore": "E"
+ },
+ {
+  "nom": "Mochis Choco et Coco",
+  "k100": 296.0,
+  "kcal": 103.6,
+  "prot": 1.1,
+  "gluc": 14.4,
+  "lip": 4.6,
+  "poids": 35,
+  "nutriscore": "E"
+ },
+ {
+  "nom": "Naan au Nutella",
+  "k100": 348.6,
+  "kcal": 383.5,
+  "prot": 8.5,
+  "gluc": 56.9,
+  "lip": 13.0,
+  "poids": 110,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "Ultimate Choco Brownie",
+  "k100": 269.0,
+  "kcal": 438.5,
+  "prot": 5.0,
+  "gluc": 47.6,
+  "lip": 26.1,
+  "poids": 163,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "Ultimate Cookie & Peanut Butter",
+  "k100": 279.0,
+  "kcal": 465.9,
+  "prot": 7.0,
+  "gluc": 45.8,
+  "lip": 29.1,
+  "poids": 167,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "Ultimate Chamallow",
+  "k100": 212.9,
+  "kcal": 355.5,
+  "prot": 4.7,
+  "gluc": 49.6,
+  "lip": 14.5,
+  "poids": 167,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "Ultimate Cookie & Caramel",
+  "k100": 236.0,
+  "kcal": 259.6,
+  "prot": 3.0,
+  "gluc": 32.6,
+  "lip": 11.9,
+  "poids": 110,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "Crousti' Kream Snickers®",
+  "k100": 226.0,
+  "kcal": 379.7,
+  "prot": 7.6,
+  "gluc": 53.3,
+  "lip": 15.5,
+  "poids": 168,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "Crousti' Kream Nutella®",
+  "k100": 225.0,
+  "kcal": 369.0,
+  "prot": 5.2,
+  "gluc": 54.4,
+  "lip": 15.1,
+  "poids": 164,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "Crousti Kream ® Fraise",
+  "k100": 204.0,
+  "kcal": 342.7,
+  "prot": 5.4,
+  "gluc": 61.7,
+  "lip": 7.4,
+  "poids": 168,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "Crousti' Kream Twix",
+  "k100": 213.0,
+  "kcal": 357.8,
+  "prot": 4.2,
+  "gluc": 60.8,
+  "lip": 11.1,
+  "poids": 168,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "Crousti Kream Mars",
+  "k100": 213.0,
+  "kcal": 357.8,
+  "prot": 4.1,
+  "gluc": 60.0,
+  "lip": 11.4,
+  "poids": 168,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "Crousti' Kream Maltesers®",
+  "k100": 253.0,
+  "kcal": 417.5,
+  "prot": 5.3,
+  "gluc": 51.8,
+  "lip": 21.5,
+  "poids": 165,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "Crousti kream kit kat",
+  "k100": 242.1,
+  "kcal": 406.7,
+  "prot": 5.7,
+  "gluc": 58.3,
+  "lip": 16.0,
+  "poids": 168,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "Crousti Kream Skittles",
+  "k100": 202.3,
+  "kcal": 339.9,
+  "prot": 3.4,
+  "gluc": 63.0,
+  "lip": 7.2,
+  "poids": 168,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "Crousti'Kream Cheetos",
+  "k100": 180.3,
+  "kcal": 284.9,
+  "prot": 3.5,
+  "gluc": 50.6,
+  "lip": 7.1,
+  "poids": 158,
+  "nutriscore": "C"
+ },
+ {
+  "nom": "Crousti'Kream Pistache",
+  "k100": 242.3,
+  "kcal": 382.8,
+  "prot": 5.7,
+  "gluc": 52.1,
+  "lip": 15.6,
+  "poids": 158,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "Crousti' Kream Banana Cruch",
+  "k100": 189.6,
+  "kcal": 208.6,
+  "prot": 1.9,
+  "gluc": 39.1,
+  "lip": 4.6,
+  "poids": 110,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "Crousti'Kream M&Ms",
+  "k100": 279.5,
+  "kcal": 206.8,
+  "prot": 2.5,
+  "gluc": 23.5,
+  "lip": 10.9,
+  "poids": 74,
+  "nutriscore": "E"
+ },
+ {
+  "nom": "Salade Tomates Mozzarella Tenders®",
+  "k100": 177.0,
+  "kcal": 410.6,
+  "prot": 26.5,
+  "gluc": 17.4,
+  "lip": 25.1,
+  "poids": 232,
+  "nutriscore": "B"
+ },
+ {
+  "nom": "Salade Caesar Parmigiano Tenders®",
+  "k100": 187.0,
+  "kcal": 416.1,
+  "prot": 18.7,
+  "gluc": 32.5,
+  "lip": 22.7,
+  "poids": 223,
+  "nutriscore": "B"
+ },
+ {
+  "nom": "Salade Boost Quinoa Tenders",
+  "k100": 154.0,
+  "kcal": 318.8,
+  "prot": 20.3,
+  "gluc": 38.5,
+  "lip": 10.4,
+  "poids": 207,
+  "nutriscore": "A"
+ },
+ {
+  "nom": "Salade Boost Quinoa Veggie",
+  "k100": 201.0,
+  "kcal": 408.0,
+  "prot": 13.2,
+  "gluc": 45.7,
+  "lip": 20.3,
+  "poids": 203,
+  "nutriscore": "B"
+ },
+ {
+  "nom": "salade fourme d'ambert tenders",
+  "k100": 207.0,
+  "kcal": 383.0,
+  "prot": 22.2,
+  "gluc": 26.8,
+  "lip": 21.5,
+  "poids": 185,
+  "nutriscore": "B"
+ },
+ {
+  "nom": "Salade fourme d'ambert veggie",
+  "k100": 241.0,
+  "kcal": 462.7,
+  "prot": 16.7,
+  "gluc": 39.6,
+  "lip": 27.6,
+  "poids": 192,
+  "nutriscore": "C"
+ },
+ {
+  "nom": "Salade Boost Chèvre Noix de Pécan Tenders",
+  "k100": 201.0,
+  "kcal": 404.0,
+  "prot": 23.9,
+  "gluc": 17.7,
+  "lip": 25.7,
+  "poids": 201,
+  "nutriscore": "B"
+ },
+ {
+  "nom": "Salade Boost Chèvre Noix de Pécan Veggie",
+  "k100": 227.6,
+  "kcal": 386.9,
+  "prot": 13.6,
+  "gluc": 27.2,
+  "lip": 24.1,
+  "poids": 170,
+  "nutriscore": "C"
+ },
+ {
+  "nom": "Salade Boost Italienne Tenders",
+  "k100": 178.1,
+  "kcal": 349.1,
+  "prot": 22.9,
+  "gluc": 15.1,
+  "lip": 21.4,
+  "poids": 196,
+  "nutriscore": "C"
+ },
+ {
+  "nom": "Salade Boost Italienne Cheese",
+  "k100": 173.8,
+  "kcal": 309.4,
+  "prot": 12.8,
+  "gluc": 26.0,
+  "lip": 16.4,
+  "poids": 178,
+  "nutriscore": "C"
+ },
+ {
+  "nom": "Creamy Cheetos Fries",
+  "k100": 288.0,
+  "kcal": 524.2,
+  "prot": 10.6,
+  "gluc": 55.5,
+  "lip": 27.7,
+  "poids": 182,
+  "nutriscore": "D"
+ },
+ {
+  "nom": "Crousti' Kream M&M's Peanut",
+  "k100": 1004.0,
+  "kcal": 398.0,
+  "prot": 7.0,
+  "gluc": 57.0,
+  "lip": 16.0,
+  "poids": 40,
+  "nutriscore": "C"
+ }
 ]

@@ -1,0 +1,794 @@
+[
+ {
+  "nom": "Teavana Iced Matcha Green Tea Latte (Tall)",
+  "cat": "boisson",
+  "kcal": 85,
+  "prot": 6.2,
+  "gluc": 8.5,
+  "lip": 2.0
+ },
+ {
+  "nom": "Teavana Iced Matcha Green Tea Latte (Grande)",
+  "cat": "boisson",
+  "kcal": 122,
+  "prot": 8.8,
+  "gluc": 12.1,
+  "lip": 4.0
+ },
+ {
+  "nom": "Teavana Iced Matcha Green Tea Latte (Venti)",
+  "cat": "boisson",
+  "kcal": 142,
+  "prot": 10.2,
+  "gluc": 14.1,
+  "lip": 4.0
+ },
+ {
+  "nom": "Frappuccino® Crème Caramel (Tall)",
+  "cat": "boisson",
+  "kcal": 270,
+  "prot": 4.1,
+  "gluc": 30.9,
+  "lip": 14.0
+ },
+ {
+  "nom": "Frappuccino® Crème Caramel (Grande)",
+  "cat": "boisson",
+  "kcal": 358,
+  "prot": 5.7,
+  "gluc": 41.4,
+  "lip": 18.0
+ },
+ {
+  "nom": "Frappuccino® Crème Caramel (Venti)",
+  "cat": "boisson",
+  "kcal": 405,
+  "prot": 6.3,
+  "gluc": 50.6,
+  "lip": 19.0
+ },
+ {
+  "nom": "Teavana Iced Chai Tea Latte (Tall)",
+  "cat": "boisson",
+  "kcal": 132,
+  "prot": 5.3,
+  "gluc": 21.7,
+  "lip": 2.0
+ },
+ {
+  "nom": "Teavana Iced Chai Tea Latte (Grande)",
+  "cat": "boisson",
+  "kcal": 180,
+  "prot": 7.4,
+  "gluc": 29.3,
+  "lip": 3.0
+ },
+ {
+  "nom": "Teavana Iced Chai Tea Latte (Venti)",
+  "cat": "boisson",
+  "kcal": 209,
+  "prot": 8.0,
+  "gluc": 35.1,
+  "lip": 4.0
+ },
+ {
+  "nom": "Frappuccino® Crème Chocolat (Tall)",
+  "cat": "boisson",
+  "kcal": 253,
+  "prot": 5.2,
+  "gluc": 27.4,
+  "lip": 13.0
+ },
+ {
+  "nom": "Frappuccino® Crème Chocolat (Grande)",
+  "cat": "boisson",
+  "kcal": 346,
+  "prot": 7.1,
+  "gluc": 38.2,
+  "lip": 18.0
+ },
+ {
+  "nom": "Frappuccino® Crème Chocolat (Venti)",
+  "cat": "boisson",
+  "kcal": 384,
+  "prot": 7.9,
+  "gluc": 45.7,
+  "lip": 18.0
+ },
+ {
+  "nom": "Chocolat Viennois Classique Glacé (Tall)",
+  "cat": "boisson",
+  "kcal": 271,
+  "prot": 9.4,
+  "gluc": 26.4,
+  "lip": 13.0
+ },
+ {
+  "nom": "Chocolat Viennois Classique Glacé (Grande)",
+  "cat": "boisson",
+  "kcal": 366,
+  "prot": 13.1,
+  "gluc": 35.6,
+  "lip": 18.0
+ },
+ {
+  "nom": "Chocolat Viennois Classique Glacé (Venti)",
+  "cat": "boisson",
+  "kcal": 401,
+  "prot": 14.3,
+  "gluc": 41.2,
+  "lip": 19.0
+ },
+ {
+  "nom": "Frappuccino® Vanille (Tall)",
+  "cat": "boisson",
+  "kcal": 228,
+  "prot": 4.0,
+  "gluc": 24.3,
+  "lip": 12.0
+ },
+ {
+  "nom": "Frappuccino® Vanille (Grande)",
+  "cat": "boisson",
+  "kcal": 312,
+  "prot": 5.5,
+  "gluc": 34.3,
+  "lip": 17.0
+ },
+ {
+  "nom": "Frappuccino® Vanille (Venti)",
+  "cat": "boisson",
+  "kcal": 354,
+  "prot": 6.1,
+  "gluc": 42.8,
+  "lip": 17.0
+ },
+ {
+  "nom": "Teavana Matcha Green Tea Latte (Tall)",
+  "cat": "boisson",
+  "kcal": 83,
+  "prot": 6.1,
+  "gluc": 8.2,
+  "lip": 2.0
+ },
+ {
+  "nom": "Teavana Matcha Green Tea Latte (Grande)",
+  "cat": "boisson",
+  "kcal": 137,
+  "prot": 10.0,
+  "gluc": 13.6,
+  "lip": 4.0
+ },
+ {
+  "nom": "Teavana Matcha Green Tea Latte (Venti)",
+  "cat": "boisson",
+  "kcal": 166,
+  "prot": 12.0,
+  "gluc": 16.4,
+  "lip": 5.0
+ },
+ {
+  "nom": "Teavana Chai Tea Latte (Tall)",
+  "cat": "boisson",
+  "kcal": 129,
+  "prot": 5.1,
+  "gluc": 21.4,
+  "lip": 2.0
+ },
+ {
+  "nom": "Teavana Chai Tea Latte (Grande)",
+  "cat": "boisson",
+  "kcal": 181,
+  "prot": 7.4,
+  "gluc": 29.4,
+  "lip": 3.0
+ },
+ {
+  "nom": "Teavana Chai Tea Latte (Venti)",
+  "cat": "boisson",
+  "kcal": 227,
+  "prot": 9.3,
+  "gluc": 36.8,
+  "lip": 4.0
+ },
+ {
+  "nom": "Chocolat Viennois Classique (Short)",
+  "cat": "boisson",
+  "kcal": 152,
+  "prot": 3.9,
+  "gluc": 14.6,
+  "lip": 8.5
+ },
+ {
+  "nom": "Chocolat Viennois Classique (Tall)",
+  "cat": "boisson",
+  "kcal": 247,
+  "prot": 10.5,
+  "gluc": 27.2,
+  "lip": 10.0
+ },
+ {
+  "nom": "Chocolat Viennois Classique (Grande)",
+  "cat": "boisson",
+  "kcal": 311,
+  "prot": 13.9,
+  "gluc": 35.4,
+  "lip": 12.0
+ },
+ {
+  "nom": "Chocolat Viennois Classique (Venti)",
+  "cat": "boisson",
+  "kcal": 385,
+  "prot": 17.7,
+  "gluc": 44.4,
+  "lip": 14.0
+ },
+ {
+  "nom": "Frappuccino® Cookie & Cream (Tall)",
+  "cat": "boisson",
+  "kcal": 289,
+  "prot": 5.3,
+  "gluc": 31.8,
+  "lip": 15.0
+ },
+ {
+  "nom": "Frappuccino® Cookie & Cream (Grande)",
+  "cat": "boisson",
+  "kcal": 387,
+  "prot": 7.1,
+  "gluc": 43.0,
+  "lip": 20.0
+ },
+ {
+  "nom": "Frappuccino® Cookie & Cream (Venti)",
+  "cat": "boisson",
+  "kcal": 446,
+  "prot": 8.1,
+  "gluc": 53.3,
+  "lip": 22.0
+ },
+ {
+  "nom": "Refresha Very Berry (Tall)",
+  "cat": "boisson",
+  "kcal": 76,
+  "prot": 0.5,
+  "gluc": 17.1,
+  "lip": 0.4
+ },
+ {
+  "nom": "Refresha Very Berry (Grande)",
+  "cat": "boisson",
+  "kcal": 96,
+  "prot": 0.5,
+  "gluc": 22.0,
+  "lip": 0.5
+ },
+ {
+  "nom": "Refresha Very Berry (Venti)",
+  "cat": "boisson",
+  "kcal": 117,
+  "prot": 0.6,
+  "gluc": 27.0,
+  "lip": 0.5
+ },
+ {
+  "nom": "Refresha Cool Lime (Tall)",
+  "cat": "boisson",
+  "kcal": 53,
+  "prot": 0.2,
+  "gluc": 12.7,
+  "lip": 0.0
+ },
+ {
+  "nom": "Refresha Cool Lime (Grande)",
+  "cat": "boisson",
+  "kcal": 75,
+  "prot": 0.3,
+  "gluc": 18.1,
+  "lip": 0.0
+ },
+ {
+  "nom": "Refresha Cool Lime (Venti)",
+  "cat": "boisson",
+  "kcal": 91,
+  "prot": 0.3,
+  "gluc": 22.0,
+  "lip": 0.0
+ },
+ {
+  "nom": "Teavana Peach Iced Tea (Tall)",
+  "cat": "boisson",
+  "kcal": 51,
+  "prot": 0.1,
+  "gluc": 12.3,
+  "lip": 0.0
+ },
+ {
+  "nom": "Teavana Peach Iced Tea (Grande)",
+  "cat": "boisson",
+  "kcal": 72,
+  "prot": 0.1,
+  "gluc": 17.3,
+  "lip": 0.0
+ },
+ {
+  "nom": "Teavana Peach Iced Tea (Venti)",
+  "cat": "boisson",
+  "kcal": 82,
+  "prot": 0.1,
+  "gluc": 19.7,
+  "lip": 0.0
+ },
+ {
+  "nom": "Gingerbread Latte (Tall)",
+  "cat": "boisson",
+  "kcal": 193,
+  "prot": 7.0,
+  "gluc": 22.5,
+  "lip": 8.3
+ },
+ {
+  "nom": "Gingerbread Latte (Grande)",
+  "cat": "boisson",
+  "kcal": 244,
+  "prot": 9.4,
+  "gluc": 30.0,
+  "lip": 9.5
+ },
+ {
+  "nom": "Gingerbread Latte (Venti)",
+  "cat": "boisson",
+  "kcal": 303,
+  "prot": 12.3,
+  "gluc": 37.9,
+  "lip": 11.2
+ },
+ {
+  "nom": "Iced Toffee Nut Latte (Tall)",
+  "cat": "boisson",
+  "kcal": 128,
+  "prot": 6.0,
+  "gluc": 19.5,
+  "lip": 2.9
+ },
+ {
+  "nom": "Iced Toffee Nut Latte (Grande)",
+  "cat": "boisson",
+  "kcal": 174,
+  "prot": 8.3,
+  "gluc": 26.2,
+  "lip": 4.0
+ },
+ {
+  "nom": "Iced Toffee Nut Latte (Venti)",
+  "cat": "boisson",
+  "kcal": 200,
+  "prot": 9.2,
+  "gluc": 30.7,
+  "lip": 4.4
+ },
+ {
+  "nom": "Toffee Nut Latte (Tall)",
+  "cat": "boisson",
+  "kcal": 205,
+  "prot": 8.1,
+  "gluc": 23.3,
+  "lip": 8.8
+ },
+ {
+  "nom": "Toffee Nut Latte (Grande)",
+  "cat": "boisson",
+  "kcal": 238,
+  "prot": 9.5,
+  "gluc": 28.6,
+  "lip": 9.5
+ },
+ {
+  "nom": "Toffee Nut Latte (Venti)",
+  "cat": "boisson",
+  "kcal": 308,
+  "prot": 13.3,
+  "gluc": 37.2,
+  "lip": 11.7
+ },
+ {
+  "nom": "Iced Gingerbread Latte (Tall)",
+  "cat": "boisson",
+  "kcal": 119,
+  "prot": 5.1,
+  "gluc": 19.1,
+  "lip": 2.4
+ },
+ {
+  "nom": "Iced Gingerbread Latte (Grande)",
+  "cat": "boisson",
+  "kcal": 180,
+  "prot": 8.3,
+  "gluc": 27.6,
+  "lip": 4.0
+ },
+ {
+  "nom": "Iced Gingerbread Latte (Venti)",
+  "cat": "boisson",
+  "kcal": 191,
+  "prot": 7.9,
+  "gluc": 31.1,
+  "lip": 3.8
+ },
+ {
+  "nom": "Refresha Dragon Mango (Tall)",
+  "cat": "boisson",
+  "kcal": 71,
+  "prot": 0.3,
+  "gluc": 17.3,
+  "lip": 0.0
+ },
+ {
+  "nom": "Refresha Dragon Mango (Grande)",
+  "cat": "boisson",
+  "kcal": 96,
+  "prot": 0.4,
+  "gluc": 23.4,
+  "lip": 0.0
+ },
+ {
+  "nom": "Refresha Dragon Mango (Venti)",
+  "cat": "boisson",
+  "kcal": 122,
+  "prot": 0.5,
+  "gluc": 29.7,
+  "lip": 0.0
+ },
+ {
+  "nom": "Caffè Latte (Short)",
+  "cat": "boisson",
+  "kcal": 85,
+  "prot": 6.1,
+  "gluc": 8.7,
+  "lip": 2.9
+ },
+ {
+  "nom": "Caffè Latte (Tall)",
+  "cat": "boisson",
+  "kcal": 124,
+  "prot": 8.9,
+  "gluc": 12.3,
+  "lip": 4.3
+ },
+ {
+  "nom": "Caffè Latte (Grande)",
+  "cat": "boisson",
+  "kcal": 151,
+  "prot": 10.9,
+  "gluc": 15.0,
+  "lip": 5.2
+ },
+ {
+  "nom": "Caffè Latte (Venti)",
+  "cat": "boisson",
+  "kcal": 204,
+  "prot": 14.7,
+  "gluc": 20.3,
+  "lip": 7.1
+ },
+ {
+  "nom": "Iced Latte (Tall)",
+  "cat": "boisson",
+  "kcal": 83,
+  "prot": 5.9,
+  "gluc": 8.3,
+  "lip": 2.0
+ },
+ {
+  "nom": "Iced Latte (Grande)",
+  "cat": "boisson",
+  "kcal": 128,
+  "prot": 9.2,
+  "gluc": 12.7,
+  "lip": 4.0
+ },
+ {
+  "nom": "Iced Latte (Venti)",
+  "cat": "boisson",
+  "kcal": 130,
+  "prot": 9.3,
+  "gluc": 13.0,
+  "lip": 4.0
+ },
+ {
+  "nom": "Caramel Macchiato (Tall)",
+  "cat": "boisson",
+  "kcal": 167,
+  "prot": 8.5,
+  "gluc": 22.2,
+  "lip": 4.0
+ },
+ {
+  "nom": "Caramel Macchiato (Grande)",
+  "cat": "boisson",
+  "kcal": 214,
+  "prot": 10.9,
+  "gluc": 28.9,
+  "lip": 6.0
+ },
+ {
+  "nom": "Caramel Macchiato (Venti)",
+  "cat": "boisson",
+  "kcal": 222,
+  "prot": 10.0,
+  "gluc": 32.2,
+  "lip": 5.0
+ },
+ {
+  "nom": "Iced Caramel Macchiato (Tall)",
+  "cat": "boisson",
+  "kcal": 146,
+  "prot": 6.6,
+  "gluc": 20.4,
+  "lip": 4.0
+ },
+ {
+  "nom": "Iced Caramel Macchiato (Grande)",
+  "cat": "boisson",
+  "kcal": 201,
+  "prot": 9.6,
+  "gluc": 27.9,
+  "lip": 5.0
+ },
+ {
+  "nom": "Mocha Blanc (Tall)",
+  "cat": "boisson",
+  "kcal": 265,
+  "prot": 8.1,
+  "gluc": 34.4,
+  "lip": 10.0
+ },
+ {
+  "nom": "Mocha Blanc (Grande)",
+  "cat": "boisson",
+  "kcal": 345,
+  "prot": 11.3,
+  "gluc": 46.2,
+  "lip": 12.0
+ },
+ {
+  "nom": "Mocha Blanc (Venti)",
+  "cat": "boisson",
+  "kcal": 417,
+  "prot": 13.7,
+  "gluc": 57.1,
+  "lip": 14.0
+ },
+ {
+  "nom": "Iced Mocha Blanc (Tall)",
+  "cat": "boisson",
+  "kcal": 288,
+  "prot": 7.0,
+  "gluc": 33.7,
+  "lip": 13.0
+ },
+ {
+  "nom": "Iced Mocha Blanc (Grande)",
+  "cat": "boisson",
+  "kcal": 401,
+  "prot": 10.6,
+  "gluc": 46.5,
+  "lip": 19.0
+ },
+ {
+  "nom": "Iced Mocha Blanc (Venti)",
+  "cat": "boisson",
+  "kcal": 438,
+  "prot": 10.7,
+  "gluc": 54.2,
+  "lip": 19.0
+ },
+ {
+  "nom": "Mocha (Tall)",
+  "cat": "boisson",
+  "kcal": 230,
+  "prot": 9.4,
+  "gluc": 25.0,
+  "lip": 9.0
+ },
+ {
+  "nom": "Mocha (Grande)",
+  "cat": "boisson",
+  "kcal": 283,
+  "prot": 12.0,
+  "gluc": 32.2,
+  "lip": 11.0
+ },
+ {
+  "nom": "Mocha (Venti)",
+  "cat": "boisson",
+  "kcal": 360,
+  "prot": 16.1,
+  "gluc": 41.7,
+  "lip": 13.0
+ },
+ {
+  "nom": "Iced Mocha (Tall)",
+  "cat": "boisson",
+  "kcal": 246,
+  "prot": 7.8,
+  "gluc": 23.6,
+  "lip": 12.0
+ },
+ {
+  "nom": "Iced Mocha (Grande)",
+  "cat": "boisson",
+  "kcal": 342,
+  "prot": 11.6,
+  "gluc": 32.9,
+  "lip": 17.0
+ },
+ {
+  "nom": "Iced Mocha (Venti)",
+  "cat": "boisson",
+  "kcal": 363,
+  "prot": 11.8,
+  "gluc": 37.0,
+  "lip": 17.0
+ },
+ {
+  "nom": "Cappuccino (Tall)",
+  "cat": "boisson",
+  "kcal": 103,
+  "prot": 7.4,
+  "gluc": 10.3,
+  "lip": 3.0
+ },
+ {
+  "nom": "Cappuccino (Grande)",
+  "cat": "boisson",
+  "kcal": 130,
+  "prot": 9.4,
+  "gluc": 12.9,
+  "lip": 4.0
+ },
+ {
+  "nom": "Cappuccino (Venti)",
+  "cat": "boisson",
+  "kcal": 169,
+  "prot": 12.1,
+  "gluc": 16.8,
+  "lip": 5.0
+ },
+ {
+  "nom": "Frappuccino® Café Caramel (Tall)",
+  "cat": "boisson",
+  "kcal": 282,
+  "prot": 3.8,
+  "gluc": 35.4,
+  "lip": 13.0
+ },
+ {
+  "nom": "Frappuccino® Café Caramel (Grande)",
+  "cat": "boisson",
+  "kcal": 362,
+  "prot": 4.9,
+  "gluc": 45.4,
+  "lip": 17.0
+ },
+ {
+  "nom": "Frappuccino® Café Caramel (Venti)",
+  "cat": "boisson",
+  "kcal": 403,
+  "prot": 5.1,
+  "gluc": 54.7,
+  "lip": 18.0
+ },
+ {
+  "nom": "Frappuccino® Café (Tall)",
+  "cat": "boisson",
+  "kcal": 225,
+  "prot": 3.6,
+  "gluc": 25.1,
+  "lip": 12.0
+ },
+ {
+  "nom": "Frappuccino® Café (Grande)",
+  "cat": "boisson",
+  "kcal": 299,
+  "prot": 4.8,
+  "gluc": 33.9,
+  "lip": 15.0
+ },
+ {
+  "nom": "Frappuccino® Café (Venti)",
+  "cat": "boisson",
+  "kcal": 328,
+  "prot": 4.9,
+  "gluc": 40.7,
+  "lip": 16.0
+ },
+ {
+  "nom": "Frappuccino® Mocha (Tall)",
+  "cat": "boisson",
+  "kcal": 251,
+  "prot": 4.5,
+  "gluc": 29.5,
+  "lip": 12.0
+ },
+ {
+  "nom": "Frappuccino® Mocha (Grande)",
+  "cat": "boisson",
+  "kcal": 330,
+  "prot": 5.8,
+  "gluc": 39.0,
+  "lip": 16.0
+ },
+ {
+  "nom": "Frappuccino® Mocha (Venti)",
+  "cat": "boisson",
+  "kcal": 377,
+  "prot": 6.5,
+  "gluc": 48.9,
+  "lip": 16.0
+ },
+ {
+  "nom": "Toffee Nut Matcha Latte (Tall)",
+  "cat": "boisson",
+  "kcal": 229,
+  "prot": 10.1,
+  "gluc": 25.1,
+  "lip": 9.6
+ },
+ {
+  "nom": "Toffee Nut Matcha Latte (Grande)",
+  "cat": "boisson",
+  "kcal": 274,
+  "prot": 12.4,
+  "gluc": 31.3,
+  "lip": 10.8
+ },
+ {
+  "nom": "Toffee Nut Matcha Latte (Venti)",
+  "cat": "boisson",
+  "kcal": 344,
+  "prot": 16.4,
+  "gluc": 39.7,
+  "lip": 13.0
+ },
+ {
+  "nom": "Gingerbread Matcha Latte (Tall)",
+  "cat": "boisson",
+  "kcal": 230,
+  "prot": 10.1,
+  "gluc": 25.3,
+  "lip": 9.6
+ },
+ {
+  "nom": "Gingerbread Matcha Latte (Grande)",
+  "cat": "boisson",
+  "kcal": 277,
+  "prot": 12.5,
+  "gluc": 32.0,
+  "lip": 10.8
+ },
+ {
+  "nom": "Gingerbread Matcha Latte (Venti)",
+  "cat": "boisson",
+  "kcal": 350,
+  "prot": 16.4,
+  "gluc": 40.9,
+  "lip": 13.0
+ },
+ {
+  "nom": "Café Filtre (Tall)",
+  "cat": "boisson",
+  "kcal": 25,
+  "prot": 1.1,
+  "gluc": 2.2,
+  "lip": 1.0
+ },
+ {
+  "nom": "Chai Tea Latte (Short)",
+  "cat": "boisson",
+  "kcal": 117,
+  "prot": 3.6,
+  "gluc": 21.1,
+  "lip": 1.8
+ }
+]

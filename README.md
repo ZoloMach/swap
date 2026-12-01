@@ -95,23 +95,23 @@ rien dire.
 
 ## Ce qu'il y a dedans aujourd'hui
 
-**835 produits, 11 enseignes.** Niveau `officiel` partout, sauf Subway, qui ne
+**1 125 produits, 11 enseignes.** Niveau `officiel` partout, sauf Subway, qui ne
 publie que ses calories, et un smoothie de Pret dont les protéines manquent :
 44 lignes en `partiel`.
 
 | Enseigne | Produits | Source | Contrôle passé |
 |---|---:|---|---|
-| Pret A Manger | 176 | fiches produit pretamanger.fr | les deux colonnes (portion et 100 g) doivent donner le même poids par chaque macro ; si leurs kJ et leurs kcal se contredisent, les macros tranchent |
+| KFC | 200 | table nutritionnelle de la carte kfc.fr, pour 100 g et par portion | quatre quotients doivent donner le même poids, kJ/kcal à 4,184 sur les deux colonnes, 4-4-9, et un grand format doit peser plus que le petit |
 | Domino's Pizza | 177 | carte de l'app de commande | les deux tableaux doivent donner le même poids par chaque macro |
+| Starbucks | 177 | brochure « Food Nutritional Information » (PDF) pour la nourriture, carte starbucks.fr pour les boissons | nourriture : /100 g x poids de portion. Boissons : deux lectures possibles de leur tableau, une seule doit tenir |
+| Pret A Manger | 176 | fiches produit pretamanger.fr | les deux colonnes (portion et 100 g) doivent donner le même poids par chaque macro ; si leurs kJ et leurs kcal se contredisent, les macros tranchent |
 | Burger King | 102 | fiches produit burgerking.fr | données structurées de la page recoupées avec le tableau affiché |
-| Starbucks | 78 | brochure « Food Nutritional Information » (PDF) | valeurs /100 g x poids de portion, kJ/kcal à 4,184, puis 4-4-9 |
 | Cojean | 74 | fiches produit cojean.fr | colonne portion = colonne 100 g x poids |
 | EXKi | 68 | fiches produit exki.com | colonne total = colonne 100 g x poids net |
 | Pokawa | 52 | carte pokawa.com | énergie recoupée avec les macros (4-4-9) |
+| Subway | 43 | affiche nutritionnelle novembre 2026 (PDF) | **calories seules** : chaque chiffre de l'affiche doit retrouver son nom, sinon rien n'est publié |
 | McDonald's | 31 | brochure nutritionnelle 2025 (PDF) | kcal produit = kcal/100 g x poids |
 | Five Guys | 25 | guide nutritionnel Five Guys France (PDF) | rapport kJ/kcal à 4,184 et recoupement 4-4-9 |
-| KFC | 9 | fiches produit kfc.fr | chaque ligne du tableau doit donner le même poids |
-| Subway | 43 | affiche nutritionnelle novembre 2026 (PDF) | **calories seules** : chaque chiffre de l'affiche doit retrouver son nom, sinon rien n'est publié |
 
 **345 adresses**, avec leurs coordonnées.
 
@@ -138,8 +138,8 @@ Et aussi :
   l'objectif, 1,6 ou 2 g de protéines par kilo).
 - Le moteur de swap, en deux temps : **au même comptoir**, puis **en changeant
   d'enseigne**, avec la distance jusqu'à l'autre enseigne.
-- Filtre par enseigne et par catégorie, recherche sur les 817 produits mangeables, classement au rendement
-  protéique sur les 773 dont les protéines sont publiées.
+- Filtre par enseigne et par catégorie, recherche sur les 1 103 produits mangeables, classement au rendement
+  protéique sur les 1 059 dont les protéines sont publiées.
 - Le classement par rendement protéique.
 - Carte Leaflet servie depuis le projet, pas depuis un CDN : l'app ne dépend de
   personne pour s'ouvrir. En mode sombre les tuiles sont inversées plutôt que de
@@ -170,6 +170,62 @@ Le but n'est pas d'avoir beaucoup de produits, c'est de n'en avoir aucun de faux
   à 480 kcal là où 100 g x poids donne 410).
 - **Partout** : un produit sans protéines publiées, ou à zéro calorie, n'entre
   pas dans le classement.
+
+### L'enseigne dont le tableau est décalé d'une case
+
+**Starbucks** donne ses boissons par portion sur sa carte en ligne. Leur
+brochure PDF, elle, ne les donne que pour 100 g, avec la taille des gobelets
+en millilitres : passer des millilitres aux grammes, ce serait supposer une
+densité, et pour un cappuccino dont la moitié du gobelet est de la mousse, ce
+serait faux de beaucoup. On ne publie donc rien depuis ce PDF.
+
+Sur la carte, chaque fiche sert dix valeurs : énergie en kJ, énergie en kcal,
+matières grasses, dont saturées, glucides, dont sucres, fibres, protéines,
+sel, caféine. Pour une bonne partie des boissons, Starbucks n'en publie que
+neuf, et les étiquettes ne glissent pas avec. Leur propre site annonce alors
+**77,70 g de sel dans un matcha glacé** (c'est la caféine, en milligrammes) et
+**4 kcal pour un cappuccino Grande** (c'est le chiffre des kJ qui manque
+devant).
+
+On ne devine pas, on lit de deux façons et on exige qu'une seule tienne :
+
+- **lecture directe**, les dix valeurs sont là : il faut alors que le rapport
+  kJ / kcal fasse 4,184 et que les macros retrouvent l'énergie en 4-4-9 ;
+- **lecture décalée**, il n'y en a que neuf : l'énergie en kcal est dans la
+  case des kJ et tout le reste suit d'un cran. Sans kJ il ne reste qu'un seul
+  contrôle, le 4-4-9, donc il est serré à 12 %.
+
+Si les deux lectures tiennent, ou aucune, la ligne saute. 99 boissons sont
+passées, dont 69 relues décalées.
+
+Trois choses confirment cette relecture sans qu'on ait rien à supposer : la
+case du sel y devient la caféine, et elle vaut zéro pour les Frappuccino sans
+café et pas zéro pour ceux au café ; cette caféine grandit avec la taille du
+gobelet dans le même rapport que les doses d'espresso ; et les calories d'une
+même boisson se remettent à grandir du Short au Venti.
+
+Ce dernier point est devenu un contrôle à part entière. Il a écarté les
+Caramel Butter Vanilla Hot et Iced Chocolate, dont les chiffres **baissent**
+quand le gobelet grandit : 127 kcal en Short, 96 en Venti.
+
+### Le grand format qui reprend la ligne du petit
+
+**KFC** sert sa table nutritionnelle complète d'un coup, et c'est la source la
+mieux fournie de la base : chaque valeur deux fois, pour 100 g et par portion.
+On est passé de 9 produits relevés à la main à 200.
+
+Le poids de la portion n'est pas un chiffre que KFC imprime, c'est le leur
+divisé par le leur. On le publie quand même, parce qu'il est surdéterminé :
+les calories, les protéines, les glucides et les lipides doivent **tous les
+quatre** tomber sur le même poids à 8 % près avant qu'une ligne passe. Les
+9 produits relevés à la main l'an dernier ressortent au chiffre près.
+
+Et puis il y a ce que la table dit de travers. KFC recopie parfois la ligne du
+produit à l'unité dans celle du bucket : leur Bucket 20 Tenders® pèse 265 g et
+fait 730 kcal, exactement comme 5 Tenders®. Un grand format qui ne pèse pas
+plus que le petit qu'il contient ne peut pas être juste, donc la ligne du
+bucket saute et celle du produit à l'unité reste, parce que c'est elle qui est
+corroborée. Cinq buckets écartés comme ça.
 
 ### Quand leurs deux chiffres d'énergie se contredisent
 
@@ -412,6 +468,8 @@ outils/parse_starbucks.py  Starbucks, depuis leur PDF
 outils/parse_dominos.py    Domino's, depuis la capture de leur app de commande
 outils/parse_subway.py     Subway, depuis les coordonnées de leur affiche PDF
 outils/parse_pret.py       Pret A Manger, depuis les fiches de pretamanger.fr
+outils/parse_kfc.py        KFC, depuis la table nutritionnelle de leur carte
+outils/parse_starbucks_menu.py  Starbucks, les boissons de leur carte en ligne
 outils/sources/            les JSON vérifiés, un par enseigne + adresses.json
 outils/sources/brut/       les pages relevées sur les sites, pour pouvoir relancer
 ```

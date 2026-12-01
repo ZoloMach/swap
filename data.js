@@ -24,10 +24,10 @@ export const SOURCES = {
  "kfc": {
   "enseigne": "KFC",
   "niveau": "officiel",
-  "document": "Fiches produit kfc.fr, tableau \"Valeurs nutritionnelles\"",
-  "url": "https://www.kfc.fr",
+  "document": "Table nutritionnelle complete servie par la carte kfc.fr, pour 100 g et par portion",
+  "url": "https://www.kfc.fr/notre-carte",
   "verifie_le": "2026-11-30",
-  "controle": "chaque ligne du tableau doit donner le meme poids de portion"
+  "controle": "les calories, les proteines, les glucides et les lipides doivent tous donner le meme poids de portion (8 %), rapport kJ/kcal a 4,184 sur les deux colonnes, recoupement energie/macros (4-4-9), et un grand format doit peser plus que le petit qu il contient"
  },
  "cojean": {
   "enseigne": "Cojean",
@@ -72,10 +72,10 @@ export const SOURCES = {
  "starbucks": {
   "enseigne": "Starbucks",
   "niveau": "officiel",
-  "document": "Brochure \"Food Nutritional Information\" Starbucks France, edition Holiday 2026",
-  "url": "https://www.starbucks.fr/nutrition",
+  "document": "Brochure \"Food Nutritional Information\" Starbucks France (Holiday 2026) pour la nourriture, carte starbucks.fr pour les boissons",
+  "url": "https://www.starbucks.fr/menu",
   "verifie_le": "2026-11-30",
-  "controle": "valeurs /100 g x poids de portion publie, rapport kJ/kcal a 4,184 et recoupement energie/macros (4-4-9)"
+  "controle": "nourriture : valeurs /100 g x poids de portion publie, rapport kJ/kcal a 4,184 et recoupement energie/macros (4-4-9). Boissons : leur tableau est lu de deux facons, directe et decalee d un cran, et une seule doit tenir ; dans une famille, un grand gobelet ne peut pas faire moins de calories qu un petit"
  },
  "pokawa": {
   "enseigne": "Pokawa",
@@ -8070,6 +8070,94 @@ export const PRODUITS = [
   "lip": 7.5
  },
  {
+  "id": "kfc-country-wings-x14",
+  "enseigne": "kfc",
+  "nom": "Country wings x14",
+  "categorie": "poulet",
+  "poids_g": 406.0,
+  "kcal": 941.9,
+  "prot": 114.5,
+  "gluc": 8.9,
+  "lip": 50.8
+ },
+ {
+  "id": "kfc-country-wings-x7",
+  "enseigne": "kfc",
+  "nom": "Country wings x7",
+  "categorie": "poulet",
+  "poids_g": 203.0,
+  "kcal": 471.0,
+  "prot": 57.2,
+  "gluc": 4.5,
+  "lip": 25.4
+ },
+ {
+  "id": "kfc-country-wings-x3",
+  "enseigne": "kfc",
+  "nom": "Country wings x3",
+  "categorie": "poulet",
+  "poids_g": 87.0,
+  "kcal": 201.8,
+  "prot": 24.5,
+  "gluc": 1.9,
+  "lip": 10.9
+ },
+ {
+  "id": "kfc-bucket-10-wings-saveurs-roties-aux-herbes",
+  "enseigne": "kfc",
+  "nom": "Bucket 10 Wings Saveurs Rôties Aux Herbes",
+  "categorie": "poulet",
+  "poids_g": 300.0,
+  "kcal": 678.0,
+  "prot": 75.3,
+  "gluc": 1.5,
+  "lip": 40.8
+ },
+ {
+  "id": "kfc-4-wings-saveurs-roties-aux-herbes",
+  "enseigne": "kfc",
+  "nom": "4 Wings Saveurs Roties Aux Herbes",
+  "categorie": "poulet",
+  "poids_g": 120.0,
+  "kcal": 271.2,
+  "prot": 30.1,
+  "gluc": 0.6,
+  "lip": 16.3
+ },
+ {
+  "id": "kfc-2-fish",
+  "enseigne": "kfc",
+  "nom": "2 Fish",
+  "categorie": "poisson",
+  "poids_g": 98.0,
+  "kcal": 191.0,
+  "prot": 17.0,
+  "gluc": 18.0,
+  "lip": 6.0
+ },
+ {
+  "id": "kfc-petite-salade",
+  "enseigne": "kfc",
+  "nom": "Petite Salade",
+  "categorie": "salade",
+  "poids_g": 42.0,
+  "kcal": 12.2,
+  "prot": 0.9,
+  "gluc": 0.9,
+  "lip": 0.3
+ },
+ {
+  "id": "kfc-massive-burger",
+  "enseigne": "kfc",
+  "nom": "Massive Burger",
+  "categorie": "burger",
+  "poids_g": 375.0,
+  "kcal": 807.4,
+  "prot": 59.3,
+  "gluc": 63.4,
+  "lip": 34.1
+ },
+ {
   "id": "kfc-5-tenders",
   "enseigne": "kfc",
   "nom": "5 Tenders®",
@@ -8092,6 +8180,534 @@ export const PRODUITS = [
   "lip": 17.0
  },
  {
+  "id": "kfc-double-stacker-cheese-bacon",
+  "enseigne": "kfc",
+  "nom": "Double Stacker Cheese & Bacon",
+  "categorie": "burger",
+  "poids_g": 380.0,
+  "kcal": 943.0,
+  "prot": 65.0,
+  "gluc": 60.0,
+  "lip": 48.0
+ },
+ {
+  "id": "kfc-bucket-10-wings-saveurs-roties-aux-herbes-8-hot-",
+  "enseigne": "kfc",
+  "nom": "Bucket 10 Wings® Saveurs Rôties Aux Herbes+ 8 Hot Wings®",
+  "categorie": "poulet",
+  "poids_g": 332.0,
+  "kcal": 986.7,
+  "prot": 67.9,
+  "gluc": 24.0,
+  "lip": 68.6
+ },
+ {
+  "id": "kfc-bucket-saucy-tenders-x10",
+  "enseigne": "kfc",
+  "nom": "Bucket Saucy Tenders x10",
+  "categorie": "poulet",
+  "poids_g": 300.0,
+  "kcal": 642.3,
+  "prot": 44.1,
+  "gluc": 49.5,
+  "lip": 27.9
+ },
+ {
+  "id": "kfc-salade-boost-italienne-tenders",
+  "enseigne": "kfc",
+  "nom": "Salade Boost Italienne Tenders",
+  "categorie": "salade",
+  "poids_g": 196.0,
+  "kcal": 349.1,
+  "prot": 22.9,
+  "gluc": 15.1,
+  "lip": 21.4
+ },
+ {
+  "id": "kfc-texas-grilled",
+  "enseigne": "kfc",
+  "nom": "Texas Grilled",
+  "categorie": "burger",
+  "poids_g": 265.0,
+  "kcal": 654.4,
+  "prot": 42.4,
+  "gluc": 41.7,
+  "lip": 32.6
+ },
+ {
+  "id": "kfc-salade-tomates-mozzarella-tenders",
+  "enseigne": "kfc",
+  "nom": "Salade Tomates Mozzarella Tenders®",
+  "categorie": "salade",
+  "poids_g": 232.0,
+  "kcal": 410.6,
+  "prot": 26.5,
+  "gluc": 17.4,
+  "lip": 25.1
+ },
+ {
+  "id": "kfc-double-kentucky-burger",
+  "enseigne": "kfc",
+  "nom": "Double Kentucky Burger",
+  "categorie": "burger",
+  "poids_g": 367.0,
+  "kcal": 1011.5,
+  "prot": 65.0,
+  "gluc": 89.5,
+  "lip": 42.6
+ },
+ {
+  "id": "kfc-double-down-original-bacon",
+  "enseigne": "kfc",
+  "nom": "Double Down Original Bacon®",
+  "categorie": "burger",
+  "poids_g": 244.0,
+  "kcal": 722.2,
+  "prot": 46.4,
+  "gluc": 37.1,
+  "lip": 42.5
+ },
+ {
+  "id": "kfc-crispy-deal-fish",
+  "enseigne": "kfc",
+  "nom": "Crispy Deal Fish",
+  "categorie": "poisson",
+  "poids_g": 172.0,
+  "kcal": 350.9,
+  "prot": 22.4,
+  "gluc": 34.9,
+  "lip": 13.9
+ },
+ {
+  "id": "kfc-salade-boost-quinoa-tenders",
+  "enseigne": "kfc",
+  "nom": "Salade Boost Quinoa Tenders",
+  "categorie": "salade",
+  "poids_g": 207.0,
+  "kcal": 318.8,
+  "prot": 20.3,
+  "gluc": 38.5,
+  "lip": 10.4
+ },
+ {
+  "id": "kfc-2-tenders-bbq-bacon",
+  "enseigne": "kfc",
+  "nom": "2 Tenders Bbq & Bacon",
+  "categorie": "poulet",
+  "poids_g": 136.0,
+  "kcal": 415.3,
+  "prot": 25.7,
+  "gluc": 24.5,
+  "lip": 23.4
+ },
+ {
+  "id": "kfc-salade-boost-chevre-noix-de-pecan-tenders",
+  "enseigne": "kfc",
+  "nom": "Salade Boost Chèvre Noix de Pécan Tenders",
+  "categorie": "salade",
+  "poids_g": 201.0,
+  "kcal": 404.0,
+  "prot": 23.9,
+  "gluc": 17.7,
+  "lip": 25.7
+ },
+ {
+  "id": "kfc-original-cheese",
+  "enseigne": "kfc",
+  "nom": "Original Cheese",
+  "categorie": "burger",
+  "poids_g": 212.0,
+  "kcal": 576.6,
+  "prot": 34.1,
+  "gluc": 54.7,
+  "lip": 25.4
+ },
+ {
+  "id": "kfc-burger-nezuko-spicy",
+  "enseigne": "kfc",
+  "nom": "Burger Nezuko Spicy",
+  "categorie": "burger",
+  "poids_g": 245.0,
+  "kcal": 654.4,
+  "prot": 38.7,
+  "gluc": 62.7,
+  "lip": 26.2
+ },
+ {
+  "id": "kfc-legends-extra-tomme-igp",
+  "enseigne": "kfc",
+  "nom": "Legends Extra Tomme Igp",
+  "categorie": "burger",
+  "poids_g": 305.0,
+  "kcal": 818.6,
+  "prot": 47.9,
+  "gluc": 55.5,
+  "lip": 43.9
+ },
+ {
+  "id": "kfc-tenders-cheese-bacon",
+  "enseigne": "kfc",
+  "nom": "Tenders Cheese & Bacon",
+  "categorie": "poulet",
+  "poids_g": 136.0,
+  "kcal": 420.1,
+  "prot": 24.5,
+  "gluc": 17.3,
+  "lip": 27.6
+ },
+ {
+  "id": "kfc-legends-extra-chevre",
+  "enseigne": "kfc",
+  "nom": "Legends Extra Chèvre",
+  "categorie": "burger",
+  "poids_g": 283.0,
+  "kcal": 716.6,
+  "prot": 41.6,
+  "gluc": 53.2,
+  "lip": 36.2
+ },
+ {
+  "id": "kfc-legends-chevre",
+  "enseigne": "kfc",
+  "nom": "Legends Chèvre",
+  "categorie": "burger",
+  "poids_g": 247.0,
+  "kcal": 605.2,
+  "prot": 35.1,
+  "gluc": 51.6,
+  "lip": 27.7
+ },
+ {
+  "id": "kfc-salade-fourme-d-ambert-tenders",
+  "enseigne": "kfc",
+  "nom": "salade fourme d'ambert tenders",
+  "categorie": "salade",
+  "poids_g": 185.0,
+  "kcal": 383.0,
+  "prot": 22.2,
+  "gluc": 26.8,
+  "lip": 21.5
+ },
+ {
+  "id": "kfc-legends-tomme-igp",
+  "enseigne": "kfc",
+  "nom": "Legends Tomme Igp",
+  "categorie": "burger",
+  "poids_g": 265.0,
+  "kcal": 687.1,
+  "prot": 39.5,
+  "gluc": 55.4,
+  "lip": 33.1
+ },
+ {
+  "id": "kfc-bucket-16-tenders-16-hot-wings",
+  "enseigne": "kfc",
+  "nom": "Bucket 16 Tenders® + 16 Hot Wings®",
+  "categorie": "poulet",
+  "poids_g": 383.0,
+  "kcal": 1232.0,
+  "prot": 70.8,
+  "gluc": 51.2,
+  "lip": 82.1
+ },
+ {
+  "id": "kfc-bucket-7-tenders-7-hot-wings",
+  "enseigne": "kfc",
+  "nom": "Bucket 7 Tenders® + 7 Hot Wings®",
+  "categorie": "poulet",
+  "poids_g": 335.0,
+  "kcal": 1078.0,
+  "prot": 61.9,
+  "gluc": 44.8,
+  "lip": 71.9
+ },
+ {
+  "id": "kfc-burger-nezuko-original",
+  "enseigne": "kfc",
+  "nom": "Burger Nezuko Original",
+  "categorie": "burger",
+  "poids_g": 253.0,
+  "kcal": 597.8,
+  "prot": 34.2,
+  "gluc": 64.3,
+  "lip": 21.5
+ },
+ {
+  "id": "kfc-kentucky-burger-spicy-bbq",
+  "enseigne": "kfc",
+  "nom": "Kentucky Burger Spicy BBQ",
+  "categorie": "burger",
+  "poids_g": 274.0,
+  "kcal": 778.0,
+  "prot": 44.1,
+  "gluc": 55.6,
+  "lip": 40.9
+ },
+ {
+  "id": "kfc-burger-tanjiro-spicy",
+  "enseigne": "kfc",
+  "nom": "Burger Tanjiro Spicy",
+  "categorie": "burger",
+  "poids_g": 248.0,
+  "kcal": 649.3,
+  "prot": 36.5,
+  "gluc": 51.6,
+  "lip": 31.7
+ },
+ {
+  "id": "kfc-crispy-sandwich",
+  "enseigne": "kfc",
+  "nom": "Crispy Sandwich",
+  "categorie": "poulet",
+  "poids_g": 320.0,
+  "kcal": 587.8,
+  "prot": 33.0,
+  "gluc": 65.3,
+  "lip": 19.5
+ },
+ {
+  "id": "kfc-legends-fourme-d-ambert",
+  "enseigne": "kfc",
+  "nom": "Legends Fourme d'Ambert",
+  "categorie": "burger",
+  "poids_g": 274.0,
+  "kcal": 677.1,
+  "prot": 37.8,
+  "gluc": 54.5,
+  "lip": 32.6
+ },
+ {
+  "id": "kfc-crispy-wrap",
+  "enseigne": "kfc",
+  "nom": "Crispy Wrap",
+  "categorie": "poulet",
+  "poids_g": 225.0,
+  "kcal": 474.8,
+  "prot": 26.3,
+  "gluc": 52.9,
+  "lip": 18.5
+ },
+ {
+  "id": "kfc-legends-chevre-affine-bacon",
+  "enseigne": "kfc",
+  "nom": "Legends Chèvre Affiné & Bacon",
+  "categorie": "burger",
+  "poids_g": 277.0,
+  "kcal": 686.7,
+  "prot": 37.9,
+  "gluc": 58.2,
+  "lip": 32.4
+ },
+ {
+  "id": "kfc-legends-triple-comte-bacon",
+  "enseigne": "kfc",
+  "nom": "Legends triple comté bacon",
+  "categorie": "burger",
+  "poids_g": 304.0,
+  "kcal": 866.1,
+  "prot": 47.7,
+  "gluc": 60.8,
+  "lip": 46.5
+ },
+ {
+  "id": "kfc-grilled-cheese-raclette",
+  "enseigne": "kfc",
+  "nom": "Grilled Cheese Raclette",
+  "categorie": "sandwich",
+  "poids_g": 244.0,
+  "kcal": 600.2,
+  "prot": 32.5,
+  "gluc": 51.5,
+  "lip": 30.5
+ },
+ {
+  "id": "kfc-tower-raclette-bacon-2",
+  "enseigne": "kfc",
+  "nom": "Tower® Raclette & Bacon ​",
+  "categorie": "poulet",
+  "poids_g": 282.0,
+  "kcal": 749.0,
+  "prot": 40.0,
+  "gluc": 61.8,
+  "lip": 36.7
+ },
+ {
+  "id": "kfc-kentucky-bbq-et-bacon",
+  "enseigne": "kfc",
+  "nom": "Kentucky BBQ et bacon",
+  "categorie": "burger",
+  "poids_g": 273.0,
+  "kcal": 806.4,
+  "prot": 42.6,
+  "gluc": 69.3,
+  "lip": 38.2
+ },
+ {
+  "id": "kfc-legends-emmental",
+  "enseigne": "kfc",
+  "nom": "Legends Emmental",
+  "categorie": "burger",
+  "poids_g": 255.0,
+  "kcal": 675.8,
+  "prot": 35.7,
+  "gluc": 53.0,
+  "lip": 34.4
+ },
+ {
+  "id": "kfc-legends-comte-aop",
+  "enseigne": "kfc",
+  "nom": "Legends Comté AOP",
+  "categorie": "burger",
+  "poids_g": 265.0,
+  "kcal": 687.7,
+  "prot": 35.8,
+  "gluc": 55.7,
+  "lip": 34.7
+ },
+ {
+  "id": "kfc-legends-comte",
+  "enseigne": "kfc",
+  "nom": "Legends Comté",
+  "categorie": "burger",
+  "poids_g": 245.0,
+  "kcal": 617.4,
+  "prot": 31.9,
+  "gluc": 60.3,
+  "lip": 28.7
+ },
+ {
+  "id": "kfc-tower-raclette",
+  "enseigne": "kfc",
+  "nom": "Tower Raclette",
+  "categorie": "poulet",
+  "poids_g": 322.0,
+  "kcal": 818.0,
+  "prot": 42.0,
+  "gluc": 66.0,
+  "lip": 41.0
+ },
+ {
+  "id": "kfc-double-krunch-fish",
+  "enseigne": "kfc",
+  "nom": "Double Krunch Fish",
+  "categorie": "poisson",
+  "poids_g": 205.0,
+  "kcal": 486.4,
+  "prot": 24.9,
+  "gluc": 60.7,
+  "lip": 15.2
+ },
+ {
+  "id": "kfc-krunchy",
+  "enseigne": "kfc",
+  "nom": "Krunchy®",
+  "categorie": "poulet",
+  "poids_g": 116.0,
+  "kcal": 334.1,
+  "prot": 16.9,
+  "gluc": 34.3,
+  "lip": 13.9
+ },
+ {
+  "id": "kfc-legends-fourme-ambert-bacon",
+  "enseigne": "kfc",
+  "nom": "Legends fourme ambert bacon",
+  "categorie": "burger",
+  "poids_g": 286.0,
+  "kcal": 751.6,
+  "prot": 38.0,
+  "gluc": 62.6,
+  "lip": 37.8
+ },
+ {
+  "id": "kfc-crispy-deal",
+  "enseigne": "kfc",
+  "nom": "Crispy Deal",
+  "categorie": "poulet",
+  "poids_g": 206.0,
+  "kcal": 490.3,
+  "prot": 24.7,
+  "gluc": 58.7,
+  "lip": 18.1
+ },
+ {
+  "id": "kfc-crispy-naan-spicy-tikka",
+  "enseigne": "kfc",
+  "nom": "Crispy Naan Spicy Tikka",
+  "categorie": "poulet",
+  "poids_g": 252.0,
+  "kcal": 574.6,
+  "prot": 28.7,
+  "gluc": 58.5,
+  "lip": 23.7
+ },
+ {
+  "id": "kfc-crispy-burger-chicken",
+  "enseigne": "kfc",
+  "nom": "Crispy Burger Chicken",
+  "categorie": "burger",
+  "poids_g": 153.0,
+  "kcal": 384.6,
+  "prot": 19.2,
+  "gluc": 39.6,
+  "lip": 15.9
+ },
+ {
+  "id": "kfc-kentucky-veggie-burger",
+  "enseigne": "kfc",
+  "nom": "Kentucky Veggie Burger",
+  "categorie": "burger",
+  "poids_g": 258.0,
+  "kcal": 698.4,
+  "prot": 34.6,
+  "gluc": 71.0,
+  "lip": 28.6
+ },
+ {
+  "id": "kfc-tower-bbq-bacon",
+  "enseigne": "kfc",
+  "nom": "Tower BBQ & Bacon",
+  "categorie": "poulet",
+  "poids_g": 260.0,
+  "kcal": 663.0,
+  "prot": 32.8,
+  "gluc": 73.8,
+  "lip": 27.6
+ },
+ {
+  "id": "kfc-mexican-wrapper-salsa-nachos",
+  "enseigne": "kfc",
+  "nom": "Mexican Wrapper Salsa Nachos",
+  "categorie": "sandwich",
+  "poids_g": 279.0,
+  "kcal": 556.2,
+  "prot": 27.1,
+  "gluc": 67.9,
+  "lip": 21.0
+ },
+ {
+  "id": "kfc-tower-raclette-bacon",
+  "enseigne": "kfc",
+  "nom": "Tower Raclette Bacon",
+  "categorie": "poulet",
+  "poids_g": 300.0,
+  "kcal": 795.0,
+  "prot": 38.7,
+  "gluc": 65.4,
+  "lip": 43.2
+ },
+ {
+  "id": "kfc-burger-delamama-double-cheese-bacon",
+  "enseigne": "kfc",
+  "nom": "Burger Delamama Double Cheese & Bacon",
+  "categorie": "burger",
+  "poids_g": 298.0,
+  "kcal": 839.2,
+  "prot": 40.8,
+  "gluc": 70.0,
+  "lip": 42.9
+ },
+ {
   "id": "kfc-colonel-original",
   "enseigne": "kfc",
   "nom": "Colonel Original®",
@@ -8103,6 +8719,17 @@ export const PRODUITS = [
   "lip": 30.0
  },
  {
+  "id": "kfc-saucy-burger",
+  "enseigne": "kfc",
+  "nom": "Saucy Burger",
+  "categorie": "burger",
+  "poids_g": 271.0,
+  "kcal": 650.1,
+  "prot": 31.4,
+  "gluc": 65.6,
+  "lip": 27.9
+ },
+ {
   "id": "kfc-colonel-original-bacon",
   "enseigne": "kfc",
   "nom": "Colonel Original® Bacon",
@@ -8112,6 +8739,61 @@ export const PRODUITS = [
   "prot": 33.6,
   "gluc": 77.1,
   "lip": 27.4
+ },
+ {
+  "id": "kfc-crispy-burger-chicken-spicy",
+  "enseigne": "kfc",
+  "nom": "Crispy Burger Chicken Spicy",
+  "categorie": "burger",
+  "poids_g": 153.0,
+  "kcal": 381.0,
+  "prot": 18.2,
+  "gluc": 42.7,
+  "lip": 14.7
+ },
+ {
+  "id": "kfc-hot-dog-classic",
+  "enseigne": "kfc",
+  "nom": "Hot Dog Classic",
+  "categorie": "sandwich",
+  "poids_g": 223.0,
+  "kcal": 673.5,
+  "prot": 32.1,
+  "gluc": 68.7,
+  "lip": 31.2
+ },
+ {
+  "id": "kfc-mini-hot-dogs-bbq",
+  "enseigne": "kfc",
+  "nom": "Mini Hot-Dogs Bbq",
+  "categorie": "sandwich",
+  "poids_g": 103.0,
+  "kcal": 299.8,
+  "prot": 14.2,
+  "gluc": 31.2,
+  "lip": 12.5
+ },
+ {
+  "id": "kfc-crispy-naan-cream-cheese",
+  "enseigne": "kfc",
+  "nom": "Crispy Naan Cream & Cheese",
+  "categorie": "poulet",
+  "poids_g": 252.0,
+  "kcal": 596.5,
+  "prot": 28.2,
+  "gluc": 61.0,
+  "lip": 25.5
+ },
+ {
+  "id": "kfc-tower-tartiflette-bacon",
+  "enseigne": "kfc",
+  "nom": "Tower Tartiflette & Bacon",
+  "categorie": "poulet",
+  "poids_g": 305.0,
+  "kcal": 848.5,
+  "prot": 40.0,
+  "gluc": 63.1,
+  "lip": 46.4
  },
  {
   "id": "kfc-3-hot-wings",
@@ -8136,6 +8818,182 @@ export const PRODUITS = [
   "lip": 96.4
  },
  {
+  "id": "kfc-bucket-50-hot-wings",
+  "enseigne": "kfc",
+  "nom": "Bucket 50 Hot Wings®",
+  "categorie": "poulet",
+  "poids_g": 352.0,
+  "kcal": 1295.4,
+  "prot": 60.5,
+  "gluc": 46.5,
+  "lip": 96.4
+ },
+ {
+  "id": "kfc-bucket-32-hot-wings",
+  "enseigne": "kfc",
+  "nom": "Bucket 32 Hot Wings®",
+  "categorie": "poulet",
+  "poids_g": 352.0,
+  "kcal": 1295.4,
+  "prot": 60.5,
+  "gluc": 46.5,
+  "lip": 96.4
+ },
+ {
+  "id": "kfc-boxmaster-tartiflette",
+  "enseigne": "kfc",
+  "nom": "Boxmaster Tartiflette",
+  "categorie": "burger",
+  "poids_g": 290.0,
+  "kcal": 752.3,
+  "prot": 35.1,
+  "gluc": 57.7,
+  "lip": 41.2
+ },
+ {
+  "id": "kfc-tower-zinger",
+  "enseigne": "kfc",
+  "nom": "Tower® Zinger",
+  "categorie": "poulet",
+  "poids_g": 285.0,
+  "kcal": 730.0,
+  "prot": 34.0,
+  "gluc": 69.0,
+  "lip": 34.0
+ },
+ {
+  "id": "kfc-hot-dog-cheese-et-bacon",
+  "enseigne": "kfc",
+  "nom": "Hot Dog Cheese et Bacon",
+  "categorie": "sandwich",
+  "poids_g": 235.0,
+  "kcal": 756.7,
+  "prot": 35.0,
+  "gluc": 65.8,
+  "lip": 40.2
+ },
+ {
+  "id": "kfc-burger-tanjiro-original",
+  "enseigne": "kfc",
+  "nom": "Burger Tanjiro Original",
+  "categorie": "burger",
+  "poids_g": 253.0,
+  "kcal": 654.5,
+  "prot": 30.1,
+  "gluc": 55.4,
+  "lip": 33.6
+ },
+ {
+  "id": "kfc-double-boxmaster",
+  "enseigne": "kfc",
+  "nom": "Double Boxmaster",
+  "categorie": "burger",
+  "poids_g": 452.0,
+  "kcal": 1117.3,
+  "prot": 51.1,
+  "gluc": 89.5,
+  "lip": 59.7
+ },
+ {
+  "id": "kfc-crispy-sandwich-veggie",
+  "enseigne": "kfc",
+  "nom": "Crispy Sandwich Veggie",
+  "categorie": "poulet",
+  "poids_g": 293.0,
+  "kcal": 538.8,
+  "prot": 24.6,
+  "gluc": 64.5,
+  "lip": 17.3
+ },
+ {
+  "id": "kfc-extra-cheddar-burger",
+  "enseigne": "kfc",
+  "nom": "Extra Cheddar Burger",
+  "categorie": "burger",
+  "poids_g": 313.0,
+  "kcal": 779.1,
+  "prot": 35.4,
+  "gluc": 79.8,
+  "lip": 34.1
+ },
+ {
+  "id": "kfc-extra-cheddar-bacon-boxmaster",
+  "enseigne": "kfc",
+  "nom": "Extra Cheddar & Bacon Boxmaster",
+  "categorie": "burger",
+  "poids_g": 283.0,
+  "kcal": 773.2,
+  "prot": 35.1,
+  "gluc": 77.3,
+  "lip": 35.1
+ },
+ {
+  "id": "kfc-crispy-naan-spicy-tandoori",
+  "enseigne": "kfc",
+  "nom": "Crispy Naan Spicy Tandoori",
+  "categorie": "poulet",
+  "poids_g": 255.0,
+  "kcal": 656.9,
+  "prot": 29.8,
+  "gluc": 62.7,
+  "lip": 30.6
+ },
+ {
+  "id": "kfc-crispy-tacos-spicy-tenders",
+  "enseigne": "kfc",
+  "nom": "Crispy Tacos Spicy & Tenders",
+  "categorie": "poulet",
+  "poids_g": 385.0,
+  "kcal": 1027.6,
+  "prot": 46.6,
+  "gluc": 100.9,
+  "lip": 46.6
+ },
+ {
+  "id": "kfc-double-tenders-bbq",
+  "enseigne": "kfc",
+  "nom": "Double Tenders Bbq",
+  "categorie": "poulet",
+  "poids_g": 212.0,
+  "kcal": 568.6,
+  "prot": 25.7,
+  "gluc": 56.8,
+  "lip": 25.4
+ },
+ {
+  "id": "kfc-tower-original",
+  "enseigne": "kfc",
+  "nom": "Tower® Original",
+  "categorie": "poulet",
+  "poids_g": 291.0,
+  "kcal": 754.0,
+  "prot": 34.0,
+  "gluc": 71.0,
+  "lip": 36.0
+ },
+ {
+  "id": "kfc-burger-delamama-classic",
+  "enseigne": "kfc",
+  "nom": "Burger Delamama Classic",
+  "categorie": "burger",
+  "poids_g": 269.0,
+  "kcal": 727.6,
+  "prot": 32.8,
+  "gluc": 65.6,
+  "lip": 35.8
+ },
+ {
+  "id": "kfc-itwist-cheese",
+  "enseigne": "kfc",
+  "nom": "Itwist® Cheese",
+  "categorie": "accompagnement",
+  "poids_g": 140.0,
+  "kcal": 333.0,
+  "prot": 15.0,
+  "gluc": 31.0,
+  "lip": 15.0
+ },
+ {
   "id": "kfc-salade-caesar-parmigiano-tenders",
   "enseigne": "kfc",
   "nom": "Salade Caesar Parmigiano Tenders®",
@@ -8145,6 +9003,116 @@ export const PRODUITS = [
   "prot": 18.7,
   "gluc": 32.5,
   "lip": 22.7
+ },
+ {
+  "id": "kfc-cripsy-tenders-hot-dog-cheesy",
+  "enseigne": "kfc",
+  "nom": "Cripsy Tenders® Hot Dog Cheesy",
+  "categorie": "poulet",
+  "poids_g": 235.0,
+  "kcal": 669.8,
+  "prot": 30.1,
+  "gluc": 64.9,
+  "lip": 32.9
+ },
+ {
+  "id": "kfc-crispy-burger-fish",
+  "enseigne": "kfc",
+  "nom": "Crispy Burger Fish",
+  "categorie": "poisson",
+  "poids_g": 158.0,
+  "kcal": 381.7,
+  "prot": 17.1,
+  "gluc": 47.7,
+  "lip": 13.3
+ },
+ {
+  "id": "kfc-mini-hot-dogs-cheesy-tex-mex",
+  "enseigne": "kfc",
+  "nom": "Mini Hot-Dogs Cheesy Tex-Mex",
+  "categorie": "sandwich",
+  "poids_g": 103.0,
+  "kcal": 314.8,
+  "prot": 14.1,
+  "gluc": 32.7,
+  "lip": 13.6
+ },
+ {
+  "id": "kfc-boxmaster-maxx-original",
+  "enseigne": "kfc",
+  "nom": "Boxmaster® Maxx Original",
+  "categorie": "burger",
+  "poids_g": 398.0,
+  "kcal": 962.0,
+  "prot": 43.0,
+  "gluc": 85.0,
+  "lip": 48.0
+ },
+ {
+  "id": "kfc-itwist",
+  "enseigne": "kfc",
+  "nom": "Itwist",
+  "categorie": "accompagnement",
+  "poids_g": 113.0,
+  "kcal": 275.7,
+  "prot": 12.3,
+  "gluc": 28.6,
+  "lip": 12.9
+ },
+ {
+  "id": "kfc-double-tacos-salsa-guacamole",
+  "enseigne": "kfc",
+  "nom": "Double Tacos Salsa Guacamole",
+  "categorie": "sandwich",
+  "poids_g": 302.0,
+  "kcal": 738.1,
+  "prot": 32.9,
+  "gluc": 71.3,
+  "lip": 33.8
+ },
+ {
+  "id": "kfc-crousti-fromage-mozzarella-x3",
+  "enseigne": "kfc",
+  "nom": "Crousti Fromage Mozzarella X3",
+  "categorie": "accompagnement",
+  "poids_g": 60.0,
+  "kcal": 204.7,
+  "prot": 9.1,
+  "gluc": 15.3,
+  "lip": 11.6
+ },
+ {
+  "id": "kfc-mexican-wrapper-spicy-nachos",
+  "enseigne": "kfc",
+  "nom": "Mexican Wrapper Spicy Nachos",
+  "categorie": "sandwich",
+  "poids_g": 263.0,
+  "kcal": 587.6,
+  "prot": 26.1,
+  "gluc": 69.8,
+  "lip": 23.7
+ },
+ {
+  "id": "kfc-el-tex-mex-boxmaster-spicy-guacamole",
+  "enseigne": "kfc",
+  "nom": "El Tex-Mex Boxmaster Spicy Guacamole",
+  "categorie": "burger",
+  "poids_g": 309.0,
+  "kcal": 697.4,
+  "prot": 30.9,
+  "gluc": 67.7,
+  "lip": 32.4
+ },
+ {
+  "id": "kfc-crousti-fromage-mozzarella-x10",
+  "enseigne": "kfc",
+  "nom": "Crousti Fromage Mozzarella X10",
+  "categorie": "accompagnement",
+  "poids_g": 200.0,
+  "kcal": 682.2,
+  "prot": 30.2,
+  "gluc": 51.0,
+  "lip": 38.6
  },
  {
   "id": "kfc-boxmaster-original",
@@ -8158,15 +9126,1148 @@ export const PRODUITS = [
   "lip": 35.7
  },
  {
-  "id": "kfc-boxmaster-spicy",
+  "id": "kfc-el-tex-mex-boxmaster-original",
   "enseigne": "kfc",
-  "nom": "Boxmaster® Spicy",
+  "nom": "El Tex-Mex Boxmaster Original",
+  "categorie": "burger",
+  "poids_g": 293.0,
+  "kcal": 685.6,
+  "prot": 30.1,
+  "gluc": 59.2,
+  "lip": 35.7
+ },
+ {
+  "id": "kfc-colonel-bacon-veggie",
+  "enseigne": "kfc",
+  "nom": "Colonel Bacon Veggie",
+  "categorie": "poulet",
+  "poids_g": 254.0,
+  "kcal": 672.1,
+  "prot": 29.5,
+  "gluc": 61.7,
+  "lip": 32.0
+ },
+ {
+  "id": "kfc-tower-cheese-bacon-veggie",
+  "enseigne": "kfc",
+  "nom": "Tower Cheese & Bacon Veggie",
+  "categorie": "poulet",
+  "poids_g": 273.0,
+  "kcal": 683.6,
+  "prot": 30.0,
+  "gluc": 72.9,
+  "lip": 27.8
+ },
+ {
+  "id": "kfc-the-wrapper-orinal",
+  "enseigne": "kfc",
+  "nom": "The Wrapper Orinal",
+  "categorie": "boisson",
+  "poids_g": 357.0,
+  "kcal": 981.0,
+  "prot": 43.0,
+  "gluc": 79.0,
+  "lip": 53.0
+ },
+ {
+  "id": "kfc-el-tex-mex-boxmaster-salsa-guacamole",
+  "enseigne": "kfc",
+  "nom": "El Tex-Mex Boxmaster Salsa Guacamole",
+  "categorie": "burger",
+  "poids_g": 314.0,
+  "kcal": 710.9,
+  "prot": 31.1,
+  "gluc": 68.5,
+  "lip": 33.3
+ },
+ {
+  "id": "kfc-crispy-club-wrap-bacon",
+  "enseigne": "kfc",
+  "nom": "Crispy Club Wrap Bacon",
+  "categorie": "poulet",
+  "poids_g": 272.0,
+  "kcal": 663.0,
+  "prot": 29.0,
+  "gluc": 53.0,
+  "lip": 35.0
+ },
+ {
+  "id": "kfc-danonino",
+  "enseigne": "kfc",
+  "nom": "Danonino®",
+  "categorie": "dessert",
+  "poids_g": 100.0,
+  "kcal": 69.0,
+  "prot": 3.0,
+  "gluc": 11.0,
+  "lip": 2.0
+ },
+ {
+  "id": "kfc-boxmaster-zinger",
+  "enseigne": "kfc",
+  "nom": "Boxmaster® Zinger",
   "categorie": "burger",
   "poids_g": 293.0,
   "kcal": 710.8,
   "prot": 30.8,
   "gluc": 69.7,
   "lip": 32.8
+ },
+ {
+  "id": "kfc-crispy-tacos-cheese-tenders",
+  "enseigne": "kfc",
+  "nom": "Crispy Tacos Cheese & Tenders",
+  "categorie": "poulet",
+  "poids_g": 385.0,
+  "kcal": 1086.9,
+  "prot": 46.6,
+  "gluc": 94.3,
+  "lip": 55.8
+ },
+ {
+  "id": "kfc-krunchy-fish",
+  "enseigne": "kfc",
+  "nom": "Krunchy Fish",
+  "categorie": "poisson",
+  "poids_g": 101.0,
+  "kcal": 278.8,
+  "prot": 11.9,
+  "gluc": 34.7,
+  "lip": 10.0
+ },
+ {
+  "id": "kfc-massive-boxmaster",
+  "enseigne": "kfc",
+  "nom": "Massive Boxmaster",
+  "categorie": "burger",
+  "poids_g": 373.0,
+  "kcal": 884.8,
+  "prot": 37.7,
+  "gluc": 88.4,
+  "lip": 40.3
+ },
+ {
+  "id": "kfc-crispy-burger-fish-spicy",
+  "enseigne": "kfc",
+  "nom": "Crispy Burger Fish Spicy",
+  "categorie": "poisson",
+  "poids_g": 158.0,
+  "kcal": 372.1,
+  "prot": 15.8,
+  "gluc": 53.2,
+  "lip": 10.0
+ },
+ {
+  "id": "kfc-tower-cheese-bacon",
+  "enseigne": "kfc",
+  "nom": "Tower Cheese & Bacon",
+  "categorie": "poulet",
+  "poids_g": 259.0,
+  "kcal": 706.3,
+  "prot": 29.5,
+  "gluc": 78.5,
+  "lip": 29.3
+ },
+ {
+  "id": "kfc-tower-original-2",
+  "enseigne": "kfc",
+  "nom": "Tower Original",
+  "categorie": "poulet",
+  "poids_g": 275.0,
+  "kcal": 723.0,
+  "prot": 30.0,
+  "gluc": 64.0,
+  "lip": 38.0
+ },
+ {
+  "id": "kfc-salade-boost-italienne-cheese",
+  "enseigne": "kfc",
+  "nom": "Salade Boost Italienne Cheese",
+  "categorie": "salade",
+  "poids_g": 178.0,
+  "kcal": 309.4,
+  "prot": 12.8,
+  "gluc": 26.0,
+  "lip": 16.4
+ },
+ {
+  "id": "kfc-wrapper-raclette-bacon",
+  "enseigne": "kfc",
+  "nom": "Wrapper Raclette & Bacon",
+  "categorie": "sandwich",
+  "poids_g": 288.0,
+  "kcal": 878.1,
+  "prot": 36.3,
+  "gluc": 76.6,
+  "lip": 45.8
+ },
+ {
+  "id": "kfc-colonel-original-veggie",
+  "enseigne": "kfc",
+  "nom": "Colonel Original Veggie",
+  "categorie": "poulet",
+  "poids_g": 231.0,
+  "kcal": 584.4,
+  "prot": 24.0,
+  "gluc": 62.1,
+  "lip": 28.6
+ },
+ {
+  "id": "kfc-double-tacos-spicy-guacamole",
+  "enseigne": "kfc",
+  "nom": "Double Tacos Spicy Guacamole",
+  "categorie": "sandwich",
+  "poids_g": 302.0,
+  "kcal": 757.7,
+  "prot": 30.8,
+  "gluc": 76.7,
+  "lip": 34.7
+ },
+ {
+  "id": "kfc-crispy-naan-cream-cheese-veggie",
+  "enseigne": "kfc",
+  "nom": "Crispy Naan Cream & Cheese Veggie",
+  "categorie": "poulet",
+  "poids_g": 242.0,
+  "kcal": 529.5,
+  "prot": 21.3,
+  "gluc": 51.5,
+  "lip": 22.7
+ },
+ {
+  "id": "kfc-burger-delamama-veggie",
+  "enseigne": "kfc",
+  "nom": "Burger Delamama Veggie",
+  "categorie": "burger",
+  "poids_g": 256.0,
+  "kcal": 672.5,
+  "prot": 26.9,
+  "gluc": 63.7,
+  "lip": 32.5
+ },
+ {
+  "id": "kfc-colonel-original-fish",
+  "enseigne": "kfc",
+  "nom": "Colonel Original Fish",
+  "categorie": "poisson",
+  "poids_g": 206.0,
+  "kcal": 541.8,
+  "prot": 21.6,
+  "gluc": 59.5,
+  "lip": 25.1
+ },
+ {
+  "id": "kfc-crousty-tenders-sweet-xl",
+  "enseigne": "kfc",
+  "nom": "Crousty Tenders Sweet XL",
+  "categorie": "poulet",
+  "poids_g": 622.0,
+  "kcal": 1604.8,
+  "prot": 63.4,
+  "gluc": 117.6,
+  "lip": 97.0
+ },
+ {
+  "id": "kfc-saucy-boxmaster",
+  "enseigne": "kfc",
+  "nom": "Saucy Boxmaster",
+  "categorie": "burger",
+  "poids_g": 315.0,
+  "kcal": 721.4,
+  "prot": 28.4,
+  "gluc": 73.1,
+  "lip": 33.4
+ },
+ {
+  "id": "kfc-extra-cheddar-burger-veggie",
+  "enseigne": "kfc",
+  "nom": "Extra Cheddar Burger Veggie",
+  "categorie": "burger",
+  "poids_g": 313.0,
+  "kcal": 744.9,
+  "prot": 29.1,
+  "gluc": 82.0,
+  "lip": 31.3
+ },
+ {
+  "id": "kfc-cobette",
+  "enseigne": "kfc",
+  "nom": "Cobette®",
+  "categorie": "accompagnement",
+  "poids_g": 142.0,
+  "kcal": 130.6,
+  "prot": 5.0,
+  "gluc": 16.9,
+  "lip": 3.7
+ },
+ {
+  "id": "kfc-colonel-fish",
+  "enseigne": "kfc",
+  "nom": "Colonel Fish",
+  "categorie": "poisson",
+  "poids_g": 201.0,
+  "kcal": 514.6,
+  "prot": 19.7,
+  "gluc": 56.3,
+  "lip": 23.9
+ },
+ {
+  "id": "kfc-el-tex-mex-boxmaster-spicy",
+  "enseigne": "kfc",
+  "nom": "El Tex-Mex Boxmaster Spicy",
+  "categorie": "burger",
+  "poids_g": 286.0,
+  "kcal": 701.0,
+  "prot": 26.8,
+  "gluc": 62.1,
+  "lip": 37.5
+ },
+ {
+  "id": "kfc-double-tacos",
+  "enseigne": "kfc",
+  "nom": "Double Tacos",
+  "categorie": "sandwich",
+  "poids_g": 673.0,
+  "kcal": 1265.0,
+  "prot": 48.0,
+  "gluc": 139.0,
+  "lip": 56.4
+ },
+ {
+  "id": "kfc-salade-fourme-d-ambert-veggie",
+  "enseigne": "kfc",
+  "nom": "Salade fourme d'ambert veggie",
+  "categorie": "salade",
+  "poids_g": 192.0,
+  "kcal": 462.7,
+  "prot": 16.7,
+  "gluc": 39.6,
+  "lip": 27.6
+ },
+ {
+  "id": "kfc-salade-boost-chevre-noix-de-pecan-veggie",
+  "enseigne": "kfc",
+  "nom": "Salade Boost Chèvre Noix de Pécan Veggie",
+  "categorie": "salade",
+  "poids_g": 170.0,
+  "kcal": 386.9,
+  "prot": 13.6,
+  "gluc": 27.2,
+  "lip": 24.1
+ },
+ {
+  "id": "kfc-boxmaster-veggie",
+  "enseigne": "kfc",
+  "nom": "Boxmaster Veggie",
+  "categorie": "burger",
+  "poids_g": 264.0,
+  "kcal": 636.2,
+  "prot": 22.2,
+  "gluc": 70.8,
+  "lip": 30.9
+ },
+ {
+  "id": "kfc-crousti-raclette-x3",
+  "enseigne": "kfc",
+  "nom": "Crousti raclette x3",
+  "categorie": "accompagnement",
+  "poids_g": 60.0,
+  "kcal": 198.6,
+  "prot": 6.5,
+  "gluc": 18.8,
+  "lip": 11.1
+ },
+ {
+  "id": "kfc-crousti-raclette-x10",
+  "enseigne": "kfc",
+  "nom": "Crousti raclette x10",
+  "categorie": "accompagnement",
+  "poids_g": 200.0,
+  "kcal": 662.0,
+  "prot": 21.6,
+  "gluc": 62.8,
+  "lip": 37.0
+ },
+ {
+  "id": "kfc-salade-boost-quinoa-veggie",
+  "enseigne": "kfc",
+  "nom": "Salade Boost Quinoa Veggie",
+  "categorie": "salade",
+  "poids_g": 203.0,
+  "kcal": 408.0,
+  "prot": 13.2,
+  "gluc": 45.7,
+  "lip": 20.3
+ },
+ {
+  "id": "kfc-crousti-fromage-mac-cheese-x3",
+  "enseigne": "kfc",
+  "nom": "Crousti Fromage Mac & Cheese X3",
+  "categorie": "accompagnement",
+  "poids_g": 54.0,
+  "kcal": 160.9,
+  "prot": 5.2,
+  "gluc": 17.2,
+  "lip": 7.6
+ },
+ {
+  "id": "kfc-crousti-fromage-mac-cheese-x10",
+  "enseigne": "kfc",
+  "nom": "Crousti Fromage Mac & Cheese X10",
+  "categorie": "accompagnement",
+  "poids_g": 180.0,
+  "kcal": 536.2,
+  "prot": 17.3,
+  "gluc": 57.2,
+  "lip": 25.4
+ },
+ {
+  "id": "kfc-tower-spicy",
+  "enseigne": "kfc",
+  "nom": "Tower Spicy",
+  "categorie": "poulet",
+  "poids_g": 283.0,
+  "kcal": 770.0,
+  "prot": 24.0,
+  "gluc": 78.0,
+  "lip": 39.0
+ },
+ {
+  "id": "kfc-crousti-chevre-x3",
+  "enseigne": "kfc",
+  "nom": "Crousti Chevre x3",
+  "categorie": "accompagnement",
+  "poids_g": 54.0,
+  "kcal": 163.7,
+  "prot": 5.0,
+  "gluc": 15.9,
+  "lip": 8.7
+ },
+ {
+  "id": "kfc-crousti-chevre-x10",
+  "enseigne": "kfc",
+  "nom": "Crousti Chevre x10",
+  "categorie": "accompagnement",
+  "poids_g": 180.0,
+  "kcal": 545.8,
+  "prot": 16.6,
+  "gluc": 53.1,
+  "lip": 29.2
+ },
+ {
+  "id": "kfc-crousti-comte-x3",
+  "enseigne": "kfc",
+  "nom": "Crousti comté x3",
+  "categorie": "accompagnement",
+  "poids_g": 60.0,
+  "kcal": 206.4,
+  "prot": 6.0,
+  "gluc": 20.3,
+  "lip": 11.6
+ },
+ {
+  "id": "kfc-crousti-comte-x10",
+  "enseigne": "kfc",
+  "nom": "Crousti comté x10",
+  "categorie": "accompagnement",
+  "poids_g": 200.0,
+  "kcal": 688.0,
+  "prot": 20.0,
+  "gluc": 67.8,
+  "lip": 38.6
+ },
+ {
+  "id": "kfc-crousty-tenders-spicy",
+  "enseigne": "kfc",
+  "nom": "Crousty Tenders Spicy",
+  "categorie": "poulet",
+  "poids_g": 532.0,
+  "kcal": 1227.3,
+  "prot": 35.6,
+  "gluc": 108.5,
+  "lip": 71.8
+ },
+ {
+  "id": "kfc-onion-rings-x5",
+  "enseigne": "kfc",
+  "nom": "Onion rings x5",
+  "categorie": "accompagnement",
+  "poids_g": 75.0,
+  "kcal": 194.8,
+  "prot": 5.6,
+  "gluc": 20.2,
+  "lip": 9.7
+ },
+ {
+  "id": "kfc-onion-rings-x10",
+  "enseigne": "kfc",
+  "nom": "Onion rings x10",
+  "categorie": "accompagnement",
+  "poids_g": 150.0,
+  "kcal": 389.6,
+  "prot": 11.1,
+  "gluc": 40.4,
+  "lip": 19.4
+ },
+ {
+  "id": "kfc-crousty-tenders-sweet",
+  "enseigne": "kfc",
+  "nom": "Crousty Tenders Sweet",
+  "categorie": "poulet",
+  "poids_g": 532.0,
+  "kcal": 1233.7,
+  "prot": 34.0,
+  "gluc": 113.8,
+  "lip": 70.8
+ },
+ {
+  "id": "kfc-crousti-fromage-cheddar-x3",
+  "enseigne": "kfc",
+  "nom": "Crousti Fromage Cheddar X3",
+  "categorie": "accompagnement",
+  "poids_g": 54.0,
+  "kcal": 165.0,
+  "prot": 4.5,
+  "gluc": 16.8,
+  "lip": 8.6
+ },
+ {
+  "id": "kfc-crousti-fromage-cheddar-x10",
+  "enseigne": "kfc",
+  "nom": "Crousti Fromage Cheddar X10",
+  "categorie": "accompagnement",
+  "poids_g": 180.0,
+  "kcal": 549.8,
+  "prot": 14.9,
+  "gluc": 56.0,
+  "lip": 28.6
+ },
+ {
+  "id": "kfc-texan-fries",
+  "enseigne": "kfc",
+  "nom": "Texan Fries",
+  "categorie": "accompagnement",
+  "poids_g": 197.0,
+  "kcal": 369.0,
+  "prot": 10.0,
+  "gluc": 46.0,
+  "lip": 17.0
+ },
+ {
+  "id": "kfc-kentucky-fries-sauce-creamy",
+  "enseigne": "kfc",
+  "nom": "Kentucky Fries Sauce Creamy",
+  "categorie": "sauce",
+  "poids_g": 182.0,
+  "kcal": 501.0,
+  "prot": 12.6,
+  "gluc": 54.1,
+  "lip": 24.9
+ },
+ {
+  "id": "kfc-winter-fries",
+  "enseigne": "kfc",
+  "nom": "Winter Fries",
+  "categorie": "accompagnement",
+  "poids_g": 182.0,
+  "kcal": 566.0,
+  "prot": 14.2,
+  "gluc": 57.3,
+  "lip": 32.4
+ },
+ {
+  "id": "kfc-naan-au-nutella",
+  "enseigne": "kfc",
+  "nom": "Naan au Nutella",
+  "categorie": "dessert",
+  "poids_g": 110.0,
+  "kcal": 383.5,
+  "prot": 8.5,
+  "gluc": 56.9,
+  "lip": 13.0
+ },
+ {
+  "id": "kfc-kentucky-fries-bbq-bacon",
+  "enseigne": "kfc",
+  "nom": "Kentucky Fries Bbq & Bacon​",
+  "categorie": "accompagnement",
+  "poids_g": 182.0,
+  "kcal": 491.6,
+  "prot": 10.6,
+  "gluc": 55.7,
+  "lip": 24.2
+ },
+ {
+  "id": "kfc-creamy-cheetos",
+  "enseigne": "kfc",
+  "nom": "Creamy Cheetos",
+  "categorie": "accompagnement",
+  "poids_g": 182.0,
+  "kcal": 524.2,
+  "prot": 10.6,
+  "gluc": 55.5,
+  "lip": 27.7
+ },
+ {
+  "id": "kfc-creamy-cheetos-fries-bacon",
+  "enseigne": "kfc",
+  "nom": "Creamy Cheetos Fries Bacon",
+  "categorie": "accompagnement",
+  "poids_g": 182.0,
+  "kcal": 524.2,
+  "prot": 10.6,
+  "gluc": 55.5,
+  "lip": 27.7
+ },
+ {
+  "id": "kfc-creamy-cheetos-fries",
+  "enseigne": "kfc",
+  "nom": "Creamy Cheetos Fries",
+  "categorie": "accompagnement",
+  "poids_g": 182.0,
+  "kcal": 524.2,
+  "prot": 10.6,
+  "gluc": 55.5,
+  "lip": 27.7
+ },
+ {
+  "id": "kfc-kentucky-curly-fries",
+  "enseigne": "kfc",
+  "nom": "Kentucky Curly Fries",
+  "categorie": "accompagnement",
+  "poids_g": 162.0,
+  "kcal": 453.1,
+  "prot": 9.1,
+  "gluc": 41.0,
+  "lip": 26.7
+ },
+ {
+  "id": "kfc-kentucky-curly-fries-avec-bacon",
+  "enseigne": "kfc",
+  "nom": "Kentucky Curly Fries Avec Bacon",
+  "categorie": "accompagnement",
+  "poids_g": 162.0,
+  "kcal": 453.1,
+  "prot": 9.1,
+  "gluc": 41.0,
+  "lip": 26.7
+ },
+ {
+  "id": "kfc-crousti-kream-snickers",
+  "enseigne": "kfc",
+  "nom": "Crousti' Kream Snickers®",
+  "categorie": "dessert",
+  "poids_g": 168.0,
+  "kcal": 379.7,
+  "prot": 7.6,
+  "gluc": 53.3,
+  "lip": 15.5
+ },
+ {
+  "id": "kfc-sundae-nature",
+  "enseigne": "kfc",
+  "nom": "Sundae Nature",
+  "categorie": "dessert",
+  "poids_g": 100.0,
+  "kcal": 148.0,
+  "prot": 2.8,
+  "gluc": 24.0,
+  "lip": 5.0
+ },
+ {
+  "id": "kfc-kentucky-fries",
+  "enseigne": "kfc",
+  "nom": "Kentucky Fries®",
+  "categorie": "accompagnement",
+  "poids_g": 182.0,
+  "kcal": 509.6,
+  "prot": 9.5,
+  "gluc": 57.5,
+  "lip": 28.4
+ },
+ {
+  "id": "kfc-donut-nutella",
+  "enseigne": "kfc",
+  "nom": "Donut Nutella",
+  "categorie": "dessert",
+  "poids_g": 60.0,
+  "kcal": 265.2,
+  "prot": 4.9,
+  "gluc": 32.0,
+  "lip": 12.8
+ },
+ {
+  "id": "kfc-moyenne-frite",
+  "enseigne": "kfc",
+  "nom": "Moyenne Frite",
+  "categorie": "accompagnement",
+  "poids_g": 100.0,
+  "kcal": 226.0,
+  "prot": 4.0,
+  "gluc": 33.7,
+  "lip": 9.2
+ },
+ {
+  "id": "kfc-grande-frite",
+  "enseigne": "kfc",
+  "nom": "Grande Frite",
+  "categorie": "accompagnement",
+  "poids_g": 140.0,
+  "kcal": 316.4,
+  "prot": 5.6,
+  "gluc": 47.2,
+  "lip": 12.9
+ },
+ {
+  "id": "kfc-crousti-kream-m-m-s-peanut",
+  "enseigne": "kfc",
+  "nom": "Crousti' Kream M&M's Peanut",
+  "categorie": "dessert",
+  "poids_g": 40.0,
+  "kcal": 398.0,
+  "prot": 7.0,
+  "gluc": 57.0,
+  "lip": 16.0
+ },
+ {
+  "id": "kfc-mini-rostis-raclette-bacon",
+  "enseigne": "kfc",
+  "nom": "Mini Röstis Raclette & Bacon",
+  "categorie": "accompagnement",
+  "poids_g": 255.0,
+  "kcal": 644.6,
+  "prot": 10.7,
+  "gluc": 67.8,
+  "lip": 35.7
+ },
+ {
+  "id": "kfc-crousti-kream-fraise",
+  "enseigne": "kfc",
+  "nom": "Crousti Kream ® Fraise",
+  "categorie": "dessert",
+  "poids_g": 168.0,
+  "kcal": 342.7,
+  "prot": 5.4,
+  "gluc": 61.7,
+  "lip": 7.4
+ },
+ {
+  "id": "kfc-mini-sundae-fraise",
+  "enseigne": "kfc",
+  "nom": "Mini Sundae Fraise",
+  "categorie": "dessert",
+  "poids_g": 71.0,
+  "kcal": 112.5,
+  "prot": 1.7,
+  "gluc": 19.7,
+  "lip": 2.8
+ },
+ {
+  "id": "kfc-ultimate-cookie-peanut-butter",
+  "enseigne": "kfc",
+  "nom": "Ultimate Cookie & Peanut Butter",
+  "categorie": "dessert",
+  "poids_g": 167.0,
+  "kcal": 465.9,
+  "prot": 7.0,
+  "gluc": 45.8,
+  "lip": 29.1
+ },
+ {
+  "id": "kfc-crousti-kream-pistache",
+  "enseigne": "kfc",
+  "nom": "Crousti'Kream Pistache",
+  "categorie": "dessert",
+  "poids_g": 158.0,
+  "kcal": 382.8,
+  "prot": 5.7,
+  "gluc": 52.1,
+  "lip": 15.6
+ },
+ {
+  "id": "kfc-brookie",
+  "enseigne": "kfc",
+  "nom": "Brookie",
+  "categorie": "dessert",
+  "poids_g": 88.0,
+  "kcal": 397.8,
+  "prot": 5.9,
+  "gluc": 43.9,
+  "lip": 21.4
+ },
+ {
+  "id": "kfc-crousti-kream-nutella",
+  "enseigne": "kfc",
+  "nom": "Crousti' Kream Nutella®",
+  "categorie": "dessert",
+  "poids_g": 164.0,
+  "kcal": 369.0,
+  "prot": 5.2,
+  "gluc": 54.4,
+  "lip": 15.1
+ },
+ {
+  "id": "kfc-crousti-kream-kit-kat",
+  "enseigne": "kfc",
+  "nom": "Crousti kream kit kat",
+  "categorie": "dessert",
+  "poids_g": 168.0,
+  "kcal": 406.7,
+  "prot": 5.7,
+  "gluc": 58.3,
+  "lip": 16.0
+ },
+ {
+  "id": "kfc-moelleux-au-chocolat",
+  "enseigne": "kfc",
+  "nom": "Moelleux au Chocolat",
+  "categorie": "dessert",
+  "poids_g": 85.0,
+  "kcal": 361.0,
+  "prot": 5.0,
+  "gluc": 37.0,
+  "lip": 22.0
+ },
+ {
+  "id": "kfc-sauce-salsa",
+  "enseigne": "kfc",
+  "nom": "Sauce Salsa",
+  "categorie": "sauce",
+  "poids_g": 23.0,
+  "kcal": 21.9,
+  "prot": 0.3,
+  "gluc": 4.8,
+  "lip": 0.5
+ },
+ {
+  "id": "kfc-sundae-fraise",
+  "enseigne": "kfc",
+  "nom": "Sundae Fraise",
+  "categorie": "dessert",
+  "poids_g": 122.0,
+  "kcal": 201.2,
+  "prot": 2.7,
+  "gluc": 36.2,
+  "lip": 4.8
+ },
+ {
+  "id": "kfc-ultimate-chamallow",
+  "enseigne": "kfc",
+  "nom": "Ultimate Chamallow",
+  "categorie": "dessert",
+  "poids_g": 167.0,
+  "kcal": 355.5,
+  "prot": 4.7,
+  "gluc": 49.6,
+  "lip": 14.5
+ },
+ {
+  "id": "kfc-muffin-choco",
+  "enseigne": "kfc",
+  "nom": "Muffin Choco",
+  "categorie": "dessert",
+  "poids_g": 110.0,
+  "kcal": 437.8,
+  "prot": 5.7,
+  "gluc": 47.3,
+  "lip": 25.3
+ },
+ {
+  "id": "kfc-muffin-choco-noisette",
+  "enseigne": "kfc",
+  "nom": "Muffin Choco Noisette",
+  "categorie": "boisson",
+  "poids_g": 110.0,
+  "kcal": 437.8,
+  "prot": 5.7,
+  "gluc": 47.0,
+  "lip": 25.3
+ },
+ {
+  "id": "kfc-sundae-chocolat-noisette",
+  "enseigne": "kfc",
+  "nom": "Sundae Chocolat-Noisette",
+  "categorie": "boisson",
+  "poids_g": 122.0,
+  "kcal": 275.7,
+  "prot": 3.5,
+  "gluc": 34.3,
+  "lip": 14.4
+ },
+ {
+  "id": "kfc-crousti-kream-maltesers",
+  "enseigne": "kfc",
+  "nom": "Crousti' Kream Maltesers®",
+  "categorie": "dessert",
+  "poids_g": 165.0,
+  "kcal": 417.5,
+  "prot": 5.3,
+  "gluc": 51.8,
+  "lip": 21.5
+ },
+ {
+  "id": "kfc-sundae-caramel",
+  "enseigne": "kfc",
+  "nom": "Sundae Caramel",
+  "categorie": "dessert",
+  "poids_g": 122.0,
+  "kcal": 206.2,
+  "prot": 2.6,
+  "gluc": 36.2,
+  "lip": 5.6
+ },
+ {
+  "id": "kfc-mini-sundae-caramel",
+  "enseigne": "kfc",
+  "nom": "Mini Sundae Caramel",
+  "categorie": "dessert",
+  "poids_g": 61.0,
+  "kcal": 103.1,
+  "prot": 1.3,
+  "gluc": 18.1,
+  "lip": 2.8
+ },
+ {
+  "id": "kfc-mini-sundae-chocolat-noisette",
+  "enseigne": "kfc",
+  "nom": "Mini Sundae Chocolat noisette",
+  "categorie": "boisson",
+  "poids_g": 61.0,
+  "kcal": 137.9,
+  "prot": 1.7,
+  "gluc": 17.1,
+  "lip": 7.2
+ },
+ {
+  "id": "kfc-crousti-kream-cheetos",
+  "enseigne": "kfc",
+  "nom": "Crousti'Kream Cheetos",
+  "categorie": "dessert",
+  "poids_g": 158.0,
+  "kcal": 284.9,
+  "prot": 3.5,
+  "gluc": 50.6,
+  "lip": 7.1
+ },
+ {
+  "id": "kfc-brownie-choco-pecan",
+  "enseigne": "kfc",
+  "nom": "Brownie Choco Pecan",
+  "categorie": "dessert",
+  "poids_g": 78.0,
+  "kcal": 363.5,
+  "prot": 4.4,
+  "gluc": 34.3,
+  "lip": 22.6
+ },
+ {
+  "id": "kfc-crousti-kream-m-ms",
+  "enseigne": "kfc",
+  "nom": "Crousti'Kream M&Ms",
+  "categorie": "dessert",
+  "poids_g": 74.0,
+  "kcal": 206.8,
+  "prot": 2.5,
+  "gluc": 23.5,
+  "lip": 10.9
+ },
+ {
+  "id": "kfc-crousti-kream-twix",
+  "enseigne": "kfc",
+  "nom": "Crousti'Kream Twix",
+  "categorie": "dessert",
+  "poids_g": 168.0,
+  "kcal": 357.8,
+  "prot": 4.2,
+  "gluc": 60.8,
+  "lip": 11.1
+ },
+ {
+  "id": "kfc-crousti-kream-twix-2",
+  "enseigne": "kfc",
+  "nom": "Crousti' Kream Twix",
+  "categorie": "dessert",
+  "poids_g": 168.0,
+  "kcal": 357.8,
+  "prot": 4.2,
+  "gluc": 60.8,
+  "lip": 11.1
+ },
+ {
+  "id": "kfc-ultimate-cookie-caramel",
+  "enseigne": "kfc",
+  "nom": "Ultimate Cookie & Caramel",
+  "categorie": "dessert",
+  "poids_g": 110.0,
+  "kcal": 259.6,
+  "prot": 3.0,
+  "gluc": 32.6,
+  "lip": 11.9
+ },
+ {
+  "id": "kfc-sundae-citron-yuzu",
+  "enseigne": "kfc",
+  "nom": "Sundae Citron Yuzu",
+  "categorie": "dessert",
+  "poids_g": 167.0,
+  "kcal": 278.7,
+  "prot": 3.2,
+  "gluc": 50.9,
+  "lip": 6.2
+ },
+ {
+  "id": "kfc-crousti-kream-mars",
+  "enseigne": "kfc",
+  "nom": "Crousti Kream Mars",
+  "categorie": "dessert",
+  "poids_g": 168.0,
+  "kcal": 357.8,
+  "prot": 4.1,
+  "gluc": 60.0,
+  "lip": 11.4
+ },
+ {
+  "id": "kfc-ultimate-choco-brownie",
+  "enseigne": "kfc",
+  "nom": "Ultimate Choco Brownie",
+  "categorie": "dessert",
+  "poids_g": 163.0,
+  "kcal": 438.5,
+  "prot": 5.0,
+  "gluc": 47.6,
+  "lip": 26.1
+ },
+ {
+  "id": "kfc-sauce-creamy-curry",
+  "enseigne": "kfc",
+  "nom": "Sauce Creamy Curry",
+  "categorie": "sauce",
+  "poids_g": 23.0,
+  "kcal": 92.2,
+  "prot": 1.0,
+  "gluc": 4.4,
+  "lip": 8.3
+ },
+ {
+  "id": "kfc-mochis-choco-et-coco",
+  "enseigne": "kfc",
+  "nom": "Mochis Choco et Coco",
+  "categorie": "dessert",
+  "poids_g": 35.0,
+  "kcal": 103.6,
+  "prot": 1.1,
+  "gluc": 14.4,
+  "lip": 4.6
+ },
+ {
+  "id": "kfc-cookie-double-choco",
+  "enseigne": "kfc",
+  "nom": "Cookie Double choco",
+  "categorie": "dessert",
+  "poids_g": 70.0,
+  "kcal": 326.2,
+  "prot": 3.4,
+  "gluc": 42.6,
+  "lip": 15.5
+ },
+ {
+  "id": "kfc-crousti-kream-skittles",
+  "enseigne": "kfc",
+  "nom": "Crousti Kream Skittles",
+  "categorie": "dessert",
+  "poids_g": 168.0,
+  "kcal": 339.9,
+  "prot": 3.4,
+  "gluc": 63.0,
+  "lip": 7.2
+ },
+ {
+  "id": "kfc-sundae-oasis-tropical",
+  "enseigne": "kfc",
+  "nom": "Sundae Oasis Tropical",
+  "categorie": "boisson",
+  "poids_g": 122.0,
+  "kcal": 210.7,
+  "prot": 2.1,
+  "gluc": 40.3,
+  "lip": 4.0
+ },
+ {
+  "id": "kfc-mini-sundae-oasis",
+  "enseigne": "kfc",
+  "nom": "Mini Sundae Oasis",
+  "categorie": "boisson",
+  "poids_g": 74.0,
+  "kcal": 135.5,
+  "prot": 1.3,
+  "gluc": 24.5,
+  "lip": 3.2
+ },
+ {
+  "id": "kfc-crousti-kream-banana-cruch",
+  "enseigne": "kfc",
+  "nom": "Crousti' Kream Banana Cruch",
+  "categorie": "dessert",
+  "poids_g": 110.0,
+  "kcal": 208.6,
+  "prot": 1.9,
+  "gluc": 39.1,
+  "lip": 4.6
+ },
+ {
+  "id": "kfc-pom-potes-bio",
+  "enseigne": "kfc",
+  "nom": "Pom'Potes® Bio",
+  "categorie": "dessert",
+  "poids_g": 90.0,
+  "kcal": 54.9,
+  "prot": 0.5,
+  "gluc": 10.8,
+  "lip": 0.5
+ },
+ {
+  "id": "kfc-nutella-muffin",
+  "enseigne": "kfc",
+  "nom": "Nutella Muffin",
+  "categorie": "dessert",
+  "poids_g": 93.0,
+  "kcal": 413.9,
+  "prot": 3.5,
+  "gluc": 46.7,
+  "lip": 23.4
+ },
+ {
+  "id": "kfc-muffin-nutella",
+  "enseigne": "kfc",
+  "nom": "Muffin Nutella®",
+  "categorie": "dessert",
+  "poids_g": 93.0,
+  "kcal": 414.0,
+  "prot": 3.5,
+  "gluc": 46.7,
+  "lip": 23.4
+ },
+ {
+  "id": "kfc-sauce-2hot4u",
+  "enseigne": "kfc",
+  "nom": "Sauce 2HOT4U",
+  "categorie": "sauce",
+  "poids_g": 23.0,
+  "kcal": 33.1,
+  "prot": 0.2,
+  "gluc": 7.8,
+  "lip": 0.5
+ },
+ {
+  "id": "kfc-p-tite-pomme-a-croquer-origine-france",
+  "enseigne": "kfc",
+  "nom": "P'tite Pomme à Croquer (origine France)",
+  "categorie": "sandwich",
+  "poids_g": 80.0,
+  "kcal": 42.4,
+  "prot": 0.2,
+  "gluc": 8.8,
+  "lip": 0.1
  },
  {
   "id": "mcdo-big-tasty-2-steaks-haches",
@@ -11072,6 +13173,39 @@ export const PRODUITS = [
   "lip": 2.5
  },
  {
+  "id": "star-teavana-matcha-green-tea-latte-tall",
+  "enseigne": "starbucks",
+  "nom": "Teavana Matcha Green Tea Latte (Tall)",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 83.0,
+  "prot": 6.1,
+  "gluc": 8.2,
+  "lip": 2.0
+ },
+ {
+  "id": "star-teavana-matcha-green-tea-latte-grande",
+  "enseigne": "starbucks",
+  "nom": "Teavana Matcha Green Tea Latte (Grande)",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 137.0,
+  "prot": 10.0,
+  "gluc": 13.6,
+  "lip": 4.0
+ },
+ {
+  "id": "star-teavana-iced-matcha-green-tea-latte-tall",
+  "enseigne": "starbucks",
+  "nom": "Teavana Iced Matcha Green Tea Latte (Tall)",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 85.0,
+  "prot": 6.2,
+  "gluc": 8.5,
+  "lip": 2.0
+ },
+ {
   "id": "star-yaourt-proteine-pistache",
   "enseigne": "starbucks",
   "nom": "Yaourt proteine pistache",
@@ -11083,6 +13217,105 @@ export const PRODUITS = [
   "lip": 3.4
  },
  {
+  "id": "star-cappuccino-grande",
+  "enseigne": "starbucks",
+  "nom": "Cappuccino (Grande)",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 130.0,
+  "prot": 9.4,
+  "gluc": 12.9,
+  "lip": 4.0
+ },
+ {
+  "id": "star-teavana-matcha-green-tea-latte-venti",
+  "enseigne": "starbucks",
+  "nom": "Teavana Matcha Green Tea Latte (Venti)",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 166.0,
+  "prot": 12.0,
+  "gluc": 16.4,
+  "lip": 5.0
+ },
+ {
+  "id": "star-caffe-latte-grande",
+  "enseigne": "starbucks",
+  "nom": "Caffè Latte (Grande)",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 151.0,
+  "prot": 10.9,
+  "gluc": 15.0,
+  "lip": 5.2
+ },
+ {
+  "id": "star-teavana-iced-matcha-green-tea-latte-grande",
+  "enseigne": "starbucks",
+  "nom": "Teavana Iced Matcha Green Tea Latte (Grande)",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 122.0,
+  "prot": 8.8,
+  "gluc": 12.1,
+  "lip": 4.0
+ },
+ {
+  "id": "star-caffe-latte-venti",
+  "enseigne": "starbucks",
+  "nom": "Caffè Latte (Venti)",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 204.0,
+  "prot": 14.7,
+  "gluc": 20.3,
+  "lip": 7.1
+ },
+ {
+  "id": "star-iced-latte-grande",
+  "enseigne": "starbucks",
+  "nom": "Iced Latte (Grande)",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 128.0,
+  "prot": 9.2,
+  "gluc": 12.7,
+  "lip": 4.0
+ },
+ {
+  "id": "star-cappuccino-tall",
+  "enseigne": "starbucks",
+  "nom": "Cappuccino (Tall)",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 103.0,
+  "prot": 7.4,
+  "gluc": 10.3,
+  "lip": 3.0
+ },
+ {
+  "id": "star-teavana-iced-matcha-green-tea-latte-venti",
+  "enseigne": "starbucks",
+  "nom": "Teavana Iced Matcha Green Tea Latte (Venti)",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 142.0,
+  "prot": 10.2,
+  "gluc": 14.1,
+  "lip": 4.0
+ },
+ {
+  "id": "star-caffe-latte-tall",
+  "enseigne": "starbucks",
+  "nom": "Caffè Latte (Tall)",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 124.0,
+  "prot": 8.9,
+  "gluc": 12.3,
+  "lip": 4.3
+ },
+ {
   "id": "star-mini-sandwich-iberique",
   "enseigne": "starbucks",
   "nom": "Mini sandwich iberique",
@@ -11092,6 +13325,50 @@ export const PRODUITS = [
   "prot": 12.2,
   "gluc": 10.1,
   "lip": 9.0
+ },
+ {
+  "id": "star-caffe-latte-short",
+  "enseigne": "starbucks",
+  "nom": "Caffè Latte (Short)",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 85.0,
+  "prot": 6.1,
+  "gluc": 8.7,
+  "lip": 2.9
+ },
+ {
+  "id": "star-cappuccino-venti",
+  "enseigne": "starbucks",
+  "nom": "Cappuccino (Venti)",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 169.0,
+  "prot": 12.1,
+  "gluc": 16.8,
+  "lip": 5.0
+ },
+ {
+  "id": "star-iced-latte-venti",
+  "enseigne": "starbucks",
+  "nom": "Iced Latte (Venti)",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 130.0,
+  "prot": 9.3,
+  "gluc": 13.0,
+  "lip": 4.0
+ },
+ {
+  "id": "star-iced-latte-tall",
+  "enseigne": "starbucks",
+  "nom": "Iced Latte (Tall)",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 83.0,
+  "prot": 5.9,
+  "gluc": 8.3,
+  "lip": 2.0
  },
  {
   "id": "star-toastie-dinde",
@@ -11138,6 +13415,28 @@ export const PRODUITS = [
   "lip": 12.5
  },
  {
+  "id": "star-caramel-macchiato-grande",
+  "enseigne": "starbucks",
+  "nom": "Caramel Macchiato (Grande)",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 214.0,
+  "prot": 10.9,
+  "gluc": 28.9,
+  "lip": 6.0
+ },
+ {
+  "id": "star-caramel-macchiato-tall",
+  "enseigne": "starbucks",
+  "nom": "Caramel Macchiato (Tall)",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 167.0,
+  "prot": 8.5,
+  "gluc": 22.2,
+  "lip": 4.0
+ },
+ {
   "id": "star-focaccia-primi-dinde",
   "enseigne": "starbucks",
   "nom": "Focaccia Primi dinde",
@@ -11171,6 +13470,39 @@ export const PRODUITS = [
   "lip": 6.7
  },
  {
+  "id": "star-iced-caramel-macchiato-grande",
+  "enseigne": "starbucks",
+  "nom": "Iced Caramel Macchiato (Grande)",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 201.0,
+  "prot": 9.6,
+  "gluc": 27.9,
+  "lip": 5.0
+ },
+ {
+  "id": "star-iced-toffee-nut-latte-grande",
+  "enseigne": "starbucks",
+  "nom": "Iced Toffee Nut Latte (Grande)",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 174.0,
+  "prot": 8.3,
+  "gluc": 26.2,
+  "lip": 4.0
+ },
+ {
+  "id": "star-toffee-nut-matcha-latte-venti",
+  "enseigne": "starbucks",
+  "nom": "Toffee Nut Matcha Latte (Venti)",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 344.0,
+  "prot": 16.4,
+  "gluc": 39.7,
+  "lip": 13.0
+ },
+ {
   "id": "star-panini-poulet-cheddar",
   "enseigne": "starbucks",
   "nom": "Panini poulet cheddar",
@@ -11193,6 +13525,28 @@ export const PRODUITS = [
   "lip": 15.5
  },
  {
+  "id": "star-iced-toffee-nut-latte-tall",
+  "enseigne": "starbucks",
+  "nom": "Iced Toffee Nut Latte (Tall)",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 128.0,
+  "prot": 6.0,
+  "gluc": 19.5,
+  "lip": 2.9
+ },
+ {
+  "id": "star-gingerbread-matcha-latte-venti",
+  "enseigne": "starbucks",
+  "nom": "Gingerbread Matcha Latte (Venti)",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 350.0,
+  "prot": 16.4,
+  "gluc": 40.9,
+  "lip": 13.0
+ },
+ {
   "id": "star-yaourt-saveur-fraise",
   "enseigne": "starbucks",
   "nom": "Yaourt saveur fraise",
@@ -11202,6 +13556,171 @@ export const PRODUITS = [
   "prot": 2.8,
   "gluc": 10.0,
   "lip": 0.8
+ },
+ {
+  "id": "star-iced-gingerbread-latte-grande",
+  "enseigne": "starbucks",
+  "nom": "Iced Gingerbread Latte (Grande)",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 180.0,
+  "prot": 8.3,
+  "gluc": 27.6,
+  "lip": 4.0
+ },
+ {
+  "id": "star-iced-toffee-nut-latte-venti",
+  "enseigne": "starbucks",
+  "nom": "Iced Toffee Nut Latte (Venti)",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 200.0,
+  "prot": 9.2,
+  "gluc": 30.7,
+  "lip": 4.4
+ },
+ {
+  "id": "star-chocolat-viennois-classique-venti",
+  "enseigne": "starbucks",
+  "nom": "Chocolat Viennois Classique (Venti)",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 385.0,
+  "prot": 17.7,
+  "gluc": 44.4,
+  "lip": 14.0
+ },
+ {
+  "id": "star-toffee-nut-matcha-latte-grande",
+  "enseigne": "starbucks",
+  "nom": "Toffee Nut Matcha Latte (Grande)",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 274.0,
+  "prot": 12.4,
+  "gluc": 31.3,
+  "lip": 10.8
+ },
+ {
+  "id": "star-iced-caramel-macchiato-tall",
+  "enseigne": "starbucks",
+  "nom": "Iced Caramel Macchiato (Tall)",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 146.0,
+  "prot": 6.6,
+  "gluc": 20.4,
+  "lip": 4.0
+ },
+ {
+  "id": "star-gingerbread-matcha-latte-grande",
+  "enseigne": "starbucks",
+  "nom": "Gingerbread Matcha Latte (Grande)",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 277.0,
+  "prot": 12.5,
+  "gluc": 32.0,
+  "lip": 10.8
+ },
+ {
+  "id": "star-caramel-macchiato-venti",
+  "enseigne": "starbucks",
+  "nom": "Caramel Macchiato (Venti)",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 222.0,
+  "prot": 10.0,
+  "gluc": 32.2,
+  "lip": 5.0
+ },
+ {
+  "id": "star-mocha-venti",
+  "enseigne": "starbucks",
+  "nom": "Mocha (Venti)",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 360.0,
+  "prot": 16.1,
+  "gluc": 41.7,
+  "lip": 13.0
+ },
+ {
+  "id": "star-chocolat-viennois-classique-grande",
+  "enseigne": "starbucks",
+  "nom": "Chocolat Viennois Classique (Grande)",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 311.0,
+  "prot": 13.9,
+  "gluc": 35.4,
+  "lip": 12.0
+ },
+ {
+  "id": "star-toffee-nut-matcha-latte-tall",
+  "enseigne": "starbucks",
+  "nom": "Toffee Nut Matcha Latte (Tall)",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 229.0,
+  "prot": 10.1,
+  "gluc": 25.1,
+  "lip": 9.6
+ },
+ {
+  "id": "star-cafe-filtre-tall",
+  "enseigne": "starbucks",
+  "nom": "Café Filtre (Tall)",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 25.0,
+  "prot": 1.1,
+  "gluc": 2.2,
+  "lip": 1.0
+ },
+ {
+  "id": "star-gingerbread-matcha-latte-tall",
+  "enseigne": "starbucks",
+  "nom": "Gingerbread Matcha Latte (Tall)",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 230.0,
+  "prot": 10.1,
+  "gluc": 25.3,
+  "lip": 9.6
+ },
+ {
+  "id": "star-toffee-nut-latte-venti",
+  "enseigne": "starbucks",
+  "nom": "Toffee Nut Latte (Venti)",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 308.0,
+  "prot": 13.3,
+  "gluc": 37.2,
+  "lip": 11.7
+ },
+ {
+  "id": "star-iced-gingerbread-latte-tall",
+  "enseigne": "starbucks",
+  "nom": "Iced Gingerbread Latte (Tall)",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 119.0,
+  "prot": 5.1,
+  "gluc": 19.1,
+  "lip": 2.4
+ },
+ {
+  "id": "star-chocolat-viennois-classique-tall",
+  "enseigne": "starbucks",
+  "nom": "Chocolat Viennois Classique (Tall)",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 247.0,
+  "prot": 10.5,
+  "gluc": 27.2,
+  "lip": 10.0
  },
  {
   "id": "star-muffin-oeuf-avocat",
@@ -11215,6 +13734,94 @@ export const PRODUITS = [
   "lip": 15.0
  },
  {
+  "id": "star-mocha-grande",
+  "enseigne": "starbucks",
+  "nom": "Mocha (Grande)",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 283.0,
+  "prot": 12.0,
+  "gluc": 32.2,
+  "lip": 11.0
+ },
+ {
+  "id": "star-iced-gingerbread-latte-venti",
+  "enseigne": "starbucks",
+  "nom": "Iced Gingerbread Latte (Venti)",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 191.0,
+  "prot": 7.9,
+  "gluc": 31.1,
+  "lip": 3.8
+ },
+ {
+  "id": "star-teavana-iced-chai-tea-latte-grande",
+  "enseigne": "starbucks",
+  "nom": "Teavana Iced Chai Tea Latte (Grande)",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 180.0,
+  "prot": 7.4,
+  "gluc": 29.3,
+  "lip": 3.0
+ },
+ {
+  "id": "star-teavana-chai-tea-latte-venti",
+  "enseigne": "starbucks",
+  "nom": "Teavana Chai Tea Latte (Venti)",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 227.0,
+  "prot": 9.3,
+  "gluc": 36.8,
+  "lip": 4.0
+ },
+ {
+  "id": "star-teavana-chai-tea-latte-grande",
+  "enseigne": "starbucks",
+  "nom": "Teavana Chai Tea Latte (Grande)",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 181.0,
+  "prot": 7.4,
+  "gluc": 29.4,
+  "lip": 3.0
+ },
+ {
+  "id": "star-mocha-tall",
+  "enseigne": "starbucks",
+  "nom": "Mocha (Tall)",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 230.0,
+  "prot": 9.4,
+  "gluc": 25.0,
+  "lip": 9.0
+ },
+ {
+  "id": "star-gingerbread-latte-venti",
+  "enseigne": "starbucks",
+  "nom": "Gingerbread Latte (Venti)",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 303.0,
+  "prot": 12.3,
+  "gluc": 37.9,
+  "lip": 11.2
+ },
+ {
+  "id": "star-teavana-iced-chai-tea-latte-tall",
+  "enseigne": "starbucks",
+  "nom": "Teavana Iced Chai Tea Latte (Tall)",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 132.0,
+  "prot": 5.3,
+  "gluc": 21.7,
+  "lip": 2.0
+ },
+ {
   "id": "star-panini-tomate-mozzarella",
   "enseigne": "starbucks",
   "nom": "Panini tomate mozzarella",
@@ -11224,6 +13831,17 @@ export const PRODUITS = [
   "prot": 20.2,
   "gluc": 57.6,
   "lip": 21.6
+ },
+ {
+  "id": "star-toffee-nut-latte-grande",
+  "enseigne": "starbucks",
+  "nom": "Toffee Nut Latte (Grande)",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 238.0,
+  "prot": 9.5,
+  "gluc": 28.6,
+  "lip": 9.5
  },
  {
   "id": "star-croque-monsieur",
@@ -11237,6 +13855,28 @@ export const PRODUITS = [
   "lip": 36.2
  },
  {
+  "id": "star-teavana-chai-tea-latte-tall",
+  "enseigne": "starbucks",
+  "nom": "Teavana Chai Tea Latte (Tall)",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 129.0,
+  "prot": 5.1,
+  "gluc": 21.4,
+  "lip": 2.0
+ },
+ {
+  "id": "star-toffee-nut-latte-tall",
+  "enseigne": "starbucks",
+  "nom": "Toffee Nut Latte (Tall)",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 205.0,
+  "prot": 8.1,
+  "gluc": 23.3,
+  "lip": 8.8
+ },
+ {
   "id": "star-croissant-brioche-jambon-fromage",
   "enseigne": "starbucks",
   "nom": "Croissant brioche jambon fromage",
@@ -11246,6 +13886,61 @@ export const PRODUITS = [
   "prot": 13.6,
   "gluc": 50.3,
   "lip": 10.1
+ },
+ {
+  "id": "star-gingerbread-latte-grande",
+  "enseigne": "starbucks",
+  "nom": "Gingerbread Latte (Grande)",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 244.0,
+  "prot": 9.4,
+  "gluc": 30.0,
+  "lip": 9.5
+ },
+ {
+  "id": "star-teavana-iced-chai-tea-latte-venti",
+  "enseigne": "starbucks",
+  "nom": "Teavana Iced Chai Tea Latte (Venti)",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 209.0,
+  "prot": 8.0,
+  "gluc": 35.1,
+  "lip": 4.0
+ },
+ {
+  "id": "star-gingerbread-latte-tall",
+  "enseigne": "starbucks",
+  "nom": "Gingerbread Latte (Tall)",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 193.0,
+  "prot": 7.0,
+  "gluc": 22.5,
+  "lip": 8.3
+ },
+ {
+  "id": "star-chocolat-viennois-classique-glace-grande",
+  "enseigne": "starbucks",
+  "nom": "Chocolat Viennois Classique Glacé (Grande)",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 366.0,
+  "prot": 13.1,
+  "gluc": 35.6,
+  "lip": 18.0
+ },
+ {
+  "id": "star-chocolat-viennois-classique-glace-venti",
+  "enseigne": "starbucks",
+  "nom": "Chocolat Viennois Classique Glacé (Venti)",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 401.0,
+  "prot": 14.3,
+  "gluc": 41.2,
+  "lip": 19.0
  },
  {
   "id": "star-oeufs-brouilles-fromage",
@@ -11259,6 +13954,28 @@ export const PRODUITS = [
   "lip": 49.3
  },
  {
+  "id": "star-chocolat-viennois-classique-glace-tall",
+  "enseigne": "starbucks",
+  "nom": "Chocolat Viennois Classique Glacé (Tall)",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 271.0,
+  "prot": 9.4,
+  "gluc": 26.4,
+  "lip": 13.0
+ },
+ {
+  "id": "star-iced-mocha-grande",
+  "enseigne": "starbucks",
+  "nom": "Iced Mocha (Grande)",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 342.0,
+  "prot": 11.6,
+  "gluc": 32.9,
+  "lip": 17.0
+ },
+ {
   "id": "star-oeufs-brouilles-bacon",
   "enseigne": "starbucks",
   "nom": "Oeufs brouilles bacon",
@@ -11270,6 +13987,17 @@ export const PRODUITS = [
   "lip": 47.6
  },
  {
+  "id": "star-mocha-blanc-venti",
+  "enseigne": "starbucks",
+  "nom": "Mocha Blanc (Venti)",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 417.0,
+  "prot": 13.7,
+  "gluc": 57.1,
+  "lip": 14.0
+ },
+ {
   "id": "star-bagel-beurre-de-cacahuete",
   "enseigne": "starbucks",
   "nom": "Bagel beurre de cacahuete",
@@ -11279,6 +14007,28 @@ export const PRODUITS = [
   "prot": 11.0,
   "gluc": 42.5,
   "lip": 12.8
+ },
+ {
+  "id": "star-mocha-blanc-grande",
+  "enseigne": "starbucks",
+  "nom": "Mocha Blanc (Grande)",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 345.0,
+  "prot": 11.3,
+  "gluc": 46.2,
+  "lip": 12.0
+ },
+ {
+  "id": "star-iced-mocha-venti",
+  "enseigne": "starbucks",
+  "nom": "Iced Mocha (Venti)",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 363.0,
+  "prot": 11.8,
+  "gluc": 37.0,
+  "lip": 17.0
  },
  {
   "id": "star-bagel-nature",
@@ -11301,6 +14051,39 @@ export const PRODUITS = [
   "prot": 10.4,
   "gluc": 37.8,
   "lip": 14.8
+ },
+ {
+  "id": "star-iced-mocha-tall",
+  "enseigne": "starbucks",
+  "nom": "Iced Mocha (Tall)",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 246.0,
+  "prot": 7.8,
+  "gluc": 23.6,
+  "lip": 12.0
+ },
+ {
+  "id": "star-chai-tea-latte-short",
+  "enseigne": "starbucks",
+  "nom": "Chai Tea Latte (Short)",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 117.0,
+  "prot": 3.6,
+  "gluc": 21.1,
+  "lip": 1.8
+ },
+ {
+  "id": "star-mocha-blanc-tall",
+  "enseigne": "starbucks",
+  "nom": "Mocha Blanc (Tall)",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 265.0,
+  "prot": 8.1,
+  "gluc": 34.4,
+  "lip": 10.0
  },
  {
   "id": "star-poke-bowl",
@@ -11336,6 +14119,28 @@ export const PRODUITS = [
   "lip": 5.1
  },
  {
+  "id": "star-iced-mocha-blanc-grande",
+  "enseigne": "starbucks",
+  "nom": "Iced Mocha Blanc (Grande)",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 401.0,
+  "prot": 10.6,
+  "gluc": 46.5,
+  "lip": 19.0
+ },
+ {
+  "id": "star-chocolat-viennois-classique-short",
+  "enseigne": "starbucks",
+  "nom": "Chocolat Viennois Classique (Short)",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 152.0,
+  "prot": 3.9,
+  "gluc": 14.6,
+  "lip": 8.5
+ },
+ {
   "id": "star-barre-pistache",
   "enseigne": "starbucks",
   "nom": "Barre pistache",
@@ -11345,6 +14150,28 @@ export const PRODUITS = [
   "prot": 5.5,
   "gluc": 17.4,
   "lip": 12.4
+ },
+ {
+  "id": "star-iced-mocha-blanc-venti",
+  "enseigne": "starbucks",
+  "nom": "Iced Mocha Blanc (Venti)",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 438.0,
+  "prot": 10.7,
+  "gluc": 54.2,
+  "lip": 19.0
+ },
+ {
+  "id": "star-iced-mocha-blanc-tall",
+  "enseigne": "starbucks",
+  "nom": "Iced Mocha Blanc (Tall)",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 288.0,
+  "prot": 7.0,
+  "gluc": 33.7,
+  "lip": 13.0
  },
  {
   "id": "star-pancakes",
@@ -11378,6 +14205,39 @@ export const PRODUITS = [
   "prot": 7.5,
   "gluc": 38.7,
   "lip": 19.8
+ },
+ {
+  "id": "star-frappuccino-creme-chocolat-venti",
+  "enseigne": "starbucks",
+  "nom": "Frappuccino® Crème Chocolat (Venti)",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 384.0,
+  "prot": 7.9,
+  "gluc": 45.7,
+  "lip": 18.0
+ },
+ {
+  "id": "star-frappuccino-creme-chocolat-tall",
+  "enseigne": "starbucks",
+  "nom": "Frappuccino® Crème Chocolat (Tall)",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 253.0,
+  "prot": 5.2,
+  "gluc": 27.4,
+  "lip": 13.0
+ },
+ {
+  "id": "star-frappuccino-creme-chocolat-grande",
+  "enseigne": "starbucks",
+  "nom": "Frappuccino® Crème Chocolat (Grande)",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 346.0,
+  "prot": 7.1,
+  "gluc": 38.2,
+  "lip": 18.0
  },
  {
   "id": "star-carre-pistache",
@@ -11446,6 +14306,39 @@ export const PRODUITS = [
   "lip": 21.2
  },
  {
+  "id": "star-frappuccino-cookie-cream-grande",
+  "enseigne": "starbucks",
+  "nom": "Frappuccino® Cookie & Cream (Grande)",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 387.0,
+  "prot": 7.1,
+  "gluc": 43.0,
+  "lip": 20.0
+ },
+ {
+  "id": "star-frappuccino-cookie-cream-tall",
+  "enseigne": "starbucks",
+  "nom": "Frappuccino® Cookie & Cream (Tall)",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 289.0,
+  "prot": 5.3,
+  "gluc": 31.8,
+  "lip": 15.0
+ },
+ {
+  "id": "star-frappuccino-cookie-cream-venti",
+  "enseigne": "starbucks",
+  "nom": "Frappuccino® Cookie & Cream (Venti)",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 446.0,
+  "prot": 8.1,
+  "gluc": 53.3,
+  "lip": 22.0
+ },
+ {
   "id": "star-muffin-myrtille",
   "enseigne": "starbucks",
   "nom": "Muffin myrtille",
@@ -11455,6 +14348,50 @@ export const PRODUITS = [
   "prot": 7.8,
   "gluc": 58.5,
   "lip": 18.2
+ },
+ {
+  "id": "star-frappuccino-mocha-tall",
+  "enseigne": "starbucks",
+  "nom": "Frappuccino® Mocha (Tall)",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 251.0,
+  "prot": 4.5,
+  "gluc": 29.5,
+  "lip": 12.0
+ },
+ {
+  "id": "star-frappuccino-vanille-grande",
+  "enseigne": "starbucks",
+  "nom": "Frappuccino® Vanille (Grande)",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 312.0,
+  "prot": 5.5,
+  "gluc": 34.3,
+  "lip": 17.0
+ },
+ {
+  "id": "star-frappuccino-mocha-grande",
+  "enseigne": "starbucks",
+  "nom": "Frappuccino® Mocha (Grande)",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 330.0,
+  "prot": 5.8,
+  "gluc": 39.0,
+  "lip": 16.0
+ },
+ {
+  "id": "star-frappuccino-vanille-tall",
+  "enseigne": "starbucks",
+  "nom": "Frappuccino® Vanille (Tall)",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 228.0,
+  "prot": 4.0,
+  "gluc": 24.3,
+  "lip": 12.0
  },
  {
   "id": "star-cake-citron",
@@ -11479,6 +14416,28 @@ export const PRODUITS = [
   "lip": 16.8
  },
  {
+  "id": "star-frappuccino-mocha-venti",
+  "enseigne": "starbucks",
+  "nom": "Frappuccino® Mocha (Venti)",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 377.0,
+  "prot": 6.5,
+  "gluc": 48.9,
+  "lip": 16.0
+ },
+ {
+  "id": "star-frappuccino-vanille-venti",
+  "enseigne": "starbucks",
+  "nom": "Frappuccino® Vanille (Venti)",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 354.0,
+  "prot": 6.1,
+  "gluc": 42.8,
+  "lip": 17.0
+ },
+ {
   "id": "star-jus-d-orange-33-cl",
   "enseigne": "starbucks",
   "nom": "Jus d orange 33 cl",
@@ -11499,6 +14458,39 @@ export const PRODUITS = [
   "prot": 7.9,
   "gluc": 63.7,
   "lip": 22.1
+ },
+ {
+  "id": "star-frappuccino-cafe-grande",
+  "enseigne": "starbucks",
+  "nom": "Frappuccino® Café (Grande)",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 299.0,
+  "prot": 4.8,
+  "gluc": 33.9,
+  "lip": 15.0
+ },
+ {
+  "id": "star-frappuccino-cafe-tall",
+  "enseigne": "starbucks",
+  "nom": "Frappuccino® Café (Tall)",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 225.0,
+  "prot": 3.6,
+  "gluc": 25.1,
+  "lip": 12.0
+ },
+ {
+  "id": "star-frappuccino-creme-caramel-grande",
+  "enseigne": "starbucks",
+  "nom": "Frappuccino® Crème Caramel (Grande)",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 358.0,
+  "prot": 5.7,
+  "gluc": 41.4,
+  "lip": 18.0
  },
  {
   "id": "star-muffin-pepites-de-chocolat",
@@ -11523,6 +14515,28 @@ export const PRODUITS = [
   "lip": 2.6
  },
  {
+  "id": "star-frappuccino-creme-caramel-venti",
+  "enseigne": "starbucks",
+  "nom": "Frappuccino® Crème Caramel (Venti)",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 405.0,
+  "prot": 6.3,
+  "gluc": 50.6,
+  "lip": 19.0
+ },
+ {
+  "id": "star-frappuccino-creme-caramel-tall",
+  "enseigne": "starbucks",
+  "nom": "Frappuccino® Crème Caramel (Tall)",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 270.0,
+  "prot": 4.1,
+  "gluc": 30.9,
+  "lip": 14.0
+ },
+ {
   "id": "star-pyramide-noisette",
   "enseigne": "starbucks",
   "nom": "Pyramide noisette",
@@ -11543,6 +14557,17 @@ export const PRODUITS = [
   "prot": 2.4,
   "gluc": 36.0,
   "lip": 1.5
+ },
+ {
+  "id": "star-frappuccino-cafe-venti",
+  "enseigne": "starbucks",
+  "nom": "Frappuccino® Café (Venti)",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 328.0,
+  "prot": 4.9,
+  "gluc": 40.7,
+  "lip": 16.0
  },
  {
   "id": "star-cheesecake-nature",
@@ -11633,6 +14658,28 @@ export const PRODUITS = [
   "lip": 16.9
  },
  {
+  "id": "star-frappuccino-cafe-caramel-grande",
+  "enseigne": "starbucks",
+  "nom": "Frappuccino® Café Caramel (Grande)",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 362.0,
+  "prot": 4.9,
+  "gluc": 45.4,
+  "lip": 17.0
+ },
+ {
+  "id": "star-frappuccino-cafe-caramel-tall",
+  "enseigne": "starbucks",
+  "nom": "Frappuccino® Café Caramel (Tall)",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 282.0,
+  "prot": 3.8,
+  "gluc": 35.4,
+  "lip": 13.0
+ },
+ {
   "id": "star-cookie-chocolat-blanc",
   "enseigne": "starbucks",
   "nom": "Cookie chocolat blanc",
@@ -11653,6 +14700,17 @@ export const PRODUITS = [
   "prot": 5.3,
   "gluc": 50.0,
   "lip": 21.0
+ },
+ {
+  "id": "star-frappuccino-cafe-caramel-venti",
+  "enseigne": "starbucks",
+  "nom": "Frappuccino® Café Caramel (Venti)",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 403.0,
+  "prot": 5.1,
+  "gluc": 54.7,
+  "lip": 18.0
  },
  {
   "id": "star-muffin-red-velvet",
@@ -11776,6 +14834,17 @@ export const PRODUITS = [
   "lip": 9.1
  },
  {
+  "id": "star-refresha-very-berry-tall",
+  "enseigne": "starbucks",
+  "nom": "Refresha Very Berry (Tall)",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 76.0,
+  "prot": 0.5,
+  "gluc": 17.1,
+  "lip": 0.4
+ },
+ {
   "id": "star-gaufres-caramel",
   "enseigne": "starbucks",
   "nom": "Gaufres caramel",
@@ -11785,6 +14854,94 @@ export const PRODUITS = [
   "prot": 2.3,
   "gluc": 48.4,
   "lip": 16.4
+ },
+ {
+  "id": "star-refresha-very-berry-grande",
+  "enseigne": "starbucks",
+  "nom": "Refresha Very Berry (Grande)",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 96.0,
+  "prot": 0.5,
+  "gluc": 22.0,
+  "lip": 0.5
+ },
+ {
+  "id": "star-refresha-very-berry-venti",
+  "enseigne": "starbucks",
+  "nom": "Refresha Very Berry (Venti)",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 117.0,
+  "prot": 0.6,
+  "gluc": 27.0,
+  "lip": 0.5
+ },
+ {
+  "id": "star-refresha-dragon-mango-tall",
+  "enseigne": "starbucks",
+  "nom": "Refresha Dragon Mango (Tall)",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 71.0,
+  "prot": 0.3,
+  "gluc": 17.3,
+  "lip": 0.0
+ },
+ {
+  "id": "star-refresha-dragon-mango-grande",
+  "enseigne": "starbucks",
+  "nom": "Refresha Dragon Mango (Grande)",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 96.0,
+  "prot": 0.4,
+  "gluc": 23.4,
+  "lip": 0.0
+ },
+ {
+  "id": "star-refresha-dragon-mango-venti",
+  "enseigne": "starbucks",
+  "nom": "Refresha Dragon Mango (Venti)",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 122.0,
+  "prot": 0.5,
+  "gluc": 29.7,
+  "lip": 0.0
+ },
+ {
+  "id": "star-refresha-cool-lime-grande",
+  "enseigne": "starbucks",
+  "nom": "Refresha Cool Lime (Grande)",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 75.0,
+  "prot": 0.3,
+  "gluc": 18.1,
+  "lip": 0.0
+ },
+ {
+  "id": "star-refresha-cool-lime-tall",
+  "enseigne": "starbucks",
+  "nom": "Refresha Cool Lime (Tall)",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 53.0,
+  "prot": 0.2,
+  "gluc": 12.7,
+  "lip": 0.0
+ },
+ {
+  "id": "star-refresha-cool-lime-venti",
+  "enseigne": "starbucks",
+  "nom": "Refresha Cool Lime (Venti)",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 91.0,
+  "prot": 0.3,
+  "gluc": 22.0,
+  "lip": 0.0
  },
  {
   "id": "star-confiture-de-fraise",
@@ -11828,6 +14985,39 @@ export const PRODUITS = [
   "kcal": 48.0,
   "prot": 0.1,
   "gluc": 12.0,
+  "lip": 0.0
+ },
+ {
+  "id": "star-teavana-peach-iced-tea-tall",
+  "enseigne": "starbucks",
+  "nom": "Teavana Peach Iced Tea (Tall)",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 51.0,
+  "prot": 0.1,
+  "gluc": 12.3,
+  "lip": 0.0
+ },
+ {
+  "id": "star-teavana-peach-iced-tea-grande",
+  "enseigne": "starbucks",
+  "nom": "Teavana Peach Iced Tea (Grande)",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 72.0,
+  "prot": 0.1,
+  "gluc": 17.3,
+  "lip": 0.0
+ },
+ {
+  "id": "star-teavana-peach-iced-tea-venti",
+  "enseigne": "starbucks",
+  "nom": "Teavana Peach Iced Tea (Venti)",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 82.0,
+  "prot": 0.1,
+  "gluc": 19.7,
   "lip": 0.0
  },
  {
