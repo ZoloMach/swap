@@ -1,0 +1,370 @@
+[
+ {
+  "nom": "Grilladin Poulet sauce poivre ou béarnaise",
+  "kcal": 791,
+  "prot": 28.7,
+  "gluc": 62.6,
+  "lip": 42.1,
+  "poids": 290
+ },
+ {
+  "nom": "Bowl poulet cajun",
+  "kcal": 726,
+  "prot": 23.1,
+  "gluc": 70.5,
+  "lip": 38.9,
+  "poids": 427
+ },
+ {
+  "nom": "Brownie",
+  "kcal": 329,
+  "prot": 6.2,
+  "gluc": 27.0,
+  "lip": 21.7,
+  "poids": 75
+ },
+ {
+  "nom": "Bucolique",
+  "kcal": 487,
+  "prot": 16.0,
+  "gluc": 76.3,
+  "lip": 12.8,
+  "poids": 250
+ },
+ {
+  "nom": "Carrot cake",
+  "kcal": 451,
+  "prot": 7.9,
+  "gluc": 50.9,
+  "lip": 24.1,
+  "poids": 134
+ },
+ {
+  "nom": "Compote Pomme",
+  "kcal": 56,
+  "prot": 0.0,
+  "gluc": 12.6,
+  "lip": 0.0,
+  "poids": 90
+ },
+ {
+  "nom": "Comté",
+  "kcal": 555,
+  "prot": 21.9,
+  "gluc": 72.6,
+  "lip": 18.8,
+  "poids": 190
+ },
+ {
+  "nom": "Cookie 3 Chocolats",
+  "kcal": 413,
+  "prot": 6.0,
+  "gluc": 48.6,
+  "lip": 20.7,
+  "poids": 90
+ },
+ {
+  "nom": "Cookie Caramel Cacahuètes",
+  "kcal": 393,
+  "prot": 6.2,
+  "gluc": 51.3,
+  "lip": 17.1,
+  "poids": 90
+ },
+ {
+  "nom": "Cookie Choco Pécan",
+  "kcal": 403,
+  "prot": 5.0,
+  "gluc": 49.5,
+  "lip": 19.8,
+  "poids": 90
+ },
+ {
+  "nom": "Cookie gourmand Spéculoos",
+  "kcal": 504,
+  "prot": 6.9,
+  "gluc": 63.4,
+  "lip": 23.8,
+  "poids": 110
+ },
+ {
+  "nom": "Croissant Comté",
+  "kcal": 340,
+  "prot": 10.6,
+  "gluc": 26.6,
+  "lip": 21.0,
+  "poids": 90
+ },
+ {
+  "nom": "Croque Monsieur",
+  "kcal": 860,
+  "prot": 43.5,
+  "gluc": 82.6,
+  "lip": 38.4,
+  "poids": 340
+ },
+ {
+  "nom": "Délice de mangue",
+  "kcal": 269,
+  "prot": 4.3,
+  "gluc": 28.0,
+  "lip": 15.1,
+  "poids": 140
+ },
+ {
+  "nom": "Beignet chocolat noisette",
+  "kcal": 518,
+  "prot": 7.0,
+  "gluc": 63.7,
+  "lip": 26.0,
+  "poids": 130
+ },
+ {
+  "nom": "Donut Pistache",
+  "kcal": 306,
+  "prot": 5.0,
+  "gluc": 26.4,
+  "lip": 21.8,
+  "poids": 66
+ },
+ {
+  "nom": "Donut Sucre",
+  "kcal": 286,
+  "prot": 4.0,
+  "gluc": 29.3,
+  "lip": 16.9,
+  "poids": 65
+ },
+ {
+  "nom": "D'wich poulet",
+  "kcal": 820,
+  "prot": 25.1,
+  "gluc": 54.4,
+  "lip": 55.0,
+  "poids": 285
+ },
+ {
+  "nom": "Flan",
+  "kcal": 418,
+  "prot": 8.3,
+  "gluc": 51.3,
+  "lip": 19.3,
+  "poids": 180
+ },
+ {
+  "nom": "Gaufre Sucre",
+  "kcal": 244,
+  "prot": 4.9,
+  "gluc": 29.7,
+  "lip": 12.2,
+  "poids": 80
+ },
+ {
+  "nom": "Généreux",
+  "kcal": 642,
+  "prot": 30.5,
+  "gluc": 74.5,
+  "lip": 23.8,
+  "poids": 270
+ },
+ {
+  "nom": "Grilladin sauce au Poivre",
+  "kcal": 776,
+  "prot": 36.5,
+  "gluc": 62.9,
+  "lip": 40.9,
+  "poids": 290
+ },
+ {
+  "nom": "Grilladin sauce Béarnaise",
+  "kcal": 864,
+  "prot": 36.8,
+  "gluc": 61.2,
+  "lip": 51.6,
+  "poids": 290
+ },
+ {
+  "nom": "London",
+  "kcal": 773,
+  "prot": 27.8,
+  "gluc": 67.5,
+  "lip": 42.5,
+  "poids": 275
+ },
+ {
+  "nom": "Madeleines X2",
+  "kcal": 200,
+  "prot": 2.6,
+  "gluc": 22.0,
+  "lip": 11.3,
+  "poids": 45
+ },
+ {
+  "nom": "Mini Comté",
+  "kcal": 278,
+  "prot": 11.1,
+  "gluc": 35.4,
+  "lip": 9.8,
+  "poids": 95
+ },
+ {
+  "nom": "Mini Thon Crudités",
+  "kcal": 398,
+  "prot": 18.7,
+  "gluc": 73.4,
+  "lip": 2.1,
+  "poids": 200
+ },
+ {
+  "nom": "Mini Parisien",
+  "kcal": 235,
+  "prot": 9.5,
+  "gluc": 36.8,
+  "lip": 5.0,
+  "poids": 100
+ },
+ {
+  "nom": "Mini Villageois",
+  "kcal": 223,
+  "prot": 11.3,
+  "gluc": 38.1,
+  "lip": 2.2,
+  "poids": 130
+ },
+ {
+  "nom": "Moelleux au chocolat",
+  "kcal": 365,
+  "prot": 8.8,
+  "gluc": 27.0,
+  "lip": 24.0,
+  "poids": 100
+ },
+ {
+  "nom": "Pain Au Chocolat",
+  "kcal": 259,
+  "prot": 4.9,
+  "gluc": 25.9,
+  "lip": 14.7,
+  "poids": 70
+ },
+ {
+  "nom": "Pain Aux Raisins",
+  "kcal": 353,
+  "prot": 5.5,
+  "gluc": 49.2,
+  "lip": 14.3,
+  "poids": 120
+ },
+ {
+  "nom": "Parisien",
+  "kcal": 473,
+  "prot": 19.6,
+  "gluc": 73.4,
+  "lip": 10.2,
+  "poids": 200
+ },
+ {
+  "nom": "Pâtes à la tomate",
+  "kcal": 652,
+  "prot": 21.2,
+  "gluc": 112.8,
+  "lip": 11.9,
+  "poids": 424
+ },
+ {
+  "nom": "Potatoes",
+  "kcal": 190,
+  "prot": 3.5,
+  "gluc": 29.4,
+  "lip": 5.6,
+  "poids": 140
+ },
+ {
+  "nom": "Ruban Bleu",
+  "kcal": 602,
+  "prot": 30.4,
+  "gluc": 72.9,
+  "lip": 20.2,
+  "poids": 230
+ },
+ {
+  "nom": "Salade Estivale",
+  "kcal": 474,
+  "prot": 20.1,
+  "gluc": 43.2,
+  "lip": 23.1,
+  "poids": 292
+ },
+ {
+  "nom": "Tartelette aux Framboises",
+  "kcal": 321,
+  "prot": 5.5,
+  "gluc": 38.0,
+  "lip": 15.6,
+  "poids": 124
+ },
+ {
+  "nom": "Tartelette Chocolat au lait & Spéculoos",
+  "kcal": 476,
+  "prot": 7.1,
+  "gluc": 47.6,
+  "lip": 28.4,
+  "poids": 107
+ },
+ {
+  "nom": "Tartelette Fraises",
+  "kcal": 356,
+  "prot": 5.7,
+  "gluc": 44.2,
+  "lip": 17.1,
+  "poids": 140
+ },
+ {
+  "nom": "Tartelette Pommes Caramel",
+  "kcal": 365,
+  "prot": 5.2,
+  "gluc": 49.6,
+  "lip": 15.7,
+  "poids": 144
+ },
+ {
+  "nom": "Tartines Beurrées et Confiture",
+  "kcal": 449,
+  "prot": 10.4,
+  "gluc": 79.8,
+  "lip": 8.8,
+  "poids": 170
+ },
+ {
+  "nom": "Tartines Beurrées",
+  "kcal": 400,
+  "prot": 10.3,
+  "gluc": 68.0,
+  "lip": 8.8,
+  "poids": 150
+ },
+ {
+  "nom": "Tartines Nutella®",
+  "kcal": 489,
+  "prot": 12.1,
+  "gluc": 84.2,
+  "lip": 10.3,
+  "poids": 160
+ },
+ {
+  "nom": "Torsade Au Chocolat",
+  "kcal": 181,
+  "prot": 3.6,
+  "gluc": 21.6,
+  "lip": 8.4,
+  "poids": 60
+ },
+ {
+  "nom": "Villageois",
+  "kcal": 684,
+  "prot": 28.3,
+  "gluc": 73.3,
+  "lip": 21.3,
+  "poids": 260
+ }
+]

@@ -31,6 +31,15 @@ MARQUES = {
     'Pret A Manger': 'pret',
     'Pret a Manger': 'pret',
     'PRET A MANGER': 'pret',
+    'Quick': 'quick',
+    "Class'croute": 'classcroute',
+    "Class'Croute": 'classcroute',
+    "class'croute": 'classcroute',
+    'Pomme de Pain': 'pommedepain',
+    'Pomme De Pain': 'pommedepain',
+    'Paul': 'paul',
+    'PAUL': 'paul',
+    'Boulangerie Paul': 'paul',
 }
 
 IDF = re.compile(r'^(75|77|78|91|92|93|94|95)')
@@ -112,10 +121,11 @@ def extrait(elements):
         # la rue, qui est ce qu'on cherche de toute facon.
         if sans_accent(nom) in ("mcdonald's", 'mcdonalds', 'kfc', 'starbucks',
                                 "domino's", "domino's pizza", 'subway',
-                                'starbucks coffee', 'five guys', 'pret a manger'):
+                                'starbucks coffee', 'five guys', 'pret a manger',
+                                'quick', "class'croute", 'pomme de pain', 'paul'):
             nom = '%s %s' % (nom, r)
         sortie.setdefault(cle, []).append(dict(
-            nom=nom, adresse=r, cp=cp,
+            nom=nom, adresse=r, cp=cp, horaires=propre(t.get('opening_hours')) or None,
             ville=propre(t.get('addr:city')) or (complement or {}).get('ville', ''),
             lat=round(float(lat), 6), lng=round(float(lng), 6),
             source='osm+ban' if complement else 'osm'))

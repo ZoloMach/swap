@@ -1,0 +1,2414 @@
+[
+ {
+  "nom": "El diablo",
+  "cat": "sandwich",
+  "kcal": 613,
+  "prot": 20.8,
+  "gluc": 73.7,
+  "lip": 26.6,
+  "poids": 204
+ },
+ {
+  "nom": "Brooklyn",
+  "cat": "sandwich",
+  "kcal": 462,
+  "prot": 16.4,
+  "gluc": 61.2,
+  "lip": 15.9,
+  "poids": 194
+ },
+ {
+  "nom": "Basquaise Addict",
+  "cat": "sandwich",
+  "kcal": 502,
+  "prot": 23.1,
+  "gluc": 85.0,
+  "lip": 6.7,
+  "poids": 215
+ },
+ {
+  "nom": "Vegan Basquaise",
+  "cat": "sandwich",
+  "kcal": 546,
+  "prot": 25.2,
+  "gluc": 86.1,
+  "lip": 9.9,
+  "poids": 215
+ },
+ {
+  "nom": "Back to Sardin",
+  "cat": "sandwich",
+  "kcal": 606,
+  "prot": 31.0,
+  "gluc": 83.8,
+  "lip": 15.0,
+  "poids": 233
+ },
+ {
+  "nom": "Jambon Truffé",
+  "cat": "sandwich",
+  "kcal": 629,
+  "prot": 29.0,
+  "gluc": 70.6,
+  "lip": 25.6,
+  "poids": 227
+ },
+ {
+  "nom": "Le Sportif",
+  "cat": "sandwich",
+  "kcal": 507,
+  "prot": 14.4,
+  "gluc": 74.2,
+  "lip": 16.8,
+  "poids": 246
+ },
+ {
+  "nom": "Bangkok",
+  "cat": "sandwich",
+  "kcal": 489,
+  "prot": 14.8,
+  "gluc": 74.8,
+  "lip": 14.6,
+  "poids": 242
+ },
+ {
+  "nom": "Sésame ouvre toi",
+  "cat": "sandwich",
+  "kcal": 500,
+  "prot": 18.7,
+  "gluc": 60.7,
+  "lip": 18.1,
+  "poids": 214
+ },
+ {
+  "nom": "Al Capone",
+  "cat": "sandwich",
+  "kcal": 487,
+  "prot": 16.6,
+  "gluc": 74.2,
+  "lip": 13.5,
+  "poids": 203
+ },
+ {
+  "nom": "Paris Tokyo",
+  "cat": "sandwich",
+  "kcal": 523,
+  "prot": 27.6,
+  "gluc": 84.6,
+  "lip": 6.4,
+  "poids": 233
+ },
+ {
+  "nom": "Chèvrou",
+  "cat": "sandwich",
+  "kcal": 690,
+  "prot": 14.8,
+  "gluc": 78.9,
+  "lip": 35.0,
+  "poids": 229
+ },
+ {
+  "nom": "Italien",
+  "cat": "sandwich",
+  "kcal": 471,
+  "prot": 21.6,
+  "gluc": 70.5,
+  "lip": 11.4,
+  "poids": 181
+ },
+ {
+  "nom": "Bonzaï",
+  "cat": "sandwich",
+  "kcal": 683,
+  "prot": 24.0,
+  "gluc": 84.3,
+  "lip": 26.5,
+  "poids": 218
+ },
+ {
+  "nom": "Coucourge",
+  "cat": "sandwich",
+  "kcal": 475,
+  "prot": 16.2,
+  "gluc": 85.2,
+  "lip": 6.1,
+  "poids": 225
+ },
+ {
+  "nom": "Béarnais",
+  "cat": "sandwich",
+  "kcal": 499,
+  "prot": 26.8,
+  "gluc": 80.3,
+  "lip": 6.5,
+  "poids": 194
+ },
+ {
+  "nom": "Loki",
+  "cat": "sandwich",
+  "kcal": 641,
+  "prot": 19.7,
+  "gluc": 58.3,
+  "lip": 35.7,
+  "poids": 228
+ },
+ {
+  "nom": "Gascon",
+  "cat": "sandwich",
+  "kcal": 643,
+  "prot": 25.9,
+  "gluc": 72.8,
+  "lip": 27.4,
+  "poids": 228
+ },
+ {
+  "nom": "Ragnar",
+  "cat": "sandwich",
+  "kcal": 499,
+  "prot": 23.8,
+  "gluc": 82.7,
+  "lip": 6.7,
+  "poids": 242
+ },
+ {
+  "nom": "Jambon-Beurre",
+  "cat": "sandwich",
+  "kcal": 585,
+  "prot": 26.7,
+  "gluc": 80.5,
+  "lip": 16.2,
+  "poids": 209
+ },
+ {
+  "nom": "Surfeur",
+  "cat": "sandwich",
+  "kcal": 656,
+  "prot": 28.9,
+  "gluc": 81.5,
+  "lip": 22.5,
+  "poids": 266
+ },
+ {
+  "nom": "Rosette",
+  "cat": "sandwich",
+  "kcal": 673,
+  "prot": 23.5,
+  "gluc": 81.3,
+  "lip": 27.0,
+  "poids": 194
+ },
+ {
+  "nom": "Jambon Fromage",
+  "cat": "sandwich",
+  "kcal": 669,
+  "prot": 30.2,
+  "gluc": 81.0,
+  "lip": 24.0,
+  "poids": 226
+ },
+ {
+  "nom": "Tandoori",
+  "cat": "sandwich",
+  "kcal": 590,
+  "prot": 25.6,
+  "gluc": 83.2,
+  "lip": 15.9,
+  "poids": 228
+ },
+ {
+  "nom": "Wrap Thai Crush",
+  "cat": "sandwich",
+  "kcal": 500,
+  "prot": 20.8,
+  "gluc": 57.0,
+  "lip": 21.4,
+  "poids": 233
+ },
+ {
+  "nom": "Wrap Fish'N'Tartar",
+  "cat": "sandwich",
+  "kcal": 1552,
+  "prot": 55.6,
+  "gluc": 165.6,
+  "lip": 75.3,
+  "poids": 199
+ },
+ {
+  "nom": "Veggie Wrap",
+  "cat": "sandwich",
+  "kcal": 523,
+  "prot": 13.7,
+  "gluc": 57.5,
+  "lip": 26.5,
+  "poids": 204
+ },
+ {
+  "nom": "Wrap Fall In Love",
+  "cat": "sandwich",
+  "kcal": 536,
+  "prot": 12.3,
+  "gluc": 57.9,
+  "lip": 34.2,
+  "poids": 233
+ },
+ {
+  "nom": "Wrap Teriyumi",
+  "cat": "sandwich",
+  "kcal": 499,
+  "prot": 8.9,
+  "gluc": 51.7,
+  "lip": 29.1,
+  "poids": 272
+ },
+ {
+  "nom": "WRAP Caesar",
+  "cat": "sandwich",
+  "kcal": 638,
+  "prot": 24.8,
+  "gluc": 50.9,
+  "lip": 37.7,
+  "poids": 252
+ },
+ {
+  "nom": "Wrap Pirate",
+  "cat": "sandwich",
+  "kcal": 511,
+  "prot": 19.1,
+  "gluc": 49.9,
+  "lip": 25.5,
+  "poids": 233
+ },
+ {
+  "nom": "Club Mimosa",
+  "cat": "sandwich",
+  "kcal": 754,
+  "prot": 20.4,
+  "gluc": 66.3,
+  "lip": 42.4,
+  "poids": 227
+ },
+ {
+  "nom": "Wrap Verde",
+  "cat": "sandwich",
+  "kcal": 557,
+  "prot": 10.6,
+  "gluc": 49.5,
+  "lip": 31.7,
+  "poids": 218
+ },
+ {
+  "nom": "Wrap chèvre bacon",
+  "cat": "sandwich",
+  "kcal": 343,
+  "prot": 9.5,
+  "gluc": 37.1,
+  "lip": 16.9,
+  "poids": 141
+ },
+ {
+  "nom": "Smoky Pastrami",
+  "cat": "sandwich",
+  "kcal": 423,
+  "prot": 17.5,
+  "gluc": 53.4,
+  "lip": 15.1,
+  "poids": 204
+ },
+ {
+  "nom": "Chicken Club",
+  "cat": "sandwich",
+  "kcal": 494,
+  "prot": 22.6,
+  "gluc": 51.6,
+  "lip": 22.5,
+  "poids": 247
+ },
+ {
+  "nom": "Peanut Butter Club",
+  "cat": "sandwich",
+  "kcal": 801,
+  "prot": 27.4,
+  "gluc": 69.4,
+  "lip": 42.9,
+  "poids": 228
+ },
+ {
+  "nom": "Paname Club",
+  "cat": "sandwich",
+  "kcal": 495,
+  "prot": 16.8,
+  "gluc": 49.4,
+  "lip": 25.5,
+  "poids": 190
+ },
+ {
+  "nom": "Egg'n'Cheese Club",
+  "cat": "sandwich",
+  "kcal": 621,
+  "prot": 17.7,
+  "gluc": 49.1,
+  "lip": 40.0,
+  "poids": 229
+ },
+ {
+  "nom": "Mini poulet arrabiata",
+  "cat": "sandwich",
+  "kcal": 234,
+  "prot": 11.4,
+  "gluc": 33.9,
+  "lip": 5.8,
+  "poids": 97
+ },
+ {
+  "nom": "Mini Bonzaï",
+  "cat": "sandwich",
+  "kcal": 259,
+  "prot": 9.9,
+  "gluc": 34.1,
+  "lip": 9.3,
+  "poids": 104
+ },
+ {
+  "nom": "Mini Coucourge",
+  "cat": "sandwich",
+  "kcal": 222,
+  "prot": 6.6,
+  "gluc": 35.9,
+  "lip": 5.6,
+  "poids": 118
+ },
+ {
+  "nom": "Mini Sandwich Pastrami",
+  "cat": "sandwich",
+  "kcal": 214,
+  "prot": 8.4,
+  "gluc": 33.8,
+  "lip": 5.0,
+  "poids": 86
+ },
+ {
+  "nom": "Mini Jambon Fromage",
+  "cat": "sandwich",
+  "kcal": 287,
+  "prot": 12.6,
+  "gluc": 33.2,
+  "lip": 11.5,
+  "poids": 98
+ },
+ {
+  "nom": "Mini Surfeur",
+  "cat": "sandwich",
+  "kcal": 263,
+  "prot": 8.8,
+  "gluc": 33.4,
+  "lip": 10.7,
+  "poids": 102
+ },
+ {
+  "nom": "Mini Tandoori",
+  "cat": "sandwich",
+  "kcal": 251,
+  "prot": 9.9,
+  "gluc": 33.9,
+  "lip": 8.4,
+  "poids": 99
+ },
+ {
+  "nom": "Mini Chèvrou",
+  "cat": "sandwich",
+  "kcal": 228,
+  "prot": 6.3,
+  "gluc": 33.6,
+  "lip": 7.6,
+  "poids": 101
+ },
+ {
+  "nom": "Mini Italien",
+  "cat": "sandwich",
+  "kcal": 238,
+  "prot": 9.3,
+  "gluc": 33.0,
+  "lip": 7.7,
+  "poids": 82
+ },
+ {
+  "nom": "Mini Rosette",
+  "cat": "sandwich",
+  "kcal": 276,
+  "prot": 7.8,
+  "gluc": 33.2,
+  "lip": 12.4,
+  "poids": 84
+ },
+ {
+  "nom": "Sdw du jour boeuf",
+  "cat": "sandwich",
+  "kcal": 564,
+  "prot": 26.4,
+  "gluc": 82.6,
+  "lip": 12.8,
+  "poids": 218
+ },
+ {
+  "nom": "Pinsa aux 4 fromages",
+  "cat": "plat",
+  "kcal": 490,
+  "prot": 22.1,
+  "gluc": 42.4,
+  "lip": 21.4,
+  "poids": 205
+ },
+ {
+  "nom": "Pinsa aux légumes grillés",
+  "cat": "plat",
+  "kcal": 424,
+  "prot": 18.0,
+  "gluc": 46.3,
+  "lip": 13.9,
+  "poids": 236
+ },
+ {
+  "nom": "Pinsa au saumon",
+  "cat": "plat",
+  "kcal": 420,
+  "prot": 17.4,
+  "gluc": 41.6,
+  "lip": 16.2,
+  "poids": 184
+ },
+ {
+  "nom": "Pinsa Reine",
+  "cat": "plat",
+  "kcal": 416,
+  "prot": 21.2,
+  "gluc": 44.6,
+  "lip": 12.5,
+  "poids": 239
+ },
+ {
+  "nom": "Thaï sweet",
+  "cat": "salade",
+  "kcal": 534,
+  "prot": 11.4,
+  "gluc": 76.6,
+  "lip": 20.4,
+  "poids": 378
+ },
+ {
+  "nom": "Paysanne Saumon",
+  "cat": "salade",
+  "kcal": 498,
+  "prot": 26.7,
+  "gluc": 23.6,
+  "lip": 32.8,
+  "poids": 378
+ },
+ {
+  "nom": "Paysanne Végé",
+  "cat": "salade",
+  "kcal": 406,
+  "prot": 17.6,
+  "gluc": 23.6,
+  "lip": 26.6,
+  "poids": 369
+ },
+ {
+  "nom": "Avosalmon",
+  "cat": "salade",
+  "kcal": 726,
+  "prot": 21.5,
+  "gluc": 55.4,
+  "lip": 46.6,
+  "poids": 374
+ },
+ {
+  "nom": "Melonissimo",
+  "cat": "salade",
+  "kcal": 652,
+  "prot": 85.5,
+  "gluc": 1.7,
+  "lip": 33.2,
+  "poids": 272
+ },
+ {
+  "nom": "Veggi Yaki",
+  "cat": "salade",
+  "kcal": 353,
+  "prot": 17.9,
+  "gluc": 50.1,
+  "lip": 14.8,
+  "poids": 312
+ },
+ {
+  "nom": "Salade Chouboulé",
+  "cat": "salade",
+  "kcal": 196,
+  "prot": 5.1,
+  "gluc": 7.1,
+  "lip": 16.4,
+  "poids": 316
+ },
+ {
+  "nom": "Salade Tajine",
+  "cat": "salade",
+  "kcal": 460,
+  "prot": 19.2,
+  "gluc": 57.4,
+  "lip": 16.1,
+  "poids": 371
+ },
+ {
+  "nom": "Salade Mykonos",
+  "cat": "salade",
+  "kcal": 225,
+  "prot": 2.2,
+  "gluc": 9.0,
+  "lip": 21.1,
+  "poids": 256
+ },
+ {
+  "nom": "Salade Fresh Bunny",
+  "cat": "salade",
+  "kcal": 527,
+  "prot": 22.0,
+  "gluc": 57.2,
+  "lip": 22.4,
+  "poids": 344
+ },
+ {
+  "nom": "Salade Riviera",
+  "cat": "salade",
+  "kcal": 339,
+  "prot": 20.7,
+  "gluc": 9.0,
+  "lip": 23.8,
+  "poids": 307
+ },
+ {
+  "nom": "Croisette",
+  "cat": "salade",
+  "kcal": 651,
+  "prot": 19.3,
+  "gluc": 66.0,
+  "lip": 34.7,
+  "poids": 339
+ },
+ {
+  "nom": "Lotus spirit",
+  "cat": "salade",
+  "kcal": 478,
+  "prot": 13.3,
+  "gluc": 56.8,
+  "lip": 17.2,
+  "poids": 349
+ },
+ {
+  "nom": "Ebouriffante",
+  "cat": "salade",
+  "kcal": 365,
+  "prot": 18.5,
+  "gluc": 11.6,
+  "lip": 24.8,
+  "poids": 310
+ },
+ {
+  "nom": "Salade Piémontaise Végé",
+  "cat": "salade",
+  "kcal": 444,
+  "prot": 11.2,
+  "gluc": 33.8,
+  "lip": 30.1,
+  "poids": 332
+ },
+ {
+  "nom": "Salade Carnivore",
+  "cat": "salade",
+  "kcal": 288,
+  "prot": 15.0,
+  "gluc": 27.7,
+  "lip": 14.0,
+  "poids": 281
+ },
+ {
+  "nom": "Salade Prosciutto",
+  "cat": "salade",
+  "kcal": 317,
+  "prot": 17.7,
+  "gluc": 23.0,
+  "lip": 18.8,
+  "poids": 242
+ },
+ {
+  "nom": "Salade à la Sicilienne",
+  "cat": "salade",
+  "kcal": 639,
+  "prot": 26.9,
+  "gluc": 104.1,
+  "lip": 11.6,
+  "poids": 344
+ },
+ {
+  "nom": "Salade Crétoise",
+  "cat": "salade",
+  "kcal": 595,
+  "prot": 18.2,
+  "gluc": 53.4,
+  "lip": 31.8,
+  "poids": 292
+ },
+ {
+  "nom": "Viking",
+  "cat": "salade",
+  "kcal": 737,
+  "prot": 25.1,
+  "gluc": 90.2,
+  "lip": 29.4,
+  "poids": 348
+ },
+ {
+  "nom": "Toscane",
+  "cat": "salade",
+  "kcal": 633,
+  "prot": 28.6,
+  "gluc": 74.1,
+  "lip": 23.2,
+  "poids": 302
+ },
+ {
+  "nom": "Epicurienne",
+  "cat": "salade",
+  "kcal": 632,
+  "prot": 29.3,
+  "gluc": 84.7,
+  "lip": 17.4,
+  "poids": 349
+ },
+ {
+  "nom": "Super Végé",
+  "cat": "salade",
+  "kcal": 598,
+  "prot": 7.9,
+  "gluc": 65.0,
+  "lip": 30.1,
+  "poids": 393
+ },
+ {
+  "nom": "Charivari",
+  "cat": "salade",
+  "kcal": 496,
+  "prot": 19.2,
+  "gluc": 63.5,
+  "lip": 17.2,
+  "poids": 296
+ },
+ {
+  "nom": "Salade Maritime",
+  "cat": "salade",
+  "kcal": 606,
+  "prot": 20.3,
+  "gluc": 50.2,
+  "lip": 33.4,
+  "poids": 384
+ },
+ {
+  "nom": "Mezzé",
+  "cat": "salade",
+  "kcal": 413,
+  "prot": 9.2,
+  "gluc": 25.6,
+  "lip": 28.6,
+  "poids": 320
+ },
+ {
+  "nom": "Star Fish Bowl",
+  "cat": "salade",
+  "kcal": 1725,
+  "prot": 60.8,
+  "gluc": 174.7,
+  "lip": 84.7,
+  "poids": 406
+ },
+ {
+  "nom": "Vegan Bowl",
+  "cat": "salade",
+  "kcal": 649,
+  "prot": 16.7,
+  "gluc": 74.0,
+  "lip": 29.2,
+  "poids": 422
+ },
+ {
+  "nom": "Holi Bowl",
+  "cat": "salade",
+  "kcal": 643,
+  "prot": 14.3,
+  "gluc": 60.8,
+  "lip": 34.8,
+  "poids": 449
+ },
+ {
+  "nom": "Super-Protein Bowl",
+  "cat": "salade",
+  "kcal": 664,
+  "prot": 28.6,
+  "gluc": 49.3,
+  "lip": 39.8,
+  "poids": 387
+ },
+ {
+  "nom": "Greenpower Bowl",
+  "cat": "salade",
+  "kcal": 701,
+  "prot": 22.8,
+  "gluc": 57.3,
+  "lip": 50.9,
+  "poids": 412
+ },
+ {
+  "nom": "Bowl Umami",
+  "cat": "salade",
+  "kcal": 623,
+  "prot": 24.6,
+  "gluc": 57.3,
+  "lip": 45.3,
+  "poids": 510
+ },
+ {
+  "nom": "Mamma Mia Bowl",
+  "cat": "salade",
+  "kcal": 617,
+  "prot": 12.9,
+  "gluc": 52.2,
+  "lip": 37.6,
+  "poids": 317
+ },
+ {
+  "nom": "Harmony Bowl",
+  "cat": "salade",
+  "kcal": 651,
+  "prot": 20.9,
+  "gluc": 55.7,
+  "lip": 38.5,
+  "poids": 454
+ },
+ {
+  "nom": "Bowlywood",
+  "cat": "salade",
+  "kcal": 689,
+  "prot": 13.1,
+  "gluc": 72.2,
+  "lip": 35.0,
+  "poids": 420
+ },
+ {
+  "nom": "Rainbowl",
+  "cat": "salade",
+  "kcal": 687,
+  "prot": 19.3,
+  "gluc": 52.8,
+  "lip": 45.9,
+  "poids": 431
+ },
+ {
+  "nom": "Bowl Houmous Crunch",
+  "cat": "salade",
+  "kcal": 870,
+  "prot": 21.3,
+  "gluc": 74.1,
+  "lip": 53.2,
+  "poids": 441
+ },
+ {
+  "nom": "Mini paysanne",
+  "cat": "salade",
+  "kcal": 132,
+  "prot": 4.6,
+  "gluc": 9.2,
+  "lip": 8.4,
+  "poids": 126
+ },
+ {
+  "nom": "Mini Pâté en Croûte BOBOSSE",
+  "cat": "salade",
+  "kcal": 392,
+  "prot": 17.8,
+  "gluc": 17.5,
+  "lip": 27.6,
+  "poids": 103
+ },
+ {
+  "nom": "Mini Chouboulé",
+  "cat": "salade",
+  "kcal": 47,
+  "prot": 1.1,
+  "gluc": 1.4,
+  "lip": 3.9,
+  "poids": 68
+ },
+ {
+  "nom": "Mini tomate mozza",
+  "cat": "salade",
+  "kcal": 137,
+  "prot": 4.7,
+  "gluc": 2.8,
+  "lip": 11.5,
+  "poids": 126
+ },
+ {
+  "nom": "Vinaigrette balsamique supplementaire",
+  "cat": "salade",
+  "kcal": 135,
+  "prot": 0.0,
+  "gluc": 1.0,
+  "lip": 14.0,
+  "poids": 29
+ },
+ {
+  "nom": "Sauce césar",
+  "cat": "salade",
+  "kcal": 115,
+  "prot": 0.3,
+  "gluc": 2.5,
+  "lip": 11.5,
+  "poids": 242
+ },
+ {
+  "nom": "Mini Coleslaw",
+  "cat": "salade",
+  "kcal": 131,
+  "prot": 4.3,
+  "gluc": 5.6,
+  "lip": 10.1,
+  "poids": 120
+ },
+ {
+  "nom": "Mini Carottes Râpées",
+  "cat": "salade",
+  "kcal": 181,
+  "prot": 0.6,
+  "gluc": 9.8,
+  "lip": 14.9,
+  "poids": 95
+ },
+ {
+  "nom": "Mini Artichaut",
+  "cat": "salade",
+  "kcal": 72,
+  "prot": 1.0,
+  "gluc": 1.5,
+  "lip": 5.8,
+  "poids": 78
+ },
+ {
+  "nom": "Mini Charivari",
+  "cat": "salade",
+  "kcal": 189,
+  "prot": 4.3,
+  "gluc": 23.8,
+  "lip": 8.1,
+  "poids": 100
+ },
+ {
+  "nom": "Oeuf Mayo",
+  "cat": "salade",
+  "kcal": 211,
+  "prot": 7.0,
+  "gluc": 1.3,
+  "lip": 20.0,
+  "poids": 83
+ },
+ {
+  "nom": "Mini Chou Rouge",
+  "cat": "salade",
+  "kcal": 109,
+  "prot": 1.3,
+  "gluc": 4.8,
+  "lip": 9.4,
+  "poids": 92
+ },
+ {
+  "nom": "Ravioles aux bolets et crémeux de potiron",
+  "cat": "plat",
+  "kcal": 556,
+  "prot": 20.6,
+  "gluc": 59.5,
+  "lip": 25.1,
+  "poids": 310
+ },
+ {
+  "nom": "Smoked Cheddar",
+  "cat": "plat",
+  "kcal": 679,
+  "prot": 25.0,
+  "gluc": 104.6,
+  "lip": 15.7,
+  "poids": 359
+ },
+ {
+  "nom": "Spicy crousty",
+  "cat": "plat",
+  "kcal": 625,
+  "prot": 18.0,
+  "gluc": 85.8,
+  "lip": 19.5,
+  "poids": 320
+ },
+ {
+  "nom": "Pad thai crevette",
+  "cat": "plat",
+  "kcal": 417,
+  "prot": 9.2,
+  "gluc": 68.5,
+  "lip": 11.6,
+  "poids": 349
+ },
+ {
+  "nom": "Sole Tonic",
+  "cat": "plat",
+  "kcal": 641,
+  "prot": 37.8,
+  "gluc": 62.2,
+  "lip": 35.2,
+  "poids": 398
+ },
+ {
+  "nom": "Indian Summer",
+  "cat": "plat",
+  "kcal": 1331,
+  "prot": 22.5,
+  "gluc": 78.8,
+  "lip": 108.0,
+  "poids": 359
+ },
+ {
+  "nom": "Coco Lover",
+  "cat": "plat",
+  "kcal": 486,
+  "prot": 7.7,
+  "gluc": 18.0,
+  "lip": 51.6,
+  "poids": 378
+ },
+ {
+  "nom": "Il Minestrone",
+  "cat": "plat",
+  "kcal": 212,
+  "prot": 10.2,
+  "gluc": 19.5,
+  "lip": 8.9,
+  "poids": 339
+ },
+ {
+  "nom": "Purée Jambon Truffe",
+  "cat": "plat",
+  "kcal": 440,
+  "prot": 20.3,
+  "gluc": 38.4,
+  "lip": 22.8,
+  "poids": 353
+ },
+ {
+  "nom": "Saucisse Story",
+  "cat": "plat",
+  "kcal": 619,
+  "prot": 22.2,
+  "gluc": 30.9,
+  "lip": 46.4,
+  "poids": 325
+ },
+ {
+  "nom": "Mac&cheese",
+  "cat": "plat",
+  "kcal": 673,
+  "prot": 32.3,
+  "gluc": 80.5,
+  "lip": 23.8,
+  "poids": 359
+ },
+ {
+  "nom": "Winter Cereal Twist",
+  "cat": "plat",
+  "kcal": 565,
+  "prot": 16.4,
+  "gluc": 64.1,
+  "lip": 27.4,
+  "poids": 386
+ },
+ {
+  "nom": "Mac&cheese Bacon",
+  "cat": "plat",
+  "kcal": 727,
+  "prot": 35.0,
+  "gluc": 80.8,
+  "lip": 28.4,
+  "poids": 378
+ },
+ {
+  "nom": "Express Noodles",
+  "cat": "plat",
+  "kcal": 426,
+  "prot": 11.0,
+  "gluc": 64.0,
+  "lip": 10.0,
+  "poids": 291
+ },
+ {
+  "nom": "Mafé Plaisir",
+  "cat": "plat",
+  "kcal": 686,
+  "prot": 29.4,
+  "gluc": 68.1,
+  "lip": 33.2,
+  "poids": 359
+ },
+ {
+  "nom": "Tutto Va Penne",
+  "cat": "plat",
+  "kcal": 518,
+  "prot": 20.2,
+  "gluc": 98.8,
+  "lip": 3.5,
+  "poids": 344
+ },
+ {
+  "nom": "Cinema Paradiso",
+  "cat": "plat",
+  "kcal": 482,
+  "prot": 17.0,
+  "gluc": 53.3,
+  "lip": 19.1,
+  "poids": 371
+ },
+ {
+  "nom": "Aubergine Ko Koro",
+  "cat": "plat",
+  "kcal": 433,
+  "prot": 7.7,
+  "gluc": 53.8,
+  "lip": 14.8,
+  "poids": 375
+ },
+ {
+  "nom": "Patati & Patata",
+  "cat": "plat",
+  "kcal": 555,
+  "prot": 21.0,
+  "gluc": 39.1,
+  "lip": 35.2,
+  "poids": 352
+ },
+ {
+  "nom": "Sole aux St Jacques",
+  "cat": "plat",
+  "kcal": 432,
+  "prot": 24.4,
+  "gluc": 45.7,
+  "lip": 12.0,
+  "poids": 314
+ },
+ {
+  "nom": "Polenta Végé",
+  "cat": "plat",
+  "kcal": 611,
+  "prot": 17.3,
+  "gluc": 41.1,
+  "lip": 42.9,
+  "poids": 427
+ },
+ {
+  "nom": "Il Figarolo",
+  "cat": "plat",
+  "kcal": 510,
+  "prot": 28.5,
+  "gluc": 59.6,
+  "lip": 16.8,
+  "poids": 444
+ },
+ {
+  "nom": "So'soba",
+  "cat": "plat",
+  "kcal": 429,
+  "prot": 18.2,
+  "gluc": 43.3,
+  "lip": 17.1,
+  "poids": 315
+ },
+ {
+  "nom": "Mexicheddar",
+  "cat": "plat",
+  "kcal": 751,
+  "prot": 35.6,
+  "gluc": 67.9,
+  "lip": 33.9,
+  "poids": 339
+ },
+ {
+  "nom": "Blanquette du chef",
+  "cat": "plat",
+  "kcal": 550,
+  "prot": 19.4,
+  "gluc": 51.4,
+  "lip": 28.1,
+  "poids": 399
+ },
+ {
+  "nom": "Lasagnes D'Alberta",
+  "cat": "plat",
+  "kcal": 552,
+  "prot": 32.6,
+  "gluc": 37.9,
+  "lip": 31.4,
+  "poids": 395
+ },
+ {
+  "nom": "Le Bourguignon purée",
+  "cat": "plat",
+  "kcal": 432,
+  "prot": 27.0,
+  "gluc": 36.6,
+  "lip": 20.6,
+  "poids": 393
+ },
+ {
+  "nom": "Dhal",
+  "cat": "plat",
+  "kcal": 422,
+  "prot": 15.3,
+  "gluc": 54.2,
+  "lip": 13.9,
+  "poids": 361
+ },
+ {
+  "nom": "Penne Capra",
+  "cat": "plat",
+  "kcal": 576,
+  "prot": 24.2,
+  "gluc": 86.2,
+  "lip": 14.0,
+  "poids": 358
+ },
+ {
+  "nom": "Polenta du chef",
+  "cat": "plat",
+  "kcal": 694,
+  "prot": 32.9,
+  "gluc": 35.8,
+  "lip": 41.6,
+  "poids": 421
+ },
+ {
+  "nom": "Couscous Veggie",
+  "cat": "plat",
+  "kcal": 608,
+  "prot": 17.0,
+  "gluc": 67.0,
+  "lip": 30.2,
+  "poids": 389
+ },
+ {
+  "nom": "Poulet et sa Purée",
+  "cat": "plat",
+  "kcal": 736,
+  "prot": 51.2,
+  "gluc": 31.4,
+  "lip": 45.1,
+  "poids": 466
+ },
+ {
+  "nom": "Gnocchi della Nonna",
+  "cat": "plat",
+  "kcal": 459,
+  "prot": 18.1,
+  "gluc": 67.3,
+  "lip": 12.7,
+  "poids": 342
+ },
+ {
+  "nom": "Gnocchi à la Napolitaine",
+  "cat": "plat",
+  "kcal": 657,
+  "prot": 14.2,
+  "gluc": 84.6,
+  "lip": 28.8,
+  "poids": 337
+ },
+ {
+  "nom": "Mille Feuilles de Légumes",
+  "cat": "plat",
+  "kcal": 310,
+  "prot": 11.8,
+  "gluc": 20.7,
+  "lip": 17.8,
+  "poids": 383
+ },
+ {
+  "nom": "Pasta del Sol",
+  "cat": "plat",
+  "kcal": 584,
+  "prot": 19.0,
+  "gluc": 82.9,
+  "lip": 18.4,
+  "poids": 314
+ },
+ {
+  "nom": "Ronde Lemon",
+  "cat": "plat",
+  "kcal": 560,
+  "prot": 17.4,
+  "gluc": 53.6,
+  "lip": 30.2,
+  "poids": 282
+ },
+ {
+  "nom": "Cozzi Farci",
+  "cat": "plat",
+  "kcal": 470,
+  "prot": 14.9,
+  "gluc": 54.6,
+  "lip": 18.0,
+  "poids": 395
+ },
+ {
+  "nom": "Poulet Thaï sauce Curry Rouge",
+  "cat": "plat",
+  "kcal": 616,
+  "prot": 19.5,
+  "gluc": 75.6,
+  "lip": 21.9,
+  "poids": 462
+ },
+ {
+  "nom": "Tortelloni à la Ricotta & Epinards",
+  "cat": "plat",
+  "kcal": 628,
+  "prot": 23.8,
+  "gluc": 78.8,
+  "lip": 23.1,
+  "poids": 317
+ },
+ {
+  "nom": "Poisson façon Chimichurri",
+  "cat": "plat",
+  "kcal": 667,
+  "prot": 23.1,
+  "gluc": 63.6,
+  "lip": 31.9,
+  "poids": 401
+ },
+ {
+  "nom": "Polenta della mamma",
+  "cat": "plat",
+  "kcal": 638,
+  "prot": 20.2,
+  "gluc": 40.6,
+  "lip": 43.9,
+  "poids": 396
+ },
+ {
+  "nom": "Polenta niçoise",
+  "cat": "plat",
+  "kcal": 583,
+  "prot": 11.0,
+  "gluc": 36.7,
+  "lip": 42.7,
+  "poids": 385
+ },
+ {
+  "nom": "Moussaka",
+  "cat": "plat",
+  "kcal": 424,
+  "prot": 11.8,
+  "gluc": 46.4,
+  "lip": 19.3,
+  "poids": 369
+ },
+ {
+  "nom": "Penne à l'Arrabiata",
+  "cat": "plat",
+  "kcal": 542,
+  "prot": 17.9,
+  "gluc": 93.1,
+  "lip": 8.8,
+  "poids": 362
+ },
+ {
+  "nom": "Penne au Jambon&Cantal AOP",
+  "cat": "plat",
+  "kcal": 778,
+  "prot": 34.9,
+  "gluc": 75.5,
+  "lip": 36.1,
+  "poids": 382
+ },
+ {
+  "nom": "Poisson aux Légumes Forestiers",
+  "cat": "plat",
+  "kcal": 479,
+  "prot": 22.6,
+  "gluc": 38.1,
+  "lip": 25.9,
+  "poids": 382
+ },
+ {
+  "nom": "Poulet aux Petits Légumes",
+  "cat": "plat",
+  "kcal": 482,
+  "prot": 17.6,
+  "gluc": 39.0,
+  "lip": 28.4,
+  "poids": 378
+ },
+ {
+  "nom": "Pasta Caccio e Pepe",
+  "cat": "plat",
+  "kcal": 447,
+  "prot": 16.4,
+  "gluc": 77.7,
+  "lip": 6.7,
+  "poids": 311
+ },
+ {
+  "nom": "Pasta Enfance au jambon",
+  "cat": "plat",
+  "kcal": 524,
+  "prot": 19.1,
+  "gluc": 81.9,
+  "lip": 11.7,
+  "poids": 301
+ },
+ {
+  "nom": "Pasta Bolognaise",
+  "cat": "plat",
+  "kcal": 1477,
+  "prot": 77.9,
+  "gluc": 139.1,
+  "lip": 62.9,
+  "poids": 310
+ },
+ {
+  "nom": "Pasta Arrabbiata et bacon",
+  "cat": "plat",
+  "kcal": 488,
+  "prot": 16.9,
+  "gluc": 80.1,
+  "lip": 9.7,
+  "poids": 203
+ },
+ {
+  "nom": "Pasta pesto",
+  "cat": "plat",
+  "kcal": 602,
+  "prot": 19.0,
+  "gluc": 78.0,
+  "lip": 22.3,
+  "poids": 262
+ },
+ {
+  "nom": "Pasta 4 fromages",
+  "cat": "plat",
+  "kcal": 648,
+  "prot": 24.7,
+  "gluc": 81.3,
+  "lip": 23.4,
+  "poids": 314
+ },
+ {
+  "nom": "Pasta Saumon et aneth",
+  "cat": "plat",
+  "kcal": 612,
+  "prot": 19.3,
+  "gluc": 80.8,
+  "lip": 21.9,
+  "poids": 301
+ },
+ {
+  "nom": "Velouté Potiron Curry",
+  "cat": "plat",
+  "kcal": 133,
+  "prot": 2.6,
+  "gluc": 15.3,
+  "lip": 6.8,
+  "poids": 320
+ },
+ {
+  "nom": "Mango Sago",
+  "cat": "dessert",
+  "kcal": 135,
+  "prot": 0.7,
+  "gluc": 14.6,
+  "lip": 8.1,
+  "poids": 97
+ },
+ {
+  "nom": "Chia Coco Mangue",
+  "cat": "dessert",
+  "kcal": 159,
+  "prot": 2.2,
+  "gluc": 9.5,
+  "lip": 12.5,
+  "poids": 116
+ },
+ {
+  "nom": "Tajine Végétal",
+  "cat": "plat",
+  "kcal": 277,
+  "prot": 14.4,
+  "gluc": 47.5,
+  "lip": 1.5,
+  "poids": 369
+ },
+ {
+  "nom": "Navarin de volaille aux légumes printaniers",
+  "cat": "plat",
+  "kcal": 289,
+  "prot": 39.9,
+  "gluc": 17.1,
+  "lip": 5.3,
+  "poids": 369
+ },
+ {
+  "nom": "Curry de volaille et panaché de céréales",
+  "cat": "plat",
+  "kcal": 346,
+  "prot": 27.7,
+  "gluc": 13.7,
+  "lip": 19.4,
+  "poids": 369
+ },
+ {
+  "nom": "Terrine de la mer au saumon",
+  "cat": "salade",
+  "kcal": 197,
+  "prot": 7.8,
+  "gluc": 7.2,
+  "lip": 15.1,
+  "poids": 87
+ },
+ {
+  "nom": "Terrine de campagne au piment d'Espelette",
+  "cat": "salade",
+  "kcal": 209,
+  "prot": 16.2,
+  "gluc": 1.3,
+  "lip": 15.5,
+  "poids": 87
+ },
+ {
+  "nom": "Saucisse de Morteaux et ses lentilles",
+  "cat": "plat",
+  "kcal": 608,
+  "prot": 36.9,
+  "gluc": 34.6,
+  "lip": 31.5,
+  "poids": 299
+ },
+ {
+  "nom": "Potée Picarde",
+  "cat": "plat",
+  "kcal": 654,
+  "prot": 29.6,
+  "gluc": 23.6,
+  "lip": 47.5,
+  "poids": 369
+ },
+ {
+  "nom": "Parmentier à la volaille de canard confite",
+  "cat": "plat",
+  "kcal": 490,
+  "prot": 15.1,
+  "gluc": 32.5,
+  "lip": 32.2,
+  "poids": 339
+ },
+ {
+  "nom": "Paëlla fruits de mer et merguez",
+  "cat": "plat",
+  "kcal": 547,
+  "prot": 39.5,
+  "gluc": 46.7,
+  "lip": 21.3,
+  "poids": 369
+ },
+ {
+  "nom": "Crème vanille",
+  "cat": "dessert",
+  "kcal": 299,
+  "prot": 3.1,
+  "gluc": 7.6,
+  "lip": 28.5,
+  "poids": 87
+ },
+ {
+  "nom": "Cassoulet aux Manchons de canard confits",
+  "cat": "plat",
+  "kcal": 775,
+  "prot": 47.9,
+  "gluc": 58.9,
+  "lip": 35.3,
+  "poids": 369
+ },
+ {
+  "nom": "Bœuf Bourguignon et pommes de terre grenaille",
+  "cat": "plat",
+  "kcal": 315,
+  "prot": 27.4,
+  "gluc": 29.6,
+  "lip": 9.1,
+  "poids": 299
+ },
+ {
+  "nom": "Blanquette de volaille au riz Camargue",
+  "cat": "plat",
+  "kcal": 429,
+  "prot": 33.4,
+  "gluc": 41.8,
+  "lip": 14.1,
+  "poids": 369
+ },
+ {
+  "nom": "Babas au rhum",
+  "cat": "dessert",
+  "kcal": 212,
+  "prot": 3.6,
+  "gluc": 12.3,
+  "lip": 16.3,
+  "poids": 116
+ },
+ {
+  "nom": "LES DOUCEURS SUCRÉES - muffin & brownie & cake & madeleine",
+  "cat": "dessert",
+  "kcal": 4139,
+  "prot": 55.6,
+  "gluc": 450.7,
+  "lip": 231.9,
+  "poids": 934
+ },
+ {
+  "nom": "La Maurice",
+  "cat": "dessert",
+  "kcal": 3920,
+  "prot": 86.0,
+  "gluc": 267.0,
+  "lip": 272.0,
+  "poids": 1070
+ },
+ {
+  "nom": "Box Cookie",
+  "cat": "dessert",
+  "kcal": 1917,
+  "prot": 27.0,
+  "gluc": 272.2,
+  "lip": 77.4,
+  "poids": 611
+ },
+ {
+  "nom": "Aloha",
+  "cat": "dessert",
+  "kcal": 115,
+  "prot": 7.5,
+  "gluc": 10.9,
+  "lip": 4.6,
+  "poids": 126
+ },
+ {
+  "nom": "Choco Peanut Cream",
+  "cat": "dessert",
+  "kcal": 281,
+  "prot": 5.5,
+  "gluc": 19.6,
+  "lip": 19.9,
+  "poids": 87
+ },
+ {
+  "nom": "Brookie",
+  "cat": "dessert",
+  "kcal": 262,
+  "prot": 3.8,
+  "gluc": 34.0,
+  "lip": 12.0,
+  "poids": 68
+ },
+ {
+  "nom": "Mini Granola Bowl",
+  "cat": "dessert",
+  "kcal": 552,
+  "prot": 6.3,
+  "gluc": 52.3,
+  "lip": 38.0,
+  "poids": 175
+ },
+ {
+  "nom": "Class'mont blanc",
+  "cat": "dessert",
+  "kcal": 211,
+  "prot": 2.7,
+  "gluc": 16.0,
+  "lip": 15.2,
+  "poids": 99
+ },
+ {
+  "nom": "Cake aux noix",
+  "cat": "dessert",
+  "kcal": 250,
+  "prot": 4.0,
+  "gluc": 24.6,
+  "lip": 15.2,
+  "poids": 58
+ },
+ {
+  "nom": "Yaourt Fermier Framboise",
+  "cat": "dessert",
+  "kcal": 112,
+  "prot": 4.6,
+  "gluc": 18.0,
+  "lip": 2.7,
+  "poids": 175
+ },
+ {
+  "nom": "Yaourt Fermier Vanille",
+  "cat": "dessert",
+  "kcal": 112,
+  "prot": 4.6,
+  "gluc": 16.0,
+  "lip": 3.4,
+  "poids": 175
+ },
+ {
+  "nom": "Nuage de Fraise",
+  "cat": "dessert",
+  "kcal": 200,
+  "prot": 2.1,
+  "gluc": 14.0,
+  "lip": 14.2,
+  "poids": 88
+ },
+ {
+  "nom": "Mini Energy Bowl",
+  "cat": "dessert",
+  "kcal": 96,
+  "prot": 4.1,
+  "gluc": 13.9,
+  "lip": 2.4,
+  "poids": 136
+ },
+ {
+  "nom": "Mini Açaï Bowl",
+  "cat": "dessert",
+  "kcal": 290,
+  "prot": 4.1,
+  "gluc": 42.6,
+  "lip": 12.9,
+  "poids": 175
+ },
+ {
+  "nom": "P'ti açaï",
+  "cat": "dessert",
+  "kcal": 214,
+  "prot": 5.8,
+  "gluc": 33.9,
+  "lip": 5.9,
+  "poids": 149
+ },
+ {
+  "nom": "Zest'up",
+  "cat": "dessert",
+  "kcal": 153,
+  "prot": 5.6,
+  "gluc": 25.4,
+  "lip": 2.6,
+  "poids": 141
+ },
+ {
+  "nom": "Pomme en sachet",
+  "cat": "dessert",
+  "kcal": 540,
+  "prot": 3.0,
+  "gluc": 126.0,
+  "lip": 3.0,
+  "poids": 91
+ },
+ {
+  "nom": "Pom'pidup",
+  "cat": "dessert",
+  "kcal": 203,
+  "prot": 1.8,
+  "gluc": 17.8,
+  "lip": 13.5,
+  "poids": 91
+ },
+ {
+  "nom": "Pimp ta Fraise",
+  "cat": "dessert",
+  "kcal": 34,
+  "prot": 0.5,
+  "gluc": 5.9,
+  "lip": 0.4,
+  "poids": 78
+ },
+ {
+  "nom": "Matchatcha",
+  "cat": "dessert",
+  "kcal": 145,
+  "prot": 2.6,
+  "gluc": 15.9,
+  "lip": 8.0,
+  "poids": 97
+ },
+ {
+  "nom": "Chia coco groseille",
+  "cat": "dessert",
+  "kcal": 156,
+  "prot": 2.4,
+  "gluc": 5.4,
+  "lip": 12.6,
+  "poids": 126
+ },
+ {
+  "nom": "Panna cotta figue",
+  "cat": "dessert",
+  "kcal": 184,
+  "prot": 2.9,
+  "gluc": 16.3,
+  "lip": 11.7,
+  "poids": 110
+ },
+ {
+  "nom": "Palmier",
+  "cat": "dessert",
+  "kcal": 391,
+  "prot": 3.7,
+  "gluc": 44.0,
+  "lip": 22.0,
+  "poids": 87
+ },
+ {
+  "nom": "Financier Nature",
+  "cat": "dessert",
+  "kcal": 266,
+  "prot": 4.4,
+  "gluc": 26.4,
+  "lip": 15.6,
+  "poids": 58
+ },
+ {
+  "nom": "Part Tarte pommes rhubarbe",
+  "cat": "dessert",
+  "kcal": 275,
+  "prot": 0.2,
+  "gluc": 34.0,
+  "lip": 14.0,
+  "poids": 70
+ },
+ {
+  "nom": "Pain Perdu",
+  "cat": "dessert",
+  "kcal": 235,
+  "prot": 6.3,
+  "gluc": 33.3,
+  "lip": 8.5,
+  "poids": 87
+ },
+ {
+  "nom": "Pannacotta caramel",
+  "cat": "dessert",
+  "kcal": 252,
+  "prot": 3.2,
+  "gluc": 27.8,
+  "lip": 14.2,
+  "poids": 116
+ },
+ {
+  "nom": "Muffin Fruits Rouges",
+  "cat": "dessert",
+  "kcal": 375,
+  "prot": 4.3,
+  "gluc": 45.7,
+  "lip": 18.9,
+  "poids": 87
+ },
+ {
+  "nom": "Paris-Brest",
+  "cat": "dessert",
+  "kcal": 284,
+  "prot": 3.1,
+  "gluc": 18.8,
+  "lip": 20.2,
+  "poids": 78
+ },
+ {
+  "nom": "Pasteque en dés",
+  "cat": "dessert",
+  "kcal": 39,
+  "prot": 0.7,
+  "gluc": 8.3,
+  "lip": 0.5,
+  "poids": 97
+ },
+ {
+  "nom": "Part de Tarte Pomme Cassis",
+  "cat": "dessert",
+  "kcal": 284,
+  "prot": 3.5,
+  "gluc": 36.0,
+  "lip": 14.0,
+  "poids": 97
+ },
+ {
+  "nom": "Part de Banana Bread",
+  "cat": "dessert",
+  "kcal": 298,
+  "prot": 4.5,
+  "gluc": 39.0,
+  "lip": 13.0,
+  "poids": 97
+ },
+ {
+  "nom": "Red Kiss",
+  "cat": "dessert",
+  "kcal": 77,
+  "prot": 0.7,
+  "gluc": 16.2,
+  "lip": 0.0,
+  "poids": 88
+ },
+ {
+  "nom": "Sunny Skyr",
+  "cat": "dessert",
+  "kcal": 232,
+  "prot": 2.3,
+  "gluc": 22.3,
+  "lip": 14.1,
+  "poids": 87
+ },
+ {
+  "nom": "Marbré",
+  "cat": "dessert",
+  "kcal": 289,
+  "prot": 3.6,
+  "gluc": 30.0,
+  "lip": 17.0,
+  "poids": 69
+ },
+ {
+  "nom": "Banoffee - granola sésame",
+  "cat": "dessert",
+  "kcal": 333,
+  "prot": 4.2,
+  "gluc": 28.0,
+  "lip": 24.2,
+  "poids": 113
+ },
+ {
+  "nom": "Deliss Bio Framboise",
+  "cat": "dessert",
+  "kcal": 157,
+  "prot": 5.9,
+  "gluc": 23.4,
+  "lip": 4.5,
+  "poids": 175
+ },
+ {
+  "nom": "Deliss Bio Vanille",
+  "cat": "dessert",
+  "kcal": 148,
+  "prot": 6.3,
+  "gluc": 20.2,
+  "lip": 4.5,
+  "poids": 175
+ },
+ {
+  "nom": "Fromage blanc Brownie et Sirop Macadamia",
+  "cat": "dessert",
+  "kcal": 235,
+  "prot": 8.8,
+  "gluc": 24.7,
+  "lip": 11.3,
+  "poids": 151
+ },
+ {
+  "nom": "Cheesecake",
+  "cat": "dessert",
+  "kcal": 313,
+  "prot": 5.3,
+  "gluc": 28.6,
+  "lip": 19.4,
+  "poids": 87
+ },
+ {
+  "nom": "Fromage blanc nature",
+  "cat": "dessert",
+  "kcal": 127,
+  "prot": 11.1,
+  "gluc": 9.8,
+  "lip": 4.8,
+  "poids": 145
+ },
+ {
+  "nom": "Duo de crêpes sucré",
+  "cat": "dessert",
+  "kcal": 344,
+  "prot": 10.1,
+  "gluc": 44.8,
+  "lip": 13.8,
+  "poids": 87
+ },
+ {
+  "nom": "Duo de crepes abricot",
+  "cat": "dessert",
+  "kcal": 312,
+  "prot": 10.1,
+  "gluc": 36.8,
+  "lip": 13.8,
+  "poids": 136
+ },
+ {
+  "nom": "Duo de crepes fraise",
+  "cat": "dessert",
+  "kcal": 312,
+  "prot": 10.1,
+  "gluc": 36.8,
+  "lip": 13.8,
+  "poids": 136
+ },
+ {
+  "nom": "Duo de crepes pate à tartiner",
+  "cat": "dessert",
+  "kcal": 470,
+  "prot": 11.7,
+  "gluc": 54.5,
+  "lip": 22.8,
+  "poids": 107
+ },
+ {
+  "nom": "Macaron chocolat praliné",
+  "cat": "dessert",
+  "kcal": 312,
+  "prot": 6.3,
+  "gluc": 34.4,
+  "lip": 15.8,
+  "poids": 68
+ },
+ {
+  "nom": "Coulant au chocolat",
+  "cat": "dessert",
+  "kcal": 439,
+  "prot": 5.9,
+  "gluc": 50.0,
+  "lip": 23.0,
+  "poids": 116
+ },
+ {
+  "nom": "Mousse au Chocolat",
+  "cat": "dessert",
+  "kcal": 291,
+  "prot": 6.3,
+  "gluc": 22.5,
+  "lip": 18.9,
+  "poids": 87
+ },
+ {
+  "nom": "Muffin Choco",
+  "cat": "dessert",
+  "kcal": 382,
+  "prot": 5.4,
+  "gluc": 47.9,
+  "lip": 18.4,
+  "poids": 97
+ },
+ {
+  "nom": "Muffin saveur Vanille",
+  "cat": "dessert",
+  "kcal": 361,
+  "prot": 5.2,
+  "gluc": 48.4,
+  "lip": 16.1,
+  "poids": 97
+ },
+ {
+  "nom": "Part de Flan",
+  "cat": "dessert",
+  "kcal": 142,
+  "prot": 2.7,
+  "gluc": 20.8,
+  "lip": 5.3,
+  "poids": 162
+ },
+ {
+  "nom": "Part de Moelleux au chocolat Bio",
+  "cat": "dessert",
+  "kcal": 308,
+  "prot": 5.6,
+  "gluc": 34.0,
+  "lip": 16.6,
+  "poids": 73
+ },
+ {
+  "nom": "Part de Tarte aux pommes Bio",
+  "cat": "dessert",
+  "kcal": 178,
+  "prot": 2.5,
+  "gluc": 29.9,
+  "lip": 5.5,
+  "poids": 69
+ },
+ {
+  "nom": "Purée de pommes",
+  "cat": "dessert",
+  "kcal": 74,
+  "prot": 0.4,
+  "gluc": 16.5,
+  "lip": 0.8,
+  "poids": 145
+ },
+ {
+  "nom": "Riz au lait",
+  "cat": "dessert",
+  "kcal": 209,
+  "prot": 4.1,
+  "gluc": 29.4,
+  "lip": 8.5,
+  "poids": 136
+ },
+ {
+  "nom": "Salade de Fruits",
+  "cat": "dessert",
+  "kcal": 130,
+  "prot": 0.8,
+  "gluc": 30.0,
+  "lip": 0.8,
+  "poids": 145
+ },
+ {
+  "nom": "Cake Choco",
+  "cat": "dessert",
+  "kcal": 364,
+  "prot": 5.3,
+  "gluc": 37.8,
+  "lip": 20.7,
+  "poids": 78
+ },
+ {
+  "nom": "Cake Citron",
+  "cat": "dessert",
+  "kcal": 364,
+  "prot": 4.5,
+  "gluc": 39.6,
+  "lip": 20.7,
+  "poids": 78
+ },
+ {
+  "nom": "Muffin à la Pâte à Tartiner",
+  "cat": "dessert",
+  "kcal": 529,
+  "prot": 5.9,
+  "gluc": 60.4,
+  "lip": 29.0,
+  "poids": 107
+ },
+ {
+  "nom": "La Pannacotta Fraise",
+  "cat": "dessert",
+  "kcal": 178,
+  "prot": 2.7,
+  "gluc": 15.5,
+  "lip": 11.8,
+  "poids": 110
+ },
+ {
+  "nom": "Tarte au Citron",
+  "cat": "dessert",
+  "kcal": 342,
+  "prot": 4.5,
+  "gluc": 32.8,
+  "lip": 20.8,
+  "poids": 776
+ },
+ {
+  "nom": "Tarte au Citron&Meringue",
+  "cat": "dessert",
+  "kcal": 480,
+  "prot": 6.5,
+  "gluc": 62.7,
+  "lip": 22.1,
+  "poids": 100
+ },
+ {
+  "nom": "Tarte aux Pommes",
+  "cat": "dessert",
+  "kcal": 324,
+  "prot": 2.6,
+  "gluc": 45.6,
+  "lip": 14.4,
+  "poids": 116
+ },
+ {
+  "nom": "Tarte Choco",
+  "cat": "dessert",
+  "kcal": 369,
+  "prot": 4.1,
+  "gluc": 43.2,
+  "lip": 20.0,
+  "poids": 87
+ },
+ {
+  "nom": "Tarte Framboise",
+  "cat": "dessert",
+  "kcal": 318,
+  "prot": 3.7,
+  "gluc": 38.5,
+  "lip": 16.5,
+  "poids": 107
+ },
+ {
+  "nom": "Tarte Tatin",
+  "cat": "dessert",
+  "kcal": 292,
+  "prot": 1.6,
+  "gluc": 49.2,
+  "lip": 9.8,
+  "poids": 116
+ },
+ {
+  "nom": "Canelé",
+  "cat": "dessert",
+  "kcal": 173,
+  "prot": 3.1,
+  "gluc": 36.0,
+  "lip": 1.6,
+  "poids": 58
+ },
+ {
+  "nom": "Cookie",
+  "cat": "dessert",
+  "kcal": 216,
+  "prot": 2.8,
+  "gluc": 31.0,
+  "lip": 8.7,
+  "poids": 68
+ },
+ {
+  "nom": "Madeleine et sa pâte à tartiner",
+  "cat": "dessert",
+  "kcal": 248,
+  "prot": 3.0,
+  "gluc": 27.4,
+  "lip": 14.0,
+  "poids": 58
+ },
+ {
+  "nom": "Brownie",
+  "cat": "dessert",
+  "kcal": 321,
+  "prot": 3.9,
+  "gluc": 35.0,
+  "lip": 18.0,
+  "poids": 71
+ },
+ {
+  "nom": "Pavlova mangue",
+  "cat": "dessert",
+  "kcal": 117,
+  "prot": 1.5,
+  "gluc": 13.4,
+  "lip": 6.4,
+  "poids": 57
+ },
+ {
+  "nom": "Sur un Nuage",
+  "cat": "plat",
+  "kcal": 267,
+  "prot": 3.0,
+  "gluc": 10.2,
+  "lip": 23.1,
+  "poids": 320
+ },
+ {
+  "nom": "Part de Cake",
+  "cat": "plat",
+  "kcal": 221,
+  "prot": 9.1,
+  "gluc": 11.0,
+  "lip": 15.0,
+  "poids": 61
+ },
+ {
+  "nom": "Quiche Lorraine",
+  "cat": "plat",
+  "kcal": 441,
+  "prot": 19.5,
+  "gluc": 22.5,
+  "lip": 30.0,
+  "poids": 136
+ },
+ {
+  "nom": "Quiche aux Trois Fromages",
+  "cat": "plat",
+  "kcal": 502,
+  "prot": 21.0,
+  "gluc": 22.5,
+  "lip": 30.0,
+  "poids": 136
+ },
+ {
+  "nom": "Velouté de Carottes",
+  "cat": "plat",
+  "kcal": 92,
+  "prot": 3.0,
+  "gluc": 12.2,
+  "lip": 3.6,
+  "poids": 320
+ },
+ {
+  "nom": "Velouté de Tomate et Basilic",
+  "cat": "plat",
+  "kcal": 96,
+  "prot": 2.0,
+  "gluc": 15.5,
+  "lip": 3.0,
+  "poids": 320
+ },
+ {
+  "nom": "Potaigne",
+  "cat": "plat",
+  "kcal": 165,
+  "prot": 3.0,
+  "gluc": 19.8,
+  "lip": 7.6,
+  "poids": 320
+ },
+ {
+  "nom": "Gaspacho rouge",
+  "cat": "plat",
+  "kcal": 148,
+  "prot": 3.0,
+  "gluc": 8.6,
+  "lip": 9.6,
+  "poids": 194
+ },
+ {
+  "nom": "Mini Chakchouka",
+  "cat": "salade",
+  "kcal": 176,
+  "prot": 4.2,
+  "gluc": 5.7,
+  "lip": 14.4,
+  "poids": 113
+ },
+ {
+  "nom": "Mini Rillettes de Sardines",
+  "cat": "salade",
+  "kcal": 219,
+  "prot": 13.1,
+  "gluc": 1.1,
+  "lip": 18.9,
+  "poids": 92
+ },
+ {
+  "nom": "Banana Bread Vegan",
+  "cat": "dessert",
+  "kcal": 2980,
+  "prot": 45.0,
+  "gluc": 390.0,
+  "lip": 130.0,
+  "poids": 844
+ },
+ {
+  "nom": "Desserts généreux - Finger Moka & Cheesecake, compotée d'agrumes",
+  "cat": "dessert",
+  "kcal": 2859,
+  "prot": 44.1,
+  "gluc": 278.3,
+  "lip": 172.2,
+  "poids": 897
+ },
+ {
+  "nom": "LES DOUCEURS D'ENFANCE - muffin & financier & cake & cookie",
+  "cat": "dessert",
+  "kcal": 4456,
+  "prot": 64.1,
+  "gluc": 580.8,
+  "lip": 206.4,
+  "poids": 858
+ },
+ {
+  "nom": "LES DOUCEURS D'ENFANCE - muffin & marbré & cake & cookie",
+  "cat": "dessert",
+  "kcal": 3680,
+  "prot": 49.0,
+  "gluc": 444.7,
+  "lip": 187.3,
+  "poids": 957
+ },
+ {
+  "nom": "LES GOURMANDISES SUCRÉES - verrine fromage blanc au brownie et sirop de macadamia & cookie & cake",
+  "cat": "dessert",
+  "kcal": 2406,
+  "prot": 55.4,
+  "gluc": 286.3,
+  "lip": 113.2,
+  "poids": 874
+ },
+ {
+  "nom": "Tarte normande aux pommes et cassis",
+  "cat": "dessert",
+  "kcal": 2840,
+  "prot": 35.0,
+  "gluc": 360.0,
+  "lip": 140.0,
+  "poids": 698
+ },
+ {
+  "nom": "LE FLAN",
+  "cat": "dessert",
+  "kcal": 1710,
+  "prot": 33.0,
+  "gluc": 250.0,
+  "lip": 64.0,
+  "poids": 1940
+ },
+ {
+  "nom": "LE MOELLEUX CHOCOLAT BIO",
+  "cat": "dessert",
+  "kcal": 3710,
+  "prot": 67.0,
+  "gluc": 410.0,
+  "lip": 200.0,
+  "poids": 873
+ },
+ {
+  "nom": "LA TARTE POMME BIO",
+  "cat": "dessert",
+  "kcal": 2150,
+  "prot": 30.0,
+  "gluc": 360.0,
+  "lip": 66.0,
+  "poids": 825
+ },
+ {
+  "nom": "LA TARTE POMME RHUBARBE",
+  "cat": "dessert",
+  "kcal": 2750,
+  "prot": 2.5,
+  "gluc": 340.0,
+  "lip": 140.0,
+  "poids": 698
+ },
+ {
+  "nom": "Box de crêpes à partager",
+  "cat": "dessert",
+  "kcal": 3450,
+  "prot": 102.9,
+  "gluc": 419.9,
+  "lip": 150.3,
+  "poids": 1154
+ },
+ {
+  "nom": "Planche Hivernale Gourmande - Fruits frais et secs, fruits à coque et mini pâtisserie",
+  "cat": "dessert",
+  "kcal": 1407,
+  "prot": 31.4,
+  "gluc": 212.4,
+  "lip": 55.5,
+  "poids": 1824
+ }
+]

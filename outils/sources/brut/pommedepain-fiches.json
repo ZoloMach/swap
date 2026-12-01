@@ -1,0 +1,4218 @@
+{
+ "source": "fiches produit pommedepain.fr",
+ "releve_le": "2026-12-01",
+ "produits": [
+  {
+   "url": "https://www.pommedepain.fr/produit/andros-jus-dorange-25cl/",
+   "nom": "Andros jus d'orange 25cl",
+   "cent": null,
+   "produit": null
+  },
+  {
+   "url": "https://www.pommedepain.fr/produit/atlantique-2/",
+   "nom": "Grilladin Poulet sauce poivre ou béarnaise",
+   "cent": {
+    "kcal": [
+     272.7,
+     0.05
+    ],
+    "lip": [
+     14.5,
+     0.05
+    ],
+    "sat": [
+     5.5,
+     0.05
+    ],
+    "gluc": [
+     21.6,
+     0.05
+    ],
+    "sucres": [
+     2.0,
+     0.05
+    ],
+    "fibres": [
+     0.3,
+     0.05
+    ],
+    "prot": [
+     9.9,
+     0.05
+    ],
+    "sel": [
+     0.8,
+     0.05
+    ]
+   },
+   "produit": {
+    "kcal": [
+     791.0,
+     0.5
+    ],
+    "lip": [
+     42.1,
+     0.05
+    ],
+    "sat": [
+     16.0,
+     0.5
+    ],
+    "gluc": [
+     62.6,
+     0.05
+    ],
+    "sucres": [
+     5.8,
+     0.05
+    ],
+    "fibres": [
+     0.9,
+     0.05
+    ],
+    "prot": [
+     28.7,
+     0.05
+    ],
+    "sel": [
+     2.3,
+     0.05
+    ]
+   }
+  },
+  {
+   "url": "https://www.pommedepain.fr/produit/badoit-verte-33cl/",
+   "nom": "Badoit Verte 33cl",
+   "cent": null,
+   "produit": null
+  },
+  {
+   "url": "https://www.pommedepain.fr/produit/bowl-poulet-cajun/",
+   "nom": "Bowl poulet cajun",
+   "cent": {
+    "kcal": [
+     170.1,
+     0.05
+    ],
+    "lip": [
+     9.1,
+     0.05
+    ],
+    "sat": [
+     4.1,
+     0.05
+    ],
+    "gluc": [
+     16.5,
+     0.05
+    ],
+    "sucres": [
+     1.4,
+     0.05
+    ],
+    "fibres": [
+     0.8,
+     0.05
+    ],
+    "prot": [
+     5.4,
+     0.05
+    ],
+    "sel": [
+     0.5,
+     0.05
+    ]
+   },
+   "produit": {
+    "kcal": [
+     726.1,
+     0.05
+    ],
+    "lip": [
+     38.9,
+     0.05
+    ],
+    "sat": [
+     17.5,
+     0.05
+    ],
+    "gluc": [
+     70.5,
+     0.05
+    ],
+    "sucres": [
+     6.0,
+     0.5
+    ],
+    "fibres": [
+     3.4,
+     0.05
+    ],
+    "prot": [
+     23.1,
+     0.05
+    ],
+    "sel": [
+     2.1,
+     0.05
+    ]
+   }
+  },
+  {
+   "url": "https://www.pommedepain.fr/produit/brownie/",
+   "nom": "Brownie",
+   "cent": {
+    "kcal": [
+     439.0,
+     0.5
+    ],
+    "lip": [
+     29.0,
+     0.5
+    ],
+    "sat": [
+     12.0,
+     0.5
+    ],
+    "gluc": [
+     36.0,
+     0.5
+    ],
+    "sucres": [
+     31.0,
+     0.5
+    ],
+    "fibres": [
+     0.0,
+     0.5
+    ],
+    "prot": [
+     8.2,
+     0.05
+    ],
+    "sel": [
+     0.6,
+     0.05
+    ]
+   },
+   "produit": {
+    "kcal": [
+     329.0,
+     0.5
+    ],
+    "lip": [
+     21.7,
+     0.05
+    ],
+    "sat": [
+     9.0,
+     0.5
+    ],
+    "gluc": [
+     27.0,
+     0.5
+    ],
+    "sucres": [
+     23.2,
+     0.05
+    ],
+    "fibres": [
+     0.0,
+     0.5
+    ],
+    "prot": [
+     6.2,
+     0.05
+    ],
+    "sel": [
+     0.5,
+     0.05
+    ]
+   }
+  },
+  {
+   "url": "https://www.pommedepain.fr/produit/bucolique/",
+   "nom": "Bucolique",
+   "cent": {
+    "kcal": [
+     194.7,
+     0.05
+    ],
+    "lip": [
+     5.1,
+     0.05
+    ],
+    "sat": [
+     1.6,
+     0.05
+    ],
+    "gluc": [
+     30.5,
+     0.05
+    ],
+    "sucres": [
+     6.2,
+     0.05
+    ],
+    "fibres": [
+     0.8,
+     0.05
+    ],
+    "prot": [
+     6.4,
+     0.05
+    ],
+    "sel": [
+     1.0,
+     0.05
+    ]
+   },
+   "produit": {
+    "kcal": [
+     486.6,
+     0.05
+    ],
+    "lip": [
+     12.8,
+     0.05
+    ],
+    "sat": [
+     4.0,
+     0.05
+    ],
+    "gluc": [
+     76.3,
+     0.05
+    ],
+    "sucres": [
+     15.5,
+     0.05
+    ],
+    "fibres": [
+     2.0,
+     0.05
+    ],
+    "prot": [
+     16.0,
+     0.05
+    ],
+    "sel": [
+     2.5,
+     0.05
+    ]
+   }
+  },
+  {
+   "url": "https://www.pommedepain.fr/produit/cafe-allonge/",
+   "nom": "Café Allongé",
+   "cent": null,
+   "produit": null
+  },
+  {
+   "url": "https://www.pommedepain.fr/produit/cafe-au-lait-20cl/",
+   "nom": "Café Au Lait 20cl",
+   "cent": null,
+   "produit": null
+  },
+  {
+   "url": "https://www.pommedepain.fr/produit/cafe-double-espresso/",
+   "nom": "Café Double Expresso",
+   "cent": null,
+   "produit": null
+  },
+  {
+   "url": "https://www.pommedepain.fr/produit/cappuccino-20cl/",
+   "nom": "Cappuccino 20cl",
+   "cent": null,
+   "produit": null
+  },
+  {
+   "url": "https://www.pommedepain.fr/produit/caprice-chocolat-brownie-20cl/",
+   "nom": "Caprice Chocolat Brownie 20cl",
+   "cent": null,
+   "produit": null
+  },
+  {
+   "url": "https://www.pommedepain.fr/produit/caprice-chocolat-brownie-40cl/",
+   "nom": "Caprice Chocolat Brownie 40cl",
+   "cent": null,
+   "produit": null
+  },
+  {
+   "url": "https://www.pommedepain.fr/produit/caprice-macchiato-madeleine-20cl/",
+   "nom": "Caprice Macchiato Madeleine 20cl",
+   "cent": null,
+   "produit": null
+  },
+  {
+   "url": "https://www.pommedepain.fr/produit/caprice-macchiato-madeleine-40cl/",
+   "nom": "Caprice Macchiato Madeleine 40cl",
+   "cent": null,
+   "produit": null
+  },
+  {
+   "url": "https://www.pommedepain.fr/produit/carrot-cake/",
+   "nom": "Carrot cake",
+   "cent": {
+    "kcal": [
+     336.3,
+     0.05
+    ],
+    "lip": [
+     18.0,
+     0.05
+    ],
+    "sat": [
+     6.5,
+     0.05
+    ],
+    "gluc": [
+     38.0,
+     0.05
+    ],
+    "sucres": [
+     24.0,
+     0.05
+    ],
+    "fibres": [
+     1.2,
+     0.05
+    ],
+    "prot": [
+     5.9,
+     0.05
+    ],
+    "sel": [
+     0.1,
+     0.005
+    ]
+   },
+   "produit": {
+    "kcal": [
+     450.6,
+     0.05
+    ],
+    "lip": [
+     24.1,
+     0.05
+    ],
+    "sat": [
+     8.7,
+     0.05
+    ],
+    "gluc": [
+     50.9,
+     0.05
+    ],
+    "sucres": [
+     32.2,
+     0.05
+    ],
+    "fibres": [
+     1.6,
+     0.05
+    ],
+    "prot": [
+     7.9,
+     0.05
+    ],
+    "sel": [
+     0.1,
+     0.05
+    ]
+   }
+  },
+  {
+   "url": "https://www.pommedepain.fr/produit/chausson-aux-pommes/",
+   "nom": "Chausson Aux Pommes",
+   "cent": {
+    "kcal": [
+     301.0,
+     0.5
+    ],
+    "lip": [
+     16.2,
+     0.05
+    ],
+    "sat": [
+     11.4,
+     0.05
+    ],
+    "gluc": [
+     33.6,
+     0.05
+    ],
+    "sucres": [
+     14.5,
+     0.05
+    ],
+    "fibres": [
+     1.7,
+     0.05
+    ],
+    "prot": [
+     3.2,
+     0.05
+    ],
+    "sel": [
+     0.6,
+     0.05
+    ]
+   },
+   "produit": {
+    "kcal": [
+     534.0,
+     0.5
+    ],
+    "lip": [
+     8.68,
+     0.005
+    ],
+    "sat": [
+     2.37,
+     0.005
+    ],
+    "gluc": [
+     107.8,
+     0.05
+    ],
+    "sucres": [
+     103.1,
+     0.05
+    ],
+    "fibres": [
+     1.8,
+     0.05
+    ],
+    "prot": [
+     3.62,
+     0.005
+    ],
+    "sel": [
+     0.63,
+     0.005
+    ]
+   }
+  },
+  {
+   "url": "https://www.pommedepain.fr/produit/chocolat-chaud-20cl/",
+   "nom": "Chocolat Chaud 20cl",
+   "cent": null,
+   "produit": null
+  },
+  {
+   "url": "https://www.pommedepain.fr/produit/citronnade-40cl/",
+   "nom": "Citronnade 40cl",
+   "cent": null,
+   "produit": null
+  },
+  {
+   "url": "https://www.pommedepain.fr/produit/coca-cherry-33cl/",
+   "nom": "Coca Cherry 33cl",
+   "cent": null,
+   "produit": null
+  },
+  {
+   "url": "https://www.pommedepain.fr/produit/coca-cola-33cl/",
+   "nom": "Coca Cola 33cl",
+   "cent": null,
+   "produit": null
+  },
+  {
+   "url": "https://www.pommedepain.fr/produit/coca-cola-sans-sucres-33cl/",
+   "nom": "Coca Cola Sans Sucres 33cl",
+   "cent": null,
+   "produit": null
+  },
+  {
+   "url": "https://www.pommedepain.fr/produit/compote-de-pommes-et-granola/",
+   "nom": "Compote De Pommes Et Granola",
+   "cent": null,
+   "produit": null
+  },
+  {
+   "url": "https://www.pommedepain.fr/produit/compote-pomme/",
+   "nom": "Compote Pomme",
+   "cent": {
+    "kcal": [
+     62.0,
+     0.5
+    ],
+    "lip": [
+     0.0,
+     0.5
+    ],
+    "sat": [
+     0.0,
+     0.5
+    ],
+    "gluc": [
+     14.0,
+     0.5
+    ],
+    "sucres": [
+     11.0,
+     0.5
+    ],
+    "fibres": [
+     1.7,
+     0.05
+    ],
+    "prot": [
+     0.0,
+     0.5
+    ],
+    "sel": [
+     0.0,
+     0.5
+    ]
+   },
+   "produit": {
+    "kcal": [
+     55.8,
+     0.005
+    ],
+    "lip": [
+     0.0,
+     0.5
+    ],
+    "sat": [
+     0.0,
+     0.5
+    ],
+    "gluc": [
+     12.6,
+     0.005
+    ],
+    "sucres": [
+     9.9,
+     0.005
+    ],
+    "fibres": [
+     1.53,
+     0.005
+    ],
+    "prot": [
+     0.0,
+     0.5
+    ],
+    "sel": [
+     0.0,
+     0.5
+    ]
+   }
+  },
+  {
+   "url": "https://www.pommedepain.fr/produit/comte/",
+   "nom": "Comté",
+   "cent": {
+    "kcal": [
+     292.1,
+     0.05
+    ],
+    "lip": [
+     9.9,
+     0.05
+    ],
+    "sat": [
+     6.4,
+     0.05
+    ],
+    "gluc": [
+     38.2,
+     0.05
+    ],
+    "sucres": [
+     2.5,
+     0.05
+    ],
+    "fibres": [
+     0.0,
+     0.5
+    ],
+    "prot": [
+     11.5,
+     0.05
+    ],
+    "sel": [
+     1.1,
+     0.05
+    ]
+   },
+   "produit": {
+    "kcal": [
+     555.0,
+     0.5
+    ],
+    "lip": [
+     18.8,
+     0.05
+    ],
+    "sat": [
+     12.2,
+     0.05
+    ],
+    "gluc": [
+     72.6,
+     0.05
+    ],
+    "sucres": [
+     4.8,
+     0.05
+    ],
+    "fibres": [
+     0.0,
+     0.5
+    ],
+    "prot": [
+     21.9,
+     0.05
+    ],
+    "sel": [
+     2.1,
+     0.05
+    ]
+   }
+  },
+  {
+   "url": "https://www.pommedepain.fr/produit/cookie-3-chocolats/",
+   "nom": "Cookie 3 Chocolats",
+   "cent": {
+    "kcal": [
+     459.0,
+     0.05
+    ],
+    "lip": [
+     23.0,
+     0.05
+    ],
+    "sat": [
+     8.9,
+     0.05
+    ],
+    "gluc": [
+     54.0,
+     0.05
+    ],
+    "sucres": [
+     32.0,
+     0.05
+    ],
+    "fibres": [
+     0.0,
+     0.05
+    ],
+    "prot": [
+     6.7,
+     0.05
+    ],
+    "sel": [
+     0.5,
+     0.05
+    ]
+   },
+   "produit": {
+    "kcal": [
+     413.1,
+     0.05
+    ],
+    "lip": [
+     20.7,
+     0.05
+    ],
+    "sat": [
+     8.0,
+     0.05
+    ],
+    "gluc": [
+     48.6,
+     0.05
+    ],
+    "sucres": [
+     28.8,
+     0.05
+    ],
+    "fibres": [
+     0.0,
+     0.05
+    ],
+    "prot": [
+     6.0,
+     0.05
+    ],
+    "sel": [
+     0.4,
+     0.05
+    ]
+   }
+  },
+  {
+   "url": "https://www.pommedepain.fr/produit/cookie-caramel-cacahuetes/",
+   "nom": "Cookie Caramel Cacahuètes",
+   "cent": {
+    "kcal": [
+     436.8,
+     0.05
+    ],
+    "lip": [
+     19.0,
+     0.05
+    ],
+    "sat": [
+     8.0,
+     0.05
+    ],
+    "gluc": [
+     57.0,
+     0.05
+    ],
+    "sucres": [
+     33.0,
+     0.05
+    ],
+    "fibres": [
+     0.0,
+     0.05
+    ],
+    "prot": [
+     6.9,
+     0.05
+    ],
+    "sel": [
+     0.5,
+     0.05
+    ]
+   },
+   "produit": {
+    "kcal": [
+     393.1,
+     0.05
+    ],
+    "lip": [
+     17.1,
+     0.05
+    ],
+    "sat": [
+     7.2,
+     0.05
+    ],
+    "gluc": [
+     51.3,
+     0.05
+    ],
+    "sucres": [
+     29.7,
+     0.05
+    ],
+    "fibres": [
+     0.0,
+     0.05
+    ],
+    "prot": [
+     6.2,
+     0.05
+    ],
+    "sel": [
+     0.5,
+     0.05
+    ]
+   }
+  },
+  {
+   "url": "https://www.pommedepain.fr/produit/cookie-choco-pecan/",
+   "nom": "Cookie Choco Pécan",
+   "cent": {
+    "kcal": [
+     447.3,
+     0.05
+    ],
+    "lip": [
+     22.0,
+     0.05
+    ],
+    "sat": [
+     8.7,
+     0.05
+    ],
+    "gluc": [
+     55.0,
+     0.05
+    ],
+    "sucres": [
+     32.0,
+     0.05
+    ],
+    "fibres": [
+     0.0,
+     0.5
+    ],
+    "prot": [
+     5.5,
+     0.05
+    ],
+    "sel": [
+     0.6,
+     0.05
+    ]
+   },
+   "produit": {
+    "kcal": [
+     402.6,
+     0.05
+    ],
+    "lip": [
+     19.8,
+     0.05
+    ],
+    "sat": [
+     7.8,
+     0.05
+    ],
+    "gluc": [
+     49.5,
+     0.05
+    ],
+    "sucres": [
+     28.8,
+     0.05
+    ],
+    "fibres": [
+     0.0,
+     0.5
+    ],
+    "prot": [
+     5.0,
+     0.05
+    ],
+    "sel": [
+     0.6,
+     0.05
+    ]
+   }
+  },
+  {
+   "url": "https://www.pommedepain.fr/produit/cookie-gourmand-speculoos/",
+   "nom": "Cookie gourmand Spéculoos",
+   "cent": {
+    "kcal": [
+     458.3,
+     0.05
+    ],
+    "lip": [
+     21.6,
+     0.05
+    ],
+    "sat": [
+     7.9,
+     0.05
+    ],
+    "gluc": [
+     57.6,
+     0.05
+    ],
+    "sucres": [
+     33.7,
+     0.05
+    ],
+    "fibres": [
+     0.2,
+     0.05
+    ],
+    "prot": [
+     6.3,
+     0.05
+    ],
+    "sel": [
+     0.5,
+     0.05
+    ]
+   },
+   "produit": {
+    "kcal": [
+     504.2,
+     0.05
+    ],
+    "lip": [
+     23.8,
+     0.05
+    ],
+    "sat": [
+     8.7,
+     0.05
+    ],
+    "gluc": [
+     63.4,
+     0.05
+    ],
+    "sucres": [
+     37.1,
+     0.05
+    ],
+    "fibres": [
+     0.2,
+     0.05
+    ],
+    "prot": [
+     6.9,
+     0.05
+    ],
+    "sel": [
+     0.6,
+     0.05
+    ]
+   }
+  },
+  {
+   "url": "https://www.pommedepain.fr/produit/croissant-comte-aop/",
+   "nom": "Croissant Comté",
+   "cent": {
+    "kcal": [
+     377.3,
+     0.05
+    ],
+    "lip": [
+     23.3,
+     0.05
+    ],
+    "sat": [
+     15.2,
+     0.05
+    ],
+    "gluc": [
+     29.6,
+     0.05
+    ],
+    "sucres": [
+     4.4,
+     0.05
+    ],
+    "fibres": [
+     1.8,
+     0.05
+    ],
+    "prot": [
+     11.8,
+     0.05
+    ],
+    "sel": [
+     1.7,
+     0.05
+    ]
+   },
+   "produit": {
+    "kcal": [
+     339.6,
+     0.05
+    ],
+    "lip": [
+     21.0,
+     0.5
+    ],
+    "sat": [
+     13.7,
+     0.05
+    ],
+    "gluc": [
+     26.6,
+     0.05
+    ],
+    "sucres": [
+     4.0,
+     0.5
+    ],
+    "fibres": [
+     1.6,
+     0.05
+    ],
+    "prot": [
+     10.6,
+     0.05
+    ],
+    "sel": [
+     1.5,
+     0.05
+    ]
+   }
+  },
+  {
+   "url": "https://www.pommedepain.fr/produit/croissant-jambon-comte/",
+   "nom": "Croissant Jambon Comté",
+   "cent": {
+    "kcal": [
+     330.3,
+     0.05
+    ],
+    "lip": [
+     19.7,
+     0.05
+    ],
+    "sat": [
+     12.7,
+     0.05
+    ],
+    "gluc": [
+     24.3,
+     0.05
+    ],
+    "sucres": [
+     3.7,
+     0.05
+    ],
+    "fibres": [
+     1.4,
+     0.05
+    ],
+    "prot": [
+     13.6,
+     0.05
+    ],
+    "sel": [
+     1.1,
+     0.05
+    ]
+   },
+   "produit": {
+    "kcal": [
+     3263.3,
+     0.05
+    ],
+    "lip": [
+     21.7,
+     0.05
+    ],
+    "sat": [
+     14.0,
+     0.5
+    ],
+    "gluc": [
+     26.7,
+     0.05
+    ],
+    "sucres": [
+     4.1,
+     0.05
+    ],
+    "fibres": [
+     1.5,
+     0.05
+    ],
+    "prot": [
+     15.0,
+     0.5
+    ],
+    "sel": [
+     1.2,
+     0.05
+    ]
+   }
+  },
+  {
+   "url": "https://www.pommedepain.fr/produit/croissant/",
+   "nom": "Croissant",
+   "cent": {
+    "kcal": [
+     359.0,
+     0.5
+    ],
+    "lip": [
+     18.0,
+     0.5
+    ],
+    "sat": [
+     12.0,
+     0.5
+    ],
+    "gluc": [
+     39.0,
+     0.5
+    ],
+    "sucres": [
+     5.8,
+     0.05
+    ],
+    "fibres": [
+     1.2,
+     0.05
+    ],
+    "prot": [
+     7.2,
+     0.05
+    ],
+    "sel": [
+     0.94,
+     0.005
+    ]
+   },
+   "produit": {
+    "kcal": [
+     215.0,
+     0.5
+    ],
+    "lip": [
+     11.4,
+     0.05
+    ],
+    "sat": [
+     7.2,
+     0.05
+    ],
+    "gluc": [
+     23.4,
+     0.05
+    ],
+    "sucres": [
+     3.48,
+     0.005
+    ],
+    "fibres": [
+     0.72,
+     0.005
+    ],
+    "prot": [
+     4.32,
+     0.005
+    ],
+    "sel": [
+     0.56,
+     0.005
+    ]
+   }
+  },
+  {
+   "url": "https://www.pommedepain.fr/produit/croque-monsieur/",
+   "nom": "Croque Monsieur",
+   "cent": {
+    "kcal": [
+     252.9,
+     0.05
+    ],
+    "lip": [
+     11.3,
+     0.05
+    ],
+    "sat": [
+     6.9,
+     0.05
+    ],
+    "gluc": [
+     24.3,
+     0.05
+    ],
+    "sucres": [
+     1.6,
+     0.05
+    ],
+    "fibres": [
+     0.3,
+     0.05
+    ],
+    "prot": [
+     12.8,
+     0.05
+    ],
+    "sel": [
+     1.1,
+     0.05
+    ]
+   },
+   "produit": {
+    "kcal": [
+     860.0,
+     0.5
+    ],
+    "lip": [
+     38.4,
+     0.05
+    ],
+    "sat": [
+     23.5,
+     0.05
+    ],
+    "gluc": [
+     82.6,
+     0.05
+    ],
+    "sucres": [
+     5.4,
+     0.05
+    ],
+    "fibres": [
+     1.0,
+     0.5
+    ],
+    "prot": [
+     43.5,
+     0.05
+    ],
+    "sel": [
+     3.67,
+     0.005
+    ]
+   }
+  },
+  {
+   "url": "https://www.pommedepain.fr/produit/delice-de-mangue/",
+   "nom": "Délice de mangue",
+   "cent": {
+    "kcal": [
+     192.0,
+     0.5
+    ],
+    "lip": [
+     10.8,
+     0.05
+    ],
+    "sat": [
+     6.6,
+     0.05
+    ],
+    "gluc": [
+     20.0,
+     0.5
+    ],
+    "sucres": [
+     13.3,
+     0.05
+    ],
+    "fibres": [
+     0.9,
+     0.05
+    ],
+    "prot": [
+     3.1,
+     0.05
+    ],
+    "sel": [
+     0.1,
+     0.05
+    ]
+   },
+   "produit": {
+    "kcal": [
+     268.8,
+     0.05
+    ],
+    "lip": [
+     15.1,
+     0.05
+    ],
+    "sat": [
+     9.2,
+     0.05
+    ],
+    "gluc": [
+     28.0,
+     0.5
+    ],
+    "sucres": [
+     18.6,
+     0.05
+    ],
+    "fibres": [
+     1.3,
+     0.05
+    ],
+    "prot": [
+     4.3,
+     0.05
+    ],
+    "sel": [
+     0.1,
+     0.05
+    ]
+   }
+  },
+  {
+   "url": "https://www.pommedepain.fr/produit/donut-citron/",
+   "nom": "Beignet chocolat noisette",
+   "cent": {
+    "kcal": [
+     398.6,
+     0.05
+    ],
+    "lip": [
+     20.0,
+     0.5
+    ],
+    "sat": [
+     2.8,
+     0.05
+    ],
+    "gluc": [
+     49.0,
+     0.5
+    ],
+    "sucres": [
+     21.0,
+     0.5
+    ],
+    "fibres": [
+     1.6,
+     0.05
+    ],
+    "prot": [
+     5.4,
+     0.05
+    ],
+    "sel": [
+     0.9,
+     0.05
+    ]
+   },
+   "produit": {
+    "kcal": [
+     518.2,
+     0.05
+    ],
+    "lip": [
+     26.0,
+     0.5
+    ],
+    "sat": [
+     3.6,
+     0.05
+    ],
+    "gluc": [
+     63.7,
+     0.05
+    ],
+    "sucres": [
+     27.3,
+     0.05
+    ],
+    "fibres": [
+     2.1,
+     0.05
+    ],
+    "prot": [
+     7.0,
+     0.5
+    ],
+    "sel": [
+     1.2,
+     0.05
+    ]
+   }
+  },
+  {
+   "url": "https://www.pommedepain.fr/produit/donut-pistache/",
+   "nom": "Donut Pistache",
+   "cent": {
+    "kcal": [
+     463.3,
+     0.05
+    ],
+    "lip": [
+     33.0,
+     0.05
+    ],
+    "sat": [
+     11.0,
+     0.05
+    ],
+    "gluc": [
+     40.0,
+     0.05
+    ],
+    "sucres": [
+     23.0,
+     0.05
+    ],
+    "fibres": [
+     1.9,
+     0.05
+    ],
+    "prot": [
+     7.6,
+     0.05
+    ],
+    "sel": [
+     1.1,
+     0.05
+    ]
+   },
+   "produit": {
+    "kcal": [
+     305.8,
+     0.05
+    ],
+    "lip": [
+     21.8,
+     0.05
+    ],
+    "sat": [
+     7.3,
+     0.05
+    ],
+    "gluc": [
+     26.4,
+     0.05
+    ],
+    "sucres": [
+     15.2,
+     0.05
+    ],
+    "fibres": [
+     1.3,
+     0.05
+    ],
+    "prot": [
+     5.0,
+     0.05
+    ],
+    "sel": [
+     0.7,
+     0.05
+    ]
+   }
+  },
+  {
+   "url": "https://www.pommedepain.fr/produit/donut-sucre/",
+   "nom": "Donut Sucre",
+   "cent": {
+    "kcal": [
+     439.0,
+     0.5
+    ],
+    "lip": [
+     26.0,
+     0.5
+    ],
+    "sat": [
+     12.0,
+     0.5
+    ],
+    "gluc": [
+     45.0,
+     0.5
+    ],
+    "sucres": [
+     15.0,
+     0.5
+    ],
+    "fibres": [
+     1.0,
+     0.5
+    ],
+    "prot": [
+     6.2,
+     0.05
+    ],
+    "sel": [
+     0.6,
+     0.05
+    ]
+   },
+   "produit": {
+    "kcal": [
+     286.0,
+     0.5
+    ],
+    "lip": [
+     16.9,
+     0.05
+    ],
+    "sat": [
+     7.8,
+     0.05
+    ],
+    "gluc": [
+     29.3,
+     0.05
+    ],
+    "sucres": [
+     9.8,
+     0.05
+    ],
+    "fibres": [
+     0.65,
+     0.005
+    ],
+    "prot": [
+     4.0,
+     0.5
+    ],
+    "sel": [
+     0.4,
+     0.05
+    ]
+   }
+  },
+  {
+   "url": "https://www.pommedepain.fr/produit/dwichboeuf/",
+   "nom": "D'wich bœuf",
+   "cent": {
+    "kcal": [
+     247.7,
+     0.05
+    ],
+    "lip": [
+     6.1,
+     0.05
+    ],
+    "sat": [
+     2.7,
+     0.05
+    ],
+    "gluc": [
+     17.1,
+     0.05
+    ],
+    "sucres": [
+     3.6,
+     0.05
+    ],
+    "fibres": [
+     0.5,
+     0.05
+    ],
+    "prot": [
+     5.7,
+     0.05
+    ],
+    "sel": [
+     1.4,
+     0.05
+    ]
+   },
+   "produit": {
+    "kcal": [
+     936.2,
+     0.05
+    ],
+    "lip": [
+     23.1,
+     0.05
+    ],
+    "sat": [
+     10.2,
+     0.05
+    ],
+    "gluc": [
+     64.6,
+     0.05
+    ],
+    "sucres": [
+     13.6,
+     0.05
+    ],
+    "fibres": [
+     1.9,
+     0.05
+    ],
+    "prot": [
+     21.5,
+     0.05
+    ],
+    "sel": [
+     5.3,
+     0.05
+    ]
+   }
+  },
+  {
+   "url": "https://www.pommedepain.fr/produit/dwichpoulet/",
+   "nom": "D'wich poulet",
+   "cent": {
+    "kcal": [
+     287.8,
+     0.05
+    ],
+    "lip": [
+     19.3,
+     0.05
+    ],
+    "sat": [
+     10.7,
+     0.05
+    ],
+    "gluc": [
+     19.1,
+     0.05
+    ],
+    "sucres": [
+     1.8,
+     0.05
+    ],
+    "fibres": [
+     7.8,
+     0.05
+    ],
+    "prot": [
+     8.8,
+     0.05
+    ],
+    "sel": [
+     1.1,
+     0.05
+    ]
+   },
+   "produit": {
+    "kcal": [
+     820.2,
+     0.05
+    ],
+    "lip": [
+     55.0,
+     0.5
+    ],
+    "sat": [
+     30.5,
+     0.05
+    ],
+    "gluc": [
+     54.4,
+     0.05
+    ],
+    "sucres": [
+     5.1,
+     0.05
+    ],
+    "fibres": [
+     22.2,
+     0.05
+    ],
+    "prot": [
+     25.1,
+     0.05
+    ],
+    "sel": [
+     3.1,
+     0.05
+    ]
+   }
+  },
+  {
+   "url": "https://www.pommedepain.fr/produit/espresso-noisette-de-lait/",
+   "nom": "Expresso Noisette De Lait",
+   "cent": null,
+   "produit": null
+  },
+  {
+   "url": "https://www.pommedepain.fr/produit/espresso/",
+   "nom": "Expresso",
+   "cent": null,
+   "produit": null
+  },
+  {
+   "url": "https://www.pommedepain.fr/produit/flan/",
+   "nom": "Flan",
+   "cent": {
+    "kcal": [
+     232.0,
+     0.5
+    ],
+    "lip": [
+     10.7,
+     0.05
+    ],
+    "sat": [
+     7.7,
+     0.05
+    ],
+    "gluc": [
+     28.5,
+     0.05
+    ],
+    "sucres": [
+     19.1,
+     0.05
+    ],
+    "fibres": [
+     1.4,
+     0.05
+    ],
+    "prot": [
+     4.6,
+     0.05
+    ],
+    "sel": [
+     0.22,
+     0.005
+    ]
+   },
+   "produit": {
+    "kcal": [
+     418.0,
+     0.5
+    ],
+    "lip": [
+     19.3,
+     0.05
+    ],
+    "sat": [
+     13.9,
+     0.05
+    ],
+    "gluc": [
+     51.3,
+     0.05
+    ],
+    "sucres": [
+     34.4,
+     0.05
+    ],
+    "fibres": [
+     2.5,
+     0.05
+    ],
+    "prot": [
+     8.3,
+     0.05
+    ],
+    "sel": [
+     0.4,
+     0.005
+    ]
+   }
+  },
+  {
+   "url": "https://www.pommedepain.fr/produit/formule-bagel-saumon-citronne/",
+   "nom": "Formule Bagel Saumon Citronne",
+   "cent": null,
+   "produit": null
+  },
+  {
+   "url": "https://www.pommedepain.fr/produit/formule-genereux/",
+   "nom": "Formule Généreux",
+   "cent": null,
+   "produit": null
+  },
+  {
+   "url": "https://www.pommedepain.fr/produit/formule-indien/",
+   "nom": "Formule Indien",
+   "cent": null,
+   "produit": null
+  },
+  {
+   "url": "https://www.pommedepain.fr/produit/formule-matin-sale-vitamine/",
+   "nom": "Formule Matin Sale Vitamine",
+   "cent": null,
+   "produit": null
+  },
+  {
+   "url": "https://www.pommedepain.fr/produit/formule-matin-sale/",
+   "nom": "Formule Matin Sale",
+   "cent": null,
+   "produit": null
+  },
+  {
+   "url": "https://www.pommedepain.fr/produit/formule-matin-sucre/",
+   "nom": "Formule Matin Sucre",
+   "cent": null,
+   "produit": null
+  },
+  {
+   "url": "https://www.pommedepain.fr/produit/fuze-tea-citron-vert-menthe-33cl/",
+   "nom": "Fuze Tea Citron Vert Menthe 33cl",
+   "cent": null,
+   "produit": null
+  },
+  {
+   "url": "https://www.pommedepain.fr/produit/fuze-tea-peche-intense-33cl/",
+   "nom": "Fuze Tea Pêche Intense 33cl",
+   "cent": null,
+   "produit": null
+  },
+  {
+   "url": "https://www.pommedepain.fr/produit/gaufre-sucre/",
+   "nom": "Gaufre Sucre",
+   "cent": {
+    "kcal": [
+     305.0,
+     0.5
+    ],
+    "lip": [
+     15.2,
+     0.05
+    ],
+    "sat": [
+     1.3,
+     0.05
+    ],
+    "gluc": [
+     37.1,
+     0.05
+    ],
+    "sucres": [
+     2.5,
+     0.05
+    ],
+    "fibres": [
+     2.0,
+     0.5
+    ],
+    "prot": [
+     6.1,
+     0.05
+    ],
+    "sel": [
+     3.6,
+     0.05
+    ]
+   },
+   "produit": {
+    "kcal": [
+     244.0,
+     0.5
+    ],
+    "lip": [
+     12.16,
+     0.005
+    ],
+    "sat": [
+     1.04,
+     0.005
+    ],
+    "gluc": [
+     29.68,
+     0.005
+    ],
+    "sucres": [
+     2.8,
+     0.005
+    ],
+    "fibres": [
+     1.6,
+     0.005
+    ],
+    "prot": [
+     4.88,
+     0.005
+    ],
+    "sel": [
+     2.91,
+     0.005
+    ]
+   }
+  },
+  {
+   "url": "https://www.pommedepain.fr/produit/genereux/",
+   "nom": "Généreux",
+   "cent": {
+    "kcal": [
+     237.7,
+     0.05
+    ],
+    "lip": [
+     8.8,
+     0.05
+    ],
+    "sat": [
+     3.2,
+     0.05
+    ],
+    "gluc": [
+     27.6,
+     0.05
+    ],
+    "sucres": [
+     2.2,
+     0.05
+    ],
+    "fibres": [
+     0.3,
+     0.05
+    ],
+    "prot": [
+     11.3,
+     0.05
+    ],
+    "sel": [
+     1.3,
+     0.05
+    ]
+   },
+   "produit": {
+    "kcal": [
+     641.8,
+     0.05
+    ],
+    "lip": [
+     23.8,
+     0.05
+    ],
+    "sat": [
+     8.6,
+     0.05
+    ],
+    "gluc": [
+     74.5,
+     0.05
+    ],
+    "sucres": [
+     5.9,
+     0.05
+    ],
+    "fibres": [
+     0.8,
+     0.05
+    ],
+    "prot": [
+     30.5,
+     0.05
+    ],
+    "sel": [
+     3.5,
+     0.05
+    ]
+   }
+  },
+  {
+   "url": "https://www.pommedepain.fr/produit/grilladin-burger-cheddar/",
+   "nom": "D'wich mozzarella",
+   "cent": {
+    "kcal": [
+     204.9,
+     0.05
+    ],
+    "lip": [
+     5.6,
+     0.05
+    ],
+    "sat": [
+     2.3,
+     0.05
+    ],
+    "gluc": [
+     22.6,
+     0.05
+    ],
+    "sucres": [
+     4.4,
+     0.05
+    ],
+    "fibres": [
+     0.4,
+     0.05
+    ],
+    "prot": [
+     3.9,
+     0.05
+    ],
+    "sel": [
+     1.1,
+     0.05
+    ]
+   },
+   "produit": {
+    "kcal": [
+     563.5,
+     0.05
+    ],
+    "lip": [
+     15.4,
+     0.05
+    ],
+    "sat": [
+     6.3,
+     0.05
+    ],
+    "gluc": [
+     62.2,
+     0.05
+    ],
+    "sucres": [
+     12.1,
+     0.05
+    ],
+    "fibres": [
+     1.1,
+     0.05
+    ],
+    "prot": [
+     10.7,
+     0.05
+    ],
+    "sel": [
+     3.0,
+     0.5
+    ]
+   }
+  },
+  {
+   "url": "https://www.pommedepain.fr/produit/grilladin-sauce-au-poivre/",
+   "nom": "Grilladin sauce au Poivre",
+   "cent": {
+    "kcal": [
+     267.7,
+     0.05
+    ],
+    "lip": [
+     14.1,
+     0.05
+    ],
+    "sat": [
+     5.6,
+     0.05
+    ],
+    "gluc": [
+     21.7,
+     0.05
+    ],
+    "sucres": [
+     2.2,
+     0.05
+    ],
+    "fibres": [
+     0.4,
+     0.05
+    ],
+    "prot": [
+     12.6,
+     0.05
+    ],
+    "sel": [
+     0.9,
+     0.05
+    ]
+   },
+   "produit": {
+    "kcal": [
+     776.4,
+     0.05
+    ],
+    "lip": [
+     40.9,
+     0.05
+    ],
+    "sat": [
+     16.2,
+     0.05
+    ],
+    "gluc": [
+     62.9,
+     0.05
+    ],
+    "sucres": [
+     6.4,
+     0.05
+    ],
+    "fibres": [
+     1.2,
+     0.05
+    ],
+    "prot": [
+     36.5,
+     0.05
+    ],
+    "sel": [
+     2.6,
+     0.005
+    ]
+   }
+  },
+  {
+   "url": "https://www.pommedepain.fr/produit/grilladin-sauce-bearnaise/",
+   "nom": "Grilladin sauce Béarnaise",
+   "cent": {
+    "kcal": [
+     297.9,
+     0.05
+    ],
+    "lip": [
+     17.8,
+     0.05
+    ],
+    "sat": [
+     5.8,
+     0.05
+    ],
+    "gluc": [
+     21.1,
+     0.05
+    ],
+    "sucres": [
+     2.1,
+     0.05
+    ],
+    "fibres": [
+     0.3,
+     0.05
+    ],
+    "prot": [
+     12.7,
+     0.05
+    ],
+    "sel": [
+     0.8,
+     0.05
+    ]
+   },
+   "produit": {
+    "kcal": [
+     863.8,
+     0.05
+    ],
+    "lip": [
+     51.6,
+     0.05
+    ],
+    "sat": [
+     16.8,
+     0.05
+    ],
+    "gluc": [
+     61.2,
+     0.05
+    ],
+    "sucres": [
+     6.1,
+     0.05
+    ],
+    "fibres": [
+     0.9,
+     0.05
+    ],
+    "prot": [
+     36.8,
+     0.05
+    ],
+    "sel": [
+     2.3,
+     0.005
+    ]
+   }
+  },
+  {
+   "url": "https://www.pommedepain.fr/produit/london/",
+   "nom": "London",
+   "cent": {
+    "kcal": [
+     281.2,
+     0.05
+    ],
+    "lip": [
+     15.4,
+     0.05
+    ],
+    "sat": [
+     6.2,
+     0.05
+    ],
+    "gluc": [
+     24.6,
+     0.05
+    ],
+    "sucres": [
+     3.9,
+     0.05
+    ],
+    "fibres": [
+     0.5,
+     0.05
+    ],
+    "prot": [
+     10.1,
+     0.05
+    ],
+    "sel": [
+     1.2,
+     0.05
+    ]
+   },
+   "produit": {
+    "kcal": [
+     773.3,
+     0.05
+    ],
+    "lip": [
+     42.5,
+     0.05
+    ],
+    "sat": [
+     17.0,
+     0.05
+    ],
+    "gluc": [
+     67.5,
+     0.05
+    ],
+    "sucres": [
+     10.7,
+     0.05
+    ],
+    "fibres": [
+     1.4,
+     0.05
+    ],
+    "prot": [
+     27.8,
+     0.05
+    ],
+    "sel": [
+     3.2,
+     0.05
+    ]
+   }
+  },
+  {
+   "url": "https://www.pommedepain.fr/produit/lot-de-2-madeleines/",
+   "nom": "Lot De 2 Madeleines",
+   "cent": null,
+   "produit": null
+  },
+  {
+   "url": "https://www.pommedepain.fr/produit/lot-de-3-viennoiseries/",
+   "nom": "Lot De 3 Viennoiseries",
+   "cent": null,
+   "produit": null
+  },
+  {
+   "url": "https://www.pommedepain.fr/produit/madeleine-coeur-chocolat-noisette-x2/",
+   "nom": "Madeleine Cœur Chocolat Noisette X2",
+   "cent": {
+    "kcal": [
+     467.0,
+     0.5
+    ],
+    "lip": [
+     26.0,
+     0.5
+    ],
+    "sat": [
+     6.6,
+     0.05
+    ],
+    "gluc": [
+     52.0,
+     0.5
+    ],
+    "sucres": [
+     33.0,
+     0.5
+    ],
+    "fibres": [
+     1.7,
+     0.05
+    ],
+    "prot": [
+     5.5,
+     0.05
+    ],
+    "sel": [
+     0.91,
+     0.005
+    ]
+   },
+   "produit": {
+    "kcal": [
+     261.0,
+     0.5
+    ],
+    "lip": [
+     14.6,
+     0.05
+    ],
+    "sat": [
+     3.7,
+     0.05
+    ],
+    "gluc": [
+     29.1,
+     0.05
+    ],
+    "sucres": [
+     18.5,
+     0.05
+    ],
+    "fibres": [
+     0.95,
+     0.005
+    ],
+    "prot": [
+     3.8,
+     0.05
+    ],
+    "sel": [
+     0.51,
+     0.005
+    ]
+   }
+  },
+  {
+   "url": "https://www.pommedepain.fr/produit/madeleines-x2/",
+   "nom": "Madeleines X2",
+   "cent": {
+    "kcal": [
+     445.0,
+     0.5
+    ],
+    "lip": [
+     25.0,
+     0.5
+    ],
+    "sat": [
+     16.0,
+     0.5
+    ],
+    "gluc": [
+     49.0,
+     0.5
+    ],
+    "sucres": [
+     26.0,
+     0.5
+    ],
+    "fibres": [
+     1.0,
+     0.5
+    ],
+    "prot": [
+     5.8,
+     0.05
+    ],
+    "sel": [
+     1.1,
+     0.05
+    ]
+   },
+   "produit": {
+    "kcal": [
+     200.0,
+     0.5
+    ],
+    "lip": [
+     11.3,
+     0.05
+    ],
+    "sat": [
+     7.2,
+     0.05
+    ],
+    "gluc": [
+     22.0,
+     0.5
+    ],
+    "sucres": [
+     11.7,
+     0.05
+    ],
+    "fibres": [
+     0.45,
+     0.005
+    ],
+    "prot": [
+     2.6,
+     0.05
+    ],
+    "sel": [
+     0.5,
+     0.05
+    ]
+   }
+  },
+  {
+   "url": "https://www.pommedepain.fr/produit/mini-comte/",
+   "nom": "Mini Comté",
+   "cent": {
+    "kcal": [
+     292.6,
+     0.05
+    ],
+    "lip": [
+     10.3,
+     0.05
+    ],
+    "sat": [
+     6.6,
+     0.05
+    ],
+    "gluc": [
+     37.3,
+     0.05
+    ],
+    "sucres": [
+     2.6,
+     0.05
+    ],
+    "fibres": [
+     0.0,
+     0.05
+    ],
+    "prot": [
+     11.7,
+     0.05
+    ],
+    "sel": [
+     1.1,
+     0.05
+    ]
+   },
+   "produit": {
+    "kcal": [
+     277.9,
+     0.05
+    ],
+    "lip": [
+     9.8,
+     0.05
+    ],
+    "sat": [
+     6.3,
+     0.05
+    ],
+    "gluc": [
+     35.4,
+     0.05
+    ],
+    "sucres": [
+     2.5,
+     0.05
+    ],
+    "fibres": [
+     0.0,
+     0.05
+    ],
+    "prot": [
+     11.1,
+     0.05
+    ],
+    "sel": [
+     1.0,
+     0.05
+    ]
+   }
+  },
+  {
+   "url": "https://www.pommedepain.fr/produit/mini-crudites-thon/",
+   "nom": "Mini Thon Crudités",
+   "cent": {
+    "kcal": [
+     199.0,
+     0.5
+    ],
+    "lip": [
+     1.0,
+     0.5
+    ],
+    "sat": [
+     0.2,
+     0.05
+    ],
+    "gluc": [
+     36.7,
+     0.05
+    ],
+    "sucres": [
+     2.9,
+     0.05
+    ],
+    "fibres": [
+     0.2,
+     0.05
+    ],
+    "prot": [
+     9.4,
+     0.05
+    ],
+    "sel": [
+     1.0,
+     0.5
+    ]
+   },
+   "produit": {
+    "kcal": [
+     397.91,
+     0.005
+    ],
+    "lip": [
+     2.06,
+     0.005
+    ],
+    "sat": [
+     0.45,
+     0.005
+    ],
+    "gluc": [
+     73.43,
+     0.005
+    ],
+    "sucres": [
+     5.78,
+     0.005
+    ],
+    "fibres": [
+     0.41,
+     0.005
+    ],
+    "prot": [
+     18.73,
+     0.005
+    ],
+    "sel": [
+     2.02,
+     0.005
+    ]
+   }
+  },
+  {
+   "url": "https://www.pommedepain.fr/produit/mini-genereux/",
+   "nom": "Mini Généreux",
+   "cent": {
+    "kcal": [
+     237.7,
+     0.05
+    ],
+    "lip": [
+     8.8,
+     0.05
+    ],
+    "sat": [
+     3.2,
+     0.05
+    ],
+    "gluc": [
+     27.96,
+     0.005
+    ],
+    "sucres": [
+     2.2,
+     0.05
+    ],
+    "fibres": [
+     0.3,
+     0.05
+    ],
+    "prot": [
+     11.3,
+     0.05
+    ],
+    "sel": [
+     1.3,
+     0.05
+    ]
+   },
+   "produit": {
+    "kcal": [
+     320.9,
+     0.05
+    ],
+    "lip": [
+     11.9,
+     0.05
+    ],
+    "sat": [
+     4.3,
+     0.05
+    ],
+    "gluc": [
+     37.3,
+     0.05
+    ],
+    "sucres": [
+     3.0,
+     0.05
+    ],
+    "fibres": [
+     0.4,
+     0.05
+    ],
+    "prot": [
+     15.3,
+     0.05
+    ],
+    "sel": [
+     1.8,
+     0.05
+    ]
+   }
+  },
+  {
+   "url": "https://www.pommedepain.fr/produit/mini-parisien/",
+   "nom": "Mini Parisien",
+   "cent": {
+    "kcal": [
+     235.1,
+     0.05
+    ],
+    "lip": [
+     5.0,
+     0.5
+    ],
+    "sat": [
+     3.0,
+     0.5
+    ],
+    "gluc": [
+     36.8,
+     0.05
+    ],
+    "sucres": [
+     2.5,
+     0.05
+    ],
+    "fibres": [
+     0.0,
+     0.5
+    ],
+    "prot": [
+     9.5,
+     0.05
+    ],
+    "sel": [
+     1.3,
+     0.05
+    ]
+   },
+   "produit": {
+    "kcal": [
+     235.1,
+     0.05
+    ],
+    "lip": [
+     5.0,
+     0.5
+    ],
+    "sat": [
+     3.0,
+     0.5
+    ],
+    "gluc": [
+     36.8,
+     0.05
+    ],
+    "sucres": [
+     2.5,
+     0.05
+    ],
+    "fibres": [
+     0.0,
+     0.5
+    ],
+    "prot": [
+     9.5,
+     0.05
+    ],
+    "sel": [
+     1.3,
+     0.05
+    ]
+   }
+  },
+  {
+   "url": "https://www.pommedepain.fr/produit/mini-ruban-bleu/",
+   "nom": "Mini Ruban Bleu",
+   "cent": null,
+   "produit": null
+  },
+  {
+   "url": "https://www.pommedepain.fr/produit/mini-villageois/",
+   "nom": "Mini Villageois",
+   "cent": {
+    "kcal": [
+     171.8,
+     0.05
+    ],
+    "lip": [
+     1.7,
+     0.05
+    ],
+    "sat": [
+     0.4,
+     0.05
+    ],
+    "gluc": [
+     29.3,
+     0.05
+    ],
+    "sucres": [
+     2.8,
+     0.05
+    ],
+    "fibres": [
+     0.3,
+     0.05
+    ],
+    "prot": [
+     8.7,
+     0.05
+    ],
+    "sel": [
+     0.9,
+     0.05
+    ]
+   },
+   "produit": {
+    "kcal": [
+     223.34,
+     0.005
+    ],
+    "lip": [
+     2.19,
+     0.005
+    ],
+    "sat": [
+     0.51,
+     0.005
+    ],
+    "gluc": [
+     38.08,
+     0.005
+    ],
+    "sucres": [
+     3.67,
+     0.005
+    ],
+    "fibres": [
+     0.41,
+     0.005
+    ],
+    "prot": [
+     11.29,
+     0.005
+    ],
+    "sel": [
+     1.13,
+     0.005
+    ]
+   }
+  },
+  {
+   "url": "https://www.pommedepain.fr/produit/minute-maid-orange-33cl/",
+   "nom": "Minute Maid Orange 33cl",
+   "cent": null,
+   "produit": null
+  },
+  {
+   "url": "https://www.pommedepain.fr/produit/minute-maid-pomme-33cl/",
+   "nom": "Minute Maid Pomme 33cl",
+   "cent": null,
+   "produit": null
+  },
+  {
+   "url": "https://www.pommedepain.fr/produit/moelleux-au-chocolat/",
+   "nom": "Moelleux au chocolat",
+   "cent": {
+    "kcal": [
+     365.4,
+     0.05
+    ],
+    "lip": [
+     24.0,
+     0.05
+    ],
+    "sat": [
+     14.8,
+     0.05
+    ],
+    "gluc": [
+     27.0,
+     0.05
+    ],
+    "sucres": [
+     25.0,
+     0.05
+    ],
+    "fibres": [
+     2.2,
+     0.05
+    ],
+    "prot": [
+     8.8,
+     0.05
+    ],
+    "sel": [
+     0.2,
+     0.05
+    ]
+   },
+   "produit": {
+    "kcal": [
+     365.4,
+     0.05
+    ],
+    "lip": [
+     24.0,
+     0.05
+    ],
+    "sat": [
+     14.8,
+     0.05
+    ],
+    "gluc": [
+     27.0,
+     0.05
+    ],
+    "sucres": [
+     25.0,
+     0.05
+    ],
+    "fibres": [
+     2.2,
+     0.05
+    ],
+    "prot": [
+     8.8,
+     0.05
+    ],
+    "sel": [
+     0.2,
+     0.05
+    ]
+   }
+  },
+  {
+   "url": "https://www.pommedepain.fr/produit/oasis-pomme-cassis-framboise-33cl/",
+   "nom": "Oasis Pomme Cassis Framboise 33cl",
+   "cent": null,
+   "produit": null
+  },
+  {
+   "url": "https://www.pommedepain.fr/produit/oasis-tropical-33cl/",
+   "nom": "Oasis Tropical 33cl",
+   "cent": null,
+   "produit": null
+  },
+  {
+   "url": "https://www.pommedepain.fr/produit/orange-pressee-20cl/",
+   "nom": "Orange Pressée 20cl",
+   "cent": null,
+   "produit": null
+  },
+  {
+   "url": "https://www.pommedepain.fr/produit/orange-pressee-40cl/",
+   "nom": "Orange Pressée 40cl",
+   "cent": null,
+   "produit": null
+  },
+  {
+   "url": "https://www.pommedepain.fr/produit/orangina-33cl/",
+   "nom": "Orangina 33cl",
+   "cent": null,
+   "produit": null
+  },
+  {
+   "url": "https://www.pommedepain.fr/produit/pain-au-chocolat/",
+   "nom": "Pain Au Chocolat",
+   "cent": {
+    "kcal": [
+     370.0,
+     0.5
+    ],
+    "lip": [
+     21.0,
+     0.5
+    ],
+    "sat": [
+     15.0,
+     0.5
+    ],
+    "gluc": [
+     37.0,
+     0.5
+    ],
+    "sucres": [
+     9.0,
+     0.5
+    ],
+    "fibres": [
+     1.6,
+     0.05
+    ],
+    "prot": [
+     7.0,
+     0.5
+    ],
+    "sel": [
+     0.86,
+     0.005
+    ]
+   },
+   "produit": {
+    "kcal": [
+     259.0,
+     0.5
+    ],
+    "lip": [
+     14.7,
+     0.05
+    ],
+    "sat": [
+     10.5,
+     0.05
+    ],
+    "gluc": [
+     25.9,
+     0.05
+    ],
+    "sucres": [
+     6.3,
+     0.05
+    ],
+    "fibres": [
+     1.12,
+     0.005
+    ],
+    "prot": [
+     4.9,
+     0.05
+    ],
+    "sel": [
+     0.6,
+     0.05
+    ]
+   }
+  },
+  {
+   "url": "https://www.pommedepain.fr/produit/pain-aux-raisins/",
+   "nom": "Pain Aux Raisins",
+   "cent": {
+    "kcal": [
+     294.0,
+     0.5
+    ],
+    "lip": [
+     11.9,
+     0.05
+    ],
+    "sat": [
+     8.1,
+     0.05
+    ],
+    "gluc": [
+     41.0,
+     0.5
+    ],
+    "sucres": [
+     20.8,
+     0.05
+    ],
+    "fibres": [
+     1.9,
+     0.05
+    ],
+    "prot": [
+     4.6,
+     0.05
+    ],
+    "sel": [
+     0.8,
+     0.05
+    ]
+   },
+   "produit": {
+    "kcal": [
+     353.0,
+     0.5
+    ],
+    "lip": [
+     14.3,
+     0.05
+    ],
+    "sat": [
+     9.68,
+     0.005
+    ],
+    "gluc": [
+     49.2,
+     0.05
+    ],
+    "sucres": [
+     25.0,
+     0.5
+    ],
+    "fibres": [
+     2.31,
+     0.005
+    ],
+    "prot": [
+     5.5,
+     0.05
+    ],
+    "sel": [
+     0.98,
+     0.005
+    ]
+   }
+  },
+  {
+   "url": "https://www.pommedepain.fr/produit/parisien/",
+   "nom": "Parisien",
+   "cent": {
+    "kcal": [
+     236.4,
+     0.05
+    ],
+    "lip": [
+     5.1,
+     0.05
+    ],
+    "sat": [
+     3.0,
+     0.5
+    ],
+    "gluc": [
+     36.7,
+     0.05
+    ],
+    "sucres": [
+     2.5,
+     0.05
+    ],
+    "fibres": [
+     0.0,
+     0.5
+    ],
+    "prot": [
+     9.8,
+     0.05
+    ],
+    "sel": [
+     1.3,
+     0.05
+    ]
+   },
+   "produit": {
+    "kcal": [
+     472.7,
+     0.05
+    ],
+    "lip": [
+     10.2,
+     0.05
+    ],
+    "sat": [
+     6.0,
+     0.5
+    ],
+    "gluc": [
+     73.4,
+     0.05
+    ],
+    "sucres": [
+     5.0,
+     0.5
+    ],
+    "fibres": [
+     0.0,
+     0.5
+    ],
+    "prot": [
+     19.6,
+     0.05
+    ],
+    "sel": [
+     2.6,
+     0.05
+    ]
+   }
+  },
+  {
+   "url": "https://www.pommedepain.fr/produit/pates-a-la-tomate/",
+   "nom": "Pâtes à la tomate",
+   "cent": {
+    "kcal": [
+     153.8,
+     0.05
+    ],
+    "lip": [
+     2.8,
+     0.05
+    ],
+    "sat": [
+     0.4,
+     0.05
+    ],
+    "gluc": [
+     26.6,
+     0.05
+    ],
+    "sucres": [
+     6.3,
+     0.05
+    ],
+    "fibres": [
+     0.5,
+     0.05
+    ],
+    "prot": [
+     5.0,
+     0.5
+    ],
+    "sel": [
+     1.1,
+     0.05
+    ]
+   },
+   "produit": {
+    "kcal": [
+     652.2,
+     0.05
+    ],
+    "lip": [
+     11.9,
+     0.05
+    ],
+    "sat": [
+     1.7,
+     0.05
+    ],
+    "gluc": [
+     112.8,
+     0.05
+    ],
+    "sucres": [
+     26.7,
+     0.05
+    ],
+    "fibres": [
+     2.1,
+     0.05
+    ],
+    "prot": [
+     21.2,
+     0.05
+    ],
+    "sel": [
+     4.7,
+     0.05
+    ]
+   }
+  },
+  {
+   "url": "https://www.pommedepain.fr/produit/potatoes/",
+   "nom": "Potatoes",
+   "cent": {
+    "kcal": [
+     135.75,
+     0.005
+    ],
+    "lip": [
+     4.0,
+     0.5
+    ],
+    "sat": [
+     0.4,
+     0.05
+    ],
+    "gluc": [
+     21.0,
+     0.5
+    ],
+    "sucres": [
+     0.5,
+     0.05
+    ],
+    "fibres": [
+     2.9,
+     0.05
+    ],
+    "prot": [
+     2.5,
+     0.05
+    ],
+    "sel": [
+     0.6,
+     0.05
+    ]
+   },
+   "produit": {
+    "kcal": [
+     190.05,
+     0.005
+    ],
+    "lip": [
+     5.6,
+     0.005
+    ],
+    "sat": [
+     0.56,
+     0.005
+    ],
+    "gluc": [
+     29.4,
+     0.005
+    ],
+    "sucres": [
+     0.7,
+     0.005
+    ],
+    "fibres": [
+     4.06,
+     0.005
+    ],
+    "prot": [
+     3.5,
+     0.005
+    ],
+    "sel": [
+     0.84,
+     0.005
+    ]
+   }
+  },
+  {
+   "url": "https://www.pommedepain.fr/produit/ruban-bleu/",
+   "nom": "Ruban Bleu",
+   "cent": {
+    "kcal": [
+     262.0,
+     0.5
+    ],
+    "lip": [
+     8.8,
+     0.05
+    ],
+    "sat": [
+     5.5,
+     0.05
+    ],
+    "gluc": [
+     31.7,
+     0.05
+    ],
+    "sucres": [
+     2.2,
+     0.05
+    ],
+    "fibres": [
+     0.0,
+     0.5
+    ],
+    "prot": [
+     13.2,
+     0.05
+    ],
+    "sel": [
+     1.2,
+     0.05
+    ]
+   },
+   "produit": {
+    "kcal": [
+     602.5,
+     0.05
+    ],
+    "lip": [
+     20.2,
+     0.05
+    ],
+    "sat": [
+     12.7,
+     0.05
+    ],
+    "gluc": [
+     72.9,
+     0.05
+    ],
+    "sucres": [
+     5.1,
+     0.05
+    ],
+    "fibres": [
+     0.0,
+     0.5
+    ],
+    "prot": [
+     30.4,
+     0.05
+    ],
+    "sel": [
+     2.8,
+     0.05
+    ]
+   }
+  },
+  {
+   "url": "https://www.pommedepain.fr/produit/salade-caesar/",
+   "nom": "Salade Croquante César",
+   "cent": {
+    "kcal": [
+     114.4,
+     0.05
+    ],
+    "lip": [
+     4.5,
+     0.05
+    ],
+    "sat": [
+     0.5,
+     0.05
+    ],
+    "gluc": [
+     12.4,
+     0.05
+    ],
+    "sucres": [
+     2.9,
+     0.05
+    ],
+    "fibres": [
+     1.1,
+     0.05
+    ],
+    "prot": [
+     7.8,
+     0.05
+    ],
+    "sel": [
+     0.7,
+     0.05
+    ]
+   },
+   "produit": {
+    "kcal": [
+     423.3,
+     0.05
+    ],
+    "lip": [
+     16.7,
+     0.05
+    ],
+    "sat": [
+     1.9,
+     0.05
+    ],
+    "gluc": [
+     45.9,
+     0.05
+    ],
+    "sucres": [
+     10.7,
+     0.05
+    ],
+    "fibres": [
+     4.1,
+     0.05
+    ],
+    "prot": [
+     25.72,
+     0.005
+    ],
+    "sel": [
+     2.6,
+     0.05
+    ]
+   }
+  },
+  {
+   "url": "https://www.pommedepain.fr/produit/salade-estivale/",
+   "nom": "Salade Estivale",
+   "cent": {
+    "kcal": [
+     162.4,
+     0.05
+    ],
+    "lip": [
+     7.9,
+     0.05
+    ],
+    "sat": [
+     3.0,
+     0.5
+    ],
+    "gluc": [
+     14.8,
+     0.05
+    ],
+    "sucres": [
+     1.6,
+     0.05
+    ],
+    "fibres": [
+     0.4,
+     0.05
+    ],
+    "prot": [
+     6.9,
+     0.05
+    ],
+    "sel": [
+     0.6,
+     0.05
+    ]
+   },
+   "produit": {
+    "kcal": [
+     474.2,
+     0.05
+    ],
+    "lip": [
+     23.1,
+     0.05
+    ],
+    "sat": [
+     8.8,
+     0.05
+    ],
+    "gluc": [
+     43.2,
+     0.05
+    ],
+    "sucres": [
+     4.7,
+     0.05
+    ],
+    "fibres": [
+     1.2,
+     0.05
+    ],
+    "prot": [
+     20.1,
+     0.05
+    ],
+    "sel": [
+     1.8,
+     0.05
+    ]
+   }
+  },
+  {
+   "url": "https://www.pommedepain.fr/produit/schweppes-agrumes-33cl/",
+   "nom": "Schweppes Agrumes 33cl",
+   "cent": null,
+   "produit": null
+  },
+  {
+   "url": "https://www.pommedepain.fr/produit/sprite-33cl/",
+   "nom": "Sprite 33cl",
+   "cent": null,
+   "produit": null
+  },
+  {
+   "url": "https://www.pommedepain.fr/produit/tartelette-aux-framboises/",
+   "nom": "Tartelette aux Framboises",
+   "cent": {
+    "kcal": [
+     259.0,
+     0.5
+    ],
+    "lip": [
+     12.6,
+     0.05
+    ],
+    "sat": [
+     6.9,
+     0.05
+    ],
+    "gluc": [
+     30.7,
+     0.05
+    ],
+    "sucres": [
+     16.2,
+     0.05
+    ],
+    "fibres": [
+     3.7,
+     0.05
+    ],
+    "prot": [
+     4.4,
+     0.05
+    ],
+    "sel": [
+     0.0,
+     0.5
+    ]
+   },
+   "produit": {
+    "kcal": [
+     321.0,
+     0.5
+    ],
+    "lip": [
+     15.6,
+     0.05
+    ],
+    "sat": [
+     8.6,
+     0.05
+    ],
+    "gluc": [
+     38.0,
+     0.5
+    ],
+    "sucres": [
+     20.1,
+     0.05
+    ],
+    "fibres": [
+     4.6,
+     0.05
+    ],
+    "prot": [
+     5.5,
+     0.05
+    ],
+    "sel": [
+     0.04,
+     0.005
+    ]
+   }
+  },
+  {
+   "url": "https://www.pommedepain.fr/produit/tartelette-chocolat-au-lait-et-speculoos/",
+   "nom": "Tartelette Chocolat au lait & Spéculoos",
+   "cent": {
+    "kcal": [
+     445.2,
+     0.05
+    ],
+    "lip": [
+     26.5,
+     0.05
+    ],
+    "sat": [
+     15.1,
+     0.05
+    ],
+    "gluc": [
+     44.5,
+     0.05
+    ],
+    "sucres": [
+     27.0,
+     0.05
+    ],
+    "fibres": [
+     1.7,
+     0.05
+    ],
+    "prot": [
+     6.6,
+     0.05
+    ],
+    "sel": [
+     0.1,
+     0.05
+    ]
+   },
+   "produit": {
+    "kcal": [
+     476.4,
+     0.05
+    ],
+    "lip": [
+     28.4,
+     0.05
+    ],
+    "sat": [
+     16.2,
+     0.05
+    ],
+    "gluc": [
+     47.6,
+     0.05
+    ],
+    "sucres": [
+     28.9,
+     0.05
+    ],
+    "fibres": [
+     1.8,
+     0.05
+    ],
+    "prot": [
+     7.1,
+     0.05
+    ],
+    "sel": [
+     0.1,
+     0.05
+    ]
+   }
+  },
+  {
+   "url": "https://www.pommedepain.fr/produit/tartelette-citron-meringuee/",
+   "nom": "Tartelette Citron Meringuée",
+   "cent": {
+    "kcal": [
+     347.0,
+     0.5
+    ],
+    "lip": [
+     13.0,
+     0.5
+    ],
+    "sat": [
+     8.4,
+     0.05
+    ],
+    "gluc": [
+     52.0,
+     0.5
+    ],
+    "sucres": [
+     36.0,
+     0.5
+    ],
+    "fibres": [
+     1.0,
+     0.5
+    ],
+    "prot": [
+     4.6,
+     0.05
+    ],
+    "sel": [
+     0.2,
+     0.05
+    ]
+   },
+   "produit": {
+    "kcal": [
+     365.0,
+     0.5
+    ],
+    "lip": [
+     16.9,
+     0.05
+    ],
+    "sat": [
+     10.9,
+     0.05
+    ],
+    "gluc": [
+     67.6,
+     0.05
+    ],
+    "sucres": [
+     46.8,
+     0.05
+    ],
+    "fibres": [
+     1.3,
+     0.05
+    ],
+    "prot": [
+     5.98,
+     0.005
+    ],
+    "sel": [
+     0.26,
+     0.005
+    ]
+   }
+  },
+  {
+   "url": "https://www.pommedepain.fr/produit/tartelette-fraises/",
+   "nom": "Tartelette Fraises",
+   "cent": {
+    "kcal": [
+     254.6,
+     0.05
+    ],
+    "lip": [
+     12.2,
+     0.05
+    ],
+    "sat": [
+     6.5,
+     0.05
+    ],
+    "gluc": [
+     31.6,
+     0.05
+    ],
+    "sucres": [
+     18.3,
+     0.05
+    ],
+    "fibres": [
+     1.9,
+     0.05
+    ],
+    "prot": [
+     4.1,
+     0.05
+    ],
+    "sel": [
+     0.0,
+     0.05
+    ]
+   },
+   "produit": {
+    "kcal": [
+     356.4,
+     0.05
+    ],
+    "lip": [
+     17.1,
+     0.05
+    ],
+    "sat": [
+     9.1,
+     0.05
+    ],
+    "gluc": [
+     44.2,
+     0.05
+    ],
+    "sucres": [
+     25.6,
+     0.05
+    ],
+    "fibres": [
+     2.7,
+     0.05
+    ],
+    "prot": [
+     5.7,
+     0.05
+    ],
+    "sel": [
+     0.0,
+     0.05
+    ]
+   }
+  },
+  {
+   "url": "https://www.pommedepain.fr/produit/tartelette-pomme-et-caramel/",
+   "nom": "Tartelette Pommes Caramel",
+   "cent": {
+    "kcal": [
+     253.0,
+     0.5
+    ],
+    "lip": [
+     10.9,
+     0.05
+    ],
+    "sat": [
+     5.8,
+     0.05
+    ],
+    "gluc": [
+     34.4,
+     0.05
+    ],
+    "sucres": [
+     21.7,
+     0.05
+    ],
+    "fibres": [
+     2.0,
+     0.5
+    ],
+    "prot": [
+     3.6,
+     0.05
+    ],
+    "sel": [
+     0.1,
+     0.05
+    ]
+   },
+   "produit": {
+    "kcal": [
+     365.0,
+     0.5
+    ],
+    "lip": [
+     15.7,
+     0.05
+    ],
+    "sat": [
+     8.4,
+     0.05
+    ],
+    "gluc": [
+     49.6,
+     0.05
+    ],
+    "sucres": [
+     31.2,
+     0.05
+    ],
+    "fibres": [
+     2.9,
+     0.05
+    ],
+    "prot": [
+     5.2,
+     0.05
+    ],
+    "sel": [
+     0.14,
+     0.005
+    ]
+   }
+  },
+  {
+   "url": "https://www.pommedepain.fr/produit/tartines-beurrees-et-confiture/",
+   "nom": "Tartines Beurrées et Confiture",
+   "cent": {
+    "kcal": [
+     264.0,
+     0.5
+    ],
+    "lip": [
+     5.2,
+     0.05
+    ],
+    "sat": [
+     3.3,
+     0.05
+    ],
+    "gluc": [
+     46.9,
+     0.05
+    ],
+    "sucres": [
+     9.5,
+     0.05
+    ],
+    "fibres": [
+     0.1,
+     0.05
+    ],
+    "prot": [
+     6.1,
+     0.05
+    ],
+    "sel": [
+     1.0,
+     0.05
+    ]
+   },
+   "produit": {
+    "kcal": [
+     449.0,
+     0.5
+    ],
+    "lip": [
+     8.8,
+     0.005
+    ],
+    "sat": [
+     5.6,
+     0.05
+    ],
+    "gluc": [
+     79.75,
+     0.005
+    ],
+    "sucres": [
+     16.22,
+     0.005
+    ],
+    "fibres": [
+     0.22,
+     0.005
+    ],
+    "prot": [
+     10.37,
+     0.005
+    ],
+    "sel": [
+     1.69,
+     0.005
+    ]
+   }
+  },
+  {
+   "url": "https://www.pommedepain.fr/produit/tartines-beurrees/",
+   "nom": "Tartines Beurrées",
+   "cent": {
+    "kcal": [
+     267.0,
+     0.5
+    ],
+    "lip": [
+     5.9,
+     0.05
+    ],
+    "sat": [
+     3.7,
+     0.05
+    ],
+    "gluc": [
+     45.3,
+     0.05
+    ],
+    "sucres": [
+     2.9,
+     0.05
+    ],
+    "fibres": [
+     0.0,
+     0.5
+    ],
+    "prot": [
+     6.8,
+     0.05
+    ],
+    "sel": [
+     1.1,
+     0.05
+    ]
+   },
+   "produit": {
+    "kcal": [
+     400.0,
+     0.5
+    ],
+    "lip": [
+     8.78,
+     0.005
+    ],
+    "sat": [
+     5.6,
+     0.05
+    ],
+    "gluc": [
+     67.95,
+     0.005
+    ],
+    "sucres": [
+     4.42,
+     0.005
+    ],
+    "fibres": [
+     0.0,
+     0.5
+    ],
+    "prot": [
+     10.27,
+     0.005
+    ],
+    "sel": [
+     1.69,
+     0.005
+    ]
+   }
+  },
+  {
+   "url": "https://www.pommedepain.fr/produit/tartines-nutella/",
+   "nom": "Tartines Nutella®",
+   "cent": {
+    "kcal": [
+     306.0,
+     0.5
+    ],
+    "lip": [
+     6.4,
+     0.05
+    ],
+    "sat": [
+     2.2,
+     0.05
+    ],
+    "gluc": [
+     52.6,
+     0.05
+    ],
+    "sucres": [
+     13.4,
+     0.05
+    ],
+    "fibres": [
+     0.0,
+     0.5
+    ],
+    "prot": [
+     7.5,
+     0.05
+    ],
+    "sel": [
+     1.0,
+     0.05
+    ]
+   },
+   "produit": {
+    "kcal": [
+     489.0,
+     0.5
+    ],
+    "lip": [
+     10.26,
+     0.005
+    ],
+    "sat": [
+     3.5,
+     0.05
+    ],
+    "gluc": [
+     84.23,
+     0.005
+    ],
+    "sucres": [
+     21.46,
+     0.005
+    ],
+    "fibres": [
+     0.0,
+     0.5
+    ],
+    "prot": [
+     12.07,
+     0.005
+    ],
+    "sel": [
+     1.61,
+     0.005
+    ]
+   }
+  },
+  {
+   "url": "https://www.pommedepain.fr/produit/the-glace-peche-40cl/",
+   "nom": "Thé Glacé Pêche 40cl",
+   "cent": null,
+   "produit": null
+  },
+  {
+   "url": "https://www.pommedepain.fr/produit/the/",
+   "nom": "Thé",
+   "cent": null,
+   "produit": null
+  },
+  {
+   "url": "https://www.pommedepain.fr/produit/thon-crudites/",
+   "nom": "Thon Crudités",
+   "cent": null,
+   "produit": null
+  },
+  {
+   "url": "https://www.pommedepain.fr/produit/torsade-au-chocolat/",
+   "nom": "Torsade Au Chocolat",
+   "cent": {
+    "kcal": [
+     302.0,
+     0.5
+    ],
+    "lip": [
+     14.0,
+     0.5
+    ],
+    "sat": [
+     8.8,
+     0.05
+    ],
+    "gluc": [
+     36.0,
+     0.5
+    ],
+    "sucres": [
+     16.0,
+     0.5
+    ],
+    "fibres": [
+     2.6,
+     0.05
+    ],
+    "prot": [
+     6.0,
+     0.5
+    ],
+    "sel": [
+     0.6,
+     0.05
+    ]
+   },
+   "produit": {
+    "kcal": [
+     181.1,
+     0.05
+    ],
+    "lip": [
+     8.4,
+     0.05
+    ],
+    "sat": [
+     5.28,
+     0.005
+    ],
+    "gluc": [
+     21.6,
+     0.05
+    ],
+    "sucres": [
+     9.6,
+     0.05
+    ],
+    "fibres": [
+     1.56,
+     0.005
+    ],
+    "prot": [
+     3.6,
+     0.05
+    ],
+    "sel": [
+     0.36,
+     0.005
+    ]
+   }
+  },
+  {
+   "url": "https://www.pommedepain.fr/produit/villageois/",
+   "nom": "Villageois",
+   "cent": {
+    "kcal": [
+     263.2,
+     0.05
+    ],
+    "lip": [
+     8.2,
+     0.05
+    ],
+    "sat": [
+     2.8,
+     0.05
+    ],
+    "gluc": [
+     28.2,
+     0.05
+    ],
+    "sucres": [
+     2.3,
+     0.05
+    ],
+    "fibres": [
+     0.3,
+     0.05
+    ],
+    "prot": [
+     10.9,
+     0.05
+    ],
+    "sel": [
+     1.3,
+     0.05
+    ]
+   },
+   "produit": {
+    "kcal": [
+     684.4,
+     0.05
+    ],
+    "lip": [
+     21.3,
+     0.05
+    ],
+    "sat": [
+     7.3,
+     0.05
+    ],
+    "gluc": [
+     73.3,
+     0.05
+    ],
+    "sucres": [
+     6.0,
+     0.05
+    ],
+    "fibres": [
+     0.8,
+     0.05
+    ],
+    "prot": [
+     28.3,
+     0.05
+    ],
+    "sel": [
+     3.4,
+     0.05
+    ]
+   }
+  },
+  {
+   "url": "https://www.pommedepain.fr/produit/volvic-50cl/",
+   "nom": "Volvic 50cl",
+   "cent": null,
+   "produit": null
+  }
+ ]
+}

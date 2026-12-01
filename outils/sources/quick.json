@@ -1,0 +1,1415 @@
+[
+ {
+  "nom": "Méga Giant",
+  "cat": "burger",
+  "kcal": 859,
+  "prot": 46.0,
+  "gluc": 38.0,
+  "lip": 58.0,
+  "poids": 291
+ },
+ {
+  "nom": "Suprême bacon - bacon de poulet",
+  "cat": "burger",
+  "kcal": 882,
+  "prot": 41.0,
+  "gluc": 53.0,
+  "lip": 52.0,
+  "poids": 283
+ },
+ {
+  "nom": "Suprême classiQ",
+  "cat": "burger",
+  "kcal": 795,
+  "prot": 42.0,
+  "gluc": 48.0,
+  "lip": 51.0,
+  "poids": 297
+ },
+ {
+  "nom": "Suprême Spicy Chicken",
+  "cat": "burger",
+  "kcal": 758,
+  "prot": 31.0,
+  "gluc": 71.0,
+  "lip": 38.0,
+  "poids": 297
+ },
+ {
+  "nom": "Giant Max",
+  "cat": "burger",
+  "kcal": 657,
+  "prot": 28.0,
+  "gluc": 38.0,
+  "lip": 43.0,
+  "poids": 215
+ },
+ {
+  "nom": "Giant Max Chicken",
+  "cat": "burger",
+  "kcal": 700,
+  "prot": 23.0,
+  "gluc": 54.0,
+  "lip": 42.0,
+  "poids": 230
+ },
+ {
+  "nom": "Quick'n toast - bacon de poulet",
+  "cat": "burger",
+  "kcal": 626,
+  "prot": 31.0,
+  "gluc": 47.0,
+  "lip": 31.0,
+  "poids": 234
+ },
+ {
+  "nom": "Long Bacon - Bacon de poulet",
+  "cat": "burger",
+  "kcal": 584,
+  "prot": 31.0,
+  "gluc": 37.0,
+  "lip": 29.0,
+  "poids": 196
+ },
+ {
+  "nom": "Long chicken",
+  "cat": "burger",
+  "kcal": 528,
+  "prot": 22.0,
+  "gluc": 50.0,
+  "lip": 26.0,
+  "poids": 204
+ },
+ {
+  "nom": "Long fish",
+  "cat": "burger",
+  "kcal": 503,
+  "prot": 25.0,
+  "gluc": 45.0,
+  "lip": 24.0,
+  "poids": 204
+ },
+ {
+  "nom": "Long Cordon Bleu",
+  "cat": "burger",
+  "kcal": 631,
+  "prot": 22.0,
+  "gluc": 51.0,
+  "lip": 37.0,
+  "poids": 226
+ },
+ {
+  "nom": "Giant Original",
+  "cat": "burger",
+  "kcal": 545,
+  "prot": 27.0,
+  "gluc": 27.0,
+  "lip": 36.0,
+  "poids": 184
+ },
+ {
+  "nom": "ClassiQ Crispy Onion beef",
+  "cat": "burger",
+  "kcal": 435,
+  "prot": 23.0,
+  "gluc": 29.0,
+  "lip": 25.0,
+  "poids": 153
+ },
+ {
+  "nom": "ClassiQ Crispy Onion Chicken",
+  "cat": "burger",
+  "kcal": 411,
+  "prot": 14.0,
+  "gluc": 40.0,
+  "lip": 20.0,
+  "poids": 138
+ },
+ {
+  "nom": "Double Cheeseburger",
+  "cat": "burger",
+  "kcal": 407,
+  "prot": 25.0,
+  "gluc": 29.0,
+  "lip": 21.0,
+  "poids": 156
+ },
+ {
+  "nom": "Double Cheeseburger Bacon",
+  "cat": "burger",
+  "kcal": 446,
+  "prot": 27.0,
+  "gluc": 29.0,
+  "lip": 21.0,
+  "poids": 164
+ },
+ {
+  "nom": "Cheeseburger",
+  "cat": "burger",
+  "kcal": 279,
+  "prot": 15.0,
+  "gluc": 28.0,
+  "lip": 11.0,
+  "poids": 111
+ },
+ {
+  "nom": "Junior Giant",
+  "cat": "burger",
+  "kcal": 352,
+  "prot": 16.0,
+  "gluc": 26.0,
+  "lip": 20.0,
+  "poids": 122
+ },
+ {
+  "nom": "Hamburger",
+  "cat": "burger",
+  "kcal": 238,
+  "prot": 13.0,
+  "gluc": 28.0,
+  "lip": 8.0,
+  "poids": 98
+ },
+ {
+  "nom": "Burger micro-ondable",
+  "cat": "burger",
+  "kcal": 381,
+  "prot": 20.0,
+  "gluc": 32.0,
+  "lip": 18.0,
+  "poids": 140
+ },
+ {
+  "nom": "Wrap Giant Veggie",
+  "cat": "sandwich",
+  "kcal": 462,
+  "prot": 13.0,
+  "gluc": 40.0,
+  "lip": 27.0,
+  "poids": 148
+ },
+ {
+  "nom": "Wrap Cheese et Bacon - bacon de poulet",
+  "cat": "sandwich",
+  "kcal": 542,
+  "prot": 22.0,
+  "gluc": 46.0,
+  "lip": 30.0,
+  "poids": 215
+ },
+ {
+  "nom": "Qrunchy Doritos Nacho Cheese Bœuf",
+  "cat": "burger",
+  "kcal": 563,
+  "prot": 28.0,
+  "gluc": 46.0,
+  "lip": 29.0,
+  "poids": 200
+ },
+ {
+  "nom": "Qrunchy Doritos Bœuf'N Qrispy",
+  "cat": "burger",
+  "kcal": 800,
+  "prot": 35.0,
+  "gluc": 68.0,
+  "lip": 43.0,
+  "poids": 281
+ },
+ {
+  "nom": "Qrunchy Doritos Hot Salsa Poulet",
+  "cat": "burger",
+  "kcal": 676,
+  "prot": 26.0,
+  "gluc": 65.0,
+  "lip": 34.0,
+  "poids": 255
+ },
+ {
+  "nom": "Qrunchy Doritos Poulet 'N Qrispy",
+  "cat": "burger",
+  "kcal": 913,
+  "prot": 33.0,
+  "gluc": 86.0,
+  "lip": 48.0,
+  "poids": 334
+ },
+ {
+  "nom": "RemarQuable Raclette à la Truffe",
+  "cat": "burger",
+  "kcal": 730,
+  "prot": 37.0,
+  "gluc": 40.0,
+  "lip": 50.0,
+  "poids": 253
+ },
+ {
+  "nom": "Remarquable Poulet raclette bacon",
+  "cat": "burger",
+  "kcal": 876,
+  "prot": 43.0,
+  "gluc": 58.0,
+  "lip": 48.0,
+  "poids": 283
+ },
+ {
+  "nom": "Qarré bœuf",
+  "cat": "burger",
+  "kcal": 326,
+  "prot": 16.0,
+  "gluc": 27.0,
+  "lip": 17.0,
+  "poids": 118
+ },
+ {
+  "nom": "Qarré Poulet",
+  "cat": "burger",
+  "kcal": 372,
+  "prot": 14.0,
+  "gluc": 38.0,
+  "lip": 17.0,
+  "poids": 130
+ },
+ {
+  "nom": "Qarré Veggie",
+  "cat": "burger",
+  "kcal": 357,
+  "prot": 14.0,
+  "gluc": 39.0,
+  "lip": 15.0,
+  "poids": 141
+ },
+ {
+  "nom": "Remarquable Raclette Bacon",
+  "cat": "burger",
+  "kcal": 868,
+  "prot": 42.0,
+  "gluc": 43.0,
+  "lip": 58.0,
+  "poids": 266
+ },
+ {
+  "nom": "Remarquable Raclette Bacon supl. Raclette",
+  "cat": "burger",
+  "kcal": 1124,
+  "prot": 51.0,
+  "gluc": 67.0,
+  "lip": 72.0,
+  "poids": 342
+ },
+ {
+  "nom": "Q-Pop burger Qorean Beef",
+  "cat": "burger",
+  "kcal": 672,
+  "prot": 31.0,
+  "gluc": 46.0,
+  "lip": 40.0,
+  "poids": 232
+ },
+ {
+  "nom": "Q-Pop burger Qorean Chicken",
+  "cat": "burger",
+  "kcal": 885,
+  "prot": 28.0,
+  "gluc": 81.0,
+  "lip": 49.0,
+  "poids": 312
+ },
+ {
+  "nom": "Q-Pop burger Qorean Beef + Galette de riz",
+  "cat": "burger",
+  "kcal": 842,
+  "prot": 33.0,
+  "gluc": 65.0,
+  "lip": 50.0,
+  "poids": 296
+ },
+ {
+  "nom": "Q-Pop burger Qorean Chicken + Galette de riz",
+  "cat": "burger",
+  "kcal": 870,
+  "prot": 28.0,
+  "gluc": 79.0,
+  "lip": 49.0,
+  "poids": 301
+ },
+ {
+  "nom": "Petite Frites",
+  "cat": "accompagnement",
+  "kcal": 172,
+  "prot": 2.0,
+  "gluc": 23.0,
+  "lip": 8.0,
+  "poids": 65
+ },
+ {
+  "nom": "Moyenne Frites",
+  "cat": "accompagnement",
+  "kcal": 296,
+  "prot": 4.0,
+  "gluc": 39.0,
+  "lip": 13.0,
+  "poids": 111
+ },
+ {
+  "nom": "Grande Frites",
+  "cat": "accompagnement",
+  "kcal": 404,
+  "prot": 5.0,
+  "gluc": 53.0,
+  "lip": 18.0,
+  "poids": 151
+ },
+ {
+  "nom": "Grande Frites supplément Sauce Cheddar",
+  "cat": "accompagnement",
+  "kcal": 443,
+  "prot": 6.0,
+  "gluc": 55.0,
+  "lip": 21.0,
+  "poids": 181
+ },
+ {
+  "nom": "Grande Frites Supplément Sauce Chef Signature César",
+  "cat": "accompagnement",
+  "kcal": 585,
+  "prot": 6.0,
+  "gluc": 55.0,
+  "lip": 37.0,
+  "poids": 181
+ },
+ {
+  "nom": "Grande Frites Supplément Sauce Nacho Cheese",
+  "cat": "accompagnement",
+  "kcal": 560,
+  "prot": 5.0,
+  "gluc": 55.0,
+  "lip": 34.0,
+  "poids": 181
+ },
+ {
+  "nom": "Petite Rustiques",
+  "cat": "accompagnement",
+  "kcal": 167,
+  "prot": 3.0,
+  "gluc": 21.0,
+  "lip": 7.0,
+  "poids": 85
+ },
+ {
+  "nom": "Moyenne Rustiques",
+  "cat": "accompagnement",
+  "kcal": 261,
+  "prot": 5.0,
+  "gluc": 33.0,
+  "lip": 11.0,
+  "poids": 133
+ },
+ {
+  "nom": "Grande Rustiques",
+  "cat": "accompagnement",
+  "kcal": 384,
+  "prot": 7.0,
+  "gluc": 48.0,
+  "lip": 17.0,
+  "poids": 196
+ },
+ {
+  "nom": "Grande Rustiques supplément Sauce Cheddar",
+  "cat": "accompagnement",
+  "kcal": 424,
+  "prot": 8.0,
+  "gluc": 50.0,
+  "lip": 20.0,
+  "poids": 226
+ },
+ {
+  "nom": "Grande Rustiques Supplément Sauce Chef Signature César",
+  "cat": "accompagnement",
+  "kcal": 566,
+  "prot": 7.0,
+  "gluc": 50.0,
+  "lip": 36.0,
+  "poids": 226
+ },
+ {
+  "nom": "Grande Rustiques Supplément Sauce Nacho Cheese",
+  "cat": "accompagnement",
+  "kcal": 541,
+  "prot": 7.0,
+  "gluc": 51.0,
+  "lip": 33.0,
+  "poids": 226
+ },
+ {
+  "nom": "Petite Salade",
+  "cat": "salade",
+  "kcal": 11,
+  "prot": 1.0,
+  "gluc": 1.0,
+  "lip": 0.0,
+  "poids": 55
+ },
+ {
+  "nom": "Salade Qréative - Cheesy",
+  "cat": "salade",
+  "kcal": 439,
+  "prot": 17.0,
+  "gluc": 27.0,
+  "lip": 28.0,
+  "poids": 243
+ },
+ {
+  "nom": "Salade Qréative - Veggie",
+  "cat": "salade",
+  "kcal": 374,
+  "prot": 15.0,
+  "gluc": 21.0,
+  "lip": 24.0,
+  "poids": 244
+ },
+ {
+  "nom": "Salade Qréative - Chicken",
+  "cat": "salade",
+  "kcal": 436,
+  "prot": 19.0,
+  "gluc": 22.0,
+  "lip": 29.0,
+  "poids": 269
+ },
+ {
+  "nom": "Dosette sauce salade Fromage blanc ciboulette",
+  "cat": "salade",
+  "kcal": 76,
+  "prot": 1.0,
+  "gluc": 4.0,
+  "lip": 6.0,
+  "poids": 28
+ },
+ {
+  "nom": "Dosette sauce salade vinaigre balsamique",
+  "cat": "salade",
+  "kcal": 71,
+  "prot": 0.0,
+  "gluc": 4.0,
+  "lip": 6.0,
+  "poids": 28
+ },
+ {
+  "nom": "Accompagnement Funny Carottes",
+  "cat": "salade",
+  "kcal": 15,
+  "prot": 0.0,
+  "gluc": 2.0,
+  "lip": 0.0,
+  "poids": 41
+ },
+ {
+  "nom": "Accompagnement cup kiri",
+  "cat": "salade",
+  "kcal": 44,
+  "prot": 1.0,
+  "gluc": 0.0,
+  "lip": 4.0,
+  "poids": 17
+ },
+ {
+  "nom": "Tomates cerises",
+  "cat": "salade",
+  "kcal": 17,
+  "prot": 0.0,
+  "gluc": 3.0,
+  "lip": 0.0,
+  "poids": 52
+ },
+ {
+  "nom": "Doritos Loaded Nacho Cheese",
+  "cat": "salade",
+  "kcal": 613,
+  "prot": 8.0,
+  "gluc": 61.0,
+  "lip": 36.0,
+  "poids": 162
+ },
+ {
+  "nom": "Onion rings (par 5)",
+  "cat": "accompagnement",
+  "kcal": 196,
+  "prot": 2.0,
+  "gluc": 24.0,
+  "lip": 10.0,
+  "poids": 80
+ },
+ {
+  "nom": "Onion rings (par 9)",
+  "cat": "accompagnement",
+  "kcal": 346,
+  "prot": 5.0,
+  "gluc": 46.0,
+  "lip": 14.0,
+  "poids": 144
+ },
+ {
+  "nom": "Chicken dips (par 4)",
+  "cat": "accompagnement",
+  "kcal": 178,
+  "prot": 11.0,
+  "gluc": 15.0,
+  "lip": 8.0,
+  "poids": 76
+ },
+ {
+  "nom": "Chicken dips (par 7)",
+  "cat": "accompagnement",
+  "kcal": 311,
+  "prot": 19.0,
+  "gluc": 26.0,
+  "lip": 14.0,
+  "poids": 133
+ },
+ {
+  "nom": "Chicken dips (par 20)",
+  "cat": "accompagnement",
+  "kcal": 889,
+  "prot": 53.0,
+  "gluc": 73.0,
+  "lip": 41.0,
+  "poids": 380
+ },
+ {
+  "nom": "Chicken wings (par 5)",
+  "cat": "accompagnement",
+  "kcal": 294,
+  "prot": 29.0,
+  "gluc": 2.0,
+  "lip": 18.0,
+  "poids": 140
+ },
+ {
+  "nom": "Qoréan Chicken Wings",
+  "cat": "accompagnement",
+  "kcal": 309,
+  "prot": 28.0,
+  "gluc": 8.0,
+  "lip": 19.0,
+  "poids": 135
+ },
+ {
+  "nom": "Cheesy Donuts Cheddar (par 3)",
+  "cat": "accompagnement",
+  "kcal": 138,
+  "prot": 2.0,
+  "gluc": 18.0,
+  "lip": 6.0,
+  "poids": 62
+ },
+ {
+  "nom": "Cheesy Donuts Cheddar (par 10)",
+  "cat": "accompagnement",
+  "kcal": 461,
+  "prot": 8.0,
+  "gluc": 60.0,
+  "lip": 21.0,
+  "poids": 206
+ },
+ {
+  "nom": "La Quick Box (Cheessy Donuts, Chicken Dips, chicken Wings)",
+  "cat": "accompagnement",
+  "kcal": 895,
+  "prot": 64.0,
+  "gluc": 49.0,
+  "lip": 49.0,
+  "poids": 373
+ },
+ {
+  "nom": "Cheesy Roll Emmental (par 3)",
+  "cat": "accompagnement",
+  "kcal": 217,
+  "prot": 7.0,
+  "gluc": 11.0,
+  "lip": 16.0,
+  "poids": 62
+ },
+ {
+  "nom": "Cheesy Roll Emmental (par 10)",
+  "cat": "accompagnement",
+  "kcal": 723,
+  "prot": 22.0,
+  "gluc": 38.0,
+  "lip": 53.0,
+  "poids": 208
+ },
+ {
+  "nom": "La Quick Box (Cheessy Rolls, Chicken Dips, chicken Wings)",
+  "cat": "accompagnement",
+  "kcal": 648,
+  "prot": 32.0,
+  "gluc": 23.0,
+  "lip": 46.0,
+  "poids": 218
+ },
+ {
+  "nom": "Cheesy snack balls dépannage (par 6)",
+  "cat": "accompagnement",
+  "kcal": 199,
+  "prot": 8.0,
+  "gluc": 18.0,
+  "lip": 10.0,
+  "poids": 60
+ },
+ {
+  "nom": "Cheesy snack balls dépannage (par 20)",
+  "cat": "accompagnement",
+  "kcal": 662,
+  "prot": 28.0,
+  "gluc": 61.0,
+  "lip": 33.0,
+  "poids": 200
+ },
+ {
+  "nom": "La Quick Box (Cheesy snack balls dépannage, Chicken Dips, chicken Wings)",
+  "cat": "accompagnement",
+  "kcal": 984,
+  "prot": 68.0,
+  "gluc": 51.0,
+  "lip": 56.0,
+  "poids": 378
+ },
+ {
+  "nom": "Triangle Nacho Cheese (par 3)",
+  "cat": "accompagnement",
+  "kcal": 168,
+  "prot": 4.0,
+  "gluc": 15.0,
+  "lip": 10.0,
+  "poids": 58
+ },
+ {
+  "nom": "Triangle Nacho Cheese (par 10)",
+  "cat": "accompagnement",
+  "kcal": 561,
+  "prot": 15.0,
+  "gluc": 50.0,
+  "lip": 33.0,
+  "poids": 192
+ },
+ {
+  "nom": "La Quick Box (Triangle Nacho Cheese, Chicken Dips, chicken Wings)",
+  "cat": "accompagnement",
+  "kcal": 925,
+  "prot": 67.0,
+  "gluc": 46.0,
+  "lip": 52.0,
+  "poids": 370
+ },
+ {
+  "nom": "Sauce Cup Barbecue",
+  "cat": "sauce",
+  "kcal": 41,
+  "prot": 0.0,
+  "gluc": 10.0,
+  "lip": 0.0,
+  "poids": 25
+ },
+ {
+  "nom": "Sauce Cup Hot Salsa",
+  "cat": "sauce",
+  "kcal": 25,
+  "prot": 0.0,
+  "gluc": 6.0,
+  "lip": 0.0,
+  "poids": 25
+ },
+ {
+  "nom": "Sauce Cup Curry Mango",
+  "cat": "sauce",
+  "kcal": 148,
+  "prot": 0.0,
+  "gluc": 2.0,
+  "lip": 15.0,
+  "poids": 25
+ },
+ {
+  "nom": "Sauce Cup GIANT",
+  "cat": "sauce",
+  "kcal": 135,
+  "prot": 0.0,
+  "gluc": 1.0,
+  "lip": 15.0,
+  "poids": 20
+ },
+ {
+  "nom": "Sauce Cup XXL GIANT",
+  "cat": "sauce",
+  "kcal": 371,
+  "prot": 1.0,
+  "gluc": 2.0,
+  "lip": 40.0,
+  "poids": 55
+ },
+ {
+  "nom": "Sauce Cup XXL façon nacho cheese",
+  "cat": "sauce",
+  "kcal": 290,
+  "prot": 1.0,
+  "gluc": 8.0,
+  "lip": 29.0,
+  "poids": 55
+ },
+ {
+  "nom": "Sauce Cup Long Bacon",
+  "cat": "sauce",
+  "kcal": 66,
+  "prot": 0.0,
+  "gluc": 2.0,
+  "lip": 6.0,
+  "poids": 20
+ },
+ {
+  "nom": "Sauce Cup Quick'N Toast",
+  "cat": "sauce",
+  "kcal": 85,
+  "prot": 0.0,
+  "gluc": 2.0,
+  "lip": 8.0,
+  "poids": 20
+ },
+ {
+  "nom": "Sauce Cup Suprême Spicy",
+  "cat": "sauce",
+  "kcal": 86,
+  "prot": 0.0,
+  "gluc": 2.0,
+  "lip": 9.0,
+  "poids": 20
+ },
+ {
+  "nom": "Sauce Cup Tartare",
+  "cat": "sauce",
+  "kcal": 159,
+  "prot": 0.0,
+  "gluc": 1.0,
+  "lip": 17.0,
+  "poids": 25
+ },
+ {
+  "nom": "Giant Lesieur SQUEEZE",
+  "cat": "sauce",
+  "kcal": 1485,
+  "prot": 2.0,
+  "gluc": 8.0,
+  "lip": 161.0,
+  "poids": 220
+ },
+ {
+  "nom": "Quick'n Toast Lesieur SQUEEZE",
+  "cat": "sauce",
+  "kcal": 935,
+  "prot": 3.0,
+  "gluc": 19.0,
+  "lip": 92.0,
+  "poids": 220
+ },
+ {
+  "nom": "Suprême SQUEEZE",
+  "cat": "sauce",
+  "kcal": 944,
+  "prot": 3.0,
+  "gluc": 20.0,
+  "lip": 95.0,
+  "poids": 220
+ },
+ {
+  "nom": "Coca Cola",
+  "cat": "boisson",
+  "kcal": 84,
+  "prot": 0.0,
+  "gluc": 21.0,
+  "lip": 0.0,
+  "poids": 200
+ },
+ {
+  "nom": "Fanta",
+  "cat": "boisson",
+  "kcal": 4,
+  "prot": 0.0,
+  "gluc": 1.0,
+  "lip": 0.0,
+  "poids": null
+ },
+ {
+  "nom": "Fuze Tea",
+  "cat": "boisson",
+  "kcal": 34,
+  "prot": 0.0,
+  "gluc": 8.0,
+  "lip": 0.0,
+  "poids": 200
+ },
+ {
+  "nom": "Tropico",
+  "cat": "boisson",
+  "kcal": 12,
+  "prot": 0.0,
+  "gluc": 2.0,
+  "lip": 0.0,
+  "poids": null
+ },
+ {
+  "nom": "Sprite",
+  "cat": "boisson",
+  "kcal": 2,
+  "prot": 0.0,
+  "gluc": 0.0,
+  "lip": 0.0,
+  "poids": null
+ },
+ {
+  "nom": "Frappé Caramel Expresso",
+  "cat": "boisson",
+  "kcal": 247,
+  "prot": 5.0,
+  "gluc": 47.0,
+  "lip": 4.0,
+  "poids": 250
+ },
+ {
+  "nom": "Fizz Pumpkin Spice 35cl",
+  "cat": "boisson",
+  "kcal": 186,
+  "prot": 0.0,
+  "gluc": 47.0,
+  "lip": 0.0,
+  "poids": 365
+ },
+ {
+  "nom": "Fizz Pumpkin Spice 50cl",
+  "cat": "boisson",
+  "kcal": 249,
+  "prot": 0.0,
+  "gluc": 63.0,
+  "lip": 0.0,
+  "poids": 519
+ },
+ {
+  "nom": "Fizz Fruit du Dragon 35cl",
+  "cat": "boisson",
+  "kcal": 71,
+  "prot": 0.0,
+  "gluc": 16.0,
+  "lip": 0.0,
+  "poids": 374
+ },
+ {
+  "nom": "Fizz Fruit du Dragon 50cl",
+  "cat": "boisson",
+  "kcal": 73,
+  "prot": 0.0,
+  "gluc": 16.0,
+  "lip": 0.0,
+  "poids": 522
+ },
+ {
+  "nom": "Thé Glacé Cerise 35cl",
+  "cat": "boisson",
+  "kcal": 37,
+  "prot": 0.0,
+  "gluc": 8.0,
+  "lip": 0.0,
+  "poids": 371
+ },
+ {
+  "nom": "Thé Glacé Cerise 50cl",
+  "cat": "boisson",
+  "kcal": 38,
+  "prot": 0.0,
+  "gluc": 8.0,
+  "lip": 0.0,
+  "poids": 533
+ },
+ {
+  "nom": "Pumpkin spice latte",
+  "cat": "boisson",
+  "kcal": 143,
+  "prot": 3.0,
+  "gluc": 15.0,
+  "lip": 8.0,
+  "poids": 196
+ },
+ {
+  "nom": "Chocolat chaud cerise",
+  "cat": "boisson",
+  "kcal": 492,
+  "prot": 20.0,
+  "gluc": 77.0,
+  "lip": 12.0,
+  "poids": 216
+ },
+ {
+  "nom": "Cannette Minute Maid Pomme",
+  "cat": "boisson",
+  "kcal": 149,
+  "prot": 0.0,
+  "gluc": 35.0,
+  "lip": 0.0,
+  "poids": 331
+ },
+ {
+  "nom": "Cannette Minute Maid Nectar de Pomme",
+  "cat": "boisson",
+  "kcal": 149,
+  "prot": 0.0,
+  "gluc": 36.0,
+  "lip": 0.0,
+  "poids": 331
+ },
+ {
+  "nom": "Cannette Minute Maid orange",
+  "cat": "boisson",
+  "kcal": 139,
+  "prot": 2.0,
+  "gluc": 29.0,
+  "lip": 0.0,
+  "poids": 331
+ },
+ {
+  "nom": "Cannette Minute Maid Multifruit",
+  "cat": "boisson",
+  "kcal": 122,
+  "prot": 1.0,
+  "gluc": 26.0,
+  "lip": 0.0,
+  "poids": 330
+ },
+ {
+  "nom": "Cappuccino Lavazza",
+  "cat": "boisson",
+  "kcal": 9,
+  "prot": 1.0,
+  "gluc": 1.0,
+  "lip": 0.0,
+  "poids": 22
+ },
+ {
+  "nom": "Chocolat Chaud",
+  "cat": "boisson",
+  "kcal": 113,
+  "prot": 5.0,
+  "gluc": 20.0,
+  "lip": 1.0,
+  "poids": 33
+ },
+ {
+  "nom": "Café latte",
+  "cat": "boisson",
+  "kcal": 6,
+  "prot": 0.0,
+  "gluc": 1.0,
+  "lip": 0.0,
+  "poids": null
+ },
+ {
+  "nom": "Mocha Lavazza",
+  "cat": "boisson",
+  "kcal": 80,
+  "prot": 4.0,
+  "gluc": 14.0,
+  "lip": 1.0,
+  "poids": 34
+ },
+ {
+  "nom": "Cornet Softy nature (Crème glacée + cornet)",
+  "cat": "dessert",
+  "kcal": 138,
+  "prot": 3.0,
+  "gluc": 22.0,
+  "lip": 4.0,
+  "poids": 81
+ },
+ {
+  "nom": "Softy Qrousty Rice Sweet'n Spicy",
+  "cat": "dessert",
+  "kcal": 183,
+  "prot": 3.0,
+  "gluc": 31.0,
+  "lip": 5.0,
+  "poids": 115
+ },
+ {
+  "nom": "Softy nature",
+  "cat": "dessert",
+  "kcal": 149,
+  "prot": 3.0,
+  "gluc": 23.0,
+  "lip": 5.0,
+  "poids": 100
+ },
+ {
+  "nom": "Softy façon pomme d'amour",
+  "cat": "dessert",
+  "kcal": 215,
+  "prot": 3.0,
+  "gluc": 34.0,
+  "lip": 7.0,
+  "poids": 119
+ },
+ {
+  "nom": "Softy Bubble Gum",
+  "cat": "dessert",
+  "kcal": 204,
+  "prot": 3.0,
+  "gluc": 29.0,
+  "lip": 8.0,
+  "poids": 110
+ },
+ {
+  "nom": "Softy CARAMEL",
+  "cat": "dessert",
+  "kcal": 219,
+  "prot": 3.0,
+  "gluc": 33.0,
+  "lip": 7.0,
+  "poids": 119
+ },
+ {
+  "nom": "Softy CHOCO",
+  "cat": "dessert",
+  "kcal": 224,
+  "prot": 4.0,
+  "gluc": 33.0,
+  "lip": 8.0,
+  "poids": 119
+ },
+ {
+  "nom": "Grand Softy Gourmand CARAMEL fouettée + nappage CARAMEL + noisettes",
+  "cat": "dessert",
+  "kcal": 244,
+  "prot": 3.0,
+  "gluc": 29.0,
+  "lip": 13.0,
+  "poids": 109
+ },
+ {
+  "nom": "Grand Softy Gourmand FRAISE",
+  "cat": "dessert",
+  "kcal": 241,
+  "prot": 3.0,
+  "gluc": 27.0,
+  "lip": 13.0,
+  "poids": 109
+ },
+ {
+  "nom": "Grand Softy Gourmand CHOCOLAT fouettée + nappageCHOCOLAT + noisettes",
+  "cat": "dessert",
+  "kcal": 246,
+  "prot": 3.0,
+  "gluc": 27.0,
+  "lip": 13.0,
+  "poids": 109
+ },
+ {
+  "nom": "MIX MANIA",
+  "cat": "dessert",
+  "kcal": 297,
+  "prot": 5.0,
+  "gluc": 50.0,
+  "lip": 8.0,
+  "poids": 163
+ },
+ {
+  "nom": "MIX MANIA DORITOS",
+  "cat": "dessert",
+  "kcal": 360,
+  "prot": 5.0,
+  "gluc": 59.0,
+  "lip": 11.0,
+  "poids": 176
+ },
+ {
+  "nom": "MIX MANIA M&M's Cacahuète",
+  "cat": "burger",
+  "kcal": 376,
+  "prot": 6.0,
+  "gluc": 54.0,
+  "lip": 14.0,
+  "poids": 177
+ },
+ {
+  "nom": "MIX MANIA M&M's Choco (Crème glacée - nappage choco - topping M&M's)",
+  "cat": "burger",
+  "kcal": 365,
+  "prot": 5.0,
+  "gluc": 57.0,
+  "lip": 12.0,
+  "poids": 175
+ },
+ {
+  "nom": "MIX MANIA SKITTLES",
+  "cat": "burger",
+  "kcal": 337,
+  "prot": 5.0,
+  "gluc": 45.0,
+  "lip": 15.0,
+  "poids": 160
+ },
+ {
+  "nom": "MIX MANIA KitKat",
+  "cat": "burger",
+  "kcal": 328,
+  "prot": 5.0,
+  "gluc": 50.0,
+  "lip": 11.0,
+  "poids": 165
+ },
+ {
+  "nom": "Milkshake parfum Caramel salé",
+  "cat": "burger",
+  "kcal": 224,
+  "prot": 5.0,
+  "gluc": 43.0,
+  "lip": 4.0,
+  "poids": 172
+ },
+ {
+  "nom": "Milkshake parfum Fraise",
+  "cat": "burger",
+  "kcal": 214,
+  "prot": 5.0,
+  "gluc": 40.0,
+  "lip": 4.0,
+  "poids": 171
+ },
+ {
+  "nom": "Milkshake parfum Chocolat",
+  "cat": "burger",
+  "kcal": 224,
+  "prot": 5.0,
+  "gluc": 43.0,
+  "lip": 4.0,
+  "poids": 172
+ },
+ {
+  "nom": "Milkshake parfum Vanille",
+  "cat": "burger",
+  "kcal": 199,
+  "prot": 5.0,
+  "gluc": 37.0,
+  "lip": 4.0,
+  "poids": 172
+ },
+ {
+  "nom": "Milkshake parfum Mangue Fruit du Dragon",
+  "cat": "burger",
+  "kcal": 225,
+  "prot": 5.0,
+  "gluc": 43.0,
+  "lip": 4.0,
+  "poids": 172
+ },
+ {
+  "nom": "Milshake Bubble Gum",
+  "cat": "burger",
+  "kcal": 335,
+  "prot": 5.0,
+  "gluc": 54.0,
+  "lip": 11.0,
+  "poids": 194
+ },
+ {
+  "nom": "Milkshake Gourmand parfum Caramel (Milkshake caramel + nappage caramel +crème",
+  "cat": "burger",
+  "kcal": 385,
+  "prot": 6.0,
+  "gluc": 60.0,
+  "lip": 13.0,
+  "poids": 219
+ },
+ {
+  "nom": "MilkShake Gourmand parfum (Milkshake fraise + nappage fraise +crème fouettée +",
+  "cat": "burger",
+  "kcal": 372,
+  "prot": 6.0,
+  "gluc": 55.0,
+  "lip": 13.0,
+  "poids": 219
+ },
+ {
+  "nom": "Milkshake Gourmand parfum Chocolat",
+  "cat": "burger",
+  "kcal": 389,
+  "prot": 6.0,
+  "gluc": 59.0,
+  "lip": 14.0,
+  "poids": 219
+ },
+ {
+  "nom": "MilkShake Gourmand parfum Vanille",
+  "cat": "burger",
+  "kcal": 364,
+  "prot": 6.0,
+  "gluc": 52.0,
+  "lip": 14.0,
+  "poids": 219
+ },
+ {
+  "nom": "MilkShake Gourmand parfum Mangue Fruit du Dragon",
+  "cat": "burger",
+  "kcal": 382,
+  "prot": 6.0,
+  "gluc": 58.0,
+  "lip": 13.0,
+  "poids": 218
+ },
+ {
+  "nom": "Gourde Andros Pommes",
+  "cat": "dessert",
+  "kcal": 45,
+  "prot": 0.0,
+  "gluc": 10.0,
+  "lip": 0.0,
+  "poids": 90
+ },
+ {
+  "nom": "Mini yop Fraise 100 gr",
+  "cat": "dessert",
+  "kcal": 64,
+  "prot": 3.0,
+  "gluc": 10.0,
+  "lip": 1.0,
+  "poids": 100
+ },
+ {
+  "nom": "Fruits en sachet",
+  "cat": "dessert",
+  "kcal": 31,
+  "prot": 0.0,
+  "gluc": 7.0,
+  "lip": 0.0,
+  "poids": 61
+ },
+ {
+  "nom": "Donut façon dubaï",
+  "cat": "dessert",
+  "kcal": 330,
+  "prot": 5.0,
+  "gluc": 30.0,
+  "lip": 21.0,
+  "poids": 72
+ },
+ {
+  "nom": "Donuts Fraise vermicelles",
+  "cat": "dessert",
+  "kcal": 268,
+  "prot": 3.0,
+  "gluc": 31.0,
+  "lip": 14.0,
+  "poids": 72
+ },
+ {
+  "nom": "Donuts Yellow frutti",
+  "cat": "dessert",
+  "kcal": 244,
+  "prot": 4.0,
+  "gluc": 24.0,
+  "lip": 15.0,
+  "poids": 56
+ },
+ {
+  "nom": "Churros (par 5)",
+  "cat": "dessert",
+  "kcal": 348,
+  "prot": 5.0,
+  "gluc": 40.0,
+  "lip": 18.0,
+  "poids": 90
+ },
+ {
+  "nom": "Churros (par 10)",
+  "cat": "dessert",
+  "kcal": 697,
+  "prot": 10.0,
+  "gluc": 81.0,
+  "lip": 36.0,
+  "poids": 180
+ },
+ {
+  "nom": "Churros nappage Kit Kat (par 5)",
+  "cat": "dessert",
+  "kcal": 404,
+  "prot": 6.0,
+  "gluc": 46.0,
+  "lip": 21.0,
+  "poids": 100
+ },
+ {
+  "nom": "Churros nappage Kit Kat (par 10)",
+  "cat": "dessert",
+  "kcal": 808,
+  "prot": 11.0,
+  "gluc": 92.0,
+  "lip": 43.0,
+  "poids": 200
+ },
+ {
+  "nom": "Churros Qpop",
+  "cat": "dessert",
+  "kcal": 887,
+  "prot": 13.0,
+  "gluc": 101.0,
+  "lip": 47.0,
+  "poids": 215
+ },
+ {
+  "nom": "Qarré Donut sucre Pré-emballé",
+  "cat": "dessert",
+  "kcal": 219,
+  "prot": 4.0,
+  "gluc": 19.0,
+  "lip": 15.0,
+  "poids": 50
+ },
+ {
+  "nom": "Bonbons Dragibus",
+  "cat": "dessert",
+  "kcal": 115,
+  "prot": 0.0,
+  "gluc": 29.0,
+  "lip": 0.0,
+  "poids": 30
+ },
+ {
+  "nom": "Fondant chocolat",
+  "cat": "dessert",
+  "kcal": 274,
+  "prot": 4.0,
+  "gluc": 29.0,
+  "lip": 15.0,
+  "poids": 70
+ },
+ {
+  "nom": "Trio mini Beignets Chocolat",
+  "cat": "dessert",
+  "kcal": 321,
+  "prot": 6.0,
+  "gluc": 33.0,
+  "lip": 18.0,
+  "poids": 75
+ },
+ {
+  "nom": "Cookie Trois Choco",
+  "cat": "dessert",
+  "kcal": 307,
+  "prot": 4.0,
+  "gluc": 42.0,
+  "lip": 14.0,
+  "poids": 72
+ },
+ {
+  "nom": "Bigoût Choco",
+  "cat": "dessert",
+  "kcal": 362,
+  "prot": 5.0,
+  "gluc": 40.0,
+  "lip": 20.0,
+  "poids": 80
+ }
+]

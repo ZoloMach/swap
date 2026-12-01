@@ -1,44 +1,101 @@
-import { PRODUITS, SOURCES, ENSEIGNES, ADRESSES } from './data.js';
+/* Swap - l'app.
+   Quatre onglets, une idee chacun :
+     Autour    : j'ai faim, je suis la, qu'est-ce qui me va maintenant
+     Remplacer : j'allais prendre ca, donne-moi mieux
+     Produits  : tout le catalogue, filtre comme je veux
+     Moi       : mes objectifs, mes gouts, mes allergies, ma journee
+   Aucun appel reseau n'est necessaire pour s'en servir : les donnees sont
+   dans data.js, les polices et la carte sont dans le projet. */
 
-/* ── Etat ─────────────────────────────────────────────────────────────── */
+import { PRODUITS, ENSEIGNES, SOURCES, ADRESSES } from './data.js';
 
 const LS_PROFIL = 'swap.profil';
 const LS_JOUR   = 'swap.jour';
+const LS_GOUTS  = 'swap.gouts';
 
 const PROT_PAR_KG = { perte: 1.6, maintien: 1.6, masse: 2.0 };
 const ECART_KCAL  = { perte: -400, maintien: 0, masse: 400 };
 
+/* ── les moments de la journee ────────────────────────────────────────── */
+
+// Chaque moment a ses rayons, sa fourchette de calories et son plancher. Le
+// plancher compte autant que le reste : sans lui, le meilleur rapport
+// proteines par calorie est toujours un cafe a 9 kcal, qui n'a jamais nourri
+// personne. Un repas doit peser quelque chose pour etre une reponse a
+// « je mange quoi ».
+const REPAS = ['sandwich', 'salade', 'bowl', 'burger', 'poulet', 'poisson', 'plat', 'pizza'];
+// Le sale du matin et du gouter, chez un boulanger, c'est un pain garni.
+const SUCRE = ['dessert', 'petit-dejeuner'];
+
+const MOMENTS = [
+  { cle: 'petit-dejeuner', nom: 'Petit-déj', de: 5,  a: 11, plancher: 120,
+    bandes: [250, 450], cats: ['petit-dejeuner', 'dessert', 'sandwich', 'boulangerie'] },
+  { cle: 'dejeuner', nom: 'Déjeuner', de: 11, a: 15, plancher: 250,
+    bandes: [400, 700], cats: REPAS },
+  { cle: 'gouter', nom: 'Goûter', de: 15, a: 18, plancher: 80,
+    bandes: [150, 300], cats: ['dessert', 'petit-dejeuner', 'accompagnement'] },
+  { cle: 'diner', nom: 'Dîner', de: 18, a: 24, plancher: 250,
+    bandes: [400, 700], cats: REPAS },
+];
+const M = (cle) => MOMENTS.find((m) => m.cle === cle) || MOMENTS[1];
+
+function momentDuJour() {
+  const h = new Date().getHours();
+  const m = MOMENTS.find((x) => h >= x.de && h < x.a);
+  return (m || MOMENTS[3]).cle;
+}
+
+/* ── etat ─────────────────────────────────────────────────────────────── */
+
 let profil = charger(LS_PROFIL, null);
-let jour   = charger(LS_JOUR, { date: aujourdhui(), kcal: 0, prot: 0 });
-let choisi = null;
-let filtre = 'tout';
-let ou     = charger('swap.ou', 'toutes');   // enseigne filtrée
-let position = null;         // { lat, lng } quand il accepte la géolocalisation
-let geoEtat  = 'repos';      // repos | cherche | ok | refuse | echec | absent
-let combienAutour = 8;
-let precision = null;        // rayon d'incertitude en metres, donne par le GPS
-let corrections = 0;         // nombre de releves recus depuis l'ouverture
-let derniereMaj = null;      // horodatage du dernier releve
-let veille = null;           // identifiant du watchPosition en cours
-let carte = null;
-let coucheComptoirs = null;
-let marqueurMoi = null;
-let cercleMoi = null;
+let jour   = charger(LS_JOUR, { date: aujourdhui(), kcal: 0, prot: 0, repas: [] });
+let gouts  = charger(LS_GOUTS, { cats: [], ens: [], allerg: [] });
+
+let vue      = 'autour';
+let moment   = momentDuJour();
+let momentFige = false;
+let budget   = 'auto';          // auto | leger | normal | copieux | reste
+let gout     = 'tout';          // tout | sucre | sale
+let euros    = charger('swap.euros', null);   // plafond en euros, ou null
+let choisi   = null;            // le produit qu'on remplace
+let filtre   = 'tout';
+let ou       = charger('swap.ou', 'toutes');
+let qProduits = '';
+
+let position = null;
+let geoEtat  = 'repos';         // repos | cherche | ok | refuse | echec | absent
+let precision = null;
+let veille   = null;
+let carte = null, coucheLieux = null, marqueurMoi = null, cercleMoi = null;
+let trace = null;               // l'itineraire a pied dessine sur la carte
 let carteCentree = false;
-let suitAuto = true;       // la carte suit le point tant qu il ne l a pas deplacee
 
-if (jour.date !== aujourdhui()) jour = { date: aujourdhui(), kcal: 0, prot: 0 };
+if (jour.date !== aujourdhui()) jour = { date: aujourdhui(), kcal: 0, prot: 0, repas: [] };
+if (!Array.isArray(jour.repas)) jour.repas = [];
 
+/* ── petits outils ────────────────────────────────────────────────────── */
+
+const $ = (id) => document.getElementById(id);
 function charger(cle, defaut) {
-  try { const v = localStorage.getItem(cle); return v ? JSON.parse(v) : defaut; }
+  try { const v = JSON.parse(localStorage.getItem(cle)); return v === null ? defaut : v; }
   catch { return defaut; }
 }
-function sauver(cle, val) {
-  try { localStorage.setItem(cle, JSON.stringify(val)); } catch { /* mode privé */ }
-}
+function sauver(cle, val) { try { localStorage.setItem(cle, JSON.stringify(val)); } catch {} }
 function aujourdhui() { return new Date().toISOString().slice(0, 10); }
 
-/* ── Calcul des objectifs ─────────────────────────────────────────────── */
+const sansAccent = (s) => (s || '').normalize('NFD').replace(/[̀-ͯ]/g, '')
+  .replace(/œ/g, 'oe').toLowerCase();
+const fmt = (n) => (n === null || n === undefined ? '—'
+  : Math.round(n).toLocaleString('fr-FR'));
+const fmt1 = (n) => (n === null || n === undefined ? '—'
+  : n.toLocaleString('fr-FR', { maximumFractionDigits: 1 }));
+const echappe = (s) => String(s).replace(/[&<>"]/g, (c) =>
+  ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+
+const densite = (p) => (p.prot / p.kcal) * 100;   // g de proteines pour 100 kcal
+const complet = (p) => p.prot !== null && p.prot !== undefined;
+
+/* ── objectifs et journee ─────────────────────────────────────────────── */
 
 function objectifs(p) {
   if (!p) return null;
@@ -50,425 +107,173 @@ function objectifs(p) {
   return { kcal, prot };
 }
 
-/* ── Utilitaires produits ─────────────────────────────────────────────── */
+function reste() {
+  const o = objectifs(profil);
+  if (!o) return null;
+  return { kcal: o.kcal - jour.kcal, prot: o.prot - jour.prot, objectif: o };
+}
 
-const densite = (p) => (p.prot / p.kcal) * 100;          // g de proteines pour 100 kcal
+// Ce qu'on peut mettre dans CE repas. Avec un profil, c'est ce qui reste de la
+// journee, partage selon le moment. Sans profil, c'est la bande du moment, qui
+// ne vient d'aucun calcul personnel et qu'on presente comme telle.
+const PART_DU_JOUR = { 'petit-dejeuner': 0.25, dejeuner: 0.38, gouter: 0.12, diner: 0.35 };
 
-// Un produit « partiel » n'a que ses calories de publiees. Il reste utile pour
-// dire ce qu'on allait manger, mais il ne peut jamais etre propose comme
-// meilleur choix : on ne promet pas un gain de proteines qu'on n'a pas mesure.
-const complet = (p) => p.prot !== null && p.prot !== undefined;
-const sansAccent = (s) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
-const fmt = (n) => (n === null || n === undefined ? '—'
-  : Number.isInteger(n) ? n : n.toFixed(1).replace('.', ','));
+function budgetKcal() {
+  const m = M(moment);
+  const [bas, haut] = m.bandes;
+  const r = reste();
+  if (budget === 'leger')   return { max: bas, dit: `moins de ${fmt(bas)} kcal` };
+  if (budget === 'normal')  return { max: haut, dit: `moins de ${fmt(haut)} kcal` };
+  if (budget === 'copieux') return { max: Math.round(haut * 1.6), dit: `jusqu'à ${fmt(haut * 1.6)} kcal` };
+  if (budget === 'reste') {
+    if (!r) return { max: haut, dit: `moins de ${fmt(haut)} kcal` };
+    return { max: Math.max(120, r.kcal), dit: `tout ce qu'il te reste, ${fmt(Math.max(0, r.kcal))} kcal` };
+  }
+  if (r) {
+    const part = Math.round(r.kcal * PART_DU_JOUR[moment]);
+    const max = Math.min(Math.max(part, bas), Math.round(haut * 1.6));
+    return { max, dit: `environ ${fmt(max)} kcal, ta part du ${M(moment).nom.toLowerCase()}` };
+  }
+  return { max: haut, dit: `moins de ${fmt(haut)} kcal` };
+}
+
+// Le prix n'est la que quand l'enseigne le publie elle-meme. Aujourd'hui une
+// seule le fait : PAUL, sur sa propre fiche produit. Les autres fixent leurs
+// prix restaurant par restaurant - un Big Mac n'a pas le meme prix gare du
+// Nord et dans le 19e - et un prix invente serait pire que pas de prix.
+const aUnPrix = (p) => typeof p.prix === 'number';
+const NB_AVEC_PRIX = PRODUITS.filter(aUnPrix).length;
+const ENSEIGNES_AVEC_PRIX = [...new Set(PRODUITS.filter(aUnPrix).map((p) => p.enseigne))];
+// Un budget en euros garde en memoire alors que plus aucun prix n'est publie
+// viderait l'ecran sans rien expliquer : on l'oublie.
+if (!NB_AVEC_PRIX) euros = null;
+
+function euro(v) {
+  return v.toFixed(2).replace('.', ',') + ' €';
+}
+
+// Avec un budget en euros, on ne montre que ce dont le prix est publie : le
+// reste, on ne sait pas, et « je ne sais pas » ne rentre dans aucun budget.
+function dansLeBudgetEuros(p) {
+  if (!euros) return true;
+  return aUnPrix(p) && p.prix <= euros;
+}
+
+/* ── les reperes : leger / moyen / copieux, et le rapport proteines ───── */
+
+function lourdeur(p) {
+  const [bas, haut] = M(moment).bandes;
+  if (p.kcal < bas)  return { cle: 'leger',   mot: 'Léger' };
+  if (p.kcal <= haut) return { cle: 'moyen',  mot: 'Moyen' };
+  return { cle: 'copieux', mot: 'Copieux' };
+}
+
+// Le rapport que Michel veut voir en clair : 1 000 kcal pour 40 g de proteines,
+// ce n'est pas la meme chose que 500 kcal pour 40 g, et il faut le dire en
+// francais, pas seulement en chiffres.
+function rapport(p) {
+  if (!complet(p)) return null;
+  const d = densite(p);
+  if (d >= 10) return { cle: 'excellent', mot: 'excellent rapport', ton: 'bon' };
+  if (d >= 7)  return { cle: 'bon',       mot: 'bon rapport',       ton: 'bon' };
+  if (d >= 4.5) return { cle: 'correct',  mot: 'correct',           ton: 'neutre' };
+  return { cle: 'faible', mot: 'peu de protéines pour ce que ça coûte', ton: 'alerte' };
+}
+
+function phraseVerdict(p) {
+  const l = lourdeur(p);
+  if (!complet(p)) {
+    return `<span class="badge badge-${l.cle}">${l.mot}</span> <b>${fmt(p.kcal)} kcal</b> · protéines non publiées`;
+  }
+  const r = rapport(p);
+  const t = r.ton === 'bon' ? 'badge-bon' : r.ton === 'alerte' ? 'badge-alerte' : '';
+  return `<span class="badge badge-${l.cle}">${l.mot}</span> `
+    + `<b>${fmt(p.kcal)} kcal</b> pour <b>${fmt1(p.prot)} g</b> de protéines `
+    + `<span class="badge ${t}">${r.mot}</span>`;
+}
+
+/* ── gouts, allergies ─────────────────────────────────────────────────── */
 
 const CATEGORIES = [
-  ['tout', 'Tout'],
-  ['burger', 'Burgers'],
-  ['pizza', 'Pizzas'],
-  ['poulet', 'Poulet'],
-  ['bowl', 'Bowls'],
-  ['salade', 'Salades'],
-  ['sandwich', 'Sandwichs'],
-  ['plat', 'Plats chauds'],
-  ['poisson', 'Poisson'],
-  ['accompagnement', 'À côté'],
-  ['petit-dejeuner', 'Petit déj'],
-  ['dessert', 'Desserts'],
-  ['boisson', 'Boissons'],
+  { cle: 'burger', nom: 'Burgers' }, { cle: 'sandwich', nom: 'Sandwichs' },
+  { cle: 'salade', nom: 'Salades' }, { cle: 'bowl', nom: 'Bowls' },
+  { cle: 'poulet', nom: 'Poulet' }, { cle: 'poisson', nom: 'Poisson' },
+  { cle: 'pizza', nom: 'Pizzas' }, { cle: 'plat', nom: 'Plats' },
+  { cle: 'petit-dejeuner', nom: 'Petit-déj' }, { cle: 'dessert', nom: 'Desserts' },
+  { cle: 'boulangerie', nom: 'Boulangerie' },
+  { cle: 'boisson', nom: 'Boissons' }, { cle: 'accompagnement', nom: 'À côté' },
 ];
 
-// Ce qui n'a pas sa place dans un echange de repas.
-const EXCLU = new Set(['sauce']);
-const mangeable = (p) => !EXCLU.has(p.categorie) && p.kcal > 0;
+const ALLERGENES = [
+  { cle: 'gluten', nom: 'Gluten' }, { cle: 'lait', nom: 'Lait' },
+  { cle: 'oeuf', nom: 'Œuf' }, { cle: 'soja', nom: 'Soja' },
+  { cle: 'arachide', nom: 'Arachide' }, { cle: 'fruits-a-coque', nom: 'Fruits à coque' },
+  { cle: 'poisson', nom: 'Poisson' }, { cle: 'crustaces', nom: 'Crustacés' },
+  { cle: 'mollusques', nom: 'Mollusques' }, { cle: 'celeri', nom: 'Céleri' },
+  { cle: 'moutarde', nom: 'Moutarde' }, { cle: 'sesame', nom: 'Sésame' },
+  { cle: 'sulfites', nom: 'Sulfites' }, { cle: 'lupin', nom: 'Lupin' },
+];
+const NOM_ALLERG = Object.fromEntries(ALLERGENES.map((a) => [a.cle, a.nom]));
 
-/* ── Rendu : budget ───────────────────────────────────────────────────── */
-
-const $ = (id) => document.getElementById(id);
-
-function rendreBudget() {
-  const obj = objectifs(profil);
-  const resteKcal = obj ? obj.kcal - jour.kcal : null;
-  const resteProt = obj ? obj.prot - jour.prot : null;
-
-  $('reste-kcal').textContent = resteKcal === null ? '—' : Math.max(0, resteKcal);
-  $('reste-prot').textContent = resteProt === null ? '—' : Math.max(0, resteProt);
-
-  if (obj) {
-    $('bar-kcal').style.width = Math.min(100, (jour.kcal / obj.kcal) * 100) + '%';
-    $('bar-prot').style.width = Math.min(100, (jour.prot / obj.prot) * 100) + '%';
-    $('sub-kcal').textContent = `${jour.kcal} / ${obj.kcal} kcal mangées`;
-    $('sub-prot').textContent = `${jour.prot} / ${obj.prot} g mangés`;
-  } else {
-    $('bar-kcal').style.width = '0%';
-    $('bar-prot').style.width = '0%';
-    $('sub-kcal').textContent = 'objectif non défini';
-    $('sub-prot').textContent = 'objectif non défini';
-  }
-  $('in-kcal').value = jour.kcal || '';
-  $('in-prot').value = jour.prot || '';
+// Trois reponses possibles, et la troisieme compte autant que les deux autres.
+//   'ok'      : l'enseigne publie ses allergenes, et celui-la n'y est pas
+//   'dedans'  : il y est
+//   'inconnu' : l'enseigne ne les publie pas, donc on ne sait pas, et on ne
+//               fera jamais passer « on ne sait pas » pour « il n'y en a pas »
+function etatAllergenes(p) {
+  if (!gouts.allerg.length) return 'ok';
+  if (!p.allergenes) return 'inconnu';
+  const dedans = gouts.allerg.filter((a) => p.allergenes.includes(a));
+  return dedans.length ? 'dedans' : 'ok';
 }
 
-function reste() {
-  const obj = objectifs(profil);
-  if (!obj) return null;
-  return { kcal: obj.kcal - jour.kcal, prot: obj.prot - jour.prot };
+const EXCLU_TOUJOURS = new Set(['sauce']);
+const mangeable = (p) => !EXCLU_TOUJOURS.has(p.categorie) && p.kcal > 0;
+// Une galette de steak ou un pain a hamburger tout seul sont de vrais chiffres,
+// et ils restent dans le catalogue. Mais on ne les propose pas a manger : ce
+// n'est pas ce qu'on commande au comptoir.
+// Une boulangerie vend aussi ce qu'on rapporte chez soi : une baguette de
+// 250 g, un gateau entier, un plateau de 20 pieces, une boite de capsules.
+// Leurs chiffres sont vrais, ils restent au catalogue, mais ce n'est pas un
+// repas qu'on prend debout au comptoir.
+const commandable = (p) => !p.composant && !p.maison;
+
+function aimé(p) {
+  return !gouts.cats.includes(p.categorie) && !gouts.ens.includes(p.enseigne);
 }
 
-/* ── Le moteur de swap ────────────────────────────────────────────────── */
+/* ── horaires ─────────────────────────────────────────────────────────── */
 
-// Combien de calories il faut vraiment manger pour aller chercher 1 g de
-// proteine dans la vraie vie, une fois le gras et les glucides comptes.
-// Sert a arbitrer entre « j'economise des calories » et « je perds du muscle ».
-const KCAL_PAR_G_PROT = 20;
+const JOURS = ['Su', 'Mo', 'Tu', 'We', 'Th', 'Fr', 'Sa'];
 
-function scoreSwap(depart, cible) {
-  const kcalEconomisees = depart.kcal - cible.kcal;
-  // Depart sans proteines publiees : on ne peut comparer que les calories, et
-  // on prefere quand meme ce qui en apporte le plus pour le meme prix.
-  if (!complet(depart)) return kcalEconomisees + cible.prot * KCAL_PAR_G_PROT * 0.5;
-  const protPerdues = Math.max(0, depart.prot - cible.prot);
-  return kcalEconomisees - protPerdues * KCAL_PAR_G_PROT;
+// Une adresse dont les horaires ne sont pas publies n'est ni ouverte ni
+// fermee : elle est inconnue, et l'app le dit plutot que de deviner.
+function ouvertMaintenant(ad, quand = new Date()) {
+  if (!ad || !ad.h) return null;
+  const j = JOURS[quand.getDay()];
+  const jHier = JOURS[(quand.getDay() + 6) % 7];
+  const min = quand.getHours() * 60 + quand.getMinutes();
+  const dans = (plages, decalage) => (plages || []).some(
+    ([d, f]) => min + decalage >= d && min + decalage < f);
+  // Une plage qui finit apres minuit appartient encore a la veille.
+  return dans(ad.h[j], 0) || dans(ad.h[jHier], 1440);
 }
 
-function alternatives(p, { memeEnseigne, combien = 3 }) {
-  const r = reste();
-  return PRODUITS
-    .filter(mangeable)
-    .filter(complet)
-    .filter((x) => x.id !== p.id)
-    .filter((x) => (memeEnseigne ? x.enseigne === p.enseigne : x.enseigne !== p.enseigne))
-    .filter((x) => x.kcal < p.kcal - 20)
-    .map((x) => ({ produit: x, score: scoreSwap(p, x), rentre: r ? x.kcal <= r.kcal : null }))
-    // Ce qui rentre dans la journee passe devant, puis le meilleur arbitrage.
-    .sort((a, b) => (b.rentre === true) - (a.rentre === true) || b.score - a.score)
-    .slice(0, combien);
+function ferme_a(ad, quand = new Date()) {
+  if (!ad || !ad.h) return null;
+  const j = JOURS[quand.getDay()];
+  const min = quand.getHours() * 60 + quand.getMinutes();
+  const p = (ad.h[j] || []).find(([d, f]) => min >= d && min < f);
+  if (!p) return null;
+  const f = p[1] % 1440;
+  return `${String(Math.floor(f / 60)).padStart(2, '0')}h${String(f % 60).padStart(2, '0')}`;
 }
 
-/* ── Rendu : le swap ──────────────────────────────────────────────────── */
+/* ── distances ────────────────────────────────────────────────────────── */
 
-function ligneMacros(p) {
-  if (!complet(p)) {
-    return `<div class="macros">
-      <span class="macro"><b>${Math.round(p.kcal)}</b> kcal</span>
-      ${p.poids_g ? `<span class="macro">${Math.round(p.poids_g)} g</span>` : ''}
-      <span class="macro partiel">${ENSEIGNES[p.enseigne].nom} ne publie que les calories</span>
-    </div>`;
-  }
-  return `<div class="macros">
-    <span class="macro"><b>${Math.round(p.kcal)}</b> kcal</span>
-    <span class="macro"><b>${fmt(p.prot)}</b> g protéines</span>
-    <span class="macro"><b>${fmt(p.gluc)}</b> g glucides</span>
-    <span class="macro"><b>${fmt(p.lip)}</b> g lipides</span>
-    ${p.poids_g ? `<span class="macro">${Math.round(p.poids_g)} g</span>` : ''}
-  </div>`;
-}
-
-function pastille(cle) {
-  const e = ENSEIGNES[cle];
-  return `<span class="ens" style="--ens:${e.couleur}">${e.nom}</span>`;
-}
-
-function blocAlt(a, { depart, meilleur }) {
-  const dk = Math.round(a.produit.kcal - depart.kcal);
-  // Si le depart n'a pas de proteines publiees, on ne peut pas annoncer d'ecart.
-  const dp = complet(depart) ? +(a.produit.prot - depart.prot).toFixed(1) : null;
-  const classDp = dp === null ? 'flat' : dp > 0 ? 'good' : dp < 0 ? 'bad' : 'flat';
-  const r = reste();
-  // Quand on sait où il est, une alternative d'une autre enseigne annonce le
-  // comptoir le plus proche : sinon « va chez Pokawa » ne veut rien dire.
-  const pp = a.produit.enseigne !== depart.enseigne ? plusProche(a.produit.enseigne) : null;
-  const loin = pp
-    ? `<div class="fit loin">${pp.adresse.nom}, à ${distanceLisible(pp.metres)} d'ici</div>`
-    : '';
-  let fit = '';
-  if (r) {
-    fit = a.rentre
-      ? `<div class="fit ok">✓ Ça rentre dans tes ${Math.max(0, Math.round(r.kcal))} kcal restantes</div>`
-      : `<div class="fit no">✕ ${Math.round(a.produit.kcal - r.kcal)} kcal de trop pour aujourd'hui</div>`;
-  }
-  return `<div class="alt ${meilleur ? 'best' : ''}">
-    <div class="alt-top">
-      <div class="alt-nom">${a.produit.nom} ${pastille(a.produit.enseigne)}</div>
-      <span class="alt-rang">${meilleur ? 'Le bon échange'
-        : `${fmt(+densite(a.produit).toFixed(1))} g / 100 kcal`}</span>
-    </div>
-    <div class="deltas">
-      <span class="delta good">${dk} kcal</span>
-      <span class="delta ${classDp}">${dp === null
-        ? `${fmt(a.produit.prot)} g protéines`
-        : `${dp > 0 ? '+' : ''}${fmt(dp)} g protéines`}</span>
-    </div>
-    ${ligneMacros(a.produit)}
-    ${fit}
-    ${loin}
-  </div>`;
-}
-
-function rendreSwap() {
-  const box = $('resultats');
-  if (!choisi) {
-    box.innerHTML = `<div class="vide">
-      Tape le nom d'un produit, ou touche une des suggestions au-dessus.
-      Je compare avec les ${PRODUITS.filter(mangeable).length} produits de la base et je te
-      sors ce qui te coûte le moins de calories pour le plus de protéines : d'abord
-      au même comptoir, puis en changeant d'enseigne.
-    </div>`;
-    return;
-  }
-
-  const d = densite(choisi);
-  let html = `<div class="depart">
-    <span class="depart-lab">Tu allais prendre</span>
-    <div class="depart-nom">${choisi.nom} ${pastille(choisi.enseigne)}</div>
-    ${ligneMacros(choisi)}
-    ${complet(choisi) ? `<div class="macros" style="margin-top:6px">
-      <span class="macro">Rendement : <b>${d.toFixed(1).replace('.', ',')}</b> g de protéines pour 100 kcal</span>
-    </div>` : ''}
-  </div>`;
-
-  const ici = alternatives(choisi, { memeEnseigne: true });
-  const ailleurs = alternatives(choisi, { memeEnseigne: false });
-
-  if (ici.length) {
-    const gagne = ici[0].score > 0;
-    html += `<span class="arrivee-lab">${gagne
-      ? 'Au même comptoir, prends plutôt'
-      : 'Au même comptoir, rien ne fait mieux sur le rendement. Mais pour manger plus léger'}</span>`;
-    ici.forEach((a, i) => { html += blocAlt(a, { depart: choisi, meilleur: i === 0 && gagne }); });
-  } else {
-    html += `<span class="arrivee-lab">Au même comptoir</span>
-      <div class="vide">Rien de plus léger chez ${ENSEIGNES[choisi.enseigne].nom}.
-      Pour ce que tu voulais, c'est déjà le meilleur choix de la carte.</div>`;
-  }
-
-  if (ailleurs.length) {
-    html += `<span class="arrivee-lab">En changeant d'enseigne</span>`;
-    ailleurs.forEach((a, i) => {
-      const mieuxQuIci = !ici.length || a.score > ici[0].score;
-      html += blocAlt(a, { depart: choisi, meilleur: i === 0 && a.score > 0 && mieuxQuIci });
-    });
-  }
-
-  box.innerHTML = html;
-}
-
-/* ── Rendu : classement ───────────────────────────────────────────────── */
-
-function selectionEnseigne() {
-  return PRODUITS.filter(mangeable).filter((p) => ou === 'toutes' || p.enseigne === ou);
-}
-
-function rendreClassement() {
-  const r = reste();
-  const liste = selectionEnseigne()
-    .filter(complet)
-    .filter((p) => filtre === 'tout' || p.categorie === filtre)
-    .sort((a, b) => densite(b) - densite(a));
-
-  $('nb-produits').textContent = liste.length;
-  if (!liste.length && selectionEnseigne().length) {
-    // Le classement se fait au rendement protéique. Une enseigne qui ne publie
-    // que ses calories n'a rien à y faire, et le dire vaut mieux qu'une liste
-    // vide sans explication.
-    const nom = ou === 'toutes' ? 'Ces produits' : ENSEIGNES[ou].nom;
-    $('classement').innerHTML = `<div class="vide">${nom} ne publie
-      ${ou === 'toutes' ? 'pas' : 'que ses calories, pas'} ses protéines :
-      il n'y a rien à classer au rendement protéique. Ses produits restent
-      visibles sur la carte, avec leurs calories.</div>`;
-    return;
-  }
-  $('classement').innerHTML = liste.map((p) => {
-    const hors = r && p.kcal > r.kcal;
-    return `<div class="ligne ${hors ? 'hors' : ''}" data-id="${p.id}">
-      <div class="score">${densite(p).toFixed(1).replace('.', ',')}<small>g/100kcal</small></div>
-      <div class="ligne-nom">${p.nom} ${pastille(p.enseigne)}</div>
-      <div class="ligne-macros">${Math.round(p.kcal)} kcal · ${fmt(p.prot)} g P</div>
-    </div>`;
-  }).join('');
-
-  $('classement').querySelectorAll('.ligne').forEach((el) => {
-    el.addEventListener('click', () => {
-      choisir(PRODUITS.find((p) => p.id === el.dataset.id));
-      $('resultats').scrollIntoView({ behavior: 'smooth', block: 'center' });
-    });
-  });
-}
-
-function rendreFiltres() {
-  const dispo = new Set(selectionEnseigne().map((p) => p.categorie));
-  $('filtres').innerHTML = CATEGORIES
-    .filter(([c]) => c === 'tout' || dispo.has(c))
-    .map(([c, lab]) => `<button class="chip ${filtre === c ? 'on' : ''}" data-cat="${c}" type="button">${lab}</button>`)
-    .join('');
-  $('filtres').querySelectorAll('.chip').forEach((el) => {
-    el.addEventListener('click', () => { filtre = el.dataset.cat; rendreFiltres(); rendreClassement(); });
-  });
-}
-
-function rendreEnseignes() {
-  const compte = {};
-  PRODUITS.filter(mangeable).forEach((p) => { compte[p.enseigne] = (compte[p.enseigne] || 0) + 1; });
-  const items = [['toutes', 'Toutes', null]]
-    .concat(Object.keys(ENSEIGNES).map((k) => [k, ENSEIGNES[k].nom, ENSEIGNES[k].couleur]));
-  $('enseignes').innerHTML = items.map(([k, nom, couleur]) => `
-    <button class="chip ens-chip ${ou === k ? 'on' : ''}" data-ens="${k}" type="button"
-      ${couleur ? `style="--ens:${couleur}"` : ''}>${nom}${k === 'toutes' ? '' : ` <small>${compte[k] || 0}</small>`}</button>`).join('');
-  $('enseignes').querySelectorAll('.chip').forEach((el) => {
-    el.addEventListener('click', () => {
-      ou = el.dataset.ens;
-      sauver('swap.ou', ou);
-      if (filtre !== 'tout' && !selectionEnseigne().some((p) => p.categorie === filtre)) filtre = 'tout';
-      rendreEnseignes(); rendreFiltres(); rendreClassement(); rendreTrouves(); rendreAutour();
-    });
-  });
-}
-
-/* ── Recherche ────────────────────────────────────────────────────────── */
-
-const SUGGESTIONS = ['Big Mac', 'Whopper®', 'Colonel Original®', 'Poké Saumon', 'Caesar', 'Chicken Bowl'];
-
-function rendreChips() {
-  $('chips').innerHTML = SUGGESTIONS
-    .filter((n) => PRODUITS.some((p) => p.nom === n))
-    .map((n) => `<button class="chip ${choisi && choisi.nom === n ? 'on' : ''}" data-nom="${n}" type="button">${n}</button>`)
-    .join('');
-  $('chips').querySelectorAll('.chip').forEach((el) => {
-    el.addEventListener('click', () => {
-      $('recherche').value = '';
-      rendreTrouves();
-      choisir(PRODUITS.find((p) => p.nom === el.dataset.nom));
-    });
-  });
-}
-
-function rendreTrouves() {
-  const q = sansAccent($('recherche').value.trim());
-  const box = $('trouves');
-  if (q.length < 2) { box.innerHTML = ''; box.hidden = true; return; }
-  // Le nom exact d'abord, puis ce qui commence par la recherche, puis le
-  // reste : taper « big mac » ne doit pas remonter le Big Mac Bacon en tete.
-  const rang = (p) => {
-    const n = sansAccent(p.nom);
-    return n === q ? 0 : n.startsWith(q) ? 1 : 2;
-  };
-  const res = selectionEnseigne()
-    .filter((p) => sansAccent(p.nom).includes(q))
-    .sort((a, b) => rang(a) - rang(b) || densite(b) - densite(a))
-    .slice(0, 8);
-  box.hidden = false;
-  box.innerHTML = res.length
-    ? res.map((p) => `<button class="trouve" data-id="${p.id}" type="button">
-         <span>${p.nom} ${pastille(p.enseigne)}</span>
-         <small>${Math.round(p.kcal)} kcal${complet(p) ? ` · ${fmt(p.prot)} g P` : ' · protéines non publiées'}</small>
-       </button>`).join('')
-    : `<div class="vide">Rien sous ce nom. Un produit dont les macros ne sont pas
-       publiées n'entre pas dans l'app : c'est la règle.</div>`;
-  box.querySelectorAll('.trouve').forEach((el) => {
-    el.addEventListener('click', () => {
-      choisir(PRODUITS.find((p) => p.id === el.dataset.id));
-      box.hidden = true;
-    });
-  });
-}
-
-function choisir(p) {
-  if (!p) return;
-  choisi = p;
-  rendreChips();
-  rendreSwap();
-}
-
-$('recherche').addEventListener('input', rendreTrouves);
-
-/* ── Deja mange ───────────────────────────────────────────────────────── */
-
-function majJour() {
-  jour.kcal = Math.max(0, parseInt($('in-kcal').value || '0', 10));
-  jour.prot = Math.max(0, parseInt($('in-prot').value || '0', 10));
-  jour.date = aujourdhui();
-  sauver(LS_JOUR, jour);
-  rendreBudget();
-  rendreSwap();
-  rendreClassement();
-}
-$('in-kcal').addEventListener('change', majJour);
-$('in-prot').addEventListener('change', majJour);
-$('reset-jour').addEventListener('click', () => {
-  jour = { date: aujourdhui(), kcal: 0, prot: 0 };
-  sauver(LS_JOUR, jour);
-  rendreBudget(); rendreSwap(); rendreClassement(); rendreAutour();
-});
-
-/* ── Feuille profil ───────────────────────────────────────────────────── */
-
-function ouvrirProfil() {
-  const p = profil || { sexe: 'h', age: 25, poids: 75, taille: 178, activite: 1.55, objectif: 'masse' };
-  $('p-sexe').value = p.sexe;
-  $('p-age').value = p.age;
-  $('p-poids').value = p.poids;
-  $('p-taille').value = p.taille;
-  $('p-activite').value = p.activite;
-  $('p-objectif').value = p.objectif;
-  apercu();
-  $('sheet-backdrop').hidden = false;
-}
-
-function lireFormulaire() {
-  return {
-    sexe: $('p-sexe').value,
-    age: +$('p-age').value,
-    poids: +$('p-poids').value,
-    taille: +$('p-taille').value,
-    activite: +$('p-activite').value,
-    objectif: $('p-objectif').value,
-  };
-}
-
-function apercu() {
-  const o = objectifs(lireFormulaire());
-  $('calc-preview').innerHTML = o
-    ? `Ton objectif : <b>${o.kcal} kcal</b> et <b>${o.prot} g de protéines</b> par jour.`
-    : 'Remplis les champs pour voir ton objectif.';
-}
-
-['p-sexe', 'p-age', 'p-poids', 'p-taille', 'p-activite', 'p-objectif']
-  .forEach((id) => $(id).addEventListener('input', apercu));
-
-$('open-profil').addEventListener('click', ouvrirProfil);
-$('close-profil').addEventListener('click', () => { $('sheet-backdrop').hidden = true; });
-$('sheet-backdrop').addEventListener('click', (e) => {
-  if (e.target === $('sheet-backdrop')) $('sheet-backdrop').hidden = true;
-});
-$('save-profil').addEventListener('click', () => {
-  profil = lireFormulaire();
-  sauver(LS_PROFIL, profil);
-  $('sheet-backdrop').hidden = true;
-  rendreBudget(); rendreSwap(); rendreClassement(); rendreAutour();
-});
-
-/* ── Theme ────────────────────────────────────────────────────────────── */
-
-const themeInit = charger('swap.theme', null)
-  || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
-document.documentElement.dataset.theme = themeInit;
-$('theme-toggle').addEventListener('click', () => {
-  const t = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
-  document.documentElement.dataset.theme = t;
-  sauver('swap.theme', t);
-});
-
-/* ── Autour de toi ────────────────────────────────────── */
-
-// Distance à vol d'oiseau. On n'annonce pas un temps de trajet calculé : dire
-// « 7 min à pied » quand la Seine est entre les deux, ce serait une estimation,
-// et ce projet n'en fait pas. Le chiffre est une distance directe, dite comme
-// telle, et le lien ouvre le vrai itinéraire dans Maps.
 function distanceM(a, b) {
-  const R = 6371000;
-  const r = Math.PI / 180;
-  const dLat = (b.lat - a.lat) * r;
-  const dLng = (b.lng - a.lng) * r;
+  const R = 6371000, r = Math.PI / 180;
+  const dLat = (b.lat - a.lat) * r, dLng = (b.lng - a.lng) * r;
   const h = Math.sin(dLat / 2) ** 2
     + Math.cos(a.lat * r) * Math.cos(b.lat * r) * Math.sin(dLng / 2) ** 2;
   return 2 * R * Math.asin(Math.sqrt(h));
@@ -476,106 +281,518 @@ function distanceM(a, b) {
 
 const MARCHE_M_MIN = 75;   // 4,5 km/h, l'allure de quelqu'un qui marche en ville
 
-function distanceLisible(m) {
-  const min = Math.max(1, Math.round(m / MARCHE_M_MIN));
-  return m < 1000
-    ? `${Math.round(m / 10) * 10} m, ${min} min à pied`
-    : `${(m / 1000).toFixed(1).replace('.', ',')} km, ${min} min à pied`;
+function minutesAPied(m) { return Math.max(1, Math.round(m / MARCHE_M_MIN)); }
+
+function distanceCourte(m) {
+  return m < 1000 ? `${Math.round(m / 10) * 10} m` : `${(m / 1000).toFixed(1).replace('.', ',')} km`;
 }
 
-function plusProche(cle) {
-  if (!position) return null;
-  let best = null;
-  (ADRESSES[cle] || []).forEach((ad) => {
-    const metres = distanceM(position, ad);
-    if (!best || metres < best.metres) best = { adresse: ad, metres };
-  });
-  return best;
+function lieuxProches(cle) {
+  if (!position) return [];
+  return (ADRESSES[cle] || [])
+    .map((ad) => ({ ad, m: distanceM(position, ad) }))
+    .sort((a, b) => a.m - b.m);
 }
 
-// Ce qu'on propose ici, c'est un repas. Une boisson, un dessert, une sauce ou
-// une barquette de frites ne sont pas une réponse à « je mange quoi ».
-const PAS_UN_REPAS = new Set(['boisson', 'dessert', 'sauce', 'accompagnement']);
-const KCAL_REPAS_MIN = 250;
+function plusProche(cle) { return lieuxProches(cle)[0] || null; }
 
-// Beaucoup de cartes vendent le même plat en plusieurs tailles (Tenders x2, x5,
-// x10). Les trois se ressemblent au classement et mangent toute la place : on
-// ne garde que la meilleure version de chaque famille.
+/* ── le logo d'une enseigne ───────────────────────────────────────────── */
+
+function logo(cle, taille) {
+  const e = ENSEIGNES[cle] || {};
+  const style = taille ? ` style="width:${taille}px;height:${taille}px"` : '';
+  if (e.logo) {
+    return `<span class="logo"${style}><img src="${e.logo}" alt="${echappe(e.nom || cle)}" loading="lazy"></span>`;
+  }
+  const lettre = (e.nom || cle).trim()[0].toUpperCase();
+  return `<span class="logo"${style} style="background:${e.couleur || '#888'};border-color:transparent">`
+    + `<span class="logo-lettre">${lettre}</span></span>`;
+}
+
+/* ── d'ou vient le chiffre d'un produit ─────────────────────
+   Une enseigne publie un document : le chiffre vient d'elle, point. Open
+   Food Facts, non. Le chiffre de depart est l'etiquette que le fabricant est
+   oblige d'imprimer sur son paquet - c'est une declaration officielle - mais
+   entre le paquet et l'app, il y a eu une saisie. Chaque produit dit laquelle
+   des deux, en clair, plutot que de se faire passer pour l'autre.         */
+
+const PROVENANCE = {
+  fabricant: 'Le fabricant a déposé lui-même ce tableau dans Open Food Facts :'
+    + ' c’est sa déclaration, la même que sur le paquet.',
+  etiquette: 'Quelqu’un a recopié l’étiquette du paquet dans Open Food Facts.'
+    + ' Le chiffre de départ est une déclaration obligatoire du fabricant, mais'
+    + ' entre le paquet et toi il y a eu une saisie : jette un œil à l’emballage.',
+};
+
+// Un supermarche a un rayon a emporter : ca, on le sait. Qu'il ait ce
+// sandwich-la aujourd'hui, non, et Swap ne va pas le laisser croire.
+const EN_RAYON = (p) => p.enseigne === 'supermarche';
+
+/* ── la carte produit, partout la meme ────────────────────────────────── */
+
+function carteProduit(p, { lieu = null, metres = null } = {}) {
+  const e = ENSEIGNES[p.enseigne] || {};
+  const enseigne = p.enseigne === 'supermarche' && lieu && lieu.marque
+    ? lieu.marque                       // « Franprix », pas « Supermarche »
+    : (e.nom || p.enseigne);
+  const bouts = [`<span>${echappe(enseigne)}</span>`];
+  if (aUnPrix(p)) {
+    bouts.push('<span class="pt">·</span>');
+    bouts.push(`<span class="prix">${euro(p.prix)}</span>`);
+  }
+  if (metres !== null) {
+    bouts.push('<span class="pt">·</span>');
+    bouts.push(`<span>${distanceCourte(metres)}, ${minutesAPied(metres)} min à pied</span>`);
+  }
+  if (lieu) {
+    const o = ouvertMaintenant(lieu);
+    if (o === true) {
+      const f = ferme_a(lieu);
+      bouts.push(`<span class="badge badge-ouvert">ouvert${f ? ` jusqu'à ${f}` : ''}</span>`);
+    } else if (o === false) {
+      bouts.push('<span class="badge badge-ferme">fermé</span>');
+    } else {
+      bouts.push('<span class="badge">horaires non publiés</span>');
+    }
+  }
+  if (EN_RAYON(p)) bouts.push('<span class="badge">si c’est en rayon</span>');
+  const al = etatAllergenes(p);
+  if (al === 'dedans') {
+    const quels = gouts.allerg.filter((a) => (p.allergenes || []).includes(a))
+      .map((a) => NOM_ALLERG[a]).join(', ');
+    bouts.push(`<span class="badge badge-alerte">contient ${echappe(quels.toLowerCase())}</span>`);
+  } else if (al === 'inconnu') {
+    bouts.push('<span class="badge badge-alerte">allergènes non publiés</span>');
+  }
+
+  return `<button class="prod" data-id="${p.id}" type="button">
+    ${logo(p.enseigne)}
+    <span class="prod-corps">
+      <span class="prod-nom">${echappe(p.nom)}</span>
+      <span class="prod-meta">${bouts.join('')}</span>
+      <span class="prod-verdict">${phraseVerdict(p)}</span>
+    </span>
+    <span class="ajout" data-ajout="${p.id}" role="button" tabindex="0" aria-label="J'ai mangé ça">+</span>
+  </button>`;
+}
+
+/* ── le bandeau « il te reste » ───────────────────────────────────────── */
+
+function rendreReste() {
+  const o = objectifs(profil);
+  if (!o) {
+    $('reste-kcal').textContent = fmt(jour.kcal);
+    $('reste-prot').textContent = fmt1(jour.prot);
+    document.querySelectorAll('.jauge-lab')[0].textContent = 'Aujourd’hui';
+    document.querySelectorAll('.jauge-lab')[1].textContent = 'Protéines';
+    $('bar-kcal').style.width = '0%';
+    $('bar-prot').style.width = '0%';
+    $('reste-pied').innerHTML = jour.repas.length
+      ? `<b>${jour.repas.length}</b> ${jour.repas.length > 1 ? 'choses' : 'chose'} notée${jour.repas.length > 1 ? 's' : ''} aujourd’hui. Dis-moi ce que tu vises pour que je calcule ce qu'il te reste →`
+      : 'Dis-moi ce que tu vises, et je te dirai ce qu’il te reste →';
+    return;
+  }
+  const r = reste();
+  $('reste-kcal').textContent = fmt(r.kcal);
+  $('reste-prot').textContent = fmt1(Math.max(0, r.prot));
+  document.querySelectorAll('.jauge-lab')[0].textContent = 'Il te reste';
+  document.querySelectorAll('.jauge-lab')[1].textContent = 'Protéines';
+  const pk = Math.min(100, (jour.kcal / o.kcal) * 100);
+  const pp = Math.min(100, (jour.prot / o.prot) * 100);
+  $('bar-kcal').style.width = `${pk}%`;
+  $('bar-prot').style.width = `${pp}%`;
+  $('bar-kcal').classList.toggle('depasse', jour.kcal > o.kcal);
+  $('reste-pied').innerHTML = `Mangé : <b>${fmt(jour.kcal)}</b> kcal et <b>${fmt1(jour.prot)}</b> g `
+    + `sur <b>${fmt(o.kcal)}</b> et <b>${fmt(o.prot)}</b>.`;
+}
+
+/* ── ajouter un produit a la journee ──────────────────────────────────── */
+
+function jAiMange(p, depuis) {
+  jour.kcal += p.kcal;
+  jour.prot += complet(p) ? p.prot : 0;
+  jour.repas.push({ id: p.id, nom: p.nom, enseigne: p.enseigne,
+                    kcal: p.kcal, prot: complet(p) ? p.prot : null,
+                    h: new Date().toTimeString().slice(0, 5) });
+  sauver(LS_JOUR, jour);
+  envol(`+${fmt(p.kcal)} kcal`, depuis);
+  rendreReste();
+  if (vue === 'moi') rendreJournal();
+  if (vue === 'autour') rendreAutour();
+}
+
+function envol(texte, depuis) {
+  const el = $('envol');
+  const r = depuis && depuis.getBoundingClientRect
+    ? depuis.getBoundingClientRect() : { left: window.innerWidth / 2, top: window.innerHeight / 2, width: 0 };
+  el.textContent = texte;
+  el.hidden = false;
+  el.style.left = `${Math.min(window.innerWidth - 120, Math.max(12, r.left - 30))}px`;
+  el.style.top = `${r.top - 6}px`;
+  el.style.animation = 'none';
+  void el.offsetWidth;
+  el.style.animation = '';
+  clearTimeout(envol.t);
+  envol.t = setTimeout(() => { el.hidden = true; }, 950);
+}
+
+function retirer(i) {
+  const r = jour.repas[i];
+  if (!r) return;
+  jour.kcal = Math.max(0, jour.kcal - r.kcal);
+  jour.prot = Math.max(0, jour.prot - (r.prot || 0));
+  jour.repas.splice(i, 1);
+  sauver(LS_JOUR, jour);
+  rendreReste(); rendreJournal();
+}
+
+/* ══════════════ ONGLET 1 : AUTOUR ══════════════ */
+
+function rendreMoments() {
+  $('moments').innerHTML = MOMENTS.map((m) =>
+    `<button class="chip ${m.cle === moment ? 'actif' : ''}" data-moment="${m.cle}" type="button">${m.nom}</button>`
+  ).join('');
+}
+
+function rendreGout() {
+  const opts = [
+    { cle: 'tout', nom: 'Peu importe' },
+    { cle: 'sale', nom: 'Plutôt salé' },
+    { cle: 'sucre', nom: 'Plutôt sucré' },
+  ];
+  $('gouts-ligne').innerHTML = opts.map((o) =>
+    `<button class="chip ${o.cle === gout ? 'actif' : ''}" data-gout="${o.cle}" type="button">${o.nom}</button>`
+  ).join('');
+}
+
+function rendreEuros() {
+  // Tant qu'aucune enseigne ne publie ses prix, un budget en euros ne peut
+  // rien filtrer : on ne montre pas un reglage qui ne rendrait que du vide.
+  const boite = $('euros');
+  if (!boite) return;
+  const ligne = boite.closest('.budget-ligne');
+  if (!NB_AVEC_PRIX) {
+    if (ligne) ligne.hidden = true;
+    return;
+  }
+  if (ligne) ligne.hidden = false;
+  const opts = [null, 5, 8, 12, 15];
+  boite.innerHTML = opts.map((v) =>
+    `<button class="chip ${v === euros ? 'actif' : ''}" data-euros="${v === null ? '' : v}"`
+    + ` type="button">${v === null ? 'Peu importe' : 'Jusqu’à ' + v + ' €'}</button>`
+  ).join('');
+
+  // Un budget en euros qui ne filtre que PAUL ne doit pas avoir l'air d'un
+  // filtre general : on dit qui publie ses prix, et combien de produits en
+  // ont un, avant que le choix vide l'ecran sans explication.
+  const note = $('euros-note');
+  if (!note) return;
+  const noms = ENSEIGNES_AVEC_PRIX.map((c) => (ENSEIGNES[c] || {}).nom || c).join(', ');
+  // Une fois le budget choisi, la phrase sous les chips le redit deja : on ne
+  // dit pas deux fois la meme chose a deux lignes d'ecart.
+  note.hidden = !!euros;
+  note.innerHTML = `Les prix, personne ne les publie sauf ${echappe(noms)} : `
+    + `<b>${fmt(NB_AVEC_PRIX)}</b> produits sur ${fmt(PRODUITS.length)} portent le leur. `
+    + `Un budget en euros ne te montrera qu’eux.`;
+}
+
+function rendreBudgets() {
+  const opts = [
+    { cle: 'auto', nom: 'Ce qu’il me reste à ce repas' },
+    { cle: 'leger', nom: 'Léger' },
+    { cle: 'normal', nom: 'Normal' },
+    { cle: 'copieux', nom: 'Copieux' },
+  ];
+  $('budgets').innerHTML = opts.map((o) =>
+    `<button class="chip ${o.cle === budget ? 'actif' : ''}" data-budget="${o.cle}" type="button">${o.nom}</button>`
+  ).join('');
+  const b = budgetKcal();
+  const r = reste();
+  let dit = `Je te propose des choses à <b>${b.dit}</b>.`;
+  if (!profil) dit += ' Remplis tes objectifs dans « Moi » et je calculerai ta part du repas.';
+  else if (r && r.kcal < 0) dit = `Tu as déjà dépassé ton objectif de <b>${fmt(-r.kcal)} kcal</b>. Je te montre ce qui coûte le moins cher.`;
+  // Le budget en euros ne peut pas mentir sur ce qu'il ne sait pas.
+  const noms = ENSEIGNES_AVEC_PRIX.map((c) => (ENSEIGNES[c] || {}).nom || c).join(', ');
+  if (euros) {
+    dit += ` Avec un budget de <b>${euro(euros)}</b>, je ne te montre que ce dont le prix est`
+      + ` publié : <b>${fmt(NB_AVEC_PRIX)} produits</b> sur ${fmt(PRODUITS.length)}`
+      + (noms ? `, chez ${echappe(noms)}.` : '.');
+  } else if (NB_AVEC_PRIX) {
+    dit += ` Seul ${echappe(noms)} publie ses prix pour l'instant : les autres les fixent`
+      + ' restaurant par restaurant, et Swap n’invente pas un prix.';
+  }
+  $('budget-dit').innerHTML = dit;
+}
+
+// Ce qu'on propose ici, c'est un repas pour CE moment de la journee. Une sauce
+// n'en est jamais un ; un dessert en est un au gouter, pas au dejeuner.
+// Le plancher de calories evite de proposer un yaourt comme diner. Mais une
+// barquette de 250 g qui porte 19 g de proteines est un vrai repas, meme a
+// 183 kcal : c'est un repas leger, pas un gouter, et pour quelqu'un qui seche
+// c'est exactement ce qu'il cherche. Le poids et les proteines le disent mieux
+// que les calories seules, alors on la laisse passer sous le plancher.
+const vraiRepas = (p) => (p.poids_g || 0) >= 150 && (p.prot || 0) >= 15;
+
+function candidatsDuMoment() {
+  const m = M(moment);
+  let base = PRODUITS.filter(mangeable).filter(commandable).filter(aimé)
+    .filter((p) => m.cats.includes(p.categorie))
+    .filter((p) => p.kcal >= m.plancher || vraiRepas(p));
+  base = base.filter(dansLeBudgetEuros);
+  if (gout === 'sucre') base = base.filter((p) => SUCRE.includes(p.categorie));
+  if (gout === 'sale')  base = base.filter((p) => !SUCRE.includes(p.categorie));
+  return base;
+}
+
+// Une meme recette vendue en trois tailles ne doit pas manger trois lignes.
 function famille(nom) {
   return sansAccent(nom)
-    // « Reine (Medium, pâte fine) » et « Reine (Large, pâte fine) » sont la même
-    // pizza en deux tailles : on n'en propose qu'une, celle qui tient dans ce
-    // qui reste. La liste complète reste dans le classement.
     .replace(/\s*\([^)]*\)\s*$/, '')
     .replace(/\s*x\s*\d+\s*$/, '')
     .replace(/\s+\d+\s*(pieces?|morceaux?|parts?)\s*$/, '')
     .trim();
 }
 
-// D'abord ce qui rentre dans la journée, puis le meilleur rendement protéique.
-function quoiPrendreIci(cle, combien) {
-  const r = reste();
-  const classe = (liste, parDensite) => liste
-    .map((p) => ({ p, rentre: r ? p.kcal <= r.kcal : null }))
-    .sort((x, y) => (y.rentre === true) - (x.rentre === true)
-      || (parDensite ? densite(y.p) - densite(x.p) : x.p.kcal - y.p.kcal));
+function propositions(combien = 12) {
+  const b = budgetKcal();
+  const lieux = {};
+  if (position) {
+    Object.keys(ADRESSES).forEach((cle) => { lieux[cle] = plusProche(cle); });
+  }
+  const dedans = [];
+  const dehors = [];
+  candidatsDuMoment().forEach((p) => {
+    const pr = lieux[p.enseigne];
+    if (position && !pr) return;          // enseigne sans adresse connue pres d'ici
+    const al = etatAllergenes(p);
+    if (al === 'dedans') return;          // il a dit qu'il ne peut pas : on ne propose pas
+    const item = { p, lieu: pr ? pr.ad : null, m: pr ? pr.m : null, incertain: al === 'inconnu' };
+    (p.kcal <= b.max ? dedans : dehors).push(item);
+  });
 
-  const toute = PRODUITS.filter(mangeable).filter((p) => p.enseigne === cle);
-  const avecProt = toute.filter(complet);
-  // Une enseigne qui ne publie que ses calories ne peut pas être classée au
-  // rendement protéique : il n'y a rien à classer. On montre alors sa carte du
-  // moins cher au plus cher en calories, et chaque ligne dit que les protéines
-  // manquent. Mieux vaut ça qu'un comptoir vide sur la carte.
-  const carte = avecProt.length ? avecProt : toute;
-  const repas = carte.filter((p) => !PAS_UN_REPAS.has(p.categorie) && p.kcal >= KCAL_REPAS_MIN);
-  // Si l'enseigne ne vend rien d'assez consistant, on ne bloque pas : on reprend
-  // sa carte telle qu'elle est, sans rien inventer.
-  const retenus = classe(repas.length ? repas : carte, avecProt.length > 0);
+  const note = (x) => {
+    let n = complet(x.p) ? densite(x.p) : 0;
+    if (x.lieu && ouvertMaintenant(x.lieu) === false) n -= 3;
+    if (x.incertain) n -= 2;
+    if (x.m !== null) n -= Math.min(4, x.m / 400);   // le plus pres gagne, un peu
+    return n;
+  };
+  dedans.sort((a, b2) => note(b2) - note(a));
+  dehors.sort((a, b2) => a.p.kcal - b2.p.kcal);
 
+  // Douze fois le meme comptoir, ce n'est pas « autour de moi », c'est un menu.
+  // Trois produits par enseigne au maximum : la liste garde les meilleurs de
+  // chacun, et ce qui est a deux pas sans etre un fast-food a sa place dedans.
+  // S'il n'y a pas douze enseignes autour, on complete avec le reste du
+  // classement plutot que de rendre une liste a moitie vide.
+  const PAR_ENSEIGNE = 3;
   const vus = new Set();
-  const sortie = [];
-  retenus.forEach((item) => {
-    const f = famille(item.p.nom);
+  const retenus = [], restes = [];
+  const compte = {};
+  [...dedans, ...dehors].forEach((x) => {
+    const f = `${x.p.enseigne}|${famille(x.p.nom)}`;
     if (vus.has(f)) return;
     vus.add(f);
-    sortie.push(item);
+    const n = (compte[x.p.enseigne] || 0);
+    if (n < PAR_ENSEIGNE) { compte[x.p.enseigne] = n + 1; retenus.push(x); }
+    else restes.push(x);
   });
-  return sortie.slice(0, combien);
+  return [...retenus, ...restes].slice(0, combien);
 }
 
-/* ── Géolocalisation en direct ─────────────────────────────── */
+function rendreAutour() {
+  rendreMoments();
+  rendreGout();
+  rendreEuros();
+  rendreBudgets();
+  blocGeo();
+  const liste = propositions();
+  const b = budgetKcal();
 
-// On suit la position en continu tant que l'app est à l'écran : quand il marche,
-// l'ordre des comptoirs change tout seul. Dès que l'app passe en arrière-plan on
-// coupe le suivi, parce qu'un GPS laissé ouvert vide une batterie.
+  if (!liste.length) {
+    const noms = ENSEIGNES_AVEC_PRIX.map((c) => (ENSEIGNES[c] || {}).nom || c).join(', ');
+    $('autour-sous').textContent = !position
+      ? 'Dis-moi où tu es et je te montre ce qui est à côté.'
+      : euros
+        ? `Rien à ${euro(euros)} dans ce qui est autour. Seul ${noms} publie ses prix, `
+          + 'les autres enseignes n’en publient aucun : enlève le budget en euros et tu reverras tout.'
+        : 'Rien ne te convient dans ce qui est autour. Élargis le budget, ou remets des catégories dans « Moi ».';
+    $('autour').innerHTML = '';
+    rendreCarte([]);
+    return;
+  }
+  const n = liste.filter((x) => x.p.kcal <= b.max).length;
+  $('autour-sous').innerHTML = position
+    ? `<b>${n}</b> ${n > 1 ? 'propositions tiennent' : 'proposition tient'} dans ${b.dit}, classées au rapport protéines.`
+    : `Classé au rapport protéines. Autorise ta position pour n'avoir que ce qui est à côté.`;
+  $('autour').innerHTML = liste.map((x) =>
+    carteProduit(x.p, { lieu: x.lieu, metres: x.m })).join('');
+  rendreCarte(liste);
+}
+
+/* ── carte et geolocalisation ─────────────────────────────────────────── */
+
+function blocGeo() {
+  const el = $('geo');
+  if (geoEtat === 'ok') {
+    el.innerHTML = '';
+    return;
+  }
+  const textes = {
+    // Dire la verite complete : la position sert a calculer les distances dans
+    // le telephone, et elle ne part ailleurs que si on demande un itineraire.
+    repos: ['Pour savoir ce qui est à deux pas, j’ai besoin de ta position. Elle reste dans ton téléphone : elle ne part que si tu demandes un itinéraire, et seulement au calculateur de trajets d’OpenStreetMap.', 'Me localiser'],
+    cherche: ['Je cherche où tu es…', null],
+    refuse: ['Tu as refusé la position. Tu peux la réautoriser dans les réglages de ton navigateur.', 'Réessayer'],
+    echec: ['Je n’ai pas réussi à te localiser.', 'Réessayer'],
+    absent: ['Ce navigateur ne sait pas donner ta position.', null],
+  };
+  const [txt, btn] = textes[geoEtat] || textes.repos;
+  el.innerHTML = `<div class="geo-bloc"><p class="geo-txt">${txt}</p>`
+    + (btn ? `<button class="geo-btn" id="btn-geo" type="button">${btn}</button>` : '')
+    + '</div>';
+  const b = $('btn-geo');
+  if (b) b.addEventListener('click', suivre);
+}
+
+function creerCarte() {
+  if (carte || !window.L) return;
+  carte = L.map('carte', { zoomControl: false, attributionControl: true })
+    .setView([48.8566, 2.3522], 13);
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+    maxZoom: 19, attribution: '© OpenStreetMap',
+  }).addTo(carte);
+  coucheLieux = L.layerGroup().addTo(carte);
+  carte.on('dragstart', () => { carteCentree = true; });
+}
+
+function rendreCarte(liste) {
+  creerCarte();
+  if (!carte) return;
+  setTimeout(() => carte.invalidateSize(), 60);
+  coucheLieux.clearLayers();
+
+  const vus = new Set();
+  const points = [];
+  liste.forEach((x) => {
+    if (!x.lieu) return;
+    const k = `${x.lieu.lat},${x.lieu.lng}`;
+    if (vus.has(k)) return;
+    vus.add(k);
+    const e = ENSEIGNES[x.p.enseigne] || {};
+    const o = ouvertMaintenant(x.lieu);
+    const m = L.circleMarker([x.lieu.lat, x.lieu.lng], {
+      radius: 8, weight: 2, color: '#fff',
+      fillColor: o === false ? '#9AA0AC' : (e.couleur || '#5B6CFF'), fillOpacity: 1,
+    }).addTo(coucheLieux);
+    m.bindPopup(`<b>${echappe(e.nom || x.p.enseigne)}</b><br>${echappe(x.lieu.adresse || '')}`
+      + `<br>${echappe(x.p.nom)} · ${fmt(x.p.kcal)} kcal`
+      + (o === false ? '<br><i>fermé maintenant</i>' : ''));
+    m.on('click', () => itineraire(x.lieu));
+    points.push([x.lieu.lat, x.lieu.lng]);
+  });
+
+  if (position) {
+    if (marqueurMoi) carte.removeLayer(marqueurMoi);
+    if (cercleMoi) carte.removeLayer(cercleMoi);
+    marqueurMoi = L.circleMarker([position.lat, position.lng], {
+      radius: 7, weight: 3, color: '#fff', fillColor: '#5B6CFF', fillOpacity: 1,
+    }).addTo(carte);
+    if (precision) {
+      cercleMoi = L.circle([position.lat, position.lng], {
+        radius: precision, weight: 0, fillColor: '#5B6CFF', fillOpacity: 0.1,
+      }).addTo(carte);
+    }
+    if (!carteCentree) {
+      const tout = [[position.lat, position.lng], ...points.slice(0, 6)];
+      carte.fitBounds(L.latLngBounds(tout).pad(0.25), { maxZoom: 16 });
+    }
+  }
+}
+
+// Le trace polyligne de Valhalla, en precision 1e-6.
+function decodePolyline6(str) {
+  const pts = [];
+  let i = 0, lat = 0, lng = 0;
+  while (i < str.length) {
+    let r = 0, sh = 0, b;
+    do { b = str.charCodeAt(i++) - 63; r |= (b & 0x1f) << sh; sh += 5; } while (b >= 0x20);
+    lat += (r & 1) ? ~(r >> 1) : (r >> 1);
+    r = 0; sh = 0;
+    do { b = str.charCodeAt(i++) - 63; r |= (b & 0x1f) << sh; sh += 5; } while (b >= 0x20);
+    lng += (r & 1) ? ~(r >> 1) : (r >> 1);
+    pts.push([lat / 1e6, lng / 1e6]);
+  }
+  return pts;
+}
+
+// L'itineraire a pied. On interroge le routeur pieton d'OpenStreetMap
+// (Valhalla, cout « pedestrian ») : il passe par les rues pietonnes et les
+// passages, et il marche a 4 km/h. Le demonstrateur OSRM, lui, repond au
+// profil voiture meme quand on lui demande « foot » - 1,3 km en 4 minutes,
+// c'est une voiture, pas un marcheur, et Swap ne raconte pas ca.
+//
+// Quand le reseau ne repond pas, il reste une ligne droite, dite comme telle :
+// « a vol d'oiseau ». On ne fait jamais passer l'une pour l'autre.
+async function itineraire(lieu) {
+  if (!position || !carte) return;
+  if (trace) { carte.removeLayer(trace); trace = null; }
+  const vers = echappe(lieu.adresse || lieu.nom || '');
+  const droite = [[position.lat, position.lng], [lieu.lat, lieu.lng]];
+  const m = distanceM(position, lieu);
+  trace = L.polyline(droite, { color: '#5B6CFF', weight: 4, opacity: 0.55, dashArray: '6 7' }).addTo(carte);
+  const note = $('carte-note');
+  note.hidden = false;
+  note.innerHTML = `Vers <b>${vers}</b> : ${distanceCourte(m)} à vol d’oiseau, `
+    + `environ ${minutesAPied(m)} min à pied.`;
+
+  try {
+    const q = {
+      locations: [
+        { lat: position.lat, lon: position.lng },
+        { lat: lieu.lat, lon: lieu.lng },
+      ],
+      costing: 'pedestrian',
+      directions_options: { units: 'kilometers' },
+    };
+    const rep = await fetch('https://valhalla1.openstreetmap.de/route?json='
+      + encodeURIComponent(JSON.stringify(q)), { signal: AbortSignal.timeout(7000) });
+    const d = await rep.json();
+    const t = d.trip;
+    const jambe = t && t.legs && t.legs[0];
+    if (!jambe || !jambe.shape) return;
+    const pts = decodePolyline6(jambe.shape);
+    if (pts.length < 2) return;
+    if (trace) carte.removeLayer(trace);
+    trace = L.polyline(pts, { color: '#5B6CFF', weight: 5, opacity: 0.9 }).addTo(carte);
+    carte.fitBounds(trace.getBounds().pad(0.2));
+    note.innerHTML = `Vers <b>${vers}</b> : ${distanceCourte(t.summary.length * 1000)} à pied, `
+      + `<b>${Math.max(1, Math.round(t.summary.time / 60))} min</b> de marche.`;
+  } catch {
+    /* pas de reseau : la ligne droite reste, et elle est annoncee comme telle */
+  }
+}
 
 function surPosition(pos) {
   position = { lat: pos.coords.latitude, lng: pos.coords.longitude };
   precision = pos.coords.accuracy;
-  corrections += 1;
-  derniereMaj = Date.now();
   geoEtat = 'ok';
-  rendreAutour();
-  rendreSwap();
+  if (vue === 'autour') rendreAutour();
+  if (vue === 'remplacer') rendreSwap();
 }
 
 function surErreurGeo(err) {
-  // Un timeout en cours de suivi n'efface pas la position déjà connue : on garde
-  // le dernier relèvement et on le dit, plutôt que de vider l'écran.
   if (position && err.code === 3) return;
   arreterSuivi();
   geoEtat = err.code === 1 ? 'refuse' : 'echec';
-  rendreAutour();
+  if (vue === 'autour') rendreAutour();
 }
 
 function suivre() {
   if (!navigator.geolocation) { geoEtat = 'absent'; rendreAutour(); return; }
   if (veille !== null) return;
   if (geoEtat !== 'ok') geoEtat = 'cherche';
-  rendreAutour();
-  // Marque le suivi comme lance avant l'appel : certains navigateurs delivrent
-  // le premier relevement sans attendre, et le bandeau afficherait « en pause »
-  // alors que le GPS tourne deja.
+  blocGeo();
   veille = -1;
   veille = navigator.geolocation.watchPosition(surPosition, surErreurGeo, {
     enableHighAccuracy: true, timeout: 15000, maximumAge: 0,
@@ -588,327 +805,581 @@ function arreterSuivi() {
   veille = null;
 }
 
-function demarrerGeo() {
-  if (!navigator.geolocation) { geoEtat = 'absent'; rendreAutour(); return; }
-  // Si l'autorisation est déjà donnée, on se met à suivre sans rien redemander.
-  if (navigator.permissions && navigator.permissions.query) {
-    navigator.permissions.query({ name: 'geolocation' })
-      .then((p) => { if (p.state === 'granted') suivre(); })
-      .catch(() => {});
-  }
-  rendreAutour();
-}
-
-// L'app n'est plus à l'écran : on rend le GPS. Elle revient : on le reprend.
 document.addEventListener('visibilitychange', () => {
-  if (document.hidden) {
-    arreterSuivi();
-    majBandeau();
-  } else if (geoEtat === 'ok' || geoEtat === 'cherche') {
-    suivre();
-  }
+  if (document.hidden) arreterSuivi();
+  else if (geoEtat === 'ok' || geoEtat === 'cherche') suivre();
 });
 
-/* ── La preuve que ça tourne ────────────────────────────────── */
-
-function texteDirect() {
-  const age = derniereMaj === null ? null : Math.round((Date.now() - derniereMaj) / 1000);
-  const bouts = [`<b>${veille !== null ? 'Position en direct' : 'Suivi en pause'}</b>`];
-  if (precision !== null) bouts.push(`précision ${Math.round(precision)} m`);
-  if (age !== null) {
-    bouts.push(age < 2 ? "à l'instant"
-      : age < 90 ? `relèvement il y a ${age} s`
-        : `relèvement il y a ${Math.round(age / 60)} min`);
-  }
-  bouts.push(`${corrections} relèvement${corrections > 1 ? 's' : ''} depuis l'ouverture`);
-  return bouts.join(' · ');
-}
-
-function majBandeau() {
-  const el = document.querySelector('.geo-live-txt');
-  if (el) el.innerHTML = texteDirect();
-  const pt = document.querySelector('.geo-live .pulse');
-  if (pt) pt.classList.toggle('off', veille === null);
-  const bt = document.querySelector('[data-geo-stop]');
-  if (bt) bt.textContent = veille !== null ? 'Arrêter' : 'Reprendre';
-  // Le bouton « Recentrer » n'existe que quand la carte ne suit plus.
-  const zone = document.querySelector('.geo-live');
-  const dejaLa = document.querySelector('[data-geo-suivre]');
-  if (zone && !suitAuto && !dejaLa) rendreAutour();
-}
-
-// Le « il y a X s » doit vieillir sous ses yeux : c'est ça qui prouve que le
-// suivi tourne encore, et qui se fige tout de suite s'il s'arrête.
-setInterval(() => { if (geoEtat === 'ok') majBandeau(); }, 1000);
-
-/* ── La carte ─────────────────────────────────────────── */
-
-function creerCarte() {
-  if (carte || typeof L === 'undefined') return;
-  carte = L.map('carte', { zoomControl: true }).setView([48.8566, 2.3522], 12);
-  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
-    maxZoom: 19,
-    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
-  }).addTo(carte);
-  coucheComptoirs = L.layerGroup().addTo(carte);
-  // Des qu il fait glisser la carte lui-meme, elle arrete de le suivre : c est
-  // lui qui regarde ou il veut. Un bouton lui rend le suivi quand il le decide.
-  carte.on('dragstart', () => { suitAuto = false; majBandeau(); });
-  setTimeout(() => carte.invalidateSize(), 60);
-}
-
-function bulleComptoir(ad) {
-  const picks = quoiPrendreIci(ad.enseigne, 3);
-  return `<div class="bulle">
-    <strong>${ad.nom}</strong>
-    <small>${ad.adresse}${ad.metres === null ? '' : ` · ${distanceLisible(ad.metres)}`}</small>
-    ${picks.map(({ p }) => `<span class="bulle-plat">${p.nom}
-      <em>${Math.round(p.kcal)} kcal · ${fmt(p.prot)} g P</em></span>`).join('')}
-    <a target="_blank" rel="noopener"
-       href="https://www.google.com/maps/search/?api=1&query=${ad.lat},${ad.lng}">Itinéraire</a>
-  </div>`;
-}
-
-function rendreCarte(lignes) {
-  creerCarte();
-  if (!carte) return;
-
-  coucheComptoirs.clearLayers();
-  lignes.forEach((ad) => {
-    L.marker([ad.lat, ad.lng], {
-      icon: L.divIcon({
-        className: 'pin',
-        html: `<i style="--ens:${ENSEIGNES[ad.enseigne].couleur}"></i>`,
-        iconSize: [14, 14], iconAnchor: [7, 7],
-      }),
-      title: ad.nom,
-    }).bindPopup(bulleComptoir(ad)).addTo(coucheComptoirs);
-  });
-
-  if (!position) return;
-
-  // Le point bleu, et le cercle qui dit honnêtement ce que le GPS sait : avec une
-  // précision de 300 m, prétendre qu'on est sur le trottoir serait faux.
-  const ici = [position.lat, position.lng];
-  if (marqueurMoi) {
-    marqueurMoi.setLatLng(ici);
-    cercleMoi.setLatLng(ici).setRadius(precision || 0);
-  } else {
-    marqueurMoi = L.marker(ici, {
-      icon: L.divIcon({ className: 'moi', html: '<i></i>', iconSize: [18, 18], iconAnchor: [9, 9] }),
-      zIndexOffset: 1000,
-    }).addTo(carte);
-    cercleMoi = L.circle(ici, {
-      radius: precision || 0, color: '#5B6CFF', weight: 1,
-      fillColor: '#5B6CFF', fillOpacity: 0.12,
-    }).addTo(carte);
-  }
-
-  // Tant qu'il n'a pas pris la carte en main, elle le suit : quand il marche, le
-  // point doit rester à l'écran, sinon la carte ne sert plus à rien.
-  if (suitAuto) {
-    carte.setView(ici, carteCentree ? carte.getZoom() : 15);
-    carteCentree = true;
-  }
-}
-
-/* ── Rendu : les comptoirs autour ───────────────────────────── */
-
-function carteResto(ad) {
-  const picks = quoiPrendreIci(ad.enseigne, 4);
-  const r = reste();
-  const rentre = picks.length && picks[0].rentre;
-  const cle = `${ad.enseigne}|${ad.lat}|${ad.lng}`;
-  return `<details class="resto" data-cle="${cle}">
-    <summary class="resto-top">
-      <span class="resto-nom">${ad.nom} ${pastille(ad.enseigne)}</span>
-      <span class="resto-dist">${ad.metres === null
-        ? `${ad.cp || ''} ${ad.ville || ''}`.trim() || 'Paris'
-        : distanceLisible(ad.metres)}</span>
-    </summary>
-    <div class="resto-corps">
-      <small class="resto-adr">${ad.adresse}${ad.cp ? `, ${ad.cp} ${ad.ville || ''}` : ''}</small>
-      <div class="resto-plats">${picks.map(({ p, rentre: ok }) => `
-        <div class="plat ${ok === false ? 'hors' : ''}" data-id="${p.id}">
-          <span class="plat-nom">${p.nom}</span>
-          <span class="plat-mac">${Math.round(p.kcal)} kcal · ${complet(p)
-            ? `${fmt(p.prot)} g P` : 'protéines non publiées'}</span>
-        </div>`).join('')}</div>
-      ${r ? `<div class="fit ${rentre ? 'ok' : 'no'}">${rentre
-        ? `Le meilleur d'ici rentre dans tes ${Math.max(0, Math.round(r.kcal))} kcal restantes`
-        : `Rien ici ne rentre dans tes ${Math.max(0, Math.round(r.kcal))} kcal restantes`}</div>` : ''}
-      <a class="resto-go" target="_blank" rel="noopener"
-         href="https://www.google.com/maps/search/?api=1&query=${ad.lat},${ad.lng}">Ouvrir l'itinéraire</a>
-    </div>
-  </details>`;
-}
-
-function avertissementHttps() {
-  // Sans HTTPS, aucun navigateur ne donne la position, sauf sur localhost. Mieux
-  // vaut le dire ici que le laisser chercher pourquoi ça ne marche pas.
-  if (window.isSecureContext) return '';
-  return `<div class="geo-note alerte">Cette page n'est pas en HTTPS. Le navigateur
-    refusera la position partout sauf en localhost : pour l'essayer sur ton
-    téléphone, il faut d'abord la mettre en ligne.</div>`;
-}
-
-function blocGeo(lignes) {
-  if (geoEtat === 'ok') {
-    const proche = lignes[0];
-    const loin = proche && proche.metres > 5000
-      ? `<div class="geo-note">Le comptoir le plus proche est à
-         ${distanceLisible(proche.metres)}. Swap ne connaît que l'Île-de-France pour
-         l'instant : la liste reste classée du plus proche au plus loin.</div>`
-      : '';
-    return `<div class="geo-live">
-        <span class="pulse ${veille === null ? 'off' : ''}"></span>
-        <span class="geo-live-txt">${texteDirect()}</span>
-        ${suitAuto ? '' : '<button class="chip" data-geo-suivre type="button">Recentrer</button>'}
-        <button class="chip" data-geo-stop type="button">${
-          veille !== null ? 'Arrêter' : 'Reprendre'}</button>
-      </div>${loin}`;
-  }
-  if (geoEtat === 'cherche') {
-    return '<div class="geo-note">Je cherche où tu es… laisse-lui quelques secondes,'
-      + ' le premier relèvement est toujours le plus long.</div>' + avertissementHttps();
-  }
-  const msg = {
-    refuse: 'Tu as refusé la position. La liste ci-dessous part de Paris. Pour revenir'
-      + ' dessus, il faut réautoriser le site dans les réglages du navigateur.',
-    echec: "Je n'arrive pas à avoir ta position. La liste ci-dessous part de Paris.",
-    absent: 'Ton navigateur ne donne pas la position. La liste ci-dessous part de Paris.',
-    repos: '',
-  }[geoEtat] || '';
-  return `<div class="geo-ask">
-    <button class="btn-primary geo-btn" data-geo type="button">Me localiser</button>
-    ${msg ? `<span class="geo-note">${msg}</span>` : ''}
-  </div>${avertissementHttps()}`;
-}
-
-function manquantes() {
-  const sans = Object.keys(ENSEIGNES)
-    .filter((k) => !(ADRESSES[k] || []).length)
-    .filter((k) => ou === 'toutes' || k === ou)
-    .map((k) => ENSEIGNES[k].nom);
-  if (!sans.length) return '';
-  return `<div class="vide">Pas d'adresses pour ${sans.join(' ni ')} : leur site
-    bloque la lecture automatique de la liste des restaurants. Leurs macros, elles,
-    sont bien dans l'app.</div>`;
-}
-
-function rendreAutour() {
-  const lignes = [];
-  Object.keys(ADRESSES).forEach((cle) => {
-    if (ou !== 'toutes' && cle !== ou) return;
-    (ADRESSES[cle] || []).forEach((ad) => lignes.push(Object.assign({}, ad, {
-      enseigne: cle,
-      metres: position ? distanceM(position, ad) : null,
-    })));
-  });
-
-  if (position) {
-    lignes.sort((x, y) => x.metres - y.metres);
-  } else {
-    // Sans position : Paris intra-muros d'abord. Quand le code postal n'est pas
-    // publié (Cojean), on se rabat sur les coordonnées ; c'est de la géographie,
-    // pas une estimation de donnée nutritionnelle.
-    const dedans = (x) => ((x.cp || '').startsWith('75')
-      || (!x.cp && x.lat > 48.8155 && x.lat < 48.9022 && x.lng > 2.224 && x.lng < 2.47));
-    lignes.sort((x, y) => (dedans(y) - dedans(x))
-      || (x.cp || '').localeCompare(y.cp || '')
-      || x.nom.localeCompare(y.nom, 'fr'));
-  }
-
-  $('autour-sub').textContent = position
-    ? `${lignes.length} comptoirs où les macros sont connues, du plus proche au plus loin. Touche-en un pour voir quoi y prendre.`
-    : `${lignes.length} comptoirs en Île-de-France où les macros sont connues. Donne-moi ta position et je les classe par distance.`;
-
-  $('geo').innerHTML = blocGeo(lignes);
-  const btn = $('geo').querySelector('[data-geo]');
-  if (btn) btn.addEventListener('click', suivre);
-  const rec = $('geo').querySelector('[data-geo-suivre]');
-  if (rec) rec.addEventListener('click', () => {
-    suitAuto = true;
-    if (position) carte.setView([position.lat, position.lng], Math.max(15, carte.getZoom()));
-    rendreAutour();
-  });
-  const stop = $('geo').querySelector('[data-geo-stop]');
-  if (stop) stop.addEventListener('click', () => {
-    if (veille !== null) { arreterSuivi(); majBandeau(); } else { suivre(); }
-  });
-
-  // Le suivi redessine la liste à chaque relèvement : les fiches dépliées
-  // doivent rester dépliées, sinon ça se referme sous les doigts.
-  const ouvertes = new Set([...$('autour').querySelectorAll('.resto[open]')]
-    .map((el) => el.dataset.cle));
-
-  const montres = lignes.slice(0, combienAutour);
-  const encore = lignes.length - montres.length;
-  $('autour').innerHTML = montres.map(carteResto).join('')
-    + (encore > 0
-      ? `<button class="chip plus" id="plus-autour" type="button">Voir ${Math.min(8, encore)} de plus, sur ${lignes.length}</button>`
-      : '')
-    + manquantes();
-
-  $('autour').querySelectorAll('.resto').forEach((el) => {
-    if (ouvertes.has(el.dataset.cle)) el.open = true;
-  });
-
-  const plus = $('plus-autour');
-  if (plus) plus.addEventListener('click', () => { combienAutour += 8; rendreAutour(); });
-
-  rendreCarte(lignes);
-
-  $('autour').querySelectorAll('.plat').forEach((el) => {
-    el.addEventListener('click', () => {
-      choisir(PRODUITS.find((p) => p.id === el.dataset.id));
-      $('resultats').scrollIntoView({ behavior: 'smooth', block: 'center' });
-    });
-  });
-}
-
-/* ── Sans reseau ─────────────────────────────────────────── */
-
-// Le GPS n a pas besoin d internet, il parle aux satellites. Les macros et les
-// adresses sont deja dans le telephone. Seul le fond de carte vient du reseau :
-// on le dit, plutot que de laisser croire a une panne.
-function rendreReseau() {
+window.addEventListener('online', majReseau);
+window.addEventListener('offline', majReseau);
+function majReseau() {
   const el = $('horsligne');
-  if (!el) return;
   el.hidden = navigator.onLine;
-  el.innerHTML = navigator.onLine ? '' : `Pas de connexion. Les macros, les adresses,
-    les distances et le GPS marchent quand même : tout est déjà dans le téléphone.
-    Seul le fond de carte manquera là où tu n'es jamais allé.`;
+  el.textContent = 'Tu es hors ligne. Les produits et les adresses marchent quand même, seule la carte ne se chargera pas.';
 }
 
-addEventListener('online', rendreReseau);
-addEventListener('offline', rendreReseau);
+/* ══════════════ ONGLET 2 : REMPLACER ══════════════ */
 
-// Le service worker garde l app et ses donnees dans le telephone.
-if ('serviceWorker' in navigator) {
-  navigator.serviceWorker.register('sw.js').catch(() => {});
+const KCAL_PAR_G_PROT = 20;
+
+// Ce qui fait un bon echange : des proteines en plus, des calories en moins.
+// Un gramme de proteines vaut 20 kcal dans ce calcul, ce qui revient a dire
+// qu'on accepte de payer 20 kcal pour gagner un gramme.
+function scoreSwap(depart, cible) {
+  if (!complet(cible)) return -Infinity;
+  const dProt = cible.prot - (complet(depart) ? depart.prot : 0);
+  const dKcal = cible.kcal - depart.kcal;
+  return dProt * KCAL_PAR_G_PROT - dKcal;
 }
 
-/* ── Pied : sources ───────────────────────────────────────────────────── */
+function alternatives(p, { memeEnseigne, combien = 3 }) {
+  const b = budgetKcal();
+  return PRODUITS
+    .filter(mangeable).filter(commandable).filter(complet).filter(aimé)
+    .filter((x) => x.id !== p.id)
+    .filter((x) => (memeEnseigne ? x.enseigne === p.enseigne : x.enseigne !== p.enseigne))
+    .filter((x) => etatAllergenes(x) !== 'dedans')
+    .filter(dansLeBudgetEuros)
+    .filter((x) => x.categorie === p.categorie || densite(x) >= densite(p) * 1.15)
+    .filter((x) => x.kcal <= Math.max(p.kcal, b.max))
+    .sort((a, c) => scoreSwap(p, c) - scoreSwap(p, a))
+    .filter((x, i, arr) => arr.findIndex((y) =>
+      `${y.enseigne}|${famille(y.nom)}` === `${x.enseigne}|${famille(x.nom)}`) === i)
+    .slice(0, combien);
+}
 
-$('footer-src').innerHTML = Object.keys(SOURCES).map((k) => {
-  const s = SOURCES[k];
-  const n = PRODUITS.filter((p) => p.enseigne === k).length;
-  return `<div class="src">
-    <strong>${s.enseigne}</strong> · ${n} produits · niveau <em>${s.niveau}</em><br />
-    ${s.document}. Contrôle : ${s.controle}. Relevé le ${s.verifie_le}.
-  </div>`;
-}).join('');
+function pourquoi(depart, cible) {
+  const dK = Math.round(cible.kcal - depart.kcal);
+  const dP = complet(depart) ? Math.round((cible.prot - depart.prot) * 10) / 10 : null;
+  const bouts = [];
+  if (dK <= -20) bouts.push(`<b>${fmt(-dK)} kcal de moins</b>`);
+  else if (dK >= 20) bouts.push(`${fmt(dK)} kcal de plus`);
+  else bouts.push('à peu près les mêmes calories');
+  if (dP !== null) {
+    if (dP >= 1) bouts.push(`<b>${fmt1(dP)} g de protéines en plus</b>`);
+    else if (dP <= -1) bouts.push(`${fmt1(-dP)} g de protéines en moins`);
+    else bouts.push('autant de protéines');
+  }
+  const meme = cible.enseigne === depart.enseigne;
+  const ou2 = meme ? 'Au même comptoir' : `Chez ${(ENSEIGNES[cible.enseigne] || {}).nom || cible.enseigne}`;
+  return `${ou2} : ${bouts.join(', ')}.`;
+}
 
-/* ── Demarrage ────────────────────────────────────────────────────────── */
+function rendreSwap() {
+  const el = $('swap');
+  if (!choisi) {
+    el.innerHTML = `<p class="vide">Choisis un produit au-dessus. Je te dirai quoi prendre à la place,
+      d'abord au même comptoir, puis ailleurs si ça vaut vraiment le détour.</p>`;
+    return;
+  }
+  const p = choisi;
+  const ici = alternatives(p, { memeEnseigne: true, combien: 4 });
+  const ailleurs = alternatives(p, { memeEnseigne: false, combien: 4 });
 
-rendreBudget();
-rendreEnseignes();
+  const lieuDe = (x) => {
+    const pr = plusProche(x.enseigne);
+    return pr ? { lieu: pr.ad, metres: pr.m } : {};
+  };
+
+  // La reponse principale est celle du comptoir ou il est deja : c'est la
+  // seule qu'il peut suivre sans bouger. Changer d'enseigne est une deuxieme
+  // reponse, et seulement quand le detour rapporte vraiment.
+  // « Mieux » doit vouloir dire quelque chose. Gagner 1 g de proteines et
+  // perdre 59 kcal sur 551, ce n'est pas un echange, c'est du bruit : on ne
+  // derange pas quelqu'un pour ca. Il faut soit un dixieme des calories en
+  // moins, soit cinq grammes de proteines de plus.
+  // Et surtout : on ne troque pas des proteines contre des calories en moins.
+  // Remplacer un burger de 551 kcal et 29 g par un McMuffin de 263 kcal et
+  // 16 g, c'est manger un demi-repas, pas mieux manger. La reponse doit garder
+  // au moins 85 % des proteines du depart.
+  const gardeLesProteines = (x) => !complet(p) || x.prot >= p.prot * 0.85;
+  const vautLaPeine = (x) => scoreSwap(p, x) > 0
+    && gardeLesProteines(x)
+    && (p.kcal - x.kcal >= Math.max(60, p.kcal * 0.10)
+        || (complet(p) ? x.prot - p.prot : x.prot) >= 5);
+  const bonIci = ici.find(vautLaPeine) || null;
+  const bonAilleurs = ailleurs.find(vautLaPeine) || null;
+  const vautLeDetour = bonAilleurs && (!bonIci
+    || scoreSwap(p, bonAilleurs) > scoreSwap(p, bonIci) + 120);
+
+  const tete = bonIci || (vautLeDetour ? bonAilleurs : null);
+
+  let html = `<div class="depart">
+      <div class="depart-lab">Tu allais prendre</div>
+      <div class="depart-nom">${echappe(p.nom)}</div>
+      <div class="depart-chiffres">${phraseVerdict(p)}</div>
+    </div>`;
+
+  if (!tete) {
+    html += `<div class="reponse">
+        <div class="reponse-lab">Ne change rien</div>
+        <div class="reponse-pourquoi">Au comptoir où tu es, je n'ai rien de nettement mieux à te
+          proposer, et rien ailleurs qui vaille le déplacement. <b>Prends-le.</b>
+          Tu peux quand même regarder les autres pistes en dessous.</div>
+      </div>`;
+  } else {
+    html += carteReponse(p, tete, lieuDe(tete),
+      tete.enseigne === p.enseigne ? 'Prends plutôt, au même comptoir' : 'Prends plutôt');
+  }
+
+  if (tete && bonAilleurs && bonAilleurs !== tete && vautLeDetour) {
+    const l = lieuDe(bonAilleurs);
+    const e = ENSEIGNES[bonAilleurs.enseigne] || {};
+    const marche = l.metres !== undefined
+      ? `${minutesAPied(l.metres)} min à pied` : 'un peu plus loin';
+    html += `<div class="groupe-titre">Et si tu peux marcher ${marche}</div>
+      <div class="liste">${carteProduit(bonAilleurs, l)}</div>
+      <p class="note">${echappe(e.nom || bonAilleurs.enseigne)} fait nettement mieux :
+        ${pourquoi(p, bonAilleurs).replace(/^[^:]+:\s*/, '')}</p>`;
+  }
+
+  const autresIci = ici.filter((x) => x !== tete).slice(0, 3);
+  if (!tete && !autresIci.length && !ailleurs.length) {
+    el.innerHTML = html;
+    return;
+  }
+  const autresAilleurs = ailleurs.filter((x) => x !== tete && x !== bonAilleurs).slice(0, 3);
+  if (autresIci.length) {
+    html += `<div class="groupe-titre">Sinon, au même comptoir</div><div class="liste">`
+      + autresIci.map((x) => carteProduit(x, lieuDe(x))).join('') + '</div>';
+  }
+  if (autresAilleurs.length) {
+    html += `<div class="groupe-titre">Ou à côté</div><div class="liste">`
+      + autresAilleurs.map((x) => carteProduit(x, lieuDe(x))).join('') + '</div>';
+  }
+  el.innerHTML = html;
+}
+
+function carteReponse(depart, cible, l, titre) {
+  const e = ENSEIGNES[cible.enseigne] || {};
+  return `<div class="reponse">
+      <div class="reponse-lab">${titre}</div>
+      <div class="reponse-ligne">
+        ${logo(cible.enseigne)}
+        <span>
+          <div class="reponse-nom">${echappe(cible.nom)}</div>
+          <div class="reponse-ou">${echappe(e.nom || cible.enseigne)}${
+            l.metres !== undefined ? ` · ${distanceCourte(l.metres)}, ${minutesAPied(l.metres)} min à pied` : ''}</div>
+        </span>
+      </div>
+      <div class="reponse-pourquoi">${pourquoi(depart, cible)}
+        Soit <b>${fmt(cible.kcal)} kcal</b> pour <b>${fmt1(cible.prot)} g</b> de protéines.</div>
+      <div class="reponse-actions">
+        <button class="btn-blanc" data-ajout="${cible.id}" type="button">J'ai pris ça</button>
+        <button class="btn-blanc creux" data-id="${cible.id}" type="button">Voir la fiche</button>
+      </div>
+    </div>`;
+}
+
+const SUGGESTIONS = ['Big Mac', 'Whopper', 'Colonel Original', 'Giant', 'Poké Saumon', 'Caesar'];
+
+function rendreChips() {
+  $('chips').innerHTML = SUGGESTIONS.map((s) =>
+    `<button class="chip" data-suggestion="${echappe(s)}" type="button">${echappe(s)}</button>`).join('');
+}
+
+function chercher(q, combien = 8) {
+  const t = sansAccent(q).trim();
+  if (t.length < 2) return [];
+  return PRODUITS.filter(mangeable)
+    .filter((p) => sansAccent(p.nom).includes(t)
+      || sansAccent((ENSEIGNES[p.enseigne] || {}).nom || '').includes(t))
+    .sort((a, b) => sansAccent(a.nom).indexOf(t) - sansAccent(b.nom).indexOf(t)
+      || b.kcal - a.kcal)
+    .slice(0, combien);
+}
+
+function rendreTrouves() {
+  const q = $('recherche').value;
+  const liste = chercher(q);
+  const el = $('trouves');
+  if (!liste.length) { el.hidden = true; el.innerHTML = ''; return; }
+  el.hidden = false;
+  el.innerHTML = liste.map((p) => `<button class="trouve" data-id="${p.id}" type="button">
+      ${logo(p.enseigne, 30)}
+      <span><span class="trouve-nom">${echappe(p.nom)}</span>
+      <span class="trouve-sous">${echappe((ENSEIGNES[p.enseigne] || {}).nom || '')} · ${fmt(p.kcal)} kcal`
+    + (complet(p) ? ` · ${fmt1(p.prot)} g de protéines` : ' · protéines non publiées')
+    + `</span></span></button>`).join('');
+}
+
+function choisir(p) {
+  choisi = p;
+  $('recherche').value = p.nom;
+  $('trouves').hidden = true;
+  allerA('remplacer');
+  rendreSwap();
+  $('swap').scrollIntoView({ behavior: 'smooth', block: 'start' });
+}
+
+/* ══════════════ ONGLET 3 : PRODUITS ══════════════ */
+
+function rendreEnseignes() {
+  const compte = {};
+  PRODUITS.forEach((p) => { compte[p.enseigne] = (compte[p.enseigne] || 0) + 1; });
+  const cles = Object.keys(ENSEIGNES).sort((a, b) => (compte[b] || 0) - (compte[a] || 0));
+  $('enseignes').innerHTML =
+    `<button class="chip ${ou === 'toutes' ? 'actif' : ''}" data-ens="toutes" type="button">Toutes</button>`
+    + cles.map((c) => `<button class="chip ${ou === c ? 'actif' : ''}" data-ens="${c}" type="button">`
+      + (ENSEIGNES[c].logo ? `<img class="chip-logo" src="${ENSEIGNES[c].logo}" alt="" loading="lazy">` : '')
+      + `${echappe(ENSEIGNES[c].nom)}</button>`).join('');
+}
+
+function rendreFiltres() {
+  const cats = [{ cle: 'tout', nom: 'Tout' }, ...CATEGORIES];
+  $('filtres').innerHTML = cats.map((c) =>
+    `<button class="chip ${filtre === c.cle ? 'actif' : ''}" data-filtre="${c.cle}" type="button">${c.nom}</button>`).join('');
+}
+
+function rendreClassement() {
+  let liste = PRODUITS.filter(mangeable);
+  if (ou !== 'toutes') liste = liste.filter((p) => p.enseigne === ou);
+  if (filtre !== 'tout') liste = liste.filter((p) => p.categorie === filtre);
+  if (qProduits.length >= 2) {
+    const t = sansAccent(qProduits);
+    liste = liste.filter((p) => sansAccent(p.nom).includes(t));
+  }
+  const avec = liste.filter(complet).sort((a, b) => densite(b) - densite(a));
+  const sans = liste.filter((p) => !complet(p)).sort((a, b) => a.kcal - b.kcal);
+  const tout = [...avec, ...sans].slice(0, 80);
+
+  $('produits-sous').innerHTML = `<b>${fmt(PRODUITS.length)}</b> produits, `
+    + `<b>${Object.keys(ENSEIGNES).length}</b> enseignes, classés au rapport protéines. `
+    + (liste.length > 80 ? `${fmt(liste.length)} correspondent, voici les 80 premiers.` : '');
+  $('classement').innerHTML = tout.length
+    ? tout.map((p) => carteProduit(p, position ? (plusProche(p.enseigne)
+      ? { lieu: plusProche(p.enseigne).ad, metres: plusProche(p.enseigne).m } : {}) : {})).join('')
+    : '<p class="vide">Rien ne correspond. Enlève un filtre.</p>';
+}
+
+/* ══════════════ ONGLET 4 : MOI ══════════════ */
+
+function rendreJournal() {
+  const el = $('journal');
+  if (!jour.repas.length) {
+    el.innerHTML = `<p class="vide">Tu n'as rien noté aujourd'hui. Touche le <b>+</b> sur un produit
+      et il se range ici, et dans ce qu'il te reste.</p>`;
+    return;
+  }
+  el.innerHTML = jour.repas.map((r, i) => `<div class="repas">
+      <span class="repas-nom">${echappe(r.nom)}</span>
+      <span class="repas-chiffres">${fmt(r.kcal)} kcal${r.prot !== null ? ` · ${fmt1(r.prot)} g` : ''}</span>
+      <button class="repas-sup" data-retirer="${i}" type="button" aria-label="Retirer">✕</button>
+    </div>`).join('');
+}
+
+function rendreGouts() {
+  $('gouts-cat').innerHTML = CATEGORIES.map((c) =>
+    `<button class="chip ${gouts.cats.includes(c.cle) ? 'eteint' : 'actif'}" data-gout-cat="${c.cle}" type="button">${c.nom}</button>`).join('');
+  $('gouts-ens').innerHTML = Object.keys(ENSEIGNES).map((c) =>
+    `<button class="chip ${gouts.ens.includes(c) ? 'eteint' : 'actif'}" data-gout-ens="${c}" type="button">`
+    + (ENSEIGNES[c].logo ? `<img class="chip-logo" src="${ENSEIGNES[c].logo}" alt="" loading="lazy">` : '')
+    + `${echappe(ENSEIGNES[c].nom)}</button>`).join('');
+  $('gouts-allerg').innerHTML = ALLERGENES.map((a) =>
+    `<button class="chip ${gouts.allerg.includes(a.cle) ? 'actif' : ''}" data-gout-allerg="${a.cle}" type="button">${a.nom}</button>`).join('');
+
+  const avec = PRODUITS.filter((p) => p.allergenes).length;
+  const ens = [...new Set(PRODUITS.filter((p) => p.allergenes).map((p) => (ENSEIGNES[p.enseigne] || {}).nom))];
+  $('allerg-couverture').innerHTML = `Aujourd'hui, <b>${fmt(avec)}</b> produits sur ${fmt(PRODUITS.length)} `
+    + `portent leurs allergènes, ${ens.length ? `chez ${ens.map(echappe).join(', ')}` : 'nulle part'}. `
+    + `Pour tous les autres, Swap écrit « allergènes non publiés » et ne prétend pas savoir.`;
+}
+
+// Le mot qu'on met sur un niveau de source, en francais et sans jargon.
+const NIVEAUX = {
+  officiel: 'document de l’enseigne',
+  affiche: 'affiché en magasin',
+  partiel: 'calories seules',
+  etiquette: 'étiquette du paquet',
+  estime: 'estimé',
+};
+
+function rendreSources() {
+  $('sources').innerHTML = Object.entries(SOURCES).map(([cle, s]) => `<div class="source">
+      <div class="source-tete">${logo(cle, 30)}<span class="source-nom">${echappe(s.enseigne)}</span>
+        <span class="badge ${s.niveau === 'officiel' ? 'badge-bon' : ''}">${
+          NIVEAUX[s.niveau] || s.niveau}</span></div>
+      <div class="source-doc">${echappe(s.document)}<br>
+        Vérifié le ${echappe(s.verifie_le)} · <a href="${echappe(s.url)}" target="_blank" rel="noopener">le site</a><br>
+        <i>${echappe(s.controle)}</i></div>
+    </div>`).join('');
+}
+
+function lireFormulaire() {
+  return {
+    sexe: $('p-sexe').value,
+    age: +$('p-age').value || 30,
+    poids: +$('p-poids').value || 75,
+    taille: +$('p-taille').value || 175,
+    activite: +$('p-activite').value,
+    objectif: $('p-objectif').value,
+  };
+}
+
+function apercu() {
+  const o = objectifs(lireFormulaire());
+  $('apercu').innerHTML = `Avec ça, je vise <b>${fmt(o.kcal)} kcal</b> et `
+    + `<b>${fmt(o.prot)} g de protéines</b> par jour.`;
+}
+
+function remplirFormulaire() {
+  if (!profil) { apercu(); return; }
+  $('p-sexe').value = profil.sexe;
+  $('p-age').value = profil.age;
+  $('p-poids').value = profil.poids;
+  $('p-taille').value = profil.taille;
+  $('p-activite').value = profil.activite;
+  $('p-objectif').value = profil.objectif;
+  apercu();
+}
+
+/* ══════════════ la fiche d'un produit ══════════════ */
+
+function ouvrirFiche(p) {
+  const e = ENSEIGNES[p.enseigne] || {};
+  const s = SOURCES[p.enseigne] || {};
+  const lieux = lieuxProches(p.enseigne).slice(0, 3);
+  const al = p.allergenes;
+
+  $('feuille').innerHTML = `
+    <div class="feuille-tete">
+      ${logo(p.enseigne, 46)}
+      <div style="flex:1">
+        <div class="feuille-nom">${echappe(p.nom)}</div>
+        <div class="feuille-sous">${echappe(e.nom || p.enseigne)}${p.poids_g ? ` · ${fmt(p.poids_g)} g` : ''}${
+          aUnPrix(p) ? ` · <b class="prix">${euro(p.prix)}</b>` : ''}</div>
+      </div>
+      <button class="icon-btn" data-fermer="1" type="button" aria-label="Fermer">✕</button>
+    </div>
+
+    <div class="macro-grille">
+      <div class="macro"><div class="macro-n">${fmt(p.kcal)}</div><div class="macro-l">kcal</div></div>
+      <div class="macro"><div class="macro-n">${complet(p) ? fmt1(p.prot) : '—'}</div><div class="macro-l">protéines</div></div>
+      <div class="macro"><div class="macro-n">${p.gluc !== null && p.gluc !== undefined ? fmt1(p.gluc) : '—'}</div><div class="macro-l">glucides</div></div>
+      <div class="macro"><div class="macro-n">${p.lip !== null && p.lip !== undefined ? fmt1(p.lip) : '—'}</div><div class="macro-l">lipides</div></div>
+    </div>
+
+    <p class="prod-verdict" style="margin-top:14px">${phraseVerdict(p)}</p>
+
+    <h3>Allergènes</h3>
+    ${al && al.length
+      ? `<div class="allerg-liste">${al.map((a) => `<span class="badge ${gouts.allerg.includes(a) ? 'badge-alerte' : ''}">${NOM_ALLERG[a] || a}</span>`).join('')}</div>`
+      : al
+        ? '<p class="note">Aucun des quatorze allergènes à déclaration obligatoire, d’après l’enseigne.</p>'
+        : EN_RAYON(p)
+        ? `<p class="note">Ils sont écrits sur le paquet, en gras dans la liste d’ingrédients :
+            c’est la loi. Swap ne les recopie pas d’une base ouverte, parce qu’un allergène
+            oublié à la saisie ferait dire à l’app « il n’y en a pas ». Retourne la barquette.</p>`
+        : `<p class="note">${echappe(e.nom || p.enseigne)} ne publie pas ses allergènes dans un format lisible.
+            Swap préfère te le dire que de te laisser croire qu’il n’y en a pas.</p>`}
+
+    ${lieux.length ? `<h3>Où</h3>${lieux.map(({ ad, m }) => {
+      const o = ouvertMaintenant(ad);
+      const ou = EN_RAYON(p) && ad.marque
+        ? `${ad.marque}, ${ad.adresse || ''}`.replace(/,\s*$/, '')
+        : (ad.adresse || ad.nom);
+      return `<div class="repas"><span class="repas-nom">${echappe(ou)}</span>
+        <span class="repas-chiffres">${distanceCourte(m)} · ${minutesAPied(m)} min</span>
+        <span class="badge ${o === true ? 'badge-ouvert' : o === false ? 'badge-ferme' : ''}">${
+          o === true ? 'ouvert' : o === false ? 'fermé' : '?'}</span>
+        <button class="btn-mini" type="button" data-aller-lat="${ad.lat}" data-aller-lng="${ad.lng}"
+          data-aller-nom="${echappe(ou)}">M'y emmener</button></div>`;
+    }).join('')}${EN_RAYON(p) ? `<p class="note">Swap sait que ces supermarchés ont un rayon à
+      emporter. Il ne sait pas si celui-là a ce produit en rayon aujourd’hui : ça, c’est
+      le rayon qui te le dira.</p>` : ''}` : ''}
+
+    <h3>D'où vient ce chiffre</h3>
+    ${p.niveau ? `<p class="note"><b>${p.niveau === 'fabricant'
+      ? 'Déposé par le fabricant' : 'Relevé sur l’étiquette'}</b> ·
+      ${PROVENANCE[p.niveau] || ''}</p>` : ''}
+    <p class="note">${echappe(s.document || '')}<br><i>${echappe(s.controle || '')}</i></p>
+
+    <button class="btn-primaire" data-ajout="${p.id}" type="button">J'ai mangé ça</button>
+    <button class="btn-fantome" data-remplacer="${p.id}" type="button">Trouve-moi mieux</button>
+  `;
+  $('feuille-fond').hidden = false;
+}
+
+function fermerFiche() { $('feuille-fond').hidden = true; }
+
+/* ══════════════ navigation ══════════════ */
+
+function allerA(nom) {
+  vue = nom;
+  ['autour', 'remplacer', 'produits', 'moi'].forEach((v) => {
+    $(`vue-${v}`).hidden = v !== nom;
+  });
+  document.querySelectorAll('.onglet').forEach((b) => {
+    b.classList.toggle('actif', b.dataset.vue === nom);
+  });
+  if (nom === 'autour') rendreAutour();
+  if (nom === 'remplacer') rendreSwap();
+  if (nom === 'produits') { rendreEnseignes(); rendreFiltres(); rendreClassement(); }
+  if (nom === 'moi') { rendreJournal(); rendreGouts(); rendreSources(); remplirFormulaire(); }
+  window.scrollTo({ top: 0 });
+}
+
+/* ══════════════ branchements ══════════════ */
+
+const parId = (id) => PRODUITS.find((p) => p.id === id);
+
+// Le « + » des cartes est un span : au clavier, Entree et Espace doivent
+// faire exactement ce que fait le doigt.
+document.addEventListener('keydown', (ev) => {
+  if (ev.key !== 'Enter' && ev.key !== ' ') return;
+  const b = ev.target.closest && ev.target.closest('span[role="button"][data-ajout]');
+  if (!b) return;
+  ev.preventDefault();
+  b.click();
+});
+
+document.addEventListener('click', (ev) => {
+  const t = ev.target;
+
+  const onglet = t.closest('.onglet');
+  if (onglet) { allerA(onglet.dataset.vue); return; }
+
+  const ajout = t.closest('[data-ajout]');
+  if (ajout) {
+    ev.stopPropagation();
+    const p = parId(ajout.dataset.ajout);
+    if (p) jAiMange(p, ajout);
+    if (!ajout.closest('.prod')) fermerFiche();
+    return;
+  }
+
+  // « M'y emmener » : on ferme la fiche, on revient a la carte, et on trace
+  // le chemin a pied. C'est la reponse a « a 5 min a pied de chez toi ».
+  const aller = t.closest('[data-aller-lat]');
+  if (aller) {
+    const lieu = {
+      lat: parseFloat(aller.dataset.allerLat),
+      lng: parseFloat(aller.dataset.allerLng),
+      adresse: aller.dataset.allerNom,
+    };
+    fermerFiche();
+    allerA('autour');
+    setTimeout(() => {
+      itineraire(lieu);
+      const c = $('carte');
+      if (c) window.scrollTo({ top: c.offsetTop - 80, behavior: 'smooth' });
+    }, 60);
+    return;
+  }
+
+  const rempl = t.closest('[data-remplacer]');
+  if (rempl) { const p = parId(rempl.dataset.remplacer); fermerFiche(); if (p) choisir(p); return; }
+
+  if (t.closest('[data-fermer]') || t === $('feuille-fond')) { fermerFiche(); return; }
+
+  const trouve = t.closest('.trouve');
+  if (trouve) { const p = parId(trouve.dataset.id); if (p) choisir(p); return; }
+
+  const prod = t.closest('[data-id]');
+  if (prod) { const p = parId(prod.dataset.id); if (p) ouvrirFiche(p); return; }
+
+  const sug = t.closest('[data-suggestion]');
+  if (sug) { $('recherche').value = sug.dataset.suggestion; rendreTrouves(); return; }
+
+  const mo = t.closest('[data-moment]');
+  if (mo) { moment = mo.dataset.moment; momentFige = true; rendreAutour(); return; }
+
+  const go = t.closest('[data-gout]');
+  if (go) { gout = go.dataset.gout; rendreAutour(); return; }
+
+  const bu = t.closest('[data-budget]');
+  if (bu) { budget = bu.dataset.budget; rendreAutour(); return; }
+
+  const eu = t.closest('[data-euros]');
+  if (eu) {
+    euros = eu.dataset.euros ? Number(eu.dataset.euros) : null;
+    sauver('swap.euros', euros);
+    rendreAutour();
+    if (choisi) rendreSwap();
+    return;
+  }
+
+  const en = t.closest('[data-ens]');
+  if (en) { ou = en.dataset.ens; sauver('swap.ou', ou); rendreEnseignes(); rendreClassement(); return; }
+
+  const fi = t.closest('[data-filtre]');
+  if (fi) { filtre = fi.dataset.filtre; rendreFiltres(); rendreClassement(); return; }
+
+  const gc = t.closest('[data-gout-cat]');
+  if (gc) { bascule(gouts.cats, gc.dataset.goutCat); return; }
+  const ge = t.closest('[data-gout-ens]');
+  if (ge) { bascule(gouts.ens, ge.dataset.goutEns); return; }
+  const ga = t.closest('[data-gout-allerg]');
+  if (ga) { bascule(gouts.allerg, ga.dataset.goutAllerg); return; }
+
+  const ret = t.closest('[data-retirer]');
+  if (ret) { retirer(+ret.dataset.retirer); return; }
+
+  if (t.closest('#reste')) { allerA('moi'); return; }
+});
+
+function bascule(liste, cle) {
+  const i = liste.indexOf(cle);
+  if (i === -1) liste.push(cle); else liste.splice(i, 1);
+  sauver(LS_GOUTS, gouts);
+  rendreGouts();
+}
+
+$('recherche').addEventListener('input', rendreTrouves);
+$('recherche').addEventListener('focus', rendreTrouves);
+$('recherche-produits').addEventListener('input', (e) => {
+  qProduits = e.target.value; rendreClassement();
+});
+document.addEventListener('click', (ev) => {
+  if (!ev.target.closest('.recherche-enveloppe')) $('trouves').hidden = true;
+}, true);
+
+['p-sexe', 'p-age', 'p-poids', 'p-taille', 'p-activite', 'p-objectif']
+  .forEach((id) => $(id).addEventListener('input', apercu));
+
+$('save-profil').addEventListener('click', () => {
+  profil = lireFormulaire();
+  sauver(LS_PROFIL, profil);
+  rendreReste();
+  envol('Objectifs enregistrés', $('save-profil'));
+});
+
+$('reset-jour').addEventListener('click', () => {
+  jour = { date: aujourdhui(), kcal: 0, prot: 0, repas: [] };
+  sauver(LS_JOUR, jour);
+  rendreReste(); rendreJournal();
+});
+
+$('theme-toggle').addEventListener('click', () => {
+  const t = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+  document.documentElement.dataset.theme = t;
+  sauver('swap.theme', t);
+});
+
+// Le moment de la journee suit l'horloge tant qu'il ne l'a pas change lui-meme.
+setInterval(() => {
+  if (momentFige) return;
+  const m = momentDuJour();
+  if (m !== moment) { moment = m; if (vue === 'autour') rendreAutour(); }
+}, 60000);
+
+/* ══════════════ depart ══════════════ */
+
+const theme = charger('swap.theme', null)
+  || (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+document.documentElement.dataset.theme = theme;
+
+rendreReste();
 rendreChips();
-rendreSwap();
-rendreFiltres();
-rendreClassement();
-rendreAutour();
-rendreReseau();
-demarrerGeo();
-if (!profil) ouvrirProfil();
+majReseau();
+allerA('autour');
+
+if (navigator.geolocation && navigator.permissions && navigator.permissions.query) {
+  navigator.permissions.query({ name: 'geolocation' })
+    .then((p) => { if (p.state === 'granted') suivre(); })
+    .catch(() => {});
+}
+
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));
+}

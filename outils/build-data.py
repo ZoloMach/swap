@@ -15,7 +15,7 @@ from datetime import date
 HERE = os.path.dirname(os.path.abspath(__file__))
 SRC = os.path.join(HERE, 'sources')
 OUT = os.path.join(os.path.dirname(HERE), 'data.js')
-AUJ = '2026-11-30'
+AUJ = '2026-12-01'
 
 SOURCES = {
     'mcdonalds': dict(
@@ -93,6 +93,58 @@ SOURCES = {
         controle="les deux colonnes de Pret (portion et 100 g) doivent donner le meme"
                  " poids par les calories, les proteines, les glucides et les lipides ;"
                  " quand leurs kJ et leurs kcal se contredisent, les macros tranchent"),
+    'quick': dict(
+        enseigne='Quick', niveau='officiel',
+        document='Declaration nutritionnelle des produits Quick (PDF du site),'
+                 ' valable a partir du 10 novembre 2026',
+        url='https://www.quick.fr/produits', verifie_le=AUJ,
+        controle="chaque chiffre est lu comme l'intervalle que son arrondi autorise ;"
+                 " les calories, les proteines, les glucides et les lipides doivent alors"
+                 " donner quatre fourchettes de poids qui se recoupent, sinon les deux"
+                 " blocs se contredisent vraiment. Plus le rapport kJ/kcal a 4,184 sur"
+                 " les deux blocs et le recoupement energie/macros (4-4-9)"),
+    'classcroute': dict(
+        enseigne="class'croute", niveau='officiel',
+        document="Carte classcroute.com, fiches produit de leurs pages de rayon"
+                 " (par produit, avec le poids net declare)",
+        url='https://www.classcroute.com/carte/pause-dejeuner', verifie_le=AUJ,
+        controle="rapport kJ/kcal a 4,184, recoupement energie/macros (4-4-9) et"
+                 " densite energetique vraisemblable. class'croute marque elle-meme"
+                 " ses lignes douteuses d'un drapeau : on la croit et on les ecarte"
+                 " toutes, meme celles qui passeraient nos controles"),
+    'pommedepain': dict(
+        enseigne='Pomme de Pain', niveau='officiel',
+        document='Fiches produit pommedepain.fr, tableau pour 100 g et par produit',
+        url='https://www.pommedepain.fr/produits/', verifie_le=AUJ,
+        controle="pas de kJ chez eux : l'accord des deux colonnes le remplace. Chaque"
+                 " chiffre est lu comme l'intervalle que son arrondi autorise, et les"
+                 " quatre fourchettes de poids doivent se recouper. Plus le recoupement"
+                 " energie/macros (4-4-9)"),
+    'paul': dict(
+        enseigne='PAUL', niveau='officiel',
+        document='Fiches produit paul.fr, tableau pour 100 g et par portion,'
+                 ' et le prix affiche par PAUL sur la meme fiche (boutique en'
+                 ' ligne : en boutique, le prix peut differer)',
+        url='https://www.paul.fr/', verifie_le=AUJ,
+        controle="pas de kJ chez eux non plus : l'accord des deux colonnes le"
+                 " remplace, chaque chiffre lu comme l'intervalle que son arrondi"
+                 " autorise. Plus le recoupement energie/macros (4-4-9). Les tableaux"
+                 " donnes pour 100 ml sont ecartes : un volume n'est pas un poids."
+                 " Allergenes declares par PAUL comme presents dans le produit ;"
+                 " ils ne garantissent pas l'absence de contamination croisee"),
+    'supermarche': dict(
+        enseigne=u'Supermarché', niveau='etiquette',
+        document=u'Open Food Facts : étiquettes des paquets vendus en France,'
+                 u' rayon à emporter (sandwichs, wraps, salades en barquette)',
+        url='https://fr.openfoodfacts.org/', verifie_le=AUJ,
+        controle=u"base ouverte, pas un document d'enseigne : le chiffre d'origine"
+                 u" est l'étiquette que le fabricant doit imprimer, mais quelqu'un"
+                 u" l'a recopiée. Chaque produit dit lequel des deux. Mêmes"
+                 u" garde-fous qu'ailleurs : 4-4-9, macros qui tiennent dans le"
+                 u" paquet, densité énergétique et teneur en protéines"
+                 u" vraisemblables, poids publié. Swap sait qu'un supermarché a"
+                 u" un rayon à emporter ; il ne sait pas si celui d'à côté a ce"
+                 u" produit-là aujourd'hui"),
 }
 
 ENSEIGNES = {
@@ -107,6 +159,11 @@ ENSEIGNES = {
     'dominos':    dict(nom="Domino's",    couleur='#0078AE'),
     'subway':     dict(nom='Subway',      couleur='#008C15'),
     'pret':       dict(nom='Pret A Manger', couleur='#8A1538'),
+    'quick':      dict(nom='Quick',       couleur='#E2001A'),
+    'classcroute': dict(nom="class'croute", couleur='#F28C00'),
+    'pommedepain': dict(nom='Pomme de Pain', couleur='#B3122B'),
+    'paul':       dict(nom='PAUL',         couleur='#1B3668'),
+    'supermarche': dict(nom='Supermarché', couleur='#5B6CFF'),
 }
 
 # ── categories ────────────────────────────────────────────────────────────
@@ -117,15 +174,30 @@ REGLES = [
                         r'|\bjus\b|smoothie|citronnade|kombucha|\bshot\b|milkshake|creamy shake|\bshake\b'
                         r'|cafe|café|latte|cappuccino|capuccino|espresso|expresso|moccachino|americano'
                         r'|flat white|noisette|the\b|thé\b|infusion|chocolat chaud|boisson|tropicana'
-                        r'|vitamin well|\bcacao|fuze tea|red bull|nectar de'),
+                        r'|vitamin well|\bcacao|fuze tea|red bull|nectar de|capsules|glac. fruit.|\d+\s*cl\b'),
     ('dessert',         r'sundae|muffin|cookie|brownie|donut|cake|tarte|gaufre|glace|kream|mcflurry'
+                        r'|madeleine|flan|moelleux|torsade'
                         r'|dessert|chausson|beignet|pastel de nata|canelé|mousse|yaourt|fromage blanc'
                         r'|riz au lait|perle de chia|salade de fruits|compote|pompote|danonino|açaï|acai'
                         r'|delice|délice|energy ball|banana bread|skyr|flute|flûte|scone|chocolat'
                         r'|king fusion|naan au nutella|brookie|chamallow|mochi'
-                        r'|pom.potes|ultimate'),
-    ('petit-dejeuner', r'mcmuffin|croissant|pain au chocolat|brioche|petit-dejeuner|petit déjeuner'
-                        r'|egg bun|oeufs brouill|œufs brouill|granola|porridge|bagel|petit pain'),
+                        r'|pom.potes|ultimate'
+                        r'|eclair|.clair|macaron|millefeuille|amandine|trop.zienne'
+                        r'|charlotte|fraisier|^l.op.ra|palmier|galette|cr.pe|cramique'
+                        r'|chouquette|bugne|gourmandise|paul roll|craquant|grill. aux pommes'
+                        r'|coupelle|mignardise|petites douceurs|sabl.s|mini choux'
+                        r'|^la fleur de lys|sucette|^le lot de 2 mini|^lot de 2 mini|^l.anglaise|fromages blancs'),
+    # PAUL est une boulangerie : le pain, les pains garnis et les plateaux
+    # d'aperitif ont leur vocabulaire a eux, que les regles des fast-foods ne
+    # connaissent pas.
+    ('boulangerie',     r'^la baguette|^le pain |^le pain$|^le petit pain|^la fougasse'
+                        r'|bretzel|beno.ton|paulisson|malicette|^le petit paul|petit pain'
+                        r'|pain surprise|petits pains|^le fromage aux|^la demi baguette'),
+    ('petit-dejeuner', r'mcmuffin|croissant|pain au chocolat|pain aux raisins|tartine'
+                        r'|brioche|petit-dejeuner|petit déjeuner'
+                        r'|egg bun|oeufs brouill|œufs brouill|granola|porridge|bagel'
+                        r'|escargot aux raisins|^le mini escargot|oranais|cinnamon roll'
+                        r'|viennoiserie|bircher|^la bri|^le lot de 10 chouquettes'),
     ('salade',          r'salade|salad\b|caesar|césar'),
     ('bowl',            r'poké|poke\b|chirashi|\bbowl\b|satay'),
     ('poisson',         r'fish|poisson|saumon|thon|crevette|filet-o|big fish'),
@@ -136,7 +208,10 @@ REGLES = [
                         r'|kentucky bbq'),
     ('poulet',          r'poulet|chicken|nugget|tender|wings|krunch|krunchy|crispy|colonel|boxmaster'
                         r'|tower|chili cheese|veggie'),
+    ('accompagnement',  r'goug.re|canap.s|navette|bernardin|plateau charcuterie'
+                        r'|plateau mixte|wr.ap.ros|petits fours'),
     ('sandwich',        r'sandwich|wrap|banh mi|toast|panini|croque|hot dog|cheese dog|^blt$'
+                        r'|^le bagnat|^le nordique|^la bagueline'
                         r'|bacon dog|\bblt\b|grilled cheese|hot-dog|tacos'),
     ('pizza',           r'\bpizza|slizza|calzone|margherita'),
     ('plat',            r'soupe|lasagne|quiche|pâtes|pasta|risotto|barlisotto|polenta|empanada'
@@ -148,7 +223,8 @@ REGLES = [
 
 
 CATEGORIES = ('sandwich', 'salade', 'bowl', 'burger', 'poulet', 'poisson', 'plat',
-              'pizza', 'petit-dejeuner', 'dessert', 'boisson', 'sauce', 'accompagnement')
+              'pizza', 'petit-dejeuner', 'dessert', 'boulangerie', 'boisson', 'sauce',
+              'accompagnement')
 
 
 def categorie(nom, cat_src=None):
@@ -178,6 +254,16 @@ def categorie(nom, cat_src=None):
     return 'autre'
 
 
+# Certaines enseignes publient les morceaux de leurs produits en plus des
+# produits : une galette de steak, une tranche de fromage, un pain a hamburger,
+# la base d'un milkshake. Ce sont des chiffres vrais et utiles pour comprendre
+# une carte, donc ils restent dans le catalogue. Mais ce ne sont pas des choses
+# qu'on commande, donc l'app ne les proposera jamais comme repas.
+COMPOSANT = re.compile(r"\(1 (galette|tranche)\)|\(la saucisse\)|^pain a h|^pain a hot"
+                       r"|^base du|^oeuf$|^fromage \(|^bacon \(|dosette|^coupelle"
+                       r"|^sucre sachet|^supplement |^suppl.ment |^sucre churros", re.I)
+
+
 def slug(s):
     s = unicodedata.normalize('NFD', s)
     s = ''.join(c for c in s if unicodedata.category(c) != 'Mn')
@@ -198,7 +284,8 @@ rejets = []
 alertes = []
 
 
-def ajoute(ens, nom, kcal, prot, gluc, lip, poids=None, cat_src=None, extra=None):
+def ajoute(ens, nom, kcal, prot, gluc, lip, poids=None, cat_src=None, extra=None,
+           allergenes=None):
     # Sans calories, un produit ne dit rien du tout : on l'ecarte.
     # Sans proteines, il dit encore quelque chose (ce que ca coute), donc on le
     # garde, mais marque : l'app ne s'en servira jamais comme alternative.
@@ -208,8 +295,15 @@ def ajoute(ens, nom, kcal, prot, gluc, lip, poids=None, cat_src=None, extra=None
     p = dict(id='%s-%s' % (ens[:4], slug(nom)), enseigne=ens, nom=nom.strip(),
              categorie=categorie(nom, cat_src), poids_g=nb(poids),
              kcal=nb(kcal), prot=nb(prot), gluc=nb(gluc), lip=nb(lip))
+    # Les allergenes ne sont publies que la ou l'enseigne les declare dans un
+    # format lisible. Ailleurs, le champ est absent, et l'app dit « non
+    # publies » plutot que « aucun » : la difference peut compter beaucoup.
+    if allergenes:
+        p['allergenes'] = sorted(allergenes)
     if p['prot'] is None:
         p['partiel'] = True
+    if COMPOSANT.search(slug(nom).replace('-', ' ')) or COMPOSANT.search(nom):
+        p['composant'] = True
     if extra:
         p.update(extra)
     produits.append(p)
@@ -228,7 +322,8 @@ for r in jload('bk.json'):
 
 # ── KFC ───────────────────────────────────────────────────────────────────
 for r in jload('kfc.json'):
-    ajoute('kfc', r['nom'], r['kcal'], r['prot'], r['gluc'], r['lip'], r['poids'])
+    ajoute('kfc', r['nom'], r['kcal'], r['prot'], r['gluc'], r['lip'], r['poids'],
+           allergenes=r.get('allergenes'))
 
 # ── Cojean ────────────────────────────────────────────────────────────────
 for r in jload('cojean.json'):
@@ -267,6 +362,61 @@ for r in jload('pret.json'):
     ajoute('pret', r['nom'], r['kcal'], r['prot'], r['gluc'], r['lip'],
            None, r['cat'])
 
+# ── Quick (rayon donne par les intertitres de leur PDF) ───────────────────
+for r in jload('quick.json'):
+    ajoute('quick', r['nom'], r['kcal'], r['prot'], r['gluc'], r['lip'],
+           r.get('poids'), r.get('cat'))
+
+# ── class'croute (rayon donne par leur carte, poids net declare) ──────────
+for r in jload('classcroute.json'):
+    ajoute('classcroute', r['nom'], r['kcal'], r['prot'], r['gluc'], r['lip'],
+           r.get('poids'), r.get('cat'))
+
+# ── Pomme de Pain ─────────────────────────────────────────────────────────
+# Ils ne publient pas de rayon. Leurs sandwichs portent des noms de lieux
+# (« Parisien », « Villageois », « London ») ou de garniture (« Comte »), que
+# les regles de nom ne peuvent pas devenir : on les nomme ici, une fois.
+PDP_SANDWICH = re.compile(r"grilladin|parisien|villageois|comt|london|bucolique"
+                          r"|ruban bleu|g.n.reux|crudit|croque|d.wich", re.I)
+for r in jload('pommedepain.json'):
+    cs = None
+    if PDP_SANDWICH.search(r['nom']) and not re.search(r'croissant', r['nom'], re.I):
+        cs = 'sandwich'
+    ajoute('pommedepain', r['nom'], r['kcal'], r['prot'], r['gluc'], r['lip'],
+           r.get('poids'), cs)
+
+# ── PAUL ───────────────────────────────────────────────────────────────
+# Une boulangerie vend aussi ce qu'on rapporte chez soi : une baguette de
+# 250 g, une brioche familiale de 680 g, une boite de capsules de cafe, un
+# gateau entier. Ce sont de vrais produits avec de vrais chiffres, donc ils
+# restent au catalogue, mais Swap ne les propose jamais comme un repas : on ne
+# mange pas une baguette entiere debout au comptoir.
+PAUL_MAISON = re.compile(
+    r"^la baguette|^le pain |^le petit pain |^la miche|^le batard|^la boule"
+    r"|^la couronne|^la ficelle|^la fougasse|familiale|capsules|^le lot de"
+    r"|^le plateau|^l'assortiment|,\s*\d+\s*(?:parts|pieces|pi.ces)"
+    r"|\b\d{3}\s*g\b|^le sachet|^la boite|^la bo.te", re.I)
+# Leurs noms de sandwichs et de salades ne disent pas toujours ce qu'ils sont.
+PAUL_SANDWICH = re.compile(r"^le sandwich|^le club|^la bagueline|^le mixte"
+                           r"|^le croque|^la tartine|^le wrap|^le hot dog", re.I)
+PAUL_SALADE = re.compile(r"^la salade", re.I)
+for r in jload('paul.json'):
+    cs = None
+    if PAUL_SANDWICH.search(r['nom']):
+        cs = 'sandwich'
+    elif PAUL_SALADE.search(r['nom']):
+        cs = 'salade'
+    extra = {}
+    if PAUL_MAISON.search(r['nom']):
+        extra['maison'] = True
+    # PAUL affiche son prix sur sa propre fiche. C'est la seule enseigne de
+    # l'app a le publier : les autres fixent leurs prix restaurant par
+    # restaurant, et un prix invente serait pire que pas de prix du tout.
+    if r.get('prix') is not None:
+        extra['prix'] = r['prix']
+    ajoute('paul', r['nom'], r['kcal'], r['prot'], r['gluc'], r['lip'],
+           r.get('poids'), cs, extra=extra or None, allergenes=r.get('allergenes'))
+
 # ── Pokawa (pas de poids publie) ───────────────────────────────────────────────────────────────────
 for r in jload('pokawa.json'):
     ajoute('pokawa', r['nom'], r['kcal'], r['prot'], r['gluc'], r['lip'], None)
@@ -292,6 +442,85 @@ for p in list(garde):
     else:
         alertes.append((p['enseigne'], p['nom'], 'energie %s vs macros %.0f' % (p['kcal'], att)))
 
+# ── Supermarche (Open Food Facts) ─────────────────────────────────
+# Une base ouverte ecrit les marques comme elle peut : « auchan », « u »,
+# « marque-repere ». On remet une majuscule, sans rien inventer d'autre.
+# Et on refuse les produits dont la marque est une enseigne deja dans l'app :
+# une salade Caesar signee KFC n'est pas un article de supermarche, c'est une
+# fiche mal rangee, et elle entrerait en concurrence avec nos propres chiffres.
+MARQUES_ENSEIGNES = re.compile(
+    r"^(kfc|mcdonald|burger king|starbucks|subway|domino|quick|five guys|exki"
+    r"|cojean|pokawa|paul|pret a manger|class.croute|pomme de pain)\b", re.I)
+
+
+def marque_propre(m):
+    m = re.sub(r'\s*,\s*', ', ', (m or '').strip())
+    bouts = []
+    for x in m.split(', '):
+        x = x.strip()
+        if not x:
+            continue
+        # tout en minuscules ou tout en majuscules : on titre. Sinon on laisse
+        # la marque ecrite comme elle s'ecrit (« Monop'Daily », « Mix buffet »).
+        if x == x.lower() or x == x.upper():
+            x = re.sub(r"(^|[\s'-])(\w)", lambda g: g.group(1) + g.group(2).upper(), x.lower())
+        bouts.append(x)
+    return ', '.join(bouts[:2])
+
+
+def nom_propre(n):
+    n = re.sub(r'\s+', ' ', (n or '')).strip()
+    if n and n == n.upper():
+        n = re.sub(r"(^|[\s'-])(\w)", lambda g: g.group(1) + g.group(2).upper(), n.lower())
+    return n
+
+
+supermarche_refuses = 0
+for r in jload('supermarche.json'):
+    marque = marque_propre(r.get('marque'))
+    if MARQUES_ENSEIGNES.search(marque):
+        supermarche_refuses += 1
+        continue
+    nom = nom_propre(r['nom'])
+    if marque and marque.lower() not in nom.lower():
+        nom = '%s — %s' % (nom, marque)
+    ajoute('supermarche', nom, r['kcal'], r['prot'], r['gluc'], r['lip'],
+           r.get('poids'), r.get('categorie'),
+           extra={'niveau': r.get('niveau'), 'marque': marque, 'code': r.get('code')})
+
+# ── garde-fou physique : la matiere doit tenir dans la portion ────────────
+# Le 4-4-9 ne voit pas tout : quand une enseigne imprime ses kilojoules dans
+# la colonne des kilocalories, l'energie et les macros restent d'accord entre
+# elles, et c'est faux quand meme. Deux impossibilites tranchent sans deviner :
+#   - proteines + glucides + lipides ne peuvent pas peser plus que la portion ;
+#   - un plat vendu au comptoir ne depasse pas 30 g de proteines aux 100 g
+#     (un blanc de poulet nature plafonne a 31, et ce n'est pas un plat).
+# Quand une fiche dit l'impossible, on ne choisit pas lequel de ses chiffres
+# est faux : le produit sort du catalogue.
+CUISINE = {'salade', 'bowl', 'burger', 'poulet', 'poisson', 'plat', 'pizza', 'sandwich'}
+impossibles = []
+for p in list(produits):
+    w = p.get('poids_g')
+    if not w or p['prot'] is None:
+        continue
+    matiere = p['prot'] + (p['gluc'] or 0) + (p['lip'] or 0)
+    trop_dense = p['prot'] / w * 100.0 > 30.0
+    # Un plat cuisine est surtout de l'eau : pates, bowl, salade, sandwich.
+    # Au-dela de 72 % de matiere seche dans la portion, la fiche se contredit,
+    # meme quand ses kilojoules et son 4-4-9 tombent juste - c'est le cas d'un
+    # tableau recopie pour une autre quantite. Les petits formats secs (moins
+    # de 80 g : noix de cajou, chips, mini-sandwich) ne sont pas concernes.
+    sec = (p['categorie'] in CUISINE and w >= 80.0 and matiere > 0.72 * w)
+    if matiere > w or trop_dense or sec:
+        produits.remove(p)
+        impossibles.append((p['enseigne'], p['nom'],
+                            '%.0f g de macros pour %.0f g de portion' % (matiere, w)
+                            if matiere > w else
+                            '%.1f g de proteines aux 100 g' % (p['prot'] / w * 100.0)
+                            if trop_dense else
+                            '%.0f %% de matiere seche dans un plat cuisine'
+                            % (matiere / w * 100.0)))
+
 # doublons d'identifiant
 vus = {}
 for p in produits:
@@ -305,6 +534,50 @@ produits.sort(key=lambda p: (p['enseigne'], p['prot'] is None,
                              -(p['prot'] / p['kcal']) if p['prot'] is not None else 0))
 
 adresses = jload('adresses.json')
+
+# ── horaires : on les analyse ici, pas dans le navigateur ─────────────────
+# L'app doit pouvoir dire « ouvert » ou « ferme » sans refaire le travail a
+# chaque affichage, et surtout sans se tromper. La chaine d'OpenStreetMap est
+# donc relue ici une fois pour toutes, et seule la version analysee part dans
+# data.js. Celle qui resiste a l'analyse part en texte, et l'app l'affiche
+# telle quelle sans pretendre savoir si c'est ouvert.
+# Le fichier s'appelle build-horaires-osm.py, avec des tirets comme ses
+# voisins : on le charge donc par son chemin, plutot que d'en garder une copie
+# a nom d'import a cote, qui finirait par diverger de l'original.
+def _charge(nom):
+    import importlib.util
+    chemin = os.path.join(HERE, nom)
+    if not os.path.exists(chemin):
+        return None
+    spec = importlib.util.spec_from_file_location('horaires_osm', chemin)
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod
+
+
+_h = _charge('build-horaires-osm.py')
+
+lisibles = 0
+for cle, liste in adresses.items():
+    for a in liste:
+        brut = a.get('horaires')
+        a.pop('horaires_m', None)
+        if not brut:
+            continue
+        lu = _h.analyse(brut) if _h else None
+        if lu:
+            a['h'] = dict((j, [[d, f] for d, f in v]) for j, v in lu.items())
+            lisibles += 1
+        a['h_txt'] = brut
+
+# ── logos : le fichier que build-logos.py a rapporte du site de l'enseigne ─
+logos = {}
+_lg = os.path.join(os.path.dirname(HERE), 'logos', 'logos.json')
+if os.path.exists(_lg):
+    logos = json.load(io.open(_lg, encoding='utf-8'))
+for cle, e in ENSEIGNES.items():
+    if logos.get(cle):
+        e['logo'] = 'logos/' + logos[cle]
 
 # ── ecriture ──────────────────────────────────────────────────────────────
 def js(o):
@@ -333,8 +606,17 @@ import collections
 for e, n in collections.Counter(p['enseigne'] for p in produits).most_common():
     print('   %-12s %3d' % (e, n))
 print('categories :', dict(collections.Counter(p['categorie'] for p in produits)))
+print('composants (jamais proposes comme repas) :',
+      len([p for p in produits if p.get('composant')]))
 print('adresses :', sum(len(v) for v in adresses.values()),
       {k: len(v) for k, v in adresses.items()})
+print('horaires exploitables :', lisibles,
+      '/ logos :', len([e for e in ENSEIGNES.values() if e.get('logo')]))
+print('--- supermarche : %d fiches refusees (marque d une enseigne deja dans l app)'
+      % supermarche_refuses)
+print('--- rejetes, fiche physiquement impossible :', len(impossibles))
+for x in impossibles:
+    print('      %-12s %-46s %s' % x)
 print('--- rejetes par le garde-fou energie/macros :', len(rejetes_garde))
 for r in rejetes_garde:
     print('   !', r)

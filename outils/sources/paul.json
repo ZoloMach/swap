@@ -1,0 +1,5143 @@
+[
+ {
+  "nom": "La baguette viennoise 250g",
+  "kcal": 837.7,
+  "prot": 24.3,
+  "gluc": 148.5,
+  "lip": 14.7,
+  "poids": 250.0,
+  "url": "https://www.paul.fr/baguette-viennoise-5139.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "prix": 1.7
+ },
+ {
+  "nom": "Le glacé fruité pastèque concombre 40cl",
+  "kcal": 80.2,
+  "prot": 0.5,
+  "gluc": 18.1,
+  "lip": 0.5,
+  "poids": 438.0,
+  "url": "https://www.paul.fr/boisson-rafraichissante-pasteque-concombre-40cl-vae-34514.html",
+  "allergenes": []
+ },
+ {
+  "nom": "Capsules Décafeiné PAUL",
+  "kcal": 188.7,
+  "prot": 12.6,
+  "gluc": 8.9,
+  "lip": 11.4,
+  "poids": 80.0,
+  "url": "https://www.paul.fr/capsules-decafeine-paul-33339.html",
+  "allergenes": []
+ },
+ {
+  "nom": "Capsules Espresso PAUL",
+  "kcal": 188.7,
+  "prot": 12.6,
+  "gluc": 8.9,
+  "lip": 11.4,
+  "poids": 80.0,
+  "url": "https://www.paul.fr/capsules-espresso-paul-33337.html",
+  "allergenes": []
+ },
+ {
+  "nom": "Capsules Ristretto PAUL",
+  "kcal": 188.7,
+  "prot": 12.6,
+  "gluc": 8.9,
+  "lip": 11.4,
+  "poids": 80.0,
+  "url": "https://www.paul.fr/capsules-ristretto-paul-33338.html",
+  "allergenes": []
+ },
+ {
+  "nom": "Charlotte aux fraises",
+  "kcal": 235.6,
+  "prot": 3.3,
+  "gluc": 24.2,
+  "lip": 13.7,
+  "poids": 127.0,
+  "url": "https://www.paul.fr/charlotte-aux-fraises-32717.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "sulfites"
+  ],
+  "prix": 4.0
+ },
+ {
+  "nom": "Cheesecake aux fruits rouges, 8 parts",
+  "kcal": 355.9,
+  "prot": 4.1,
+  "gluc": 21.8,
+  "lip": 27.9,
+  "poids": 102.0,
+  "url": "https://www.paul.fr/cheesecake-aux-fruits-rouges-8-parts-33129.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "poisson",
+   "soja"
+  ],
+  "prix": 25.2
+ },
+ {
+  "nom": "Le cheesecake caramel",
+  "kcal": 367.6,
+  "prot": 4.1,
+  "gluc": 24.6,
+  "lip": 28.0,
+  "poids": 92.0,
+  "url": "https://www.paul.fr/cheesecake-caramel-eclats-de-caramel-croustillants-34026.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "poisson",
+   "soja"
+  ]
+ },
+ {
+  "nom": "Le cinnamon roll",
+  "kcal": 337.5,
+  "prot": 8.9,
+  "gluc": 45.4,
+  "lip": 13.0,
+  "poids": 90.0,
+  "url": "https://www.paul.fr/cinnamon-roll-34357.html",
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "nom": "Le cookie aux 2 chocolats",
+  "kcal": 398.6,
+  "prot": 4.8,
+  "gluc": 49.1,
+  "lip": 19.8,
+  "poids": 80.0,
+  "url": "https://www.paul.fr/cookie-aux-2-chocolats-34310.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
+ },
+ {
+  "nom": "Cookie caramel et noix de pécan",
+  "kcal": 372.9,
+  "prot": 4.9,
+  "gluc": 44.2,
+  "lip": 19.2,
+  "poids": 80.0,
+  "url": "https://www.paul.fr/cookie-caramel-et-noix-de-pecan-34311.html",
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "nom": "Cookie gourmand caramel",
+  "kcal": 404.1,
+  "prot": 5.1,
+  "gluc": 50.2,
+  "lip": 19.9,
+  "poids": 90.0,
+  "url": "https://www.paul.fr/cookie-gourmand-caramel-35585.html",
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "nom": "Cookie gourmand chocolat",
+  "kcal": 432.1,
+  "prot": 5.2,
+  "gluc": 51.7,
+  "lip": 22.1,
+  "poids": 96.0,
+  "url": "https://www.paul.fr/cookie-gourmand-chocolat-35588.html",
+  "allergenes": [
+   "gluten",
+   "fruits-a-coque",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
+ },
+ {
+  "nom": "L'éclair crème à la framboise",
+  "kcal": 286.7,
+  "prot": 5.3,
+  "gluc": 30.2,
+  "lip": 15.4,
+  "poids": 123.0,
+  "url": "https://www.paul.fr/eclair-a-la-framboise-et-creme-fouettee-4964.html",
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf",
+   "sulfites"
+  ],
+  "prix": 3.9
+ },
+ {
+  "nom": "Eclair à la vanille",
+  "kcal": 135.5,
+  "prot": 2.5,
+  "gluc": 23.6,
+  "lip": 3.4,
+  "poids": 92.0,
+  "url": "https://www.paul.fr/eclair-a-la-vanille-35017.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "sulfites"
+  ]
+ },
+ {
+  "nom": "L'éclair Paris Brest",
+  "kcal": 412.5,
+  "prot": 6.5,
+  "gluc": 24.6,
+  "lip": 31.6,
+  "poids": 96.0,
+  "url": "https://www.paul.fr/eclair-facon-paris-brest-28505.html",
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf",
+   "sulfites"
+  ],
+  "prix": 3.2
+ },
+ {
+  "nom": "Le flan normand individuel",
+  "kcal": 464.7,
+  "prot": 6.7,
+  "gluc": 48.8,
+  "lip": 26.7,
+  "poids": 140.0,
+  "url": "https://www.paul.fr/flan-normand-5218.html",
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "nom": "Le hot dog cheddar",
+  "kcal": 1034.8,
+  "prot": 46.3,
+  "gluc": 67.3,
+  "lip": 63.7,
+  "poids": 350.0,
+  "url": "https://www.paul.fr/hot-dog-cheddar-34002.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "soja",
+   "sulfites"
+  ]
+ },
+ {
+  "nom": "L'amandine cassis",
+  "kcal": 412.4,
+  "prot": 6.2,
+  "gluc": 47.2,
+  "lip": 21.0,
+  "poids": 116.0,
+  "url": "https://www.paul.fr/l-amandine-cassis-4978.html",
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "nom": "L'amandine nature",
+  "kcal": 464.0,
+  "prot": 7.8,
+  "gluc": 47.4,
+  "lip": 26.4,
+  "poids": 105.0,
+  "url": "https://www.paul.fr/l-amandine-nature-4979.html",
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "nom": "L'amandine poire",
+  "kcal": 434.3,
+  "prot": 6.5,
+  "gluc": 49.6,
+  "lip": 22.4,
+  "poids": 121.0,
+  "url": "https://www.paul.fr/l-amandine-poire-4980.html",
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "nom": "L'anglaise aux abricots",
+  "kcal": 397.4,
+  "prot": 6.5,
+  "gluc": 45.2,
+  "lip": 20.8,
+  "poids": 182.0,
+  "url": "https://www.paul.fr/l-anglaise-aux-abricots-123.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "sulfites"
+  ]
+ },
+ {
+  "nom": "L'assortiment de 12 mini macarons",
+  "kcal": 652.1,
+  "prot": 4.8,
+  "gluc": 80.9,
+  "lip": 33.4,
+  "poids": 144.0,
+  "url": "https://www.paul.fr/l-assortiment-de-12-mini-macarons-29998.html",
+  "allergenes": [
+   "fruits-a-coque",
+   "lait",
+   "oeuf",
+   "soja"
+  ],
+  "prix": 11.0
+ },
+ {
+  "nom": "L'éclair au café",
+  "kcal": 278.6,
+  "prot": 6.0,
+  "gluc": 37.3,
+  "lip": 11.6,
+  "poids": 113.0,
+  "url": "https://www.paul.fr/l-eclair-au-cafe-75.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "sulfites"
+  ]
+ },
+ {
+  "nom": "L'éclair au chocolat",
+  "kcal": 302.4,
+  "prot": 6.4,
+  "gluc": 35.8,
+  "lip": 14.5,
+  "poids": 113.0,
+  "url": "https://www.paul.fr/l-eclair-au-chocolat-76.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja",
+   "sulfites"
+  ],
+  "prix": 3.0
+ },
+ {
+  "nom": "L'éclair caramel",
+  "kcal": 301.3,
+  "prot": 6.1,
+  "gluc": 42.4,
+  "lip": 11.9,
+  "poids": 120.0,
+  "url": "https://www.paul.fr/l-eclair-caramel-34025.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "sulfites"
+  ]
+ },
+ {
+  "nom": "L'éclair crème à la fraise",
+  "kcal": 310.5,
+  "prot": 5.8,
+  "gluc": 33.0,
+  "lip": 16.9,
+  "poids": 151.0,
+  "url": "https://www.paul.fr/l-eclair-creme-a-la-fraise-4965.html",
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf",
+   "sulfites"
+  ]
+ },
+ {
+  "nom": "L'escargot aux raisins",
+  "kcal": 384.1,
+  "prot": 7.1,
+  "gluc": 57.4,
+  "lip": 13.4,
+  "poids": 100.0,
+  "url": "https://www.paul.fr/l-escargot-aux-raisins-38.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "nom": "L'opéra",
+  "kcal": 313.4,
+  "prot": 4.1,
+  "gluc": 32.0,
+  "lip": 18.4,
+  "poids": 101.0,
+  "url": "https://www.paul.fr/l-opera-34971.html",
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
+ },
+ {
+  "nom": "L'oranais",
+  "kcal": 304.5,
+  "prot": 5.6,
+  "gluc": 42.7,
+  "lip": 11.8,
+  "poids": 138.0,
+  "url": "https://www.paul.fr/l-oranais-56.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "nom": "La baguette au maïs 250g",
+  "kcal": 830.8,
+  "prot": 26.4,
+  "gluc": 143.4,
+  "lip": 14.5,
+  "poids": 250.0,
+  "url": "https://www.paul.fr/la-baguette-au-mais-250g-30064.html",
+  "allergenes": [
+   "gluten"
+  ]
+ },
+ {
+  "nom": "La baguette blanche",
+  "kcal": 710.5,
+  "prot": 22.8,
+  "gluc": 145.8,
+  "lip": 2.3,
+  "poids": 250.0,
+  "url": "https://www.paul.fr/la-baguette-blanche-5323.html",
+  "allergenes": [
+   "gluten"
+  ],
+  "prix": 0.95
+ },
+ {
+  "nom": "La baguette grainée",
+  "kcal": 938.9,
+  "prot": 30.8,
+  "gluc": 132.7,
+  "lip": 28.3,
+  "poids": 250.0,
+  "url": "https://www.paul.fr/la-baguette-grainee-5065.html",
+  "allergenes": [
+   "gluten",
+   "sesame",
+   "soja"
+  ]
+ },
+ {
+  "nom": "La baguette grainée aux figues",
+  "kcal": 744.5,
+  "prot": 22.1,
+  "gluc": 124.8,
+  "lip": 14.5,
+  "poids": 250.0,
+  "url": "https://www.paul.fr/la-baguette-grainee-aux-figues-10573.html",
+  "allergenes": [
+   "gluten",
+   "sesame",
+   "soja"
+  ]
+ },
+ {
+  "nom": "La baguette meule",
+  "kcal": 651.0,
+  "prot": 19.7,
+  "gluc": 132.8,
+  "lip": 2.5,
+  "poids": 250.0,
+  "url": "https://www.paul.fr/la-baguette-meule-30727.html",
+  "allergenes": [
+   "gluten"
+  ]
+ },
+ {
+  "nom": "La baguette nordique",
+  "kcal": 781.5,
+  "prot": 25.5,
+  "gluc": 113.0,
+  "lip": 22.1,
+  "poids": 250.0,
+  "url": "https://www.paul.fr/la-baguette-nordique-31858.html",
+  "allergenes": [
+   "gluten",
+   "sesame",
+   "soja"
+  ]
+ },
+ {
+  "nom": "La baguette PAUL",
+  "kcal": 697.5,
+  "prot": 22.1,
+  "gluc": 143.3,
+  "lip": 2.2,
+  "poids": 250.0,
+  "url": "https://www.paul.fr/la-baguette-paul-4687.html",
+  "allergenes": [
+   "gluten"
+  ]
+ },
+ {
+  "nom": "La baguette PAUL au pavot",
+  "kcal": 847.3,
+  "prot": 27.4,
+  "gluc": 157.8,
+  "lip": 9.3,
+  "poids": 250.0,
+  "url": "https://www.paul.fr/la-baguette-paul-au-pavot-4704.html",
+  "allergenes": [
+   "gluten"
+  ]
+ },
+ {
+  "nom": "La baguette PAUL au sésame",
+  "kcal": 826.7,
+  "prot": 26.4,
+  "gluc": 145.5,
+  "lip": 13.2,
+  "poids": 250.0,
+  "url": "https://www.paul.fr/la-baguette-paul-au-sesame-4705.html",
+  "allergenes": [
+   "gluten",
+   "sesame"
+  ]
+ },
+ {
+  "nom": "La brioche au sucre",
+  "kcal": 1596.0,
+  "prot": 39.7,
+  "gluc": 220.1,
+  "lip": 59.6,
+  "poids": 400.0,
+  "url": "https://www.paul.fr/la-brioche-au-sucre-7561.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "nom": "La brioche feuilletée familiale",
+  "kcal": 2858.0,
+  "prot": 64.9,
+  "gluc": 351.6,
+  "lip": 128.9,
+  "poids": 680.0,
+  "url": "https://www.paul.fr/la-brioche-feuilletee-familiale-35743.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "nom": "La brioche moulée",
+  "kcal": 183.5,
+  "prot": 4.7,
+  "gluc": 24.6,
+  "lip": 7.1,
+  "poids": 50.0,
+  "url": "https://www.paul.fr/la-brioche-moulee-68.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "nom": "La brioche sucrée chocolat",
+  "kcal": 169.0,
+  "prot": 3.7,
+  "gluc": 25.6,
+  "lip": 5.5,
+  "poids": 50.0,
+  "url": "https://www.paul.fr/la-brioche-sucree-chocolat-8207.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
+ },
+ {
+  "nom": "La briochette au sucre",
+  "kcal": 284.2,
+  "prot": 6.8,
+  "gluc": 40.1,
+  "lip": 10.4,
+  "poids": 60.0,
+  "url": "https://www.paul.fr/la-briochette-au-sucre-7016.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "nom": "La briochette aux pépites de chocolat",
+  "kcal": 287.4,
+  "prot": 7.5,
+  "gluc": 32.3,
+  "lip": 13.8,
+  "poids": 50.0,
+  "url": "https://www.paul.fr/la-briochette-aux-pepites-de-chocolat-28617.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ],
+  "prix": 1.4
+ },
+ {
+  "nom": "La briochette nature",
+  "kcal": 220.8,
+  "prot": 5.7,
+  "gluc": 29.4,
+  "lip": 8.7,
+  "poids": 50.0,
+  "url": "https://www.paul.fr/la-briochette-nature-67.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "nom": "La bûchette roulée au café",
+  "kcal": 292.4,
+  "prot": 3.4,
+  "gluc": 38.0,
+  "lip": 14.0,
+  "poids": 81.0,
+  "url": "https://www.paul.fr/la-buchette-roulee-au-cafe-29987.html",
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "prix": 4.0
+ },
+ {
+  "nom": "La bûchette roulée au chocolat",
+  "kcal": 202.8,
+  "prot": 5.0,
+  "gluc": 22.4,
+  "lip": 10.1,
+  "poids": 80.0,
+  "url": "https://www.paul.fr/la-buchette-roulee-au-chocolat-30548.html",
+  "allergenes": [
+   "gluten",
+   "fruits-a-coque",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
+ },
+ {
+  "nom": "La charlotte vanille framboise, 6/8 parts",
+  "kcal": 255.3,
+  "prot": 4.3,
+  "gluc": 31.1,
+  "lip": 12.1,
+  "poids": 123.0,
+  "url": "https://www.paul.fr/la-charlotte-vanille-framboise-6-8-parts-5250.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "poisson"
+  ]
+ },
+ {
+  "nom": "La coupelle d'ananas",
+  "kcal": 60.5,
+  "prot": 0.5,
+  "gluc": 13.2,
+  "lip": 0.2,
+  "poids": 120.0,
+  "url": "https://www.paul.fr/la-coupelle-d-ananas-28217.html",
+  "allergenes": []
+ },
+ {
+  "nom": "La coupelle de fraises",
+  "kcal": 52.5,
+  "prot": 0.8,
+  "gluc": 10.4,
+  "lip": 0.3,
+  "poids": 104.0,
+  "url": "https://www.paul.fr/la-coupelle-de-fraises-18.html",
+  "allergenes": []
+ },
+ {
+  "nom": "La coupelle de kiwi",
+  "kcal": 102.9,
+  "prot": 1.9,
+  "gluc": 19.4,
+  "lip": 0.9,
+  "poids": 140.0,
+  "url": "https://www.paul.fr/la-coupelle-de-kiwi-30905.html",
+  "allergenes": []
+ },
+ {
+  "nom": "La coupelle de melon",
+  "kcal": 72.5,
+  "prot": 1.6,
+  "gluc": 14.8,
+  "lip": 0.3,
+  "poids": 140.0,
+  "url": "https://www.paul.fr/la-coupelle-de-melon-30906.html",
+  "allergenes": []
+ },
+ {
+  "nom": "La coupelle melon fraise",
+  "kcal": 53.0,
+  "prot": 1.1,
+  "gluc": 10.2,
+  "lip": 0.3,
+  "poids": 120.0,
+  "url": "https://www.paul.fr/la-coupelle-melon-fraise-28212.html",
+  "allergenes": []
+ },
+ {
+  "nom": "La cramique au sucre",
+  "kcal": 195.2,
+  "prot": 3.7,
+  "gluc": 32.2,
+  "lip": 5.5,
+  "poids": 50.0,
+  "url": "https://www.paul.fr/la-cramique-au-sucre-400g-2026.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "nom": "La cramique sucre et raisins",
+  "kcal": 188.4,
+  "prot": 3.9,
+  "gluc": 30.2,
+  "lip": 5.6,
+  "poids": 50.0,
+  "url": "https://www.paul.fr/la-cramique-sucre-et-raisins-702.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "nom": "La crêpe au sucre",
+  "kcal": 224.8,
+  "prot": 4.7,
+  "gluc": 28.7,
+  "lip": 10.0,
+  "poids": 83.0,
+  "url": "https://www.paul.fr/la-crepe-au-sucre-1175.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "nom": "La crêpe confiture d'abricot",
+  "kcal": 189.8,
+  "prot": 4.9,
+  "gluc": 28.7,
+  "lip": 5.9,
+  "poids": 111.0,
+  "url": "https://www.paul.fr/la-crepe-confiture-d-abricot-1177.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "nom": "La crêpe confiture de fraise",
+  "kcal": 188.8,
+  "prot": 4.7,
+  "gluc": 28.7,
+  "lip": 5.9,
+  "poids": 111.0,
+  "url": "https://www.paul.fr/la-crepe-confiture-de-fraise-1178.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "nom": "La crêpe pâte à tartiner",
+  "kcal": 333.0,
+  "prot": 7.0,
+  "gluc": 35.4,
+  "lip": 17.7,
+  "poids": 111.0,
+  "url": "https://www.paul.fr/la-crepe-pate-a-tartiner-2406.html",
+  "allergenes": [
+   "gluten",
+   "fruits-a-coque",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
+ },
+ {
+  "nom": "La demi baguette beurre confiture de fraise",
+  "kcal": 537.7,
+  "prot": 13.3,
+  "gluc": 80.9,
+  "lip": 16.4,
+  "poids": 170.0,
+  "url": "https://www.paul.fr/la-demi-baguette-beurre-confiture-de-fraise-7526.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "sesame",
+   "soja"
+  ]
+ },
+ {
+  "nom": "La Fleur de lys",
+  "kcal": 390.2,
+  "prot": 7.8,
+  "gluc": 34.6,
+  "lip": 23.8,
+  "poids": 88.0,
+  "url": "https://www.paul.fr/la-fleur-de-lys-7708.html",
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
+ },
+ {
+  "nom": "La fougasse au fromage",
+  "kcal": 843.8,
+  "prot": 30.2,
+  "gluc": 112.5,
+  "lip": 29.0,
+  "poids": 200.0,
+  "url": "https://www.paul.fr/la-fougasse-au-fromage-5089.html",
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
+ },
+ {
+  "nom": "La fougasse aux olives",
+  "kcal": 688.8,
+  "prot": 16.2,
+  "gluc": 100.6,
+  "lip": 23.0,
+  "poids": 200.0,
+  "url": "https://www.paul.fr/la-fougasse-aux-olives-5088.html",
+  "allergenes": [
+   "gluten"
+  ]
+ },
+ {
+  "nom": "La galette frangipane individuelle",
+  "kcal": 663.3,
+  "prot": 10.6,
+  "gluc": 62.6,
+  "lip": 40.4,
+  "poids": 135.0,
+  "url": "https://www.paul.fr/la-galette-frangipane-individuelle-747.html",
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "nom": "La galette pomme individuelle",
+  "kcal": 549.0,
+  "prot": 7.2,
+  "gluc": 59.4,
+  "lip": 30.9,
+  "poids": 131.0,
+  "url": "https://www.paul.fr/la-galette-pomme-individuelle-2630.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "nom": "La gaufre à la pâte à tartiner",
+  "kcal": 472.1,
+  "prot": 6.6,
+  "gluc": 54.1,
+  "lip": 24.9,
+  "poids": 121.0,
+  "url": "https://www.paul.fr/la-gaufre-a-la-pate-a-tartiner-2408.html",
+  "allergenes": [
+   "gluten",
+   "fruits-a-coque",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
+ },
+ {
+  "nom": "La gaufre au chocolat",
+  "kcal": 520.0,
+  "prot": 6.1,
+  "gluc": 53.2,
+  "lip": 30.7,
+  "poids": 126.0,
+  "url": "https://www.paul.fr/la-gaufre-au-chocolat-2022.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "nom": "La gaufre au sucre",
+  "kcal": 291.8,
+  "prot": 4.4,
+  "gluc": 38.6,
+  "lip": 13.1,
+  "poids": 88.0,
+  "url": "https://www.paul.fr/la-gaufre-au-sucre-2010.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "nom": "La gaufre de liège nature",
+  "kcal": 414.6,
+  "prot": 7.1,
+  "gluc": 52.5,
+  "lip": 19.1,
+  "poids": 90.0,
+  "url": "https://www.paul.fr/la-gaufre-de-liege-nature-35897.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
+ },
+ {
+  "nom": "La gaufre nature",
+  "kcal": 258.5,
+  "prot": 4.5,
+  "gluc": 29.5,
+  "lip": 13.4,
+  "poids": 80.0,
+  "url": "https://www.paul.fr/la-gaufre-nature-2021.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "nom": "La gourmandise",
+  "kcal": 446.2,
+  "prot": 8.6,
+  "gluc": 58.9,
+  "lip": 18.7,
+  "poids": 115.0,
+  "url": "https://www.paul.fr/la-gourmandise-141.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
+ },
+ {
+  "nom": "La madeleine",
+  "kcal": 217.2,
+  "prot": 3.0,
+  "gluc": 23.0,
+  "lip": 12.5,
+  "poids": 50.0,
+  "url": "https://www.paul.fr/la-madeleine-32948.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "nom": "La malicette mixte",
+  "kcal": 526.7,
+  "prot": 17.0,
+  "gluc": 48.5,
+  "lip": 28.7,
+  "poids": 165.0,
+  "url": "https://www.paul.fr/la-malicette-mixte-10304.html",
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
+ },
+ {
+  "nom": "La mini gourmandise",
+  "kcal": 94.5,
+  "prot": 1.9,
+  "gluc": 12.3,
+  "lip": 4.0,
+  "poids": 30.0,
+  "url": "https://www.paul.fr/la-mini-gourmandise-1450.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
+ },
+ {
+  "nom": "La mousse au chocolat végétalienne",
+  "kcal": 355.5,
+  "prot": 3.4,
+  "gluc": 27.3,
+  "lip": 24.9,
+  "poids": 100.0,
+  "url": "https://www.paul.fr/la-mousse-au-chocolat-vegetalienne-32035.html",
+  "allergenes": [
+   "soja",
+   "sulfites"
+  ]
+ },
+ {
+  "nom": "La part de cake marbré sans gluten",
+  "kcal": 344.1,
+  "prot": 3.1,
+  "gluc": 38.9,
+  "lip": 19.4,
+  "poids": 85.0,
+  "url": "https://www.paul.fr/la-part-de-cake-marbre-sans-gluten-36362.html",
+  "allergenes": [
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "nom": "La part de cheesecake",
+  "kcal": 345.2,
+  "prot": 4.0,
+  "gluc": 19.8,
+  "lip": 27.7,
+  "poids": 86.0,
+  "url": "https://www.paul.fr/la-part-de-cheesecake-32758.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "poisson",
+   "soja"
+  ]
+ },
+ {
+  "nom": "La part de flan coco",
+  "kcal": 502.7,
+  "prot": 7.6,
+  "gluc": 64.2,
+  "lip": 22.8,
+  "poids": 200.0,
+  "url": "https://www.paul.fr/la-part-de-flan-coco-2086.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "nom": "La part de flan nature",
+  "kcal": 412.7,
+  "prot": 7.3,
+  "gluc": 68.8,
+  "lip": 11.9,
+  "poids": 194.0,
+  "url": "https://www.paul.fr/la-part-de-flan-nature-72.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "prix": 3.2
+ },
+ {
+  "nom": "La part de moelleux au chocolat",
+  "kcal": 370.1,
+  "prot": 9.0,
+  "gluc": 27.5,
+  "lip": 24.4,
+  "poids": 101.0,
+  "url": "https://www.paul.fr/la-part-de-moelleux-au-chocolat-3092.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ],
+  "prix": 3.1
+ },
+ {
+  "nom": "La part de pizza 4 fromages",
+  "kcal": 1025.2,
+  "prot": 38.9,
+  "gluc": 85.0,
+  "lip": 57.9,
+  "poids": 295.0,
+  "url": "https://www.paul.fr/la-part-de-pizza-4-fromages-36236.html",
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
+ },
+ {
+  "nom": "La part de pizza poivrons champignons",
+  "kcal": 755.5,
+  "prot": 26.6,
+  "gluc": 85.6,
+  "lip": 32.7,
+  "poids": 303.0,
+  "url": "https://www.paul.fr/la-part-de-pizza-poivrons-champignons-36239.html",
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
+ },
+ {
+  "nom": "La part de pizza royale",
+  "kcal": 800.8,
+  "prot": 32.8,
+  "gluc": 86.2,
+  "lip": 34.6,
+  "poids": 309.0,
+  "url": "https://www.paul.fr/la-part-de-pizza-royale-36328.html",
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
+ },
+ {
+  "nom": "La part de tarte à la rhubarbe",
+  "kcal": 371.0,
+  "prot": 4.5,
+  "gluc": 52.5,
+  "lip": 15.6,
+  "poids": 170.0,
+  "url": "https://www.paul.fr/la-part-de-tarte-a-la-rhubarbe-2612.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "nom": "La part de tarte myrtille",
+  "kcal": 389.5,
+  "prot": 5.4,
+  "gluc": 55.7,
+  "lip": 15.5,
+  "poids": 173.0,
+  "url": "https://www.paul.fr/la-part-de-tarte-myrtille-2404.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "nom": "La pizza 3 fromages découpée, 48 parts",
+  "kcal": 70.0,
+  "prot": 3.0,
+  "gluc": 6.0,
+  "lip": 3.7,
+  "poids": 21.0,
+  "url": "https://www.paul.fr/la-pizza-3-fromages-decoupee-48-parts-33580.html",
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
+ },
+ {
+  "nom": "La pizza chèvre miel découpée, 48 parts",
+  "kcal": 75.1,
+  "prot": 2.3,
+  "gluc": 8.3,
+  "lip": 3.5,
+  "poids": 27.0,
+  "url": "https://www.paul.fr/la-pizza-chevre-miel-decoupee-48-parts-33574.html",
+  "allergenes": [
+   "gluten",
+   "fruits-a-coque",
+   "lait"
+  ]
+ },
+ {
+  "nom": "La pizza flammekueche découpée, 48 parts",
+  "kcal": 60.3,
+  "prot": 2.9,
+  "gluc": 6.8,
+  "lip": 2.3,
+  "poids": 26.0,
+  "url": "https://www.paul.fr/la-pizza-flammekueche-decoupee-48-parts-33573.html",
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
+ },
+ {
+  "nom": "La pizza provençale découpée, 48 parts",
+  "kcal": 60.2,
+  "prot": 2.6,
+  "gluc": 6.2,
+  "lip": 2.7,
+  "poids": 25.0,
+  "url": "https://www.paul.fr/la-pizza-provencale-decoupee-48-parts-33575.html",
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
+ },
+ {
+  "nom": "La quiche aux légumes individuelle",
+  "kcal": 444.6,
+  "prot": 10.7,
+  "gluc": 34.6,
+  "lip": 28.5,
+  "poids": 210.0,
+  "url": "https://www.paul.fr/la-quiche-aux-legumes-individuelle-8189.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "nom": "La quiche brocolis saumon",
+  "kcal": 438.6,
+  "prot": 9.5,
+  "gluc": 28.9,
+  "lip": 31.4,
+  "poids": 210.0,
+  "url": "https://www.paul.fr/la-quiche-brocolis-saumon-31121.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "poisson"
+  ]
+ },
+ {
+  "nom": "La quiche chèvre courgette",
+  "kcal": 374.9,
+  "prot": 12.9,
+  "gluc": 22.1,
+  "lip": 25.5,
+  "poids": 210.0,
+  "url": "https://www.paul.fr/la-quiche-chevre-courgette-2941.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "nom": "La quiche lorraine",
+  "kcal": 408.6,
+  "prot": 14.3,
+  "gluc": 20.4,
+  "lip": 29.8,
+  "poids": 180.0,
+  "url": "https://www.paul.fr/la-quiche-lorraine-77.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "nom": "La salade au thon",
+  "kcal": 184.7,
+  "prot": 20.3,
+  "gluc": 6.1,
+  "lip": 7.8,
+  "poids": 300.0,
+  "url": "https://www.paul.fr/la-salade-au-thon-5723.html",
+  "allergenes": [
+   "oeuf",
+   "poisson"
+  ]
+ },
+ {
+  "nom": "La salade de fruits d'été",
+  "kcal": 63.5,
+  "prot": 0.9,
+  "gluc": 13.9,
+  "lip": 0.1,
+  "poids": 150.0,
+  "url": "https://www.paul.fr/la-salade-de-fruits-d-ete-10216.html",
+  "allergenes": []
+ },
+ {
+  "nom": "La salade falafels quinoa",
+  "kcal": 321.0,
+  "prot": 9.2,
+  "gluc": 29.0,
+  "lip": 17.2,
+  "poids": 260.0,
+  "url": "https://www.paul.fr/la-salade-falafels-quinoa-32328.html",
+  "allergenes": [
+   "gluten",
+   "sesame"
+  ],
+  "prix": 7.3
+ },
+ {
+  "nom": "La salade jambon comté",
+  "kcal": 202.5,
+  "prot": 16.9,
+  "gluc": 4.7,
+  "lip": 12.6,
+  "poids": 218.0,
+  "url": "https://www.paul.fr/la-salade-jambon-comte-10833.html",
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
+ },
+ {
+  "nom": "La salade jambon cru comté",
+  "kcal": 295.2,
+  "prot": 24.8,
+  "gluc": 5.2,
+  "lip": 19.2,
+  "poids": 252.0,
+  "url": "https://www.paul.fr/la-salade-jambon-cru-comte-35222.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "nom": "La salade montagnarde",
+  "kcal": 335.2,
+  "prot": 19.7,
+  "gluc": 8.1,
+  "lip": 24.3,
+  "poids": 274.0,
+  "url": "https://www.paul.fr/la-salade-montagnarde-4917.html",
+  "allergenes": [
+   "fruits-a-coque",
+   "lait",
+   "sulfites"
+  ]
+ },
+ {
+  "nom": "La salade pâtes tomate mozzarella",
+  "kcal": 473.8,
+  "prot": 21.9,
+  "gluc": 56.6,
+  "lip": 16.8,
+  "poids": 270.0,
+  "url": "https://www.paul.fr/la-salade-pates-tomate-mozzarella-4233.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "nom": "La salade PAUL",
+  "kcal": 320.6,
+  "prot": 22.0,
+  "gluc": 6.0,
+  "lip": 23.0,
+  "poids": 226.0,
+  "url": "https://www.paul.fr/la-salade-paul-5220.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "poisson"
+  ],
+  "prix": 6.7
+ },
+ {
+  "nom": "La salade taboulé poulet",
+  "kcal": 547.3,
+  "prot": 20.5,
+  "gluc": 60.5,
+  "lip": 23.9,
+  "poids": 348.0,
+  "url": "https://www.paul.fr/la-salade-taboule-poulet-7535.html",
+  "allergenes": [
+   "gluten",
+   "sulfites"
+  ]
+ },
+ {
+  "nom": "La salade tomate mozzarella",
+  "kcal": 208.3,
+  "prot": 12.0,
+  "gluc": 8.8,
+  "lip": 13.0,
+  "poids": 324.0,
+  "url": "https://www.paul.fr/la-salade-tomate-mozzarella-956.html",
+  "allergenes": [
+   "lait"
+  ]
+ },
+ {
+  "nom": "La sucette Petit PAUL",
+  "kcal": 167.8,
+  "prot": 2.4,
+  "gluc": 15.5,
+  "lip": 10.6,
+  "poids": 30.0,
+  "url": "https://www.paul.fr/la-sucette-petit-paul-10791.html",
+  "allergenes": [
+   "lait"
+  ]
+ },
+ {
+  "nom": "La tarte au chocolat, 6 parts",
+  "kcal": 432.8,
+  "prot": 4.5,
+  "gluc": 28.5,
+  "lip": 32.7,
+  "poids": 92.0,
+  "url": "https://www.paul.fr/la-tarte-au-chocolat-6-parts-10257.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ],
+  "prix": 14.9
+ },
+ {
+  "nom": "La tarte au citron meringué, 8 parts",
+  "kcal": 551.7,
+  "prot": 7.2,
+  "gluc": 85.7,
+  "lip": 19.9,
+  "poids": 183.0,
+  "url": "https://www.paul.fr/la-tarte-au-citron-meringue-8-parts-3199.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "poisson"
+  ]
+ },
+ {
+  "nom": "La tarte au sucre",
+  "kcal": 406.4,
+  "prot": 9.4,
+  "gluc": 54.2,
+  "lip": 16.7,
+  "poids": 90.0,
+  "url": "https://www.paul.fr/la-tarte-au-sucre-61.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "nom": "La tarte aux abricots, 8 parts",
+  "kcal": 586.7,
+  "prot": 8.2,
+  "gluc": 76.7,
+  "lip": 26.8,
+  "poids": 179.0,
+  "url": "https://www.paul.fr/la-tarte-aux-abricots-8-parts-1039.html",
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "nom": "La tarte aux fraises, 6 parts",
+  "kcal": 280.6,
+  "prot": 4.6,
+  "gluc": 42.5,
+  "lip": 9.8,
+  "poids": 147.0,
+  "url": "https://www.paul.fr/la-tarte-aux-fraises-6-parts-1524.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "sulfites"
+  ],
+  "prix": 19.0
+ },
+ {
+  "nom": "La tarte aux myrtilles 8 parts",
+  "kcal": 389.1,
+  "prot": 5.4,
+  "gluc": 55.6,
+  "lip": 15.4,
+  "poids": 173.0,
+  "url": "https://www.paul.fr/la-tarte-aux-myrtilles-8-parts-3001.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "nom": "La tarte briochée sucre framboise individuelle",
+  "kcal": 368.0,
+  "prot": 8.9,
+  "gluc": 45.8,
+  "lip": 16.1,
+  "poids": 120.0,
+  "url": "https://www.paul.fr/la-tarte-briochee-sucre-framboise-individuelle-29267.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "nom": "La tartelette au chocolat individuelle",
+  "kcal": 484.3,
+  "prot": 6.0,
+  "gluc": 41.2,
+  "lip": 32.1,
+  "poids": 91.0,
+  "url": "https://www.paul.fr/la-tartelette-au-chocolat-individuelle-7863.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja",
+   "sulfites"
+  ],
+  "prix": 3.5
+ },
+ {
+  "nom": "La tartelette au citron individuelle",
+  "kcal": 344.6,
+  "prot": 5.0,
+  "gluc": 46.5,
+  "lip": 15.1,
+  "poids": 102.0,
+  "url": "https://www.paul.fr/la-tartelette-au-citron-individuelle-7864.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "poisson"
+  ],
+  "prix": 3.7
+ },
+ {
+  "nom": "La tartelette aux figues",
+  "kcal": 373.9,
+  "prot": 5.9,
+  "gluc": 51.9,
+  "lip": 15.1,
+  "poids": 145.0,
+  "url": "https://www.paul.fr/la-tartelette-aux-figues-29768.html",
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf",
+   "sulfites"
+  ],
+  "prix": 3.9
+ },
+ {
+  "nom": "La tartelette aux fraises",
+  "kcal": 316.9,
+  "prot": 5.3,
+  "gluc": 47.3,
+  "lip": 11.3,
+  "poids": 148.0,
+  "url": "https://www.paul.fr/la-tartelette-aux-fraises-254.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "sulfites"
+  ],
+  "prix": 3.7
+ },
+ {
+  "nom": "La tartelette aux framboises",
+  "kcal": 291.1,
+  "prot": 4.8,
+  "gluc": 43.0,
+  "lip": 10.1,
+  "poids": 120.0,
+  "url": "https://www.paul.fr/la-tartelette-aux-framboises-265.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "sulfites"
+  ]
+ },
+ {
+  "nom": "La tartelette aux myrtilles",
+  "kcal": 234.3,
+  "prot": 3.3,
+  "gluc": 44.7,
+  "lip": 4.1,
+  "poids": 155.0,
+  "url": "https://www.paul.fr/la-tartelette-aux-myrtilles-7763.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "nom": "La tartelette citron meringuée individuelle",
+  "kcal": 430.0,
+  "prot": 6.3,
+  "gluc": 65.5,
+  "lip": 15.6,
+  "poids": 129.0,
+  "url": "https://www.paul.fr/la-tartelette-citron-meringuee-individuelle-7027.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "poisson"
+  ]
+ },
+ {
+  "nom": "La tartelette farandole de fruits",
+  "kcal": 245.7,
+  "prot": 3.9,
+  "gluc": 34.3,
+  "lip": 9.8,
+  "poids": 123.0,
+  "url": "https://www.paul.fr/la-tartelette-farandole-de-fruits-5368.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "sulfites"
+  ]
+ },
+ {
+  "nom": "La tartelette feuilletée aux pommes",
+  "kcal": 338.3,
+  "prot": 3.2,
+  "gluc": 40.3,
+  "lip": 17.8,
+  "poids": 120.0,
+  "url": "https://www.paul.fr/la-tartelette-feuilletee-aux-pommes-4995.html",
+  "allergenes": [
+   "gluten",
+   "lait"
+  ],
+  "prix": 3.1
+ },
+ {
+  "nom": "La tartelette Père Noël",
+  "kcal": 523.2,
+  "prot": 6.4,
+  "gluc": 43.9,
+  "lip": 35.1,
+  "poids": 100.0,
+  "url": "https://www.paul.fr/la-tartelette-pere-noel-35500.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja",
+   "sulfites"
+  ]
+ },
+ {
+  "nom": "La torsade apéritive coppa grana padano AOP",
+  "kcal": 404.0,
+  "prot": 23.3,
+  "gluc": 45.1,
+  "lip": 14.0,
+  "poids": 120.0,
+  "url": "https://www.paul.fr/la-torsade-aperitive-coppa-parmesan-32864.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "nom": "La torsade apéritive oignons lardons",
+  "kcal": 370.7,
+  "prot": 16.8,
+  "gluc": 47.8,
+  "lip": 11.9,
+  "poids": 120.0,
+  "url": "https://www.paul.fr/la-torsade-aperitive-oignons-lardons-32865.html",
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
+ },
+ {
+  "nom": "La torsade apéritive olive fromage",
+  "kcal": 358.5,
+  "prot": 12.8,
+  "gluc": 45.4,
+  "lip": 13.2,
+  "poids": 120.0,
+  "url": "https://www.paul.fr/la-torsade-aperitive-olive-fromage-32869.html",
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
+ },
+ {
+  "nom": "La torsade maïs mozza tomate pesto",
+  "kcal": 424.6,
+  "prot": 16.1,
+  "gluc": 55.3,
+  "lip": 14.4,
+  "poids": 140.0,
+  "url": "https://www.paul.fr/la-torsade-mais-mozza-tomate-pesto-36304.html",
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
+ },
+ {
+  "nom": "La Tropézienne 6 parts",
+  "kcal": 515.2,
+  "prot": 7.7,
+  "gluc": 78.7,
+  "lip": 18.8,
+  "poids": 180.0,
+  "url": "https://www.paul.fr/la-tropezienne-nature-518.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "sulfites"
+  ]
+ },
+ {
+  "nom": "La viennoise au chocolat",
+  "kcal": 299.3,
+  "prot": 8.8,
+  "gluc": 52.9,
+  "lip": 5.3,
+  "poids": 100.0,
+  "url": "https://www.paul.fr/la-viennoise-au-chocolat-5128.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ],
+  "prix": 1.9
+ },
+ {
+  "nom": "La viennoise aux pépites de chocolat blanc",
+  "kcal": 238.4,
+  "prot": 5.7,
+  "gluc": 37.0,
+  "lip": 7.2,
+  "poids": 70.0,
+  "url": "https://www.paul.fr/la-viennoise-aux-pepites-de-chocolat-blanc-33539.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
+ },
+ {
+  "nom": "Le latte chicorée 33cl",
+  "kcal": 158.0,
+  "prot": 2.9,
+  "gluc": 18.7,
+  "lip": 7.2,
+  "poids": 293.0,
+  "url": "https://www.paul.fr/latte-chicoree-33cl-36041.html",
+  "allergenes": [
+   "gluten"
+  ]
+ },
+ {
+  "nom": "Le latte chicorée glacé 40cl",
+  "kcal": 122.2,
+  "prot": 2.1,
+  "gluc": 15.5,
+  "lip": 4.9,
+  "poids": 364.0,
+  "url": "https://www.paul.fr/latte-chicoree-glace-40cl-36042.html",
+  "allergenes": [
+   "gluten"
+  ]
+ },
+ {
+  "nom": "Le bagnat PAUL",
+  "kcal": 513.5,
+  "prot": 25.0,
+  "gluc": 66.6,
+  "lip": 15.3,
+  "poids": 280.0,
+  "url": "https://www.paul.fr/le-bagnat-paul-5685.html",
+  "allergenes": [
+   "gluten",
+   "moutarde",
+   "oeuf",
+   "poisson"
+  ]
+ },
+ {
+  "nom": "Le beignet à la framboise",
+  "kcal": 221.2,
+  "prot": 3.6,
+  "gluc": 29.0,
+  "lip": 9.8,
+  "poids": 67.0,
+  "url": "https://www.paul.fr/le-beignet-a-la-framboise-2844.html",
+  "allergenes": [
+   "gluten",
+   "oeuf"
+  ]
+ },
+ {
+  "nom": "Le beignet au chocolat",
+  "kcal": 266.4,
+  "prot": 4.5,
+  "gluc": 29.2,
+  "lip": 14.3,
+  "poids": 65.0,
+  "url": "https://www.paul.fr/le-beignet-au-chocolat-2334.html",
+  "allergenes": [
+   "gluten",
+   "fruits-a-coque",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "nom": "Le beignet aux pommes",
+  "kcal": 248.9,
+  "prot": 4.2,
+  "gluc": 32.0,
+  "lip": 11.3,
+  "poids": 77.0,
+  "url": "https://www.paul.fr/le-beignet-aux-pommes-2009.html",
+  "allergenes": [
+   "gluten",
+   "oeuf"
+  ]
+ },
+ {
+  "nom": "Le benoîton au fromage",
+  "kcal": 185.0,
+  "prot": 7.5,
+  "gluc": 30.4,
+  "lip": 3.4,
+  "poids": 50.0,
+  "url": "https://www.paul.fr/le-benoiton-au-fromage-5080.html",
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
+ },
+ {
+  "nom": "Le benoîton aux olives",
+  "kcal": 167.1,
+  "prot": 3.9,
+  "gluc": 24.3,
+  "lip": 5.6,
+  "poids": 50.0,
+  "url": "https://www.paul.fr/le-benoiton-aux-olives-5761.html",
+  "allergenes": [
+   "gluten"
+  ]
+ },
+ {
+  "nom": "Le benoîton aux pépites de chocolat",
+  "kcal": 101.9,
+  "prot": 3.4,
+  "gluc": 18.5,
+  "lip": 0.8,
+  "poids": 50.0,
+  "url": "https://www.paul.fr/le-benoiton-aux-pepites-de-chocolat-8206.html",
+  "allergenes": [
+   "gluten",
+   "soja"
+  ]
+ },
+ {
+  "nom": "Le benoîton complet au muesli",
+  "kcal": 143.8,
+  "prot": 3.9,
+  "gluc": 23.4,
+  "lip": 3.0,
+  "poids": 50.0,
+  "url": "https://www.paul.fr/le-benoiton-complet-au-muesli-7494.html",
+  "allergenes": [
+   "gluten",
+   "fruits-a-coque",
+   "sesame",
+   "sulfites"
+  ]
+ },
+ {
+  "nom": "Le benoîton croque fruits",
+  "kcal": 165.5,
+  "prot": 4.4,
+  "gluc": 28.8,
+  "lip": 3.3,
+  "poids": 50.0,
+  "url": "https://www.paul.fr/le-benoiton-croque-fruits-5763.html",
+  "allergenes": [
+   "gluten",
+   "fruits-a-coque"
+  ]
+ },
+ {
+  "nom": "Le benoîton grainé figues",
+  "kcal": 168.0,
+  "prot": 5.3,
+  "gluc": 28.3,
+  "lip": 3.1,
+  "poids": 50.0,
+  "url": "https://www.paul.fr/le-benoiton-graine-figues-28633.html",
+  "allergenes": [
+   "gluten",
+   "sesame",
+   "soja"
+  ]
+ },
+ {
+  "nom": "Le benoîton nordique",
+  "kcal": 190.2,
+  "prot": 6.2,
+  "gluc": 27.7,
+  "lip": 5.3,
+  "poids": 50.0,
+  "url": "https://www.paul.fr/le-benoiton-nordique-30438.html",
+  "allergenes": [
+   "gluten",
+   "sesame",
+   "soja"
+  ]
+ },
+ {
+  "nom": "Le bircher fruits rouges",
+  "kcal": 232.8,
+  "prot": 7.6,
+  "gluc": 27.3,
+  "lip": 9.5,
+  "poids": 163.0,
+  "url": "https://www.paul.fr/le-bircher-fruits-rouges-30470.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "sulfites"
+  ]
+ },
+ {
+  "nom": "Le bretzel gratiné au fromage",
+  "kcal": 317.4,
+  "prot": 12.0,
+  "gluc": 43.0,
+  "lip": 10.2,
+  "poids": 100.0,
+  "url": "https://www.paul.fr/le-bretzel-gratine-au-fromage-10458.html",
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
+ },
+ {
+  "nom": "Le bretzel lardon gratiné",
+  "kcal": 352.6,
+  "prot": 13.8,
+  "gluc": 43.3,
+  "lip": 13.2,
+  "poids": 111.0,
+  "url": "https://www.paul.fr/le-bretzel-lardon-gratine-10459.html",
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
+ },
+ {
+  "nom": "Le bretzel nature",
+  "kcal": 243.0,
+  "prot": 6.5,
+  "gluc": 42.9,
+  "lip": 4.4,
+  "poids": 70.0,
+  "url": "https://www.paul.fr/le-bretzel-nature-516.html",
+  "allergenes": [
+   "gluten"
+  ]
+ },
+ {
+  "nom": "Le bretzel nature salé",
+  "kcal": 243.0,
+  "prot": 6.6,
+  "gluc": 42.9,
+  "lip": 4.4,
+  "poids": 75.0,
+  "url": "https://www.paul.fr/le-bretzel-nature-sale-632.html",
+  "allergenes": [
+   "gluten"
+  ]
+ },
+ {
+  "nom": "Le brownie sans gluten",
+  "kcal": 446.0,
+  "prot": 6.0,
+  "gluc": 42.0,
+  "lip": 28.0,
+  "poids": 100.0,
+  "url": "https://www.paul.fr/le-brownie-sans-gluten-35468.html",
+  "allergenes": [
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "nom": "Le bun brioché au saumon",
+  "kcal": 486.6,
+  "prot": 16.8,
+  "gluc": 42.8,
+  "lip": 27.4,
+  "poids": 141.0,
+  "url": "https://www.paul.fr/le-bun-brioche-au-saumon-33866.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "poisson",
+   "sesame",
+   "sulfites"
+  ]
+ },
+ {
+  "nom": "Le canelé",
+  "kcal": 198.7,
+  "prot": 4.7,
+  "gluc": 33.6,
+  "lip": 5.0,
+  "poids": 60.0,
+  "url": "https://www.paul.fr/le-canele-660.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "nom": "Le chausson aux pommes",
+  "kcal": 287.0,
+  "prot": 3.5,
+  "gluc": 38.0,
+  "lip": 13.0,
+  "poids": 96.0,
+  "url": "https://www.paul.fr/le-chausson-aux-pommes-4.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "prix": 2.05
+ },
+ {
+  "nom": "Le cheesecake, 8 parts",
+  "kcal": 344.2,
+  "prot": 4.0,
+  "gluc": 19.8,
+  "lip": 27.6,
+  "poids": 86.0,
+  "url": "https://www.paul.fr/le-cheesecake-8-parts-32757.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "poisson",
+   "soja"
+  ]
+ },
+ {
+  "nom": "Le cheesecake caramel, la part",
+  "kcal": 368.1,
+  "prot": 4.2,
+  "gluc": 24.6,
+  "lip": 28.0,
+  "poids": 92.0,
+  "url": "https://www.paul.fr/le-cheesecake-caramel-la-part-34027.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "poisson",
+   "soja"
+  ]
+ },
+ {
+  "nom": "Le croissant",
+  "kcal": 264.3,
+  "prot": 5.3,
+  "gluc": 28.0,
+  "lip": 14.2,
+  "poids": 65.0,
+  "url": "https://www.paul.fr/le-croissant-2.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "prix": 1.05
+ },
+ {
+  "nom": "Le croissant aux amandes",
+  "kcal": 524.1,
+  "prot": 8.9,
+  "gluc": 60.3,
+  "lip": 26.9,
+  "poids": 145.0,
+  "url": "https://www.paul.fr/le-croissant-aux-amandes-8.html",
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "nom": "Le croissant chaud jambon béchamel",
+  "kcal": 389.6,
+  "prot": 13.2,
+  "gluc": 33.4,
+  "lip": 22.1,
+  "poids": 120.0,
+  "url": "https://www.paul.fr/le-croissant-chaud-jambon-bechamel-707.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "nom": "Le croissant choco-noisettes",
+  "kcal": 394.4,
+  "prot": 6.7,
+  "gluc": 40.9,
+  "lip": 22.1,
+  "poids": 82.0,
+  "url": "https://www.paul.fr/le-croissant-choco-noisettes-34969.html",
+  "allergenes": [
+   "gluten",
+   "fruits-a-coque",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
+ },
+ {
+  "nom": "Le croissant chocolaté",
+  "kcal": 321.2,
+  "prot": 5.7,
+  "gluc": 33.1,
+  "lip": 18.0,
+  "poids": 75.0,
+  "url": "https://www.paul.fr/le-croissant-chocolate-32649.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "nom": "Le croissant sans gluten",
+  "kcal": 221.3,
+  "prot": 3.4,
+  "gluc": 30.6,
+  "lip": 9.1,
+  "poids": 65.0,
+  "url": "https://www.paul.fr/le-croissant-sans-gluten-35470.html",
+  "allergenes": [
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "nom": "Le croquant tout chocolat, 6 parts",
+  "kcal": 626.8,
+  "prot": 9.9,
+  "gluc": 50.0,
+  "lip": 42.0,
+  "poids": 149.0,
+  "url": "https://www.paul.fr/le-croquant-tout-chocolat-6-parts-33396.html",
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
+ },
+ {
+  "nom": "Le croque monsieur",
+  "kcal": 484.9,
+  "prot": 24.1,
+  "gluc": 49.3,
+  "lip": 20.1,
+  "poids": 205.0,
+  "url": "https://www.paul.fr/le-croque-monsieur-2205.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "sulfites"
+  ]
+ },
+ {
+  "nom": "Le donut au chocolat",
+  "kcal": 232.9,
+  "prot": 3.6,
+  "gluc": 24.5,
+  "lip": 13.1,
+  "poids": 57.0,
+  "url": "https://www.paul.fr/le-donut-au-chocolat-35934.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "soja"
+  ]
+ },
+ {
+  "nom": "Le donut au sucre",
+  "kcal": 180.5,
+  "prot": 2.9,
+  "gluc": 20.2,
+  "lip": 9.6,
+  "poids": 48.0,
+  "url": "https://www.paul.fr/le-donut-au-sucre-35935.html",
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
+ },
+ {
+  "nom": "Le donut tutti frutti",
+  "kcal": 212.2,
+  "prot": 3.3,
+  "gluc": 23.8,
+  "lip": 11.3,
+  "poids": 54.0,
+  "url": "https://www.paul.fr/le-donut-tutti-frutti-35936.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "soja"
+  ]
+ },
+ {
+  "nom": "Le feuilleté mimosa",
+  "kcal": 483.6,
+  "prot": 13.5,
+  "gluc": 51.6,
+  "lip": 24.2,
+  "poids": 161.0,
+  "url": "https://www.paul.fr/le-feuillete-mimosa-34967.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "sulfites"
+  ]
+ },
+ {
+  "nom": "Le flan à la noix de coco, 8/10 parts",
+  "kcal": 566.1,
+  "prot": 8.6,
+  "gluc": 72.3,
+  "lip": 25.6,
+  "poids": 225.0,
+  "url": "https://www.paul.fr/le-flan-a-la-noix-de-coco-8-10-parts-2912.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "nom": "Le flan nature, 8/10 parts",
+  "kcal": 465.2,
+  "prot": 8.2,
+  "gluc": 77.6,
+  "lip": 13.4,
+  "poids": 219.0,
+  "url": "https://www.paul.fr/le-flan-nature-8-10-parts-274.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "nom": "Le flan normand, 8 parts",
+  "kcal": 419.0,
+  "prot": 5.6,
+  "gluc": 48.6,
+  "lip": 21.8,
+  "poids": 166.0,
+  "url": "https://www.paul.fr/le-flan-normand-8-parts-283.html",
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "nom": "Le fraisier rond, 8 parts",
+  "kcal": 314.3,
+  "prot": 3.8,
+  "gluc": 37.9,
+  "lip": 16.1,
+  "poids": 191.0,
+  "url": "https://www.paul.fr/le-fraisier-rond-8-parts-33389.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "sulfites"
+  ]
+ },
+ {
+  "nom": "Le frappé macaron café 40cl",
+  "kcal": 1226.5,
+  "prot": 15.2,
+  "gluc": 88.1,
+  "lip": 89.8,
+  "poids": 696.0,
+  "url": "https://www.paul.fr/le-frappe-macaron-cafe-40cl-4245.html",
+  "allergenes": [
+   "fruits-a-coque",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "nom": "Le fromage aux figues",
+  "kcal": 99.3,
+  "prot": 6.1,
+  "gluc": 12.2,
+  "lip": 2.8,
+  "poids": 120.0,
+  "url": "https://www.paul.fr/le-fromage-aux-figues-36202.html",
+  "allergenes": [
+   "lait"
+  ]
+ },
+ {
+  "nom": "Le fromage blanc aux framboises fraîches",
+  "kcal": 128.7,
+  "prot": 9.9,
+  "gluc": 11.3,
+  "lip": 4.3,
+  "poids": 174.0,
+  "url": "https://www.paul.fr/le-fromage-blanc-aux-framboises-fraiches-32561.html",
+  "allergenes": [
+   "lait"
+  ]
+ },
+ {
+  "nom": "Le fromage blanc fraises",
+  "kcal": 127.8,
+  "prot": 9.7,
+  "gluc": 12.2,
+  "lip": 4.3,
+  "poids": 174.0,
+  "url": "https://www.paul.fr/le-fromage-blanc-fraises-2958.html",
+  "allergenes": [
+   "lait"
+  ]
+ },
+ {
+  "nom": "Le fromage blanc framboises",
+  "kcal": 132.4,
+  "prot": 9.8,
+  "gluc": 12.8,
+  "lip": 4.2,
+  "poids": 174.0,
+  "url": "https://www.paul.fr/le-fromage-blanc-framboises-2959.html",
+  "allergenes": [
+   "lait"
+  ]
+ },
+ {
+  "nom": "Le fromage blanc miel granola",
+  "kcal": 271.6,
+  "prot": 11.0,
+  "gluc": 35.6,
+  "lip": 9.2,
+  "poids": 160.0,
+  "url": "https://www.paul.fr/le-fromage-blanc-miel-granola-28963.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "nom": "Le fromage blanc myrtilles",
+  "kcal": 188.3,
+  "prot": 7.8,
+  "gluc": 21.2,
+  "lip": 7.4,
+  "poids": 140.0,
+  "url": "https://www.paul.fr/le-fromage-blanc-myrtilles-31832.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "nom": "Le grillé aux pommes",
+  "kcal": 250.4,
+  "prot": 2.9,
+  "gluc": 32.9,
+  "lip": 11.6,
+  "poids": 105.0,
+  "url": "https://www.paul.fr/le-grille-aux-pommes-120.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "prix": 2.05
+ },
+ {
+  "nom": "Le latte matcha glacé 40cl",
+  "kcal": 106.5,
+  "prot": 1.4,
+  "gluc": 12.1,
+  "lip": 5.4,
+  "poids": 316.0,
+  "url": "https://www.paul.fr/le-latte-matcha-glace-40cl-35640.html",
+  "allergenes": [
+   "gluten"
+  ]
+ },
+ {
+  "nom": "Le lot de 40 chouquettes",
+  "kcal": 1668.0,
+  "prot": 32.7,
+  "gluc": 188.3,
+  "lip": 86.1,
+  "poids": 400.0,
+  "url": "https://www.paul.fr/le-lot-de-40-chouquettes-33846.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "nom": "Le lot de 5 bugnes",
+  "kcal": 457.2,
+  "prot": 9.3,
+  "gluc": 59.0,
+  "lip": 20.0,
+  "poids": 110.0,
+  "url": "https://www.paul.fr/le-lot-de-5-bugnes-4106.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "nom": "Le macaron café",
+  "kcal": 384.3,
+  "prot": 6.7,
+  "gluc": 45.4,
+  "lip": 19.0,
+  "poids": 80.0,
+  "url": "https://www.paul.fr/le-macaron-cafe-7902.html",
+  "allergenes": [
+   "fruits-a-coque",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "nom": "Le macaron chocolat",
+  "kcal": 356.3,
+  "prot": 6.6,
+  "gluc": 40.7,
+  "lip": 17.9,
+  "poids": 80.0,
+  "url": "https://www.paul.fr/le-macaron-chocolat-7869.html",
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ],
+  "prix": 4.0
+ },
+ {
+  "nom": "Le macaron citron-citron vert",
+  "kcal": 319.3,
+  "prot": 5.8,
+  "gluc": 49.2,
+  "lip": 10.5,
+  "poids": 83.0,
+  "url": "https://www.paul.fr/le-macaron-citron-citron-vert-35489.html",
+  "allergenes": [
+   "fruits-a-coque",
+   "oeuf"
+  ]
+ },
+ {
+  "nom": "Le macaron framboise",
+  "kcal": 308.6,
+  "prot": 5.8,
+  "gluc": 46.8,
+  "lip": 10.3,
+  "poids": 80.0,
+  "url": "https://www.paul.fr/le-macaron-framboise-439.html",
+  "allergenes": [
+   "fruits-a-coque",
+   "oeuf"
+  ]
+ },
+ {
+  "nom": "Le macaron pistache",
+  "kcal": 351.6,
+  "prot": 2.3,
+  "gluc": 42.9,
+  "lip": 18.5,
+  "poids": 80.0,
+  "url": "https://www.paul.fr/le-macaron-pistache-115.html",
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "nom": "Le macaron vanille",
+  "kcal": 350.6,
+  "prot": 1.7,
+  "gluc": 40.5,
+  "lip": 19.8,
+  "poids": 80.0,
+  "url": "https://www.paul.fr/le-macaron-vanille-4385.html",
+  "allergenes": [
+   "fruits-a-coque",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "nom": "Le maxi pain au chocolat",
+  "kcal": 810.4,
+  "prot": 17.2,
+  "gluc": 97.4,
+  "lip": 37.8,
+  "poids": 196.0,
+  "url": "https://www.paul.fr/le-maxi-pain-au-chocolat-36255.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
+ },
+ {
+  "nom": "Le millefeuille café individuel",
+  "kcal": 446.6,
+  "prot": 8.0,
+  "gluc": 62.8,
+  "lip": 17.9,
+  "poids": 154.0,
+  "url": "https://www.paul.fr/le-millefeuille-cafe-individuel-1236.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "sulfites"
+  ]
+ },
+ {
+  "nom": "Le millefeuille framboise individuel",
+  "kcal": 425.7,
+  "prot": 8.4,
+  "gluc": 59.0,
+  "lip": 16.6,
+  "poids": 182.0,
+  "url": "https://www.paul.fr/le-millefeuille-framboise-individuel-4997.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "sulfites"
+  ]
+ },
+ {
+  "nom": "Le millefeuille nature individuel",
+  "kcal": 435.9,
+  "prot": 8.1,
+  "gluc": 62.1,
+  "lip": 17.0,
+  "poids": 157.0,
+  "url": "https://www.paul.fr/le-millefeuille-nature-individuel-3324.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "sulfites"
+  ]
+ },
+ {
+  "nom": "Le mini beignet à la framboise",
+  "kcal": 85.1,
+  "prot": 1.4,
+  "gluc": 10.0,
+  "lip": 4.2,
+  "poids": 25.0,
+  "url": "https://www.paul.fr/le-mini-beignet-a-la-framboise-5644.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "nom": "Le mini beignet chocolat",
+  "kcal": 119.8,
+  "prot": 1.5,
+  "gluc": 13.7,
+  "lip": 6.4,
+  "poids": 28.0,
+  "url": "https://www.paul.fr/le-mini-beignet-chocolat-4887.html",
+  "allergenes": [
+   "gluten",
+   "fruits-a-coque",
+   "lait",
+   "oeuf"
+  ],
+  "prix": 0.8
+ },
+ {
+  "nom": "Le mini beignet nature",
+  "kcal": 91.3,
+  "prot": 1.6,
+  "gluc": 10.1,
+  "lip": 4.8,
+  "poids": 23.0,
+  "url": "https://www.paul.fr/le-mini-beignet-nature-4886.html",
+  "allergenes": [
+   "gluten",
+   "oeuf"
+  ]
+ },
+ {
+  "nom": "Le mini beignet pomme",
+  "kcal": 92.9,
+  "prot": 1.5,
+  "gluc": 12.0,
+  "lip": 4.2,
+  "poids": 28.0,
+  "url": "https://www.paul.fr/le-mini-beignet-pomme-5203.html",
+  "allergenes": [
+   "gluten",
+   "oeuf"
+  ]
+ },
+ {
+  "nom": "Le mini escargot raisin",
+  "kcal": 103.2,
+  "prot": 2.2,
+  "gluc": 13.9,
+  "lip": 4.2,
+  "poids": 28.0,
+  "url": "https://www.paul.fr/le-mini-escargot-raisin-1618.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "nom": "Le mini pain au chocolat",
+  "kcal": 111.1,
+  "prot": 2.0,
+  "gluc": 13.3,
+  "lip": 5.5,
+  "poids": 25.0,
+  "url": "https://www.paul.fr/le-mini-pain-au-chocolat-47.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ],
+  "prix": 0.8
+ },
+ {
+  "nom": "Le moelleux au chocolat, 8/10 parts",
+  "kcal": 369.2,
+  "prot": 9.0,
+  "gluc": 27.4,
+  "lip": 24.4,
+  "poids": 101.0,
+  "url": "https://www.paul.fr/le-moelleux-au-chocolat-8-10-parts-3317.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
+ },
+ {
+  "nom": "Le moelleux au citron, 8/10 parts",
+  "kcal": 421.4,
+  "prot": 9.2,
+  "gluc": 36.3,
+  "lip": 26.3,
+  "poids": 116.0,
+  "url": "https://www.paul.fr/le-moelleux-au-citron-8-10-parts-2831.html",
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
+ },
+ {
+  "nom": "La part de moelleux au citron",
+  "kcal": 375.0,
+  "prot": 8.2,
+  "gluc": 32.3,
+  "lip": 23.4,
+  "poids": 103.0,
+  "url": "https://www.paul.fr/le-moelleux-citron-a-la-part-2832.html",
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
+ },
+ {
+  "nom": "Le muffin à la myrtille",
+  "kcal": 482.1,
+  "prot": 17.9,
+  "gluc": 44.2,
+  "lip": 25.5,
+  "poids": 145.0,
+  "url": "https://www.paul.fr/le-muffin-a-la-myrtille-31861.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "nom": "Le muffin au chocolat noir",
+  "kcal": 542.8,
+  "prot": 6.3,
+  "gluc": 51.5,
+  "lip": 33.8,
+  "poids": 118.0,
+  "url": "https://www.paul.fr/le-muffin-au-chocolat-noir-5278.html",
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ],
+  "prix": 2.3
+ },
+ {
+  "nom": "Le muffin cranberry",
+  "kcal": 433.1,
+  "prot": 16.7,
+  "gluc": 66.2,
+  "lip": 10.9,
+  "poids": 140.0,
+  "url": "https://www.paul.fr/le-muffin-cranberry-35929.html",
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
+ },
+ {
+  "nom": "Le muffin pâte à tartiner",
+  "kcal": 157.2,
+  "prot": 1.6,
+  "gluc": 17.7,
+  "lip": 8.7,
+  "poids": 150.0,
+  "url": "https://www.paul.fr/le-muffn-pate-a-tartiner-35886.html",
+  "allergenes": [
+   "gluten",
+   "fruits-a-coque",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
+ },
+ {
+  "nom": "Le nordique avocat",
+  "kcal": 575.0,
+  "prot": 22.8,
+  "gluc": 63.0,
+  "lip": 23.9,
+  "poids": 220.0,
+  "url": "https://www.paul.fr/le-nordique-avocat-32880.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "poisson",
+   "sesame",
+   "soja",
+   "sulfites"
+  ]
+ },
+ {
+  "nom": "Le pain à l'avoine 400g",
+  "kcal": 1113.4,
+  "prot": 47.4,
+  "gluc": 195.4,
+  "lip": 11.9,
+  "poids": 400.0,
+  "url": "https://www.paul.fr/le-pain-a-l-avoine-400g-35873.html",
+  "allergenes": [
+   "gluten"
+  ]
+ },
+ {
+  "nom": "Le pain au chocolat",
+  "kcal": 289.2,
+  "prot": 5.5,
+  "gluc": 31.5,
+  "lip": 15.2,
+  "poids": 65.0,
+  "url": "https://www.paul.fr/le-pain-au-chocolat-1.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ],
+  "prix": 1.1
+ },
+ {
+  "nom": "Le pain au lait chocolat",
+  "kcal": 357.8,
+  "prot": 9.0,
+  "gluc": 48.3,
+  "lip": 13.6,
+  "poids": 78.0,
+  "url": "https://www.paul.fr/le-pain-au-lait-chocolat-36306.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
+ },
+ {
+  "nom": "Le pain au lin 400g",
+  "kcal": 1051.0,
+  "prot": 35.8,
+  "gluc": 155.8,
+  "lip": 25.7,
+  "poids": 400.0,
+  "url": "https://www.paul.fr/le-pain-au-lin-400g-2262.html",
+  "allergenes": [
+   "gluten"
+  ]
+ },
+ {
+  "nom": "Le pain au maïs 300g",
+  "kcal": 919.4,
+  "prot": 29.4,
+  "gluc": 158.3,
+  "lip": 16.2,
+  "poids": 300.0,
+  "url": "https://www.paul.fr/le-pain-au-mais-300g-30063.html",
+  "allergenes": [
+   "gluten"
+  ]
+ },
+ {
+  "nom": "Le pain aux noix",
+  "kcal": 1212.3,
+  "prot": 44.8,
+  "gluc": 179.8,
+  "lip": 32.2,
+  "poids": 400.0,
+  "url": "https://www.paul.fr/le-pain-aux-noix-400g-5082.html",
+  "allergenes": [
+   "gluten",
+   "fruits-a-coque"
+  ]
+ },
+ {
+  "nom": "Le pain de campagne muesli au levain 400g",
+  "kcal": 1053.9,
+  "prot": 27.0,
+  "gluc": 215.3,
+  "lip": 5.7,
+  "poids": 400.0,
+  "url": "https://www.paul.fr/le-pain-campagne-muesli-400g-35360.html",
+  "allergenes": [
+   "gluten",
+   "fruits-a-coque",
+   "sulfites"
+  ]
+ },
+ {
+  "nom": "Le pain chocolat aux amandes",
+  "kcal": 549.4,
+  "prot": 9.1,
+  "gluc": 63.8,
+  "lip": 27.9,
+  "poids": 145.0,
+  "url": "https://www.paul.fr/le-pain-chocolat-aux-amandes-1536.html",
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
+ },
+ {
+  "nom": "Le pain complet",
+  "kcal": 954.4,
+  "prot": 31.7,
+  "gluc": 177.8,
+  "lip": 6.0,
+  "poids": 400.0,
+  "url": "https://www.paul.fr/le-pain-complet-5165.html",
+  "allergenes": [
+   "gluten"
+  ],
+  "prix": 2.8
+ },
+ {
+  "nom": "Le pain court",
+  "kcal": 1083.9,
+  "prot": 34.8,
+  "gluc": 222.6,
+  "lip": 3.5,
+  "poids": 400.0,
+  "url": "https://www.paul.fr/le-pain-court-5069.html",
+  "allergenes": [
+   "gluten"
+  ],
+  "prix": 2.5
+ },
+ {
+  "nom": "Le pain croque fruits",
+  "kcal": 1096.4,
+  "prot": 29.3,
+  "gluc": 197.8,
+  "lip": 18.7,
+  "poids": 400.0,
+  "url": "https://www.paul.fr/le-pain-croque-fruits-400g-5074.html",
+  "allergenes": [
+   "gluten",
+   "fruits-a-coque"
+  ]
+ },
+ {
+  "nom": "Le pain curcuma et sésame noir 300g",
+  "kcal": 742.1,
+  "prot": 23.4,
+  "gluc": 145.7,
+  "lip": 5.0,
+  "poids": 300.0,
+  "url": "https://www.paul.fr/le-pain-curcuma-et-sesame-noir-300g-31272.html",
+  "allergenes": [
+   "gluten",
+   "sesame"
+  ]
+ },
+ {
+  "nom": "Le pain de campagne meule",
+  "kcal": 988.1,
+  "prot": 29.9,
+  "gluc": 201.7,
+  "lip": 3.8,
+  "poids": 400.0,
+  "url": "https://www.paul.fr/le-pain-de-campagne-meule-400g-30542.html",
+  "allergenes": [
+   "gluten"
+  ]
+ },
+ {
+  "nom": "Le pain de seigle",
+  "kcal": 1017.8,
+  "prot": 28.7,
+  "gluc": 204.8,
+  "lip": 3.8,
+  "poids": 400.0,
+  "url": "https://www.paul.fr/le-pain-de-seigle-400g-5193.html",
+  "allergenes": [
+   "gluten"
+  ],
+  "prix": 3.7
+ },
+ {
+  "nom": "Le pain de seigle aux noix",
+  "kcal": 1384.5,
+  "prot": 35.5,
+  "gluc": 167.7,
+  "lip": 57.9,
+  "poids": 400.0,
+  "url": "https://www.paul.fr/le-pain-de-seigle-aux-noix-28632.html",
+  "allergenes": [
+   "gluten",
+   "fruits-a-coque"
+  ],
+  "prix": 4.0
+ },
+ {
+  "nom": "Le pain grainé",
+  "kcal": 1197.5,
+  "prot": 39.2,
+  "gluc": 183.8,
+  "lip": 30.0,
+  "poids": 400.0,
+  "url": "https://www.paul.fr/le-pain-graine-5079.html",
+  "allergenes": [
+   "gluten",
+   "sesame",
+   "soja"
+  ],
+  "prix": 3.2
+ },
+ {
+  "nom": "le pain grainé aux abricots",
+  "kcal": 1086.4,
+  "prot": 31.6,
+  "gluc": 185.7,
+  "lip": 20.2,
+  "poids": 400.0,
+  "url": "https://www.paul.fr/le-pain-graine-aux-abricots-5550.html",
+  "allergenes": [
+   "gluten",
+   "sesame",
+   "soja",
+   "sulfites"
+  ],
+  "prix": 4.2
+ },
+ {
+  "nom": "Le pain hérisson ail et fromage",
+  "kcal": 2341.8,
+  "prot": 74.9,
+  "gluc": 231.2,
+  "lip": 121.5,
+  "poids": 675.0,
+  "url": "https://www.paul.fr/le-pain-herisson-ail-et-fromage-33342.html",
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
+ },
+ {
+  "nom": "Le pain nordique",
+  "kcal": 984.9,
+  "prot": 32.1,
+  "gluc": 148.9,
+  "lip": 25.1,
+  "poids": 300.0,
+  "url": "https://www.paul.fr/le-pain-nordique-300g-30439.html",
+  "allergenes": [
+   "gluten",
+   "sesame",
+   "soja"
+  ],
+  "prix": 2.8
+ },
+ {
+  "nom": "Le pain petit épeautre 400g",
+  "kcal": 1226.5,
+  "prot": 40.8,
+  "gluc": 236.4,
+  "lip": 7.5,
+  "poids": 500.0,
+  "url": "https://www.paul.fr/le-pain-petit-epeautre-400g-35362.html",
+  "allergenes": [
+   "gluten"
+  ]
+ },
+ {
+  "nom": "Le pain platine",
+  "kcal": 1083.9,
+  "prot": 34.8,
+  "gluc": 222.6,
+  "lip": 3.5,
+  "poids": 400.0,
+  "url": "https://www.paul.fr/le-pain-platine-5067.html",
+  "allergenes": [
+   "gluten"
+  ],
+  "prix": 2.5
+ },
+ {
+  "nom": "Le pain surprise brioché, 24 pièces (avec porc)",
+  "kcal": 163.8,
+  "prot": 4.6,
+  "gluc": 18.4,
+  "lip": 7.9,
+  "poids": 45.0,
+  "url": "https://www.paul.fr/le-pain-surprise-brioche-24-pieces-avec-porc-10053.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "poisson",
+   "sesame"
+  ],
+  "prix": 26.0
+ },
+ {
+  "nom": "Le pain surprise brioché, 24 pièces (sans porc)",
+  "kcal": 165.0,
+  "prot": 4.7,
+  "gluc": 18.2,
+  "lip": 8.1,
+  "poids": 45.0,
+  "url": "https://www.paul.fr/le-pain-surprise-brioche-24-pieces-sans-porc-10054.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "poisson",
+   "sesame"
+  ],
+  "prix": 26.0
+ },
+ {
+  "nom": "Le pain surprise Gourmet, 40 pièces",
+  "kcal": 255.9,
+  "prot": 11.6,
+  "gluc": 31.1,
+  "lip": 8.6,
+  "poids": 100.0,
+  "url": "https://www.paul.fr/le-pain-surprise-gourmet-10100.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "poisson",
+   "sulfites"
+  ],
+  "prix": 32.0
+ },
+ {
+  "nom": "Le pain surprise mixte, 40 pièces",
+  "kcal": 104.9,
+  "prot": 4.4,
+  "gluc": 11.8,
+  "lip": 4.2,
+  "poids": 36.0,
+  "url": "https://www.paul.fr/le-pain-surprise-mixte-40-pieces-10101.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "poisson"
+  ]
+ },
+ {
+  "nom": "Le pain toast",
+  "kcal": 755.1,
+  "prot": 21.4,
+  "gluc": 135.2,
+  "lip": 12.8,
+  "poids": 250.0,
+  "url": "https://www.paul.fr/le-pain-toast-250g-5140.html",
+  "allergenes": [
+   "gluten",
+   "lait"
+  ],
+  "prix": 2.3
+ },
+ {
+  "nom": "Le palmier",
+  "kcal": 500.1,
+  "prot": 5.6,
+  "gluc": 68.8,
+  "lip": 22.1,
+  "poids": 100.0,
+  "url": "https://www.paul.fr/le-palmier-4380.html",
+  "allergenes": [
+   "gluten",
+   "lait"
+  ],
+  "prix": 2.4
+ },
+ {
+  "nom": "Le palmier au chocolat",
+  "kcal": 670.7,
+  "prot": 6.7,
+  "gluc": 84.2,
+  "lip": 33.5,
+  "poids": 130.0,
+  "url": "https://www.paul.fr/le-palmier-au-chocolat-856.html",
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
+ },
+ {
+  "nom": "Le panini chèvre mozzarella",
+  "kcal": 649.1,
+  "prot": 25.4,
+  "gluc": 74.9,
+  "lip": 26.7,
+  "poids": 220.0,
+  "url": "https://www.paul.fr/le-panini-chevre-mozzarella-32547.html",
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
+ },
+ {
+  "nom": "Le panini jambon cru mozzarella",
+  "kcal": 574.3,
+  "prot": 26.6,
+  "gluc": 74.5,
+  "lip": 17.9,
+  "poids": 233.0,
+  "url": "https://www.paul.fr/le-panini-jambon-cru-mozzarella-32546.html",
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
+ },
+ {
+  "nom": "Le panini poulet mozzarella",
+  "kcal": 545.0,
+  "prot": 30.0,
+  "gluc": 75.0,
+  "lip": 12.8,
+  "poids": 232.0,
+  "url": "https://www.paul.fr/le-panini-poulet-mozzarella-32549.html",
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
+ },
+ {
+  "nom": "Le panini tomate mozzarella",
+  "kcal": 612.6,
+  "prot": 24.7,
+  "gluc": 75.5,
+  "lip": 22.5,
+  "poids": 255.0,
+  "url": "https://www.paul.fr/le-panini-tomate-mozzarella-32548.html",
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
+ },
+ {
+  "nom": "Le pastel de nata",
+  "kcal": 149.0,
+  "prot": 2.7,
+  "gluc": 18.7,
+  "lip": 6.9,
+  "poids": 55.0,
+  "url": "https://www.paul.fr/le-pastel-de-nata-31043.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "nom": "Le PAUL roll à la framboise",
+  "kcal": 433.0,
+  "prot": 6.9,
+  "gluc": 65.3,
+  "lip": 15.5,
+  "poids": 116.0,
+  "url": "https://www.paul.fr/le-paul-roll-a-la-framboise-33672.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "sulfites"
+  ]
+ },
+ {
+  "nom": "Le PAUL roll à la vanille",
+  "kcal": 451.3,
+  "prot": 7.3,
+  "gluc": 62.8,
+  "lip": 18.6,
+  "poids": 121.0,
+  "url": "https://www.paul.fr/le-paul-roll-a-la-vanille-33673.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "sulfites"
+  ]
+ },
+ {
+  "nom": "Le PAUL roll au chocolat",
+  "kcal": 471.7,
+  "prot": 7.8,
+  "gluc": 63.4,
+  "lip": 20.3,
+  "poids": 121.0,
+  "url": "https://www.paul.fr/le-paul-roll-au-chocolat-33671.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja",
+   "sulfites"
+  ]
+ },
+ {
+  "nom": "Le paulisson camembert",
+  "kcal": 310.7,
+  "prot": 13.4,
+  "gluc": 32.5,
+  "lip": 13.5,
+  "poids": 115.0,
+  "url": "https://www.paul.fr/le-paulisson-camembert-5744.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "sulfites"
+  ]
+ },
+ {
+  "nom": "Le paulisson chèvre",
+  "kcal": 282.4,
+  "prot": 10.8,
+  "gluc": 33.4,
+  "lip": 11.3,
+  "poids": 121.0,
+  "url": "https://www.paul.fr/le-paulisson-chevre-3814.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "nom": "Le paulisson jambon",
+  "kcal": 247.9,
+  "prot": 10.0,
+  "gluc": 33.2,
+  "lip": 7.9,
+  "poids": 105.0,
+  "url": "https://www.paul.fr/le-paulisson-jambon-3815.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "nom": "Le paulisson poulet",
+  "kcal": 258.2,
+  "prot": 12.2,
+  "gluc": 33.7,
+  "lip": 7.8,
+  "poids": 125.0,
+  "url": "https://www.paul.fr/le-paulisson-poulet-3817.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ]
+ },
+ {
+  "nom": "Le paulisson rosette",
+  "kcal": 326.4,
+  "prot": 10.1,
+  "gluc": 32.4,
+  "lip": 17.1,
+  "poids": 95.0,
+  "url": "https://www.paul.fr/le-paulisson-rosette-5743.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ]
+ },
+ {
+  "nom": "Le Petit PAUL brioché chocolat",
+  "kcal": 259.4,
+  "prot": 5.6,
+  "gluc": 33.5,
+  "lip": 11.1,
+  "poids": 68.0,
+  "url": "https://www.paul.fr/le-petit-paul-brioche-chocolat-3049.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "nom": "Le Petit PAUL Nature",
+  "kcal": 213.9,
+  "prot": 5.3,
+  "gluc": 29.4,
+  "lip": 8.1,
+  "poids": 60.0,
+  "url": "https://www.paul.fr/le-petit-paul-nature-893.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "nom": "Le plateau charcuterie fromage",
+  "kcal": 2424.5,
+  "prot": 160.4,
+  "gluc": 74.9,
+  "lip": 161.7,
+  "poids": 955.0,
+  "url": "https://www.paul.fr/le-plateau-charcuterie-fromage-33572.html",
+  "allergenes": [
+   "gluten",
+   "fruits-a-coque",
+   "lait",
+   "moutarde",
+   "sesame",
+   "soja"
+  ]
+ },
+ {
+  "nom": "Le plateau de 10 mini beignets au chocolat",
+  "kcal": 599.0,
+  "prot": 7.4,
+  "gluc": 68.6,
+  "lip": 32.2,
+  "poids": 125.0,
+  "url": "https://www.paul.fr/le-plateau-de-10-mini-beignets-au-chocolat-33857.html",
+  "allergenes": [
+   "gluten",
+   "fruits-a-coque",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "nom": "Le plateau de 10 mini beignets aux pommes",
+  "kcal": 464.5,
+  "prot": 7.3,
+  "gluc": 60.2,
+  "lip": 21.0,
+  "poids": 125.0,
+  "url": "https://www.paul.fr/le-plateau-de-10-mini-beignets-aux-pommes-33856.html",
+  "allergenes": [
+   "gluten",
+   "oeuf"
+  ]
+ },
+ {
+  "nom": "Le plateau de 12 briochettes pur beurre",
+  "kcal": 220.8,
+  "prot": 5.7,
+  "gluc": 29.4,
+  "lip": 8.7,
+  "poids": 50.0,
+  "url": "https://www.paul.fr/le-plateau-de-12-briochettes-pur-beurre-33851.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "nom": "Le plateau de 12 madeleines",
+  "kcal": 217.2,
+  "prot": 3.0,
+  "gluc": 23.0,
+  "lip": 12.5,
+  "poids": 50.0,
+  "url": "https://www.paul.fr/le-plateau-de-12-madeleines-33853.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "nom": "Le plateau de 12 mini tartes au sucre",
+  "kcal": 124.5,
+  "prot": 2.2,
+  "gluc": 14.6,
+  "lip": 6.3,
+  "poids": 27.0,
+  "url": "https://www.paul.fr/le-plateau-de-12-mini-tartes-au-sucre-34133.html",
+  "allergenes": [
+   "gluten",
+   "fruits-a-coque",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
+ },
+ {
+  "nom": "Le plateau de 12 mini viennoiseries",
+  "kcal": 99.8,
+  "prot": 1.9,
+  "gluc": 12.3,
+  "lip": 4.7,
+  "poids": 26.0,
+  "url": "https://www.paul.fr/le-plateau-de-12-mini-viennoiseries-1330.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
+ },
+ {
+  "nom": "Le plateau de 12 muffins au chocolat",
+  "kcal": 542.8,
+  "prot": 6.3,
+  "gluc": 51.5,
+  "lip": 33.8,
+  "poids": 118.0,
+  "url": "https://www.paul.fr/le-plateau-de-12-muffins-au-chocolat-33848.html",
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
+ },
+ {
+  "nom": "Le plateau de 12 paulissons",
+  "kcal": 262.9,
+  "prot": 11.0,
+  "gluc": 33.5,
+  "lip": 9.0,
+  "poids": 117.0,
+  "url": "https://www.paul.fr/le-plateau-de-12-paulissons-33570.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ]
+ },
+ {
+  "nom": "Le plateau de 12 tartelettes",
+  "kcal": 433.9,
+  "prot": 6.4,
+  "gluc": 46.4,
+  "lip": 24.1,
+  "poids": 105.0,
+  "url": "https://www.paul.fr/le-plateau-de-12-tartelettes-31740.html",
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf",
+   "poisson",
+   "soja",
+   "sulfites"
+  ]
+ },
+ {
+  "nom": "Le plateau de 14 benoîtons sucrés",
+  "kcal": 123.7,
+  "prot": 3.7,
+  "gluc": 21.1,
+  "lip": 1.9,
+  "poids": 50.0,
+  "url": "https://www.paul.fr/le-plateau-de-14-benoitons-sucres-33854.html",
+  "allergenes": [
+   "gluten",
+   "fruits-a-coque",
+   "sesame",
+   "soja",
+   "sulfites"
+  ]
+ },
+ {
+  "nom": "Le plateau de 14 birchers aux fruits rouges",
+  "kcal": 232.8,
+  "prot": 7.6,
+  "gluc": 27.3,
+  "lip": 9.5,
+  "poids": 163.0,
+  "url": "https://www.paul.fr/le-plateau-de-14-birchers-aux-fruits-rouges-33843.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "sulfites"
+  ]
+ },
+ {
+  "nom": "Le plateau de 16 macarons",
+  "kcal": 338.7,
+  "prot": 4.1,
+  "gluc": 42.3,
+  "lip": 16.4,
+  "poids": 80.0,
+  "url": "https://www.paul.fr/le-plateau-de-16-macarons-33849.html",
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
+ },
+ {
+  "nom": "Le plateau de 16 mini-navettes Gourmet",
+  "kcal": 974.8,
+  "prot": 29.4,
+  "gluc": 89.5,
+  "lip": 54.8,
+  "poids": 280.0,
+  "url": "https://www.paul.fr/le-plateau-de-16-mini-navettes-gourmet-33691.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "poisson",
+   "sulfites"
+  ]
+ },
+ {
+  "nom": "Le plateau de 16 sablés",
+  "kcal": 421.6,
+  "prot": 7.5,
+  "gluc": 39.0,
+  "lip": 25.4,
+  "poids": 78.0,
+  "url": "https://www.paul.fr/le-plateau-de-16-sables-33847.html",
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
+ },
+ {
+  "nom": "Le plateau de 20 petits pains nature",
+  "kcal": 2954.9,
+  "prot": 94.7,
+  "gluc": 606.7,
+  "lip": 9.7,
+  "poids": 1000.0,
+  "url": "https://www.paul.fr/le-plateau-de-20-petits-pains-nature-33756.html",
+  "allergenes": [
+   "gluten"
+  ]
+ },
+ {
+  "nom": "Le plateau de 20 petits pains variés",
+  "kcal": 3445.5,
+  "prot": 112.3,
+  "gluc": 594.9,
+  "lip": 58.3,
+  "poids": 1000.0,
+  "url": "https://www.paul.fr/le-plateau-de-20-petits-pains-varies-33755.html",
+  "allergenes": [
+   "gluten",
+   "sesame",
+   "soja"
+  ]
+ },
+ {
+  "nom": "Le plateau de 24 mini croissants salés",
+  "kcal": 136.9,
+  "prot": 3.8,
+  "gluc": 11.0,
+  "lip": 8.5,
+  "poids": 43.0,
+  "url": "https://www.paul.fr/le-plateau-de-24-mini-croissants-sales-33551.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "poisson"
+  ]
+ },
+ {
+  "nom": "Le plateau de 24 navettes",
+  "kcal": 113.3,
+  "prot": 4.3,
+  "gluc": 13.0,
+  "lip": 4.8,
+  "poids": 29.0,
+  "url": "https://www.paul.fr/le-plateau-de-24-navettes-2047.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "poisson",
+   "sulfites"
+  ]
+ },
+ {
+  "nom": "Le plateau de 30 petites douceurs",
+  "kcal": 3045.6,
+  "prot": 46.3,
+  "gluc": 390.5,
+  "lip": 142.0,
+  "poids": 744.0,
+  "url": "https://www.paul.fr/le-plateau-de-30-petites-douceurs-33850.html",
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
+ },
+ {
+  "nom": "Le plateau de 8 benoîtons au fromage",
+  "kcal": 185.0,
+  "prot": 7.5,
+  "gluc": 30.4,
+  "lip": 3.4,
+  "poids": 50.0,
+  "url": "https://www.paul.fr/le-plateau-de-8-benoitons-au-fromage-33855.html",
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
+ },
+ {
+  "nom": "Le plateau de 8 fromages blancs framboises",
+  "kcal": 132.4,
+  "prot": 9.8,
+  "gluc": 12.8,
+  "lip": 4.2,
+  "poids": 174.0,
+  "url": "https://www.paul.fr/le-plateau-de-8-fromages-blancs-framboises-33844.html",
+  "allergenes": [
+   "lait"
+  ]
+ },
+ {
+  "nom": "Le plateau de Bernardins chauds, 20 pièces",
+  "kcal": 953.6,
+  "prot": 40.6,
+  "gluc": 45.3,
+  "lip": 66.4,
+  "poids": 555.0,
+  "url": "https://www.paul.fr/le-plateau-de-bernardins-chauds-20-pieces-32214.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "poisson",
+   "sesame"
+  ]
+ },
+ {
+  "nom": "Le plateau de canapés, 20 pièces (avec porc)",
+  "kcal": 1299.5,
+  "prot": 42.4,
+  "gluc": 113.9,
+  "lip": 73.6,
+  "poids": 370.0,
+  "url": "https://www.paul.fr/le-plateau-de-canapes-20-pieces-avec-porc-10160.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "poisson"
+  ]
+ },
+ {
+  "nom": "Le plateau de mignardises sucrées, 20 pièces",
+  "kcal": 77.0,
+  "prot": 1.4,
+  "gluc": 9.6,
+  "lip": 3.6,
+  "poids": 27.0,
+  "url": "https://www.paul.fr/le-plateau-de-mignardises-sucrees-20-pieces-10138.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja",
+   "sulfites"
+  ],
+  "prix": 21.0
+ },
+ {
+  "nom": "Le plateau de mini choux sucrés, 20 pièces",
+  "kcal": 63.7,
+  "prot": 1.4,
+  "gluc": 8.7,
+  "lip": 2.6,
+  "poids": 26.0,
+  "url": "https://www.paul.fr/le-plateau-de-mini-choux-sucres-20-pieces-10254.html",
+  "allergenes": [
+   "gluten",
+   "fruits-a-coque",
+   "lait",
+   "oeuf",
+   "soja",
+   "sulfites"
+  ]
+ },
+ {
+  "nom": "Le plateau de mini croques, 20 pièces",
+  "kcal": 1173.5,
+  "prot": 53.6,
+  "gluc": 130.3,
+  "lip": 47.1,
+  "poids": 400.0,
+  "url": "https://www.paul.fr/le-plateau-de-mini-croques-20-pieces-32215.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "poisson"
+  ]
+ },
+ {
+  "nom": "Le plateau de mini feuilletés saucisses, 20 pièces",
+  "kcal": 1277.4,
+  "prot": 41.6,
+  "gluc": 73.7,
+  "lip": 89.1,
+  "poids": 360.0,
+  "url": "https://www.paul.fr/le-plateau-de-mini-feuilletes-saucisses-20-pieces-32216.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "sesame",
+   "soja",
+   "sulfites"
+  ]
+ },
+ {
+  "nom": "Le plateau de mini navettes, 16 pièces (avec porc)",
+  "kcal": 223.4,
+  "prot": 7.3,
+  "gluc": 21.5,
+  "lip": 11.8,
+  "poids": 63.0,
+  "url": "https://www.paul.fr/le-plateau-de-mini-navettes-16-pieces-10161.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "poisson"
+  ]
+ },
+ {
+  "nom": "Le plateau de mini wraps",
+  "kcal": 31.2,
+  "prot": 1.2,
+  "gluc": 2.7,
+  "lip": 1.7,
+  "poids": 364.0,
+  "url": "https://www.paul.fr/le-plateau-de-mini-wraps-33003.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "poisson"
+  ],
+  "prix": 24.5
+ },
+ {
+  "nom": "Le plateau de petits fours chauds, 20 pièces (sans porc)",
+  "kcal": 1195.3,
+  "prot": 50.0,
+  "gluc": 78.1,
+  "lip": 74.2,
+  "poids": 495.0,
+  "url": "https://www.paul.fr/le-plateau-de-petits-fours-chauds-20-pieces-32212.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "poisson",
+   "sesame",
+   "soja",
+   "sulfites"
+  ]
+ },
+ {
+  "nom": "Le plateau de petits fours chauds, 20 pièces (avec porc)",
+  "kcal": 966.4,
+  "prot": 38.6,
+  "gluc": 68.7,
+  "lip": 58.6,
+  "poids": 440.0,
+  "url": "https://www.paul.fr/le-plateau-de-petits-fours-chauds-20-pieces-32213.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "poisson",
+   "sesame",
+   "soja",
+   "sulfites"
+  ]
+ },
+ {
+  "nom": "Le plateau wr'apéros, 36 pièces",
+  "kcal": 364.1,
+  "prot": 11.6,
+  "gluc": 45.7,
+  "lip": 14.2,
+  "poids": 174.0,
+  "url": "https://www.paul.fr/le-plateau-wr-aperos-36-pieces-33559.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "poisson",
+   "sesame",
+   "sulfites"
+  ]
+ },
+ {
+  "nom": "Le poulet mijoté à la provençale",
+  "kcal": 316.0,
+  "prot": 19.9,
+  "gluc": 43.4,
+  "lip": 5.7,
+  "poids": 480.0,
+  "url": "https://www.paul.fr/le-poulet-mijote-a-la-provencale-36434.html",
+  "allergenes": [
+   "lait",
+   "soja",
+   "sulfites"
+  ]
+ },
+ {
+  "nom": "Le sablé chocolat au lait et noisette",
+  "kcal": 445.3,
+  "prot": 8.2,
+  "gluc": 37.0,
+  "lip": 28.7,
+  "poids": 78.0,
+  "url": "https://www.paul.fr/le-sable-chocolat-au-lait-et-noisette-4893.html",
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
+ },
+ {
+  "nom": "Le sablé chocolat noir 80g",
+  "kcal": 397.9,
+  "prot": 6.8,
+  "gluc": 40.9,
+  "lip": 22.2,
+  "poids": 78.0,
+  "url": "https://www.paul.fr/le-sable-chocolat-noir-80g-4894.html",
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
+ },
+ {
+  "nom": "Le sandwich atlantique",
+  "kcal": 531.9,
+  "prot": 22.9,
+  "gluc": 77.2,
+  "lip": 13.4,
+  "poids": 230.0,
+  "url": "https://www.paul.fr/le-sandwich-atlantique-5156.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "poisson",
+   "sesame",
+   "sulfites"
+  ]
+ },
+ {
+  "nom": "Le sandwich brioché grainé poulet avocat",
+  "kcal": 557.0,
+  "prot": 21.3,
+  "gluc": 59.1,
+  "lip": 25.6,
+  "poids": 200.0,
+  "url": "https://www.paul.fr/le-sandwich-brioche-graine-poulet-avocat-28226.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "sesame",
+   "sulfites"
+  ]
+ },
+ {
+  "nom": "Le sandwich chaud jambon fromage",
+  "kcal": 629.1,
+  "prot": 30.7,
+  "gluc": 55.8,
+  "lip": 30.7,
+  "poids": 235.0,
+  "url": "https://www.paul.fr/le-sandwich-chaud-jambon-fromage-28204.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "sulfites"
+  ]
+ },
+ {
+  "nom": "Le sandwich chaud poulet béchamel",
+  "kcal": 762.1,
+  "prot": 44.4,
+  "gluc": 60.7,
+  "lip": 37.1,
+  "poids": 315.0,
+  "url": "https://www.paul.fr/le-sandwich-chaud-poulet-bechamel-5159.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "sulfites"
+  ]
+ },
+ {
+  "nom": "Le sandwich chaud poulet champignon",
+  "kcal": 668.0,
+  "prot": 35.3,
+  "gluc": 56.8,
+  "lip": 32.5,
+  "poids": 250.0,
+  "url": "https://www.paul.fr/le-sandwich-chaud-poulet-champignon-28264.html",
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
+ },
+ {
+  "nom": "Le sandwich chaud poulet ciboulettte",
+  "kcal": 596.0,
+  "prot": 26.6,
+  "gluc": 61.9,
+  "lip": 26.0,
+  "poids": 255.0,
+  "url": "https://www.paul.fr/le-sandwich-chaud-poulet-ciboulettte-28218.html",
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
+ },
+ {
+  "nom": "Le sandwich chaud raclette bacon",
+  "kcal": 699.5,
+  "prot": 33.0,
+  "gluc": 59.3,
+  "lip": 35.9,
+  "poids": 270.0,
+  "url": "https://www.paul.fr/le-sandwich-chaud-raclette-bacon-29041.html",
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
+ },
+ {
+  "nom": "Le sandwich chaud saucisse",
+  "kcal": 869.7,
+  "prot": 36.4,
+  "gluc": 65.3,
+  "lip": 50.5,
+  "poids": 325.0,
+  "url": "https://www.paul.fr/le-sandwich-chaud-saucisses-5157.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "soja",
+   "sulfites"
+  ]
+ },
+ {
+  "nom": "Le sandwich chaud tomate mozzarella",
+  "kcal": 571.7,
+  "prot": 22.6,
+  "gluc": 55.4,
+  "lip": 28.0,
+  "poids": 238.0,
+  "url": "https://www.paul.fr/le-sandwich-chaud-tomate-mozzarella-29044.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "sulfites"
+  ]
+ },
+ {
+  "nom": "Le sandwich curcuma falafels",
+  "kcal": 619.5,
+  "prot": 18.4,
+  "gluc": 93.5,
+  "lip": 16.9,
+  "poids": 250.0,
+  "url": "https://www.paul.fr/le-sandwich-curcuma-falafels-31987.html",
+  "allergenes": [
+   "gluten",
+   "sesame"
+  ],
+  "prix": 5.9
+ },
+ {
+  "nom": "Le sandwich dieppois",
+  "kcal": 557.6,
+  "prot": 22.9,
+  "gluc": 75.8,
+  "lip": 17.1,
+  "poids": 265.0,
+  "url": "https://www.paul.fr/le-sandwich-dieppois-5149.html",
+  "allergenes": [
+   "gluten",
+   "moutarde",
+   "oeuf",
+   "poisson"
+  ],
+  "prix": 5.0
+ },
+ {
+  "nom": "Le sandwich focaccia chèvre miel",
+  "kcal": 537.5,
+  "prot": 17.4,
+  "gluc": 68.1,
+  "lip": 20.8,
+  "poids": 184.0,
+  "url": "https://www.paul.fr/le-sandwich-focaccia-chevre-miel-36241.html",
+  "allergenes": [
+   "gluten",
+   "fruits-a-coque",
+   "lait"
+  ]
+ },
+ {
+  "nom": "Le sandwich foccacia jambon cru mozza",
+  "kcal": 140.2,
+  "prot": 9.9,
+  "gluc": 3.5,
+  "lip": 9.4,
+  "poids": 218.0,
+  "url": "https://www.paul.fr/le-sandwich-foccacia-jambon-cru-mozza-35227.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "sulfites"
+  ]
+ },
+ {
+  "nom": "Le sandwich grainé poulet",
+  "kcal": 649.5,
+  "prot": 31.4,
+  "gluc": 72.8,
+  "lip": 24.0,
+  "poids": 250.0,
+  "url": "https://www.paul.fr/le-sandwich-graine-poulet-10809.html",
+  "allergenes": [
+   "gluten",
+   "moutarde",
+   "oeuf",
+   "sesame",
+   "soja",
+   "sulfites"
+  ],
+  "prix": 5.0
+ },
+ {
+  "nom": "Le sandwich mixte",
+  "kcal": 610.5,
+  "prot": 24.9,
+  "gluc": 72.4,
+  "lip": 23.7,
+  "poids": 210.0,
+  "url": "https://www.paul.fr/le-sandwich-mixte-5148.html",
+  "allergenes": [
+   "gluten",
+   "lait"
+  ],
+  "prix": 4.9
+ },
+ {
+  "nom": "Le sandwich montagnard",
+  "kcal": 608.5,
+  "prot": 25.7,
+  "gluc": 76.8,
+  "lip": 20.6,
+  "poids": 232.0,
+  "url": "https://www.paul.fr/le-sandwich-montagnard-5161.html",
+  "allergenes": [
+   "gluten",
+   "lait"
+  ],
+  "prix": 5.2
+ },
+ {
+  "nom": "Le sandwich parisien",
+  "kcal": 536.9,
+  "prot": 19.3,
+  "gluc": 72.1,
+  "lip": 18.1,
+  "poids": 190.0,
+  "url": "https://www.paul.fr/le-sandwich-parisien-5153.html",
+  "allergenes": [
+   "gluten"
+  ],
+  "prix": 4.1
+ },
+ {
+  "nom": "Le sandwich polka olives jambon cru",
+  "kcal": 519.8,
+  "prot": 20.5,
+  "gluc": 60.2,
+  "lip": 20.9,
+  "poids": 222.0,
+  "url": "https://www.paul.fr/le-sandwich-polka-olives-jambon-cru-1809.html",
+  "allergenes": [
+   "gluten",
+   "lait"
+  ],
+  "prix": 5.0
+ },
+ {
+  "nom": "Le sandwich poulet crudité",
+  "kcal": 500.0,
+  "prot": 24.8,
+  "gluc": 75.2,
+  "lip": 10.2,
+  "poids": 250.0,
+  "url": "https://www.paul.fr/le-sandwich-poulet-crudite-5154.html",
+  "allergenes": [
+   "gluten",
+   "moutarde",
+   "oeuf"
+  ]
+ },
+ {
+  "nom": "Le sandwich roll jambon cru",
+  "kcal": 491.9,
+  "prot": 16.1,
+  "gluc": 47.9,
+  "lip": 25.6,
+  "poids": 181.0,
+  "url": "https://www.paul.fr/le-sandwich-roll-jambon-cru-36296.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "sulfites"
+  ]
+ },
+ {
+  "nom": "Le sandwich Roll saumon avocat",
+  "kcal": 578.8,
+  "prot": 17.9,
+  "gluc": 48.5,
+  "lip": 33.6,
+  "poids": 255.0,
+  "url": "https://www.paul.fr/le-sandwich-roll-saumon-avocat-36297.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "poisson",
+   "sulfites"
+  ]
+ },
+ {
+  "nom": "Le sandwich savoureux",
+  "kcal": 657.0,
+  "prot": 21.8,
+  "gluc": 72.9,
+  "lip": 30.1,
+  "poids": 210.0,
+  "url": "https://www.paul.fr/le-sandwich-savoureux-5151.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde"
+  ],
+  "prix": 4.4
+ },
+ {
+  "nom": "Le sandwich sésame camembert noix",
+  "kcal": 765.6,
+  "prot": 26.1,
+  "gluc": 75.4,
+  "lip": 38.5,
+  "poids": 225.0,
+  "url": "https://www.paul.fr/le-sandwich-sesame-camembert-5155.html",
+  "allergenes": [
+   "gluten",
+   "fruits-a-coque",
+   "lait",
+   "sesame"
+  ],
+  "prix": 4.4
+ },
+ {
+  "nom": "Le sandwich tomate mozzarella",
+  "kcal": 530.8,
+  "prot": 17.6,
+  "gluc": 59.8,
+  "lip": 23.5,
+  "poids": 222.0,
+  "url": "https://www.paul.fr/le-sandwich-tomate-mozzarella-5544.html",
+  "allergenes": [
+   "gluten",
+   "lait"
+  ],
+  "prix": 4.9
+ },
+ {
+  "nom": "Le sandwich viennois mixte crudités",
+  "kcal": 523.2,
+  "prot": 24.7,
+  "gluc": 65.9,
+  "lip": 17.0,
+  "poids": 220.0,
+  "url": "https://www.paul.fr/le-sandwich-viennois-mixte-crudites-28498.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "prix": 5.2
+ },
+ {
+  "nom": "Le wrap dieppois",
+  "kcal": 425.1,
+  "prot": 15.8,
+  "gluc": 53.1,
+  "lip": 16.0,
+  "poids": 221.0,
+  "url": "https://www.paul.fr/le-wrap-dieppois-33295.html",
+  "allergenes": [
+   "gluten",
+   "moutarde",
+   "oeuf",
+   "poisson"
+  ]
+ },
+ {
+  "nom": "Le wrap poulet grainé",
+  "kcal": 452.8,
+  "prot": 14.7,
+  "gluc": 59.1,
+  "lip": 16.8,
+  "poids": 221.0,
+  "url": "https://www.paul.fr/le-wrap-poulet-graine-32744.html",
+  "allergenes": [
+   "gluten",
+   "moutarde",
+   "oeuf",
+   "sulfites"
+  ],
+  "prix": 5.0
+ },
+ {
+  "nom": "Le wrap saumon",
+  "kcal": 425.8,
+  "prot": 16.2,
+  "gluc": 52.5,
+  "lip": 16.2,
+  "poids": 221.0,
+  "url": "https://www.paul.fr/le-wrap-saumon-33121.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "poisson",
+   "sulfites"
+  ]
+ },
+ {
+  "nom": "Le yaourt vanille",
+  "kcal": 143.4,
+  "prot": 3.6,
+  "gluc": 12.0,
+  "lip": 9.0,
+  "poids": 120.0,
+  "url": "https://www.paul.fr/le-yaourt-vanille-1750.html",
+  "allergenes": [
+   "lait"
+  ],
+  "prix": 2.9
+ },
+ {
+  "nom": "Les chips légèrement salées",
+  "kcal": 205.6,
+  "prot": 2.0,
+  "gluc": 23.4,
+  "lip": 11.5,
+  "poids": 40.0,
+  "url": "https://www.paul.fr/les-chips-legerement-salees-30995.html",
+  "allergenes": []
+ },
+ {
+  "nom": "Lot de 2 mini beignets chocolat",
+  "kcal": 239.6,
+  "prot": 3.0,
+  "gluc": 27.4,
+  "lip": 12.9,
+  "poids": 50.0,
+  "url": "https://www.paul.fr/lot-de-2-mini-beignets-chocolat-28242.html",
+  "allergenes": [
+   "gluten",
+   "fruits-a-coque",
+   "lait",
+   "oeuf"
+  ],
+  "prix": 1.2
+ },
+ {
+  "nom": "Lot de 2 mini beignets nature et chocolat",
+  "kcal": 211.1,
+  "prot": 3.1,
+  "gluc": 23.8,
+  "lip": 11.3,
+  "poids": 45.0,
+  "url": "https://www.paul.fr/lot-de-2-mini-beignets-nature-et-chocolat-28244.html",
+  "allergenes": [
+   "gluten",
+   "fruits-a-coque",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "nom": "Lot de 2 mini nature",
+  "kcal": 182.6,
+  "prot": 3.2,
+  "gluc": 20.2,
+  "lip": 9.7,
+  "poids": 40.0,
+  "url": "https://www.paul.fr/lot-de-2-mini-nature-28243.html",
+  "allergenes": [
+   "gluten",
+   "oeuf"
+  ]
+ },
+ {
+  "nom": "Le matcha latte glacé Framboise 40cl",
+  "kcal": 236.2,
+  "prot": 2.3,
+  "gluc": 42.5,
+  "lip": 5.8,
+  "poids": 350.0,
+  "url": "https://www.paul.fr/matcha-latte-framboise-glace-40cl-36345.html",
+  "allergenes": [
+   "gluten"
+  ]
+ },
+ {
+  "nom": "Le matcha latte glacé mangue 40cl",
+  "kcal": 233.6,
+  "prot": 1.7,
+  "gluc": 42.9,
+  "lip": 5.6,
+  "poids": 356.0,
+  "url": "https://www.paul.fr/matcha-latte-mangue-glace-40cl-36314.html",
+  "allergenes": [
+   "gluten"
+  ]
+ },
+ {
+  "nom": "Le millefeuille chocolat individuel",
+  "kcal": 493.6,
+  "prot": 8.7,
+  "gluc": 62.2,
+  "lip": 22.7,
+  "poids": 155.0,
+  "url": "https://www.paul.fr/millefeuille-au-chocolat-8204.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja",
+   "sulfites"
+  ]
+ },
+ {
+  "nom": "Le millefeuille fraise individuel",
+  "kcal": 424.9,
+  "prot": 8.2,
+  "gluc": 58.8,
+  "lip": 17.0,
+  "poids": 184.0,
+  "url": "https://www.paul.fr/millefeuille-aux-fraises-4996.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "sulfites"
+  ]
+ },
+ {
+  "nom": "Mini gougères au fromage, 20 pièces",
+  "kcal": 510.4,
+  "prot": 23.3,
+  "gluc": 23.9,
+  "lip": 35.4,
+  "poids": 200.0,
+  "url": "https://www.paul.fr/mini-gougeres-au-fromage-20-pieces-10506.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "nom": "La malicette poulet",
+  "kcal": 357.4,
+  "prot": 17.5,
+  "gluc": 50.8,
+  "lip": 8.5,
+  "poids": 197.0,
+  "url": "https://www.paul.fr/moritz-poulet-3000.html",
+  "allergenes": [
+   "gluten",
+   "moutarde",
+   "oeuf",
+   "sulfites"
+  ]
+ },
+ {
+  "nom": "La malicette thon",
+  "kcal": 400.1,
+  "prot": 14.7,
+  "gluc": 51.3,
+  "lip": 14.3,
+  "poids": 205.0,
+  "url": "https://www.paul.fr/moritz-thon-946.html",
+  "allergenes": [
+   "gluten",
+   "moutarde",
+   "oeuf",
+   "poisson"
+  ]
+ },
+ {
+  "nom": "L'onctueux latte glacé 40cl",
+  "kcal": 162.6,
+  "prot": 6.9,
+  "gluc": 23.2,
+  "lip": 4.1,
+  "poids": 301.0,
+  "url": "https://www.paul.fr/onctueux-latte-glace-40cl-30426.html",
+  "allergenes": [
+   "lait",
+   "soja"
+  ]
+ },
+ {
+  "nom": "Orangina 33cl",
+  "kcal": 132.6,
+  "prot": 0.0,
+  "gluc": 31.3,
+  "lip": 0.3,
+  "poids": 340.0,
+  "url": "https://www.paul.fr/orangina-33cl-4481.html",
+  "allergenes": []
+ },
+ {
+  "nom": "L'orangina 50cl",
+  "kcal": 188.7,
+  "prot": 0.1,
+  "gluc": 46.0,
+  "lip": 0.5,
+  "poids": 500.0,
+  "url": "https://www.paul.fr/orangina-50cl-1051.html",
+  "allergenes": []
+ },
+ {
+  "nom": "La part d'entremets 3 chocolats",
+  "kcal": 319.9,
+  "prot": 5.0,
+  "gluc": 27.4,
+  "lip": 20.9,
+  "poids": 107.0,
+  "url": "https://www.paul.fr/part-de-3-chocolats-2464.html",
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf",
+   "poisson",
+   "soja"
+  ]
+ },
+ {
+  "nom": "Part de cake aux zestes de citron",
+  "kcal": 330.8,
+  "prot": 5.2,
+  "gluc": 38.5,
+  "lip": 17.2,
+  "poids": 88.0,
+  "url": "https://www.paul.fr/part-de-cake-aux-zestes-de-citron-34316.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "nom": "la part de craquant",
+  "kcal": 556.2,
+  "prot": 9.5,
+  "gluc": 56.0,
+  "lip": 32.2,
+  "poids": 110.0,
+  "url": "https://www.paul.fr/part-de-craquant-1265.html",
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
+ },
+ {
+  "nom": "La part de Délice Framboise",
+  "kcal": 281.7,
+  "prot": 3.5,
+  "gluc": 34.6,
+  "lip": 13.9,
+  "poids": 127.0,
+  "url": "https://www.paul.fr/part-de-delice-a-la-framboise-10314.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "poisson"
+  ]
+ },
+ {
+  "nom": "La part de fraisier",
+  "kcal": 407.7,
+  "prot": 5.4,
+  "gluc": 61.6,
+  "lip": 15.0,
+  "poids": 163.0,
+  "url": "https://www.paul.fr/part-de-fraisier-3434.html",
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf",
+   "sulfites"
+  ]
+ },
+ {
+  "nom": "Plateau de 12 mini sandwiches duos",
+  "kcal": 315.9,
+  "prot": 13.4,
+  "gluc": 35.5,
+  "lip": 12.9,
+  "poids": 101.0,
+  "url": "https://www.paul.fr/plateau-de-12-mini-sandwiches-duos-33553.html",
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
+ },
+ {
+  "nom": "Plateau de 12 viennoiseries",
+  "kcal": 346.8,
+  "prot": 6.7,
+  "gluc": 44.1,
+  "lip": 15.4,
+  "poids": 89.0,
+  "url": "https://www.paul.fr/plateau-de-12-viennoiseries-31720.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
+ },
+ {
+  "nom": "Plateau de 16 mini tropéziennes",
+  "kcal": 96.8,
+  "prot": 1.9,
+  "gluc": 12.3,
+  "lip": 4.4,
+  "poids": 31.0,
+  "url": "https://www.paul.fr/plateau-de-16-mini-tropeziennes-34139.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "sulfites"
+  ]
+ },
+ {
+  "nom": "Plateau de 24 mini croissants fromagers",
+  "kcal": 143.5,
+  "prot": 4.3,
+  "gluc": 10.8,
+  "lip": 9.1,
+  "poids": 39.0,
+  "url": "https://www.paul.fr/plateau-de-24-mini-croissants-fromagers-33552.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "nom": "Plateau de 24 mini viennoiseries",
+  "kcal": 2418.0,
+  "prot": 46.3,
+  "gluc": 298.2,
+  "lip": 112.7,
+  "poids": 630.0,
+  "url": "https://www.paul.fr/plateau-de-24-mini-viennoiseries-31724.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
+ },
+ {
+  "nom": "Plateau de croissants",
+  "kcal": 2114.5,
+  "prot": 42.3,
+  "gluc": 224.1,
+  "lip": 113.6,
+  "poids": 520.0,
+  "url": "https://www.paul.fr/plateau-de-croissants-31717.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "nom": "Plateau de mini croissants et mini pains au chocolat",
+  "kcal": 2464.0,
+  "prot": 43.0,
+  "gluc": 282.3,
+  "lip": 126.8,
+  "poids": 540.0,
+  "url": "https://www.paul.fr/plateau-de-mini-croissants-et-mini-pains-au-chocolat-31723.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
+ },
+ {
+  "nom": "Plateau de pains au chocolat",
+  "kcal": 3470.1,
+  "prot": 66.0,
+  "gluc": 378.1,
+  "lip": 182.4,
+  "poids": 780.0,
+  "url": "https://www.paul.fr/plateau-de-pains-au-chocolat-31718.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ],
+  "prix": 15.5
+ },
+ {
+  "nom": "Plateau gourmand de 20 mini sandwiches",
+  "kcal": 161.7,
+  "prot": 6.4,
+  "gluc": 17.6,
+  "lip": 7.0,
+  "poids": 69.0,
+  "url": "https://www.paul.fr/plateau-gourmand-de-20-mini-sandwiches-31727.html",
+  "allergenes": [
+   "gluten",
+   "fruits-a-coque",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "poisson",
+   "sesame",
+   "soja",
+   "sulfites"
+  ]
+ },
+ {
+  "nom": "Plateau mini croissants",
+  "kcal": 2260.2,
+  "prot": 37.2,
+  "gluc": 246.2,
+  "lip": 122.3,
+  "poids": 480.0,
+  "url": "https://www.paul.fr/plateau-mini-croissants-31721.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "nom": "Plateau mini pains au chocolat",
+  "kcal": 2667.4,
+  "prot": 48.8,
+  "gluc": 318.2,
+  "lip": 131.3,
+  "poids": 600.0,
+  "url": "https://www.paul.fr/plateau-mini-pains-au-chocolat-31722.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
+ },
+ {
+  "nom": "Plateau mixte",
+  "kcal": 3321.2,
+  "prot": 64.7,
+  "gluc": 357.2,
+  "lip": 176.4,
+  "poids": 780.0,
+  "url": "https://www.paul.fr/plateau-mixte-31719.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
+ },
+ {
+  "nom": "Plateau parisien de 20 mini sandwiches",
+  "kcal": 160.6,
+  "prot": 6.3,
+  "gluc": 18.6,
+  "lip": 6.5,
+  "poids": 58.0,
+  "url": "https://www.paul.fr/plateau-parisien-de-20-mini-sandwiches-31739.html",
+  "allergenes": [
+   "gluten",
+   "fruits-a-coque",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "poisson",
+   "sesame",
+   "soja",
+   "sulfites"
+  ]
+ },
+ {
+  "nom": "Plateau végétarien de 20 mini sandwiches",
+  "kcal": 170.8,
+  "prot": 5.9,
+  "gluc": 18.2,
+  "lip": 7.9,
+  "poids": 69.0,
+  "url": "https://www.paul.fr/plateau-vegetarien-de-20-mini-sandwiches-31738.html",
+  "allergenes": [
+   "gluten",
+   "fruits-a-coque",
+   "lait",
+   "oeuf",
+   "poisson",
+   "sesame",
+   "soja",
+   "sulfites"
+  ]
+ },
+ {
+  "nom": "Le glacé fruité mangue passion 40cl",
+  "kcal": 74.3,
+  "prot": 0.4,
+  "gluc": 17.0,
+  "lip": 0.4,
+  "poids": 350.0,
+  "url": "https://www.paul.fr/refresher-mangue-passion-40cl-36313.html",
+  "allergenes": []
+ },
+ {
+  "nom": "La salade de pâtes au poulet",
+  "kcal": 448.1,
+  "prot": 19.9,
+  "gluc": 50.4,
+  "lip": 17.9,
+  "poids": 210.0,
+  "url": "https://www.paul.fr/sld-pate-poulet-parmesan-gobelet-vae-4918.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "poisson"
+  ],
+  "prix": 6.8
+ },
+ {
+  "nom": "Le sandwich chaud poulet Caesar",
+  "kcal": 570.2,
+  "prot": 28.7,
+  "gluc": 55.4,
+  "lip": 25.3,
+  "poids": 265.0,
+  "url": "https://www.paul.fr/sw-chd-faluche-poulet-caesar-29043.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "poisson"
+  ]
+ },
+ {
+  "nom": "La tarte au fromage blanc, 8 parts",
+  "kcal": 374.4,
+  "prot": 9.2,
+  "gluc": 32.1,
+  "lip": 23.1,
+  "poids": 156.0,
+  "url": "https://www.paul.fr/tarte-au-fromage-blanc-8-parts-8337.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "nom": "La tarte à la rhubarbe, 8 parts",
+  "kcal": 371.0,
+  "prot": 4.5,
+  "gluc": 52.5,
+  "lip": 15.6,
+  "poids": 170.0,
+  "url": "https://www.paul.fr/tarte-rhubarbe-28cm-2610.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "nom": "La tartelette rhubarbe",
+  "kcal": 208.5,
+  "prot": 3.3,
+  "gluc": 39.0,
+  "lip": 4.1,
+  "poids": 155.0,
+  "url": "https://www.paul.fr/tartelette-a-la-rhubarbe-7776.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "nom": "La tartelette caramel",
+  "kcal": 448.8,
+  "prot": 5.1,
+  "gluc": 56.1,
+  "lip": 22.5,
+  "poids": 96.0,
+  "url": "https://www.paul.fr/tartelette-au-caramel-5325.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
+ },
+ {
+  "nom": "La torsade cheddar bacon",
+  "kcal": 454.3,
+  "prot": 21.0,
+  "gluc": 47.4,
+  "lip": 19.6,
+  "poids": 140.0,
+  "url": "https://www.paul.fr/torsade-cheddar-bacon-35731.html",
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
+ },
+ {
+  "nom": "La torsade chèvre tomate",
+  "kcal": 367.7,
+  "prot": 14.6,
+  "gluc": 51.4,
+  "lip": 10.5,
+  "poids": 140.0,
+  "url": "https://www.paul.fr/torsade-chevre-tomate-36040.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "sesame"
+  ]
+ },
+ {
+  "nom": "La tropézienne individuelle",
+  "kcal": 423.7,
+  "prot": 7.0,
+  "gluc": 63.9,
+  "lip": 15.6,
+  "poids": 134.0,
+  "url": "https://www.paul.fr/tropezienne-517.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "sulfites"
+  ],
+  "prix": 2.7
+ },
+ {
+  "nom": "La tropézienne aux fraises individuelle",
+  "kcal": 461.2,
+  "prot": 7.3,
+  "gluc": 71.9,
+  "lip": 15.7,
+  "poids": 189.0,
+  "url": "https://www.paul.fr/tropezienne-aux-fraises-3883.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "sulfites"
+  ]
+ },
+ {
+  "nom": "La tropézienne aux framboises",
+  "kcal": 473.8,
+  "prot": 7.5,
+  "gluc": 74.4,
+  "lip": 15.6,
+  "poids": 192.0,
+  "url": "https://www.paul.fr/tropezienne-aux-framboises-10381.html",
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "sulfites"
+  ]
+ }
+]

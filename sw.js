@@ -14,7 +14,7 @@
    resteront servis depuis le cache.
 */
 
-const VERSION = 'swap-2026-12-01-1';
+const VERSION = 'swap-2026-12-02-1';
 const COQUILLE = `${VERSION}-coquille`;
 const TUILES = `${VERSION}-tuiles`;
 const MAX_TUILES = 400;
@@ -37,6 +37,22 @@ const FICHIERS = [
   './icones/icone-180.png',
   './icones/icone-192.png',
   './icones/icone-512.png',
+  // Les logos des enseignes : sans eux, une liste hors ligne n'a plus de visages.
+  './logos/burgerking.ico',
+  './logos/classcroute.ico',
+  './logos/cojean.ico',
+  './logos/dominos.svg',
+  './logos/exki.ico',
+  './logos/fiveguys.svg',
+  './logos/kfc.ico',
+  './logos/mcdonalds.png',
+  './logos/paul.png',
+  './logos/pokawa.webp',
+  './logos/pommedepain.svg',
+  './logos/pret.svg',
+  './logos/quick.webp',
+  './logos/starbucks.svg',
+  './logos/subway.png',
 ];
 
 self.addEventListener('install', (e) => {

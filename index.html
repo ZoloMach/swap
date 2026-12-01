@@ -7,7 +7,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes" />
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
 <meta name="apple-mobile-web-app-title" content="Swap" />
-<meta name="description" content="Tu allais manger ça. Prends plutôt ça. Macros officielles, rien d'estimé." />
+<meta name="description" content="Tu allais manger ça. Prends plutôt ça. Macros publiées, rien d'estimé." />
 <link rel="manifest" href="manifest.json" />
 <link rel="apple-touch-icon" href="icones/icone-180.png" />
 <link rel="icon" type="image/png" href="icones/icone-192.png" />
@@ -29,115 +29,131 @@
   </div>
 </header>
 
+<!-- ─────────────── Le bandeau « il te reste », toujours là ─────────────── -->
+<div class="reste" id="reste" role="button" tabindex="0" aria-label="Ma journée">
+  <div class="reste-jauges">
+    <div class="jauge">
+      <div class="jauge-haut"><span class="jauge-lab">Il te reste</span><span class="jauge-num" id="reste-kcal">—</span><span class="jauge-unite">kcal</span></div>
+      <div class="barre"><div class="barre-fond"></div><div class="barre-remplie barre-kcal" id="bar-kcal"></div></div>
+    </div>
+    <div class="jauge">
+      <div class="jauge-haut"><span class="jauge-lab">Protéines</span><span class="jauge-num" id="reste-prot">—</span><span class="jauge-unite">g</span></div>
+      <div class="barre"><div class="barre-fond"></div><div class="barre-remplie barre-prot" id="bar-prot"></div></div>
+    </div>
+  </div>
+  <div class="reste-pied" id="reste-pied">Dis-moi ce que tu vises →</div>
+</div>
+
 <main id="app">
 
-  <!-- ─────────────── Profil / budget du jour ─────────────── -->
-  <section class="card budget" id="budget-card">
-    <div class="budget-head">
-      <h1 class="budget-title">Il te reste</h1>
-      <button class="link-btn" id="open-profil" type="button">Mes objectifs</button>
-    </div>
+<!-- ═══════════════ 1. AUTOUR ═══════════════ -->
+<section class="vue" id="vue-autour">
 
-    <div class="gauges">
-      <div class="gauge">
-        <div class="gauge-num" id="reste-kcal">—</div>
-        <div class="gauge-lab">kcal</div>
-        <div class="bar"><div class="bar-fill bar-kcal" id="bar-kcal"></div></div>
-        <div class="gauge-sub" id="sub-kcal">objectif non défini</div>
-      </div>
-      <div class="gauge">
-        <div class="gauge-num" id="reste-prot">—</div>
-        <div class="gauge-lab">g de protéines</div>
-        <div class="bar"><div class="bar-fill bar-prot" id="bar-prot"></div></div>
-        <div class="gauge-sub" id="sub-prot">objectif non défini</div>
-      </div>
+  <div class="bloc">
+    <div class="moment-ligne">
+      <div class="chips chips-moment" id="moments"></div>
     </div>
-
-    <div class="deja">
-      <span class="deja-lab">Déjà mangé aujourd'hui</span>
-      <div class="deja-fields">
-        <label><input type="number" id="in-kcal" min="0" step="10" inputmode="numeric" placeholder="0" /> kcal</label>
-        <label><input type="number" id="in-prot" min="0" step="1" inputmode="numeric" placeholder="0" /> g prot</label>
-        <button class="btn-ghost" id="reset-jour" type="button">Remettre à zéro</button>
-      </div>
+    <div class="budget-ligne">
+      <span class="budget-lab">J'ai envie de</span>
+      <div class="chips" id="gouts-ligne"></div>
     </div>
-  </section>
+    <div class="budget-ligne">
+      <span class="budget-lab">Pour ce repas</span>
+      <div class="chips chips-budget" id="budgets"></div>
+    </div>
+    <div class="budget-ligne">
+      <span class="budget-lab">Mon budget</span>
+      <div class="chips chips-budget" id="euros"></div>
+    </div>
+    <p class="note" id="euros-note" hidden></p>
+    <p class="budget-dit" id="budget-dit"></p>
+  </div>
 
-  <!-- ─────────────── Autour de toi ─────────────── -->
-  <section class="block" id="bloc-autour">
-    <h2 class="block-title">Tu es où ?</h2>
-    <p class="block-sub" id="autour-sub">—</p>
+  <div class="bloc">
     <div id="geo"></div>
     <div id="horsligne" class="horsligne" hidden></div>
     <div id="carte" class="carte"></div>
-    <div id="autour" class="adresses"></div>
-  </section>
+    <p class="carte-note" id="carte-note" hidden></p>
+  </div>
 
-  <!-- ─────────────── Le swap ─────────────── -->
-  <section class="block">
-    <h2 class="block-title">Ou alors, tu avais une idée</h2>
-    <p class="block-sub">Choisis ce que tu avais en tête. Je te donne ce qu'il faut prendre à la place, au même comptoir puis en changeant d'enseigne.</p>
+  <div class="bloc">
+    <h2 class="bloc-titre">À côté de toi</h2>
+    <p class="bloc-sous" id="autour-sous">—</p>
+    <div id="autour" class="liste"></div>
+  </div>
 
-    <div class="chips" id="enseignes"></div>
+</section>
 
-    <div class="search-wrap">
+<!-- ═══════════════ 2. REMPLACER ═══════════════ -->
+<section class="vue" id="vue-remplacer" hidden>
+
+  <div class="bloc">
+    <h2 class="bloc-titre">Tu allais manger quoi ?</h2>
+    <p class="bloc-sous">Dis-le-moi, je te donne ce qu'il faut prendre à la place.</p>
+    <div class="recherche-enveloppe">
       <input type="search" id="recherche" placeholder="Big Mac, Whopper, poké, salade…" autocomplete="off" />
       <div class="trouves" id="trouves" hidden></div>
-      <div class="chips" id="chips"></div>
     </div>
+    <div class="chips" id="chips"></div>
+  </div>
 
-    <div id="resultats" class="resultats"></div>
-  </section>
+  <div id="swap" class="swap"></div>
 
-  <!-- ─────────────── Classement ─────────────── -->
-  <section class="block">
-    <h2 class="block-title">Le classement protéines</h2>
-    <p class="block-sub"><span id="nb-produits">—</span> produits classés par protéines pour 100 kcal. Plus c'est haut, plus tu manges utile.</p>
-    <div class="filtres" id="filtres"></div>
+</section>
+
+<!-- ═══════════════ 3. PRODUITS ═══════════════ -->
+<section class="vue" id="vue-produits" hidden>
+
+  <div class="bloc">
+    <h2 class="bloc-titre">Tous les produits</h2>
+    <p class="bloc-sous" id="produits-sous">—</p>
+    <input type="search" id="recherche-produits" placeholder="Chercher un produit…" autocomplete="off" />
+    <div class="chips chips-enseignes" id="enseignes"></div>
+    <div class="chips" id="filtres"></div>
+  </div>
+
+  <div class="bloc">
     <div id="classement" class="liste"></div>
-  </section>
+  </div>
 
-  <footer class="footer">
-    <p id="footer-src"></p>
-    <p class="footer-note">
-      Chaque chiffre de cette app vient d'un document officiel de l'enseigne.
-      Rien n'est estimé, rien n'est recopié d'une base communautaire.
-      Un produit dont les macros ne sont pas publiées n'est pas dans l'app.
-    </p>
-  </footer>
-</main>
+</section>
 
-<!-- ─────────────── Feuille profil ─────────────── -->
-<div class="sheet-backdrop" id="sheet-backdrop" hidden>
-  <div class="sheet" role="dialog" aria-label="Mes objectifs">
-    <div class="sheet-head">
-      <h2>Mes objectifs</h2>
-      <button class="icon-btn" id="close-profil" type="button" aria-label="Fermer">✕</button>
-    </div>
+<!-- ═══════════════ 4. MOI ═══════════════ -->
+<section class="vue" id="vue-moi" hidden>
 
-    <div class="field-row">
-      <label class="field">
+  <div class="bloc">
+    <h2 class="bloc-titre">Ma journée</h2>
+    <div id="journal" class="journal"></div>
+    <button class="btn-fantome" id="reset-jour" type="button">Remettre la journée à zéro</button>
+  </div>
+
+  <div class="bloc">
+    <h2 class="bloc-titre">Mes objectifs</h2>
+    <p class="bloc-sous">Si tu ne comptes pas tes calories, remplis juste ton objectif : je m'occupe du reste et je ne te montrerai pas de chiffres que tu n'as pas demandés.</p>
+
+    <div class="champ-ligne">
+      <label class="champ">
         <span>Sexe</span>
         <select id="p-sexe"><option value="h">Homme</option><option value="f">Femme</option></select>
       </label>
-      <label class="field">
+      <label class="champ">
         <span>Âge</span>
         <input type="number" id="p-age" min="14" max="90" inputmode="numeric" />
       </label>
     </div>
 
-    <div class="field-row">
-      <label class="field">
+    <div class="champ-ligne">
+      <label class="champ">
         <span>Poids (kg)</span>
         <input type="number" id="p-poids" min="35" max="200" step="0.5" inputmode="decimal" />
       </label>
-      <label class="field">
+      <label class="champ">
         <span>Taille (cm)</span>
         <input type="number" id="p-taille" min="130" max="220" inputmode="numeric" />
       </label>
     </div>
 
-    <label class="field">
+    <label class="champ">
       <span>Activité</span>
       <select id="p-activite">
         <option value="1.2">Sédentaire, pas de sport</option>
@@ -148,7 +164,7 @@
       </select>
     </label>
 
-    <label class="field">
+    <label class="champ">
       <span>Objectif</span>
       <select id="p-objectif">
         <option value="perte">Perdre du gras</option>
@@ -157,16 +173,66 @@
       </select>
     </label>
 
-    <div class="calc-preview" id="calc-preview"></div>
-
-    <button class="btn-primary" id="save-profil" type="button">Enregistrer</button>
-    <p class="sheet-note">
-      Calcul Mifflin-St Jeor pour le métabolisme de base, multiplié par ton activité,
-      puis un écart de 400 kcal selon l'objectif. Protéines visées : 1,6 g par kilo en
-      perte ou en maintien, 2 g par kilo en prise de muscle.
+    <div class="apercu" id="apercu"></div>
+    <button class="btn-primaire" id="save-profil" type="button">Enregistrer</button>
+    <p class="note">
+      Mifflin-St Jeor pour le métabolisme de base, multiplié par ton activité,
+      puis 400 kcal d'écart selon l'objectif. Protéines visées : 1,6 g par kilo
+      en perte ou en maintien, 2 g par kilo en prise de muscle.
     </p>
   </div>
+
+  <div class="bloc">
+    <h2 class="bloc-titre">Ce que je n'aime pas</h2>
+    <p class="bloc-sous">Décoche ce que tu ne veux jamais voir. Swap ne te le proposera plus.</p>
+    <div class="chips chips-gouts" id="gouts-cat"></div>
+    <h3 class="sous-titre">Et les enseignes</h3>
+    <div class="chips chips-gouts" id="gouts-ens"></div>
+  </div>
+
+  <div class="bloc">
+    <h2 class="bloc-titre">Mes allergies</h2>
+    <p class="bloc-sous">
+      Coche ce que tu dois éviter. Attention : seules certaines enseignes
+      publient leurs allergènes. Pour les autres, Swap ne peut rien garantir et
+      te le dira produit par produit, au lieu de les cacher en silence.
+    </p>
+    <div class="chips chips-gouts" id="gouts-allerg"></div>
+    <p class="note" id="allerg-couverture"></p>
+  </div>
+
+  <div class="bloc">
+    <h2 class="bloc-titre">D'où viennent les chiffres</h2>
+    <div id="sources" class="sources"></div>
+    <p class="note">
+      Rien n'est estimé : un produit dont les macros ne sont pas publiées n'est
+      pas dans l'app. Chez les enseignes, le chiffre vient de leur propre
+      document. Au rayon à emporter des supermarchés, il vient de l'étiquette
+      du paquet, via Open Food Facts : c'est une déclaration obligatoire du
+      fabricant, mais quelqu'un l'a recopiée. Chaque produit dit lequel des
+      deux, et sa fiche t'invite à regarder l'emballage.
+    </p>
+  </div>
+
+</section>
+
+</main>
+
+<!-- ─────────────── Barre d'onglets ─────────────── -->
+<nav class="onglets" id="onglets">
+  <button type="button" data-vue="autour"    class="onglet actif"><span class="onglet-ic">◉</span><span>Autour</span></button>
+  <button type="button" data-vue="remplacer" class="onglet"><span class="onglet-ic">⇄</span><span>Remplacer</span></button>
+  <button type="button" data-vue="produits"  class="onglet"><span class="onglet-ic">☰</span><span>Produits</span></button>
+  <button type="button" data-vue="moi"       class="onglet"><span class="onglet-ic">◍</span><span>Moi</span></button>
+</nav>
+
+<!-- ─────────────── Feuille produit ─────────────── -->
+<div class="feuille-fond" id="feuille-fond" hidden>
+  <div class="feuille" role="dialog" aria-label="Le produit" id="feuille"></div>
 </div>
+
+<!-- Le petit chiffre qui s'envole quand on ajoute un produit a la journee. -->
+<div class="envol" id="envol" hidden></div>
 
 <!-- Leaflet est servi depuis le projet, pas depuis un CDN : l'app
      ne doit dependre de personne pour s'ouvrir. -->

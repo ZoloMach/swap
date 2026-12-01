@@ -36,6 +36,29 @@ TOL_MACROS = 0.20
 KJ_PAR_KCAL = 4.184
 POIDS_MIN, POIDS_MAX = 15.0, 2000.0
 
+# Les quatorze allergenes a declaration obligatoire, tels que l'Union
+# europeenne les nomme. On ne traduit pas, on ne regroupe pas : le libelle de
+# l'enseigne doit tomber sur l'un d'eux, sinon il est signale et pas publie.
+ALLERGENES = {
+    'cereales contenant du gluten': 'gluten',
+    'crustaces': 'crustaces',
+    'oeuf': 'oeuf',
+    'poisson': 'poisson',
+    'arachide': 'arachide',
+    'soja': 'soja',
+    'lait': 'lait',
+    'fruits a coques': 'fruits-a-coque',
+    'fruits a coque': 'fruits-a-coque',
+    'celeri': 'celeri',
+    'moutarde': 'moutarde',
+    'graine de sesame': 'sesame',
+    'graines de sesame': 'sesame',
+    'dioxyde de sulfure (so2) et sulfites': 'sulfites',
+    'lupin': 'lupin',
+    'mollusque': 'mollusques',
+    'mollusques': 'mollusques',
+}
+
 CHAMPS = {'kcal': 'kcal', 'kJ': 'kj', 'Protéines': 'prot', 'Lipids': 'lip',
           'Glucides': 'gluc', 'Dont AGS': 'sat', 'Dont Sucres': 'sucres',
           'Sel': 'sel', 'Fibres': 'fibres'}
@@ -60,6 +83,33 @@ def nombre(x):
         return float(s)
     except ValueError:
         return None
+
+
+def sans_accent(s):
+    import unicodedata
+    # La ligature oe ne se decompose pas en NFD : « OEuf » resterait inconnu,
+    # et un allergene manquant est la pire erreur que cette app puisse faire.
+    s = (s or '').replace(u'œ', 'oe').replace(u'Œ', 'OE')
+    s = unicodedata.normalize('NFD', s)
+    s = ''.join(c for c in s if unicodedata.category(c) != 'Mn')
+    return re.sub(r'\s+', ' ', s).strip().lower()
+
+
+INCONNUS = set()
+
+
+def allergenes(p):
+    """Les allergenes que KFC declare, traduits en cles stables."""
+    sortie = []
+    for a in (p.get('allergen') or []):
+        libelle = a.get('name') if isinstance(a, dict) else a
+        cle = ALLERGENES.get(sans_accent(libelle))
+        if cle is None:
+            INCONNUS.add(sans_accent(libelle))
+            continue
+        if cle not in sortie:
+            sortie.append(cle)
+    return sorted(sortie)
 
 
 def colonnes(p):
@@ -224,6 +274,7 @@ def main():
         retenus.append(dict(nom=nom, k100=cent['kcal'], kcal=round(portion['kcal'], 1),
                             prot=round(portion['prot'], 1), gluc=round(portion['gluc'], 1),
                             lip=round(portion['lip'], 1), poids=round(poids),
+                            allergenes=allergenes(p),
                             nutriscore=p.get('nutritionGrade')
                             if p.get('nutritionGrade') in list('ABCDE') else None))
 
@@ -233,8 +284,13 @@ def main():
     io.open(os.path.join(DEST, 'kfc.json'), 'w', encoding='utf-8').write(
         json.dumps(retenus, ensure_ascii=False, indent=1))
 
+    avec = len([r for r in retenus if r['allergenes']])
     print('KFC : %d produits retenus, %d ecartes, %d sans table nutritionnelle'
           % (len(retenus), len(ecartes), sans))
+    print('   %d produits avec leurs allergenes declares' % avec)
+    if INCONNUS:
+        print('   ! libelles d allergene non reconnus, non publies : %s'
+              % ', '.join(sorted(INCONNUS)))
     for r in sorted(retenus, key=lambda r: -r['prot'] / max(r['kcal'], 1))[:20]:
         print('   %-44s %4d g %6.0f kcal %5.1f g prot'
               % (r['nom'][:44], r['poids'], r['kcal'], r['prot']))

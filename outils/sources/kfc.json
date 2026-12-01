@@ -7,6 +7,11 @@
   "gluc": 51.6,
   "lip": 27.7,
   "poids": 247,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
   "nutriscore": "D"
  },
  {
@@ -17,6 +22,11 @@
   "gluc": 42.7,
   "lip": 14.7,
   "poids": 153,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait"
+  ],
   "nutriscore": "D"
  },
  {
@@ -27,6 +37,12 @@
   "gluc": 59.2,
   "lip": 35.7,
   "poids": 293,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
   "nutriscore": "C"
  },
  {
@@ -37,6 +53,13 @@
   "gluc": 69.7,
   "lip": 32.8,
   "poids": 293,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ],
   "nutriscore": "D"
  },
  {
@@ -47,6 +70,12 @@
   "gluc": 85.0,
   "lip": 48.0,
   "poids": 398,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
   "nutriscore": "C"
  },
  {
@@ -57,6 +86,12 @@
   "gluc": 70.8,
   "lip": 30.9,
   "poids": 264,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
   "nutriscore": "C"
  },
  {
@@ -67,6 +102,12 @@
   "gluc": 68.5,
   "lip": 33.3,
   "poids": 314,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
   "nutriscore": "C"
  },
  {
@@ -77,6 +118,12 @@
   "gluc": 67.7,
   "lip": 32.4,
   "poids": 309,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "soja"
+  ],
   "nutriscore": "C"
  },
  {
@@ -87,6 +134,12 @@
   "gluc": 57.7,
   "lip": 41.2,
   "poids": 290,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
   "nutriscore": "D"
  },
  {
@@ -97,6 +150,12 @@
   "gluc": 77.3,
   "lip": 35.1,
   "poids": 283,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
   "nutriscore": "D"
  },
  {
@@ -107,6 +166,13 @@
   "gluc": 88.4,
   "lip": 40.3,
   "poids": 373,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
   "nutriscore": "D"
  },
  {
@@ -117,6 +183,12 @@
   "gluc": 89.5,
   "lip": 59.7,
   "poids": 452,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
   "nutriscore": "D"
  },
  {
@@ -127,6 +199,9 @@
   "gluc": 40.3,
   "lip": 4.0,
   "poids": 122,
+  "allergenes": [
+   "lait"
+  ],
   "nutriscore": "E"
  },
  {
@@ -137,6 +212,9 @@
   "gluc": 24.5,
   "lip": 3.2,
   "poids": 74,
+  "allergenes": [
+   "lait"
+  ],
   "nutriscore": "E"
  },
  {
@@ -147,6 +225,14 @@
   "gluc": 71.0,
   "lip": 36.0,
   "poids": 291,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "sesame"
+  ],
   "nutriscore": "C"
  },
  {
@@ -157,6 +243,15 @@
   "gluc": 64.0,
   "lip": 38.0,
   "poids": 275,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "sesame",
+   "soja"
+  ],
   "nutriscore": "D"
  },
  {
@@ -167,6 +262,15 @@
   "gluc": 69.0,
   "lip": 34.0,
   "poids": 285,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "sesame",
+   "soja"
+  ],
   "nutriscore": "C"
  },
  {
@@ -177,6 +281,16 @@
   "gluc": 78.0,
   "lip": 39.0,
   "poids": 283,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "sesame",
+   "soja",
+   "sulfites"
+  ],
   "nutriscore": "C"
  },
  {
@@ -187,6 +301,13 @@
   "gluc": 66.0,
   "lip": 41.0,
   "poids": 322,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "oeuf",
+   "sesame"
+  ],
   "nutriscore": "D"
  },
  {
@@ -197,6 +318,14 @@
   "gluc": 78.5,
   "lip": 29.3,
   "poids": 259,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "sesame"
+  ],
   "nutriscore": "D"
  },
  {
@@ -207,6 +336,14 @@
   "gluc": 73.8,
   "lip": 27.6,
   "poids": 260,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "oeuf",
+   "sesame",
+   "soja"
+  ],
   "nutriscore": "D"
  },
  {
@@ -217,6 +354,13 @@
   "gluc": 65.4,
   "lip": 43.2,
   "poids": 300,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "oeuf",
+   "sesame"
+  ],
   "nutriscore": "D"
  },
  {
@@ -227,6 +371,13 @@
   "gluc": 63.1,
   "lip": 46.4,
   "poids": 305,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "oeuf",
+   "sesame"
+  ],
   "nutriscore": "D"
  },
  {
@@ -237,6 +388,15 @@
   "gluc": 72.9,
   "lip": 27.8,
   "poids": 273,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "sesame",
+   "soja"
+  ],
   "nutriscore": "D"
  },
  {
@@ -247,6 +407,12 @@
   "gluc": 61.8,
   "lip": 36.7,
   "poids": 282,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
   "nutriscore": "E"
  },
  {
@@ -257,6 +423,14 @@
   "gluc": 56.4,
   "lip": 30.0,
   "poids": 240,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "sesame",
+   "sulfites"
+  ],
   "nutriscore": "D"
  },
  {
@@ -267,6 +441,14 @@
   "gluc": 62.1,
   "lip": 28.6,
   "poids": 231,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "sesame",
+   "sulfites"
+  ],
   "nutriscore": "D"
  },
  {
@@ -277,6 +459,14 @@
   "gluc": 77.1,
   "lip": 27.4,
   "poids": 247,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "sesame",
+   "sulfites"
+  ],
   "nutriscore": "D"
  },
  {
@@ -287,6 +477,12 @@
   "gluc": 41.7,
   "lip": 32.6,
   "poids": 265,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ],
   "nutriscore": "D"
  },
  {
@@ -297,6 +493,12 @@
   "gluc": 55.6,
   "lip": 40.9,
   "poids": 274,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "sulfites"
+  ],
   "nutriscore": "D"
  },
  {
@@ -307,6 +509,16 @@
   "gluc": 56.3,
   "lip": 23.9,
   "poids": 201,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "poisson",
+   "sesame",
+   "sulfites"
+  ],
   "nutriscore": "C"
  },
  {
@@ -317,6 +529,12 @@
   "gluc": 79.0,
   "lip": 53.0,
   "poids": 357,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
   "nutriscore": "D"
  },
  {
@@ -327,6 +545,14 @@
   "gluc": 53.0,
   "lip": 35.0,
   "poids": 272,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "soja"
+  ],
   "nutriscore": "C"
  },
  {
@@ -337,6 +563,14 @@
   "gluc": 54.7,
   "lip": 25.4,
   "poids": 212,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "sesame",
+   "sulfites"
+  ],
   "nutriscore": "C"
  },
  {
@@ -347,6 +581,13 @@
   "gluc": 53.0,
   "lip": 34.4,
   "poids": 255,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "sulfites"
+  ],
   "nutriscore": "C"
  },
  {
@@ -357,6 +598,11 @@
   "gluc": 60.3,
   "lip": 28.7,
   "poids": 245,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
   "nutriscore": "C"
  },
  {
@@ -367,6 +613,11 @@
   "gluc": 51.5,
   "lip": 30.5,
   "poids": 244,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
   "nutriscore": "D"
  },
  {
@@ -377,6 +628,11 @@
   "gluc": 55.7,
   "lip": 34.7,
   "poids": 265,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
   "nutriscore": "D"
  },
  {
@@ -387,6 +643,11 @@
   "gluc": 60.8,
   "lip": 46.5,
   "poids": 304,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
   "nutriscore": "D"
  },
  {
@@ -397,6 +658,11 @@
   "gluc": 69.3,
   "lip": 38.2,
   "poids": 273,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
   "nutriscore": "D"
  },
  {
@@ -407,6 +673,11 @@
   "gluc": 89.5,
   "lip": 42.6,
   "poids": 367,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
   "nutriscore": "D"
  },
  {
@@ -417,6 +688,11 @@
   "gluc": 67.9,
   "lip": 21.0,
   "poids": 279,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
   "nutriscore": "B"
  },
  {
@@ -427,6 +703,12 @@
   "gluc": 69.8,
   "lip": 23.7,
   "poids": 263,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "soja"
+  ],
   "nutriscore": "B"
  },
  {
@@ -437,6 +719,11 @@
   "gluc": 58.2,
   "lip": 32.4,
   "poids": 277,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
   "nutriscore": "D"
  },
  {
@@ -447,6 +734,13 @@
   "gluc": 54.5,
   "lip": 32.6,
   "poids": 274,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "sulfites"
+  ],
   "nutriscore": "C"
  },
  {
@@ -457,6 +751,15 @@
   "gluc": 61.7,
   "lip": 32.0,
   "poids": 254,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "sesame",
+   "soja",
+   "sulfites"
+  ],
   "nutriscore": "D"
  },
  {
@@ -467,6 +770,12 @@
   "gluc": 55.4,
   "lip": 33.1,
   "poids": 265,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
   "nutriscore": "D"
  },
  {
@@ -477,6 +786,12 @@
   "gluc": 52.9,
   "lip": 18.5,
   "poids": 225,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "soja"
+  ],
   "nutriscore": "C"
  },
  {
@@ -487,6 +802,12 @@
   "gluc": 55.5,
   "lip": 43.9,
   "poids": 305,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
   "nutriscore": "D"
  },
  {
@@ -497,6 +818,11 @@
   "gluc": 71.0,
   "lip": 28.6,
   "poids": 258,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
   "nutriscore": "D"
  },
  {
@@ -507,6 +833,12 @@
   "gluc": 76.6,
   "lip": 45.8,
   "poids": 288,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
   "nutriscore": "E"
  },
  {
@@ -517,6 +849,11 @@
   "gluc": 53.2,
   "lip": 36.2,
   "poids": 283,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
   "nutriscore": "D"
  },
  {
@@ -527,6 +864,15 @@
   "gluc": 34.3,
   "lip": 13.9,
   "poids": 116,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "moutarde",
+   "sesame",
+   "soja",
+   "sulfites"
+  ],
   "nutriscore": "C"
  },
  {
@@ -537,6 +883,15 @@
   "gluc": 34.7,
   "lip": 10.0,
   "poids": 101,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "mollusques",
+   "moutarde",
+   "oeuf",
+   "sesame",
+   "sulfites"
+  ],
   "nutriscore": "D"
  },
  {
@@ -547,6 +902,15 @@
   "gluc": 60.7,
   "lip": 15.2,
   "poids": 205,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "poisson",
+   "sesame"
+  ],
   "nutriscore": "C"
  },
  {
@@ -557,6 +921,7 @@
   "gluc": 139.0,
   "lip": 56.4,
   "poids": 673,
+  "allergenes": [],
   "nutriscore": null
  },
  {
@@ -567,6 +932,13 @@
   "gluc": 58.7,
   "lip": 18.1,
   "poids": 206,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "sesame",
+   "soja"
+  ],
   "nutriscore": "C"
  },
  {
@@ -577,6 +949,12 @@
   "gluc": 34.9,
   "lip": 13.9,
   "poids": 172,
+  "allergenes": [
+   "celeri",
+   "lait",
+   "poisson",
+   "sesame"
+  ],
   "nutriscore": "B"
  },
  {
@@ -587,6 +965,14 @@
   "gluc": 56.8,
   "lip": 25.4,
   "poids": 212,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "oeuf",
+   "sesame",
+   "soja"
+  ],
   "nutriscore": "C"
  },
  {
@@ -597,6 +983,12 @@
   "gluc": 71.3,
   "lip": 33.8,
   "poids": 302,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "soja"
+  ],
   "nutriscore": "D"
  },
  {
@@ -607,6 +999,12 @@
   "gluc": 76.7,
   "lip": 34.7,
   "poids": 302,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "soja"
+  ],
   "nutriscore": "D"
  },
  {
@@ -617,6 +1015,12 @@
   "gluc": 94.3,
   "lip": 55.8,
   "poids": 385,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "soja"
+  ],
   "nutriscore": "D"
  },
  {
@@ -627,6 +1031,12 @@
   "gluc": 100.9,
   "lip": 46.6,
   "poids": 385,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "soja"
+  ],
   "nutriscore": "D"
  },
  {
@@ -637,6 +1047,13 @@
   "gluc": 39.6,
   "lip": 15.9,
   "poids": 153,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "moutarde",
+   "sulfites"
+  ],
   "nutriscore": "D"
  },
  {
@@ -647,6 +1064,14 @@
   "gluc": 47.7,
   "lip": 13.3,
   "poids": 158,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "moutarde",
+   "poisson",
+   "sulfites"
+  ],
   "nutriscore": "C"
  },
  {
@@ -657,6 +1082,12 @@
   "gluc": 53.2,
   "lip": 10.0,
   "poids": 158,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "poisson"
+  ],
   "nutriscore": "C"
  },
  {
@@ -667,6 +1098,12 @@
   "gluc": 55.4,
   "lip": 33.6,
   "poids": 253,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
   "nutriscore": "D"
  },
  {
@@ -677,6 +1114,14 @@
   "gluc": 51.6,
   "lip": 31.7,
   "poids": 248,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "soja"
+  ],
   "nutriscore": "D"
  },
  {
@@ -687,6 +1132,12 @@
   "gluc": 64.3,
   "lip": 21.5,
   "poids": 253,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ],
   "nutriscore": "D"
  },
  {
@@ -697,6 +1148,12 @@
   "gluc": 62.7,
   "lip": 26.2,
   "poids": 245,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "soja"
+  ],
   "nutriscore": "D"
  },
  {
@@ -707,6 +1164,11 @@
   "gluc": 79.8,
   "lip": 34.1,
   "poids": 313,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
   "nutriscore": "D"
  },
  {
@@ -717,6 +1179,11 @@
   "gluc": 82.0,
   "lip": 31.3,
   "poids": 313,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
   "nutriscore": "D"
  },
  {
@@ -727,6 +1194,14 @@
   "gluc": 113.8,
   "lip": 70.8,
   "poids": 532,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "soja"
+  ],
   "nutriscore": "C"
  },
  {
@@ -737,6 +1212,14 @@
   "gluc": 117.6,
   "lip": 97.0,
   "poids": 622,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "soja"
+  ],
   "nutriscore": "C"
  },
  {
@@ -747,6 +1230,14 @@
   "gluc": 108.5,
   "lip": 71.8,
   "poids": 532,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "soja"
+  ],
   "nutriscore": "C"
  },
  {
@@ -757,6 +1248,14 @@
   "gluc": 68.7,
   "lip": 31.2,
   "poids": 223,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "moutarde",
+   "sesame",
+   "soja"
+  ],
   "nutriscore": "D"
  },
  {
@@ -767,6 +1266,15 @@
   "gluc": 64.9,
   "lip": 32.9,
   "poids": 235,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "sesame",
+   "soja"
+  ],
   "nutriscore": "D"
  },
  {
@@ -777,6 +1285,15 @@
   "gluc": 65.8,
   "lip": 40.2,
   "poids": 235,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "sesame",
+   "soja"
+  ],
   "nutriscore": "D"
  },
  {
@@ -787,6 +1304,11 @@
   "gluc": 61.0,
   "lip": 25.5,
   "poids": 252,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
   "nutriscore": "C"
  },
  {
@@ -797,6 +1319,13 @@
   "gluc": 62.7,
   "lip": 30.6,
   "poids": 255,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ],
   "nutriscore": "C"
  },
  {
@@ -807,6 +1336,11 @@
   "gluc": 51.5,
   "lip": 22.7,
   "poids": 242,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
   "nutriscore": "A"
  },
  {
@@ -817,6 +1351,13 @@
   "gluc": 58.5,
   "lip": 23.7,
   "poids": 252,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ],
   "nutriscore": "C"
  },
  {
@@ -827,6 +1368,11 @@
   "gluc": 65.3,
   "lip": 19.5,
   "poids": 320,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
   "nutriscore": "C"
  },
  {
@@ -837,6 +1383,11 @@
   "gluc": 64.5,
   "lip": 17.3,
   "poids": 293,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
   "nutriscore": "C"
  },
  {
@@ -847,6 +1398,12 @@
   "gluc": 63.4,
   "lip": 34.1,
   "poids": 375,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
   "nutriscore": "D"
  },
  {
@@ -857,6 +1414,15 @@
   "gluc": 31.2,
   "lip": 12.5,
   "poids": 103,
+  "allergenes": [
+   "celeri",
+   "crustaces",
+   "gluten",
+   "lait",
+   "moutarde",
+   "sesame",
+   "soja"
+  ],
   "nutriscore": "D"
  },
  {
@@ -867,6 +1433,16 @@
   "gluc": 32.7,
   "lip": 13.6,
   "poids": 103,
+  "allergenes": [
+   "celeri",
+   "crustaces",
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "sesame",
+   "soja"
+  ],
   "nutriscore": "D"
  },
  {
@@ -877,6 +1453,12 @@
   "gluc": 65.6,
   "lip": 27.9,
   "poids": 271,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
   "nutriscore": "E"
  },
  {
@@ -887,6 +1469,13 @@
   "gluc": 73.1,
   "lip": 33.4,
   "poids": 315,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
   "nutriscore": "E"
  },
  {
@@ -897,6 +1486,14 @@
   "gluc": 31.0,
   "lip": 15.0,
   "poids": 140,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "soja"
+  ],
   "nutriscore": "C"
  },
  {
@@ -907,6 +1504,14 @@
   "gluc": 28.6,
   "lip": 12.9,
   "poids": 113,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "moutarde",
+   "soja",
+   "sulfites"
+  ],
   "nutriscore": "C"
  },
  {
@@ -917,6 +1522,12 @@
   "gluc": 59.2,
   "lip": 35.7,
   "poids": 293,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
   "nutriscore": "C"
  },
  {
@@ -927,6 +1538,12 @@
   "gluc": 62.1,
   "lip": 37.5,
   "poids": 286,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
   "nutriscore": "C"
  },
  {
@@ -937,6 +1554,16 @@
   "gluc": 59.5,
   "lip": 25.1,
   "poids": 206,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "poisson",
+   "sesame",
+   "sulfites"
+  ],
   "nutriscore": "D"
  },
  {
@@ -947,6 +1574,13 @@
   "gluc": 60.0,
   "lip": 48.0,
   "poids": 380,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "sesame"
+  ],
   "nutriscore": "D"
  },
  {
@@ -957,6 +1591,11 @@
   "gluc": 60.8,
   "lip": 11.1,
   "poids": 168,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "soja"
+  ],
   "nutriscore": "D"
  },
  {
@@ -967,6 +1606,11 @@
   "gluc": 37.1,
   "lip": 42.5,
   "poids": 244,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
   "nutriscore": "D"
  },
  {
@@ -977,6 +1621,12 @@
   "gluc": 17.4,
   "lip": 36.2,
   "poids": 132,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "soja"
+  ],
   "nutriscore": "D"
  },
  {
@@ -987,6 +1637,12 @@
   "gluc": 46.5,
   "lip": 96.4,
   "poids": 352,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "soja"
+  ],
   "nutriscore": "D"
  },
  {
@@ -997,6 +1653,12 @@
   "gluc": 14.0,
   "lip": 17.0,
   "poids": 106,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "soja"
+  ],
   "nutriscore": "C"
  },
  {
@@ -1007,6 +1669,12 @@
   "gluc": 17.3,
   "lip": 27.6,
   "poids": 136,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "soja"
+  ],
   "nutriscore": "D"
  },
  {
@@ -1017,6 +1685,12 @@
   "gluc": 35.0,
   "lip": 42.4,
   "poids": 265,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "soja"
+  ],
   "nutriscore": "C"
  },
  {
@@ -1027,6 +1701,11 @@
   "gluc": 24.5,
   "lip": 23.4,
   "poids": 136,
+  "allergenes": [
+   "celeri",
+   "lait",
+   "soja"
+  ],
   "nutriscore": null
  },
  {
@@ -1037,6 +1716,13 @@
   "gluc": 65.6,
   "lip": 35.8,
   "poids": 269,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "soja"
+  ],
   "nutriscore": "D"
  },
  {
@@ -1047,6 +1733,13 @@
   "gluc": 70.0,
   "lip": 42.9,
   "poids": 298,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "soja"
+  ],
   "nutriscore": "D"
  },
  {
@@ -1057,6 +1750,13 @@
   "gluc": 63.7,
   "lip": 32.5,
   "poids": 256,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "soja"
+  ],
   "nutriscore": "C"
  },
  {
@@ -1067,6 +1767,12 @@
   "gluc": 18.0,
   "lip": 6.0,
   "poids": 98,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "poisson"
+  ],
   "nutriscore": "A"
  },
  {
@@ -1077,6 +1783,12 @@
   "gluc": 1.5,
   "lip": 40.8,
   "poids": 300,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "soja"
+  ],
   "nutriscore": "D"
  },
  {
@@ -1087,6 +1799,9 @@
   "gluc": 1.9,
   "lip": 10.9,
   "poids": 87,
+  "allergenes": [
+   "gluten"
+  ],
   "nutriscore": "D"
  },
  {
@@ -1097,6 +1812,9 @@
   "gluc": 4.5,
   "lip": 25.4,
   "poids": 203,
+  "allergenes": [
+   "gluten"
+  ],
   "nutriscore": "D"
  },
  {
@@ -1107,6 +1825,12 @@
   "gluc": 0.6,
   "lip": 16.3,
   "poids": 120,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "soja"
+  ],
   "nutriscore": "D"
  },
  {
@@ -1117,6 +1841,13 @@
   "gluc": 62.6,
   "lip": 37.8,
   "poids": 286,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "sulfites"
+  ],
   "nutriscore": "D"
  },
  {
@@ -1127,6 +1858,12 @@
   "gluc": 46.5,
   "lip": 96.4,
   "poids": 352,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "soja"
+  ],
   "nutriscore": "D"
  },
  {
@@ -1137,6 +1874,12 @@
   "gluc": 46.5,
   "lip": 96.4,
   "poids": 352,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "soja"
+  ],
   "nutriscore": "D"
  },
  {
@@ -1147,6 +1890,9 @@
   "gluc": 8.9,
   "lip": 50.8,
   "poids": 406,
+  "allergenes": [
+   "gluten"
+  ],
   "nutriscore": "D"
  },
  {
@@ -1157,6 +1903,12 @@
   "gluc": 49.5,
   "lip": 27.9,
   "poids": 300,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "soja"
+  ],
   "nutriscore": "D"
  },
  {
@@ -1167,6 +1919,12 @@
   "gluc": 44.8,
   "lip": 71.9,
   "poids": 335,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "soja"
+  ],
   "nutriscore": "D"
  },
  {
@@ -1177,6 +1935,12 @@
   "gluc": 51.2,
   "lip": 82.1,
   "poids": 383,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "soja"
+  ],
   "nutriscore": "D"
  },
  {
@@ -1187,6 +1951,12 @@
   "gluc": 24.0,
   "lip": 68.6,
   "poids": 332,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "soja"
+  ],
   "nutriscore": "D"
  },
  {
@@ -1197,6 +1967,10 @@
   "gluc": 33.7,
   "lip": 9.2,
   "poids": 100,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ],
   "nutriscore": "C"
  },
  {
@@ -1207,6 +1981,10 @@
   "gluc": 47.2,
   "lip": 12.9,
   "poids": 140,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ],
   "nutriscore": "C"
  },
  {
@@ -1217,6 +1995,11 @@
   "gluc": 57.5,
   "lip": 28.4,
   "poids": 182,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait"
+  ],
   "nutriscore": "B"
  },
  {
@@ -1227,6 +2010,12 @@
   "gluc": 46.0,
   "lip": 17.0,
   "poids": 197,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "soja"
+  ],
   "nutriscore": null
  },
  {
@@ -1237,6 +2026,7 @@
   "gluc": 16.9,
   "lip": 3.7,
   "poids": 142,
+  "allergenes": [],
   "nutriscore": "A"
  },
  {
@@ -1247,6 +2037,11 @@
   "gluc": 57.3,
   "lip": 32.4,
   "poids": 182,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait"
+  ],
   "nutriscore": "C"
  },
  {
@@ -1257,6 +2052,11 @@
   "gluc": 55.7,
   "lip": 24.2,
   "poids": 182,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait"
+  ],
   "nutriscore": "C"
  },
  {
@@ -1267,6 +2067,7 @@
   "gluc": 0.9,
   "lip": 0.3,
   "poids": 42,
+  "allergenes": [],
   "nutriscore": "A"
  },
  {
@@ -1277,6 +2078,11 @@
   "gluc": 55.5,
   "lip": 27.7,
   "poids": 182,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait"
+  ],
   "nutriscore": "D"
  },
  {
@@ -1287,6 +2093,11 @@
   "gluc": 55.5,
   "lip": 27.7,
   "poids": 182,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait"
+  ],
   "nutriscore": "D"
  },
  {
@@ -1297,6 +2108,11 @@
   "gluc": 54.1,
   "lip": 24.9,
   "poids": 182,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
   "nutriscore": "C"
  },
  {
@@ -1307,6 +2123,10 @@
   "gluc": 41.0,
   "lip": 26.7,
   "poids": 162,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ],
   "nutriscore": "D"
  },
  {
@@ -1317,6 +2137,10 @@
   "gluc": 41.0,
   "lip": 26.7,
   "poids": 162,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ],
   "nutriscore": "D"
  },
  {
@@ -1327,6 +2151,11 @@
   "gluc": 20.2,
   "lip": 9.7,
   "poids": 75,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "poisson"
+  ],
   "nutriscore": "C"
  },
  {
@@ -1337,6 +2166,11 @@
   "gluc": 40.4,
   "lip": 19.4,
   "poids": 150,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "poisson"
+  ],
   "nutriscore": "C"
  },
  {
@@ -1347,6 +2181,11 @@
   "gluc": 67.8,
   "lip": 35.7,
   "poids": 255,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "sulfites"
+  ],
   "nutriscore": "E"
  },
  {
@@ -1357,6 +2196,12 @@
   "gluc": 18.8,
   "lip": 11.1,
   "poids": 60,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
   "nutriscore": "D"
  },
  {
@@ -1367,6 +2212,12 @@
   "gluc": 62.8,
   "lip": 37.0,
   "poids": 200,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
   "nutriscore": "D"
  },
  {
@@ -1377,6 +2228,13 @@
   "gluc": 15.3,
   "lip": 11.6,
   "poids": 60,
+  "allergenes": [
+   "arachide",
+   "celeri",
+   "crustaces",
+   "gluten",
+   "lait"
+  ],
   "nutriscore": "D"
  },
  {
@@ -1387,6 +2245,13 @@
   "gluc": 51.0,
   "lip": 38.6,
   "poids": 200,
+  "allergenes": [
+   "arachide",
+   "celeri",
+   "crustaces",
+   "gluten",
+   "lait"
+  ],
   "nutriscore": "D"
  },
  {
@@ -1397,6 +2262,13 @@
   "gluc": 17.2,
   "lip": 7.6,
   "poids": 54,
+  "allergenes": [
+   "crustaces",
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
   "nutriscore": "D"
  },
  {
@@ -1407,6 +2279,13 @@
   "gluc": 57.2,
   "lip": 25.4,
   "poids": 180,
+  "allergenes": [
+   "crustaces",
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
   "nutriscore": "D"
  },
  {
@@ -1417,6 +2296,10 @@
   "gluc": 16.8,
   "lip": 8.6,
   "poids": 54,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ],
   "nutriscore": "D"
  },
  {
@@ -1427,6 +2310,10 @@
   "gluc": 56.0,
   "lip": 28.6,
   "poids": 180,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ],
   "nutriscore": "D"
  },
  {
@@ -1437,6 +2324,12 @@
   "gluc": 15.9,
   "lip": 8.7,
   "poids": 54,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
   "nutriscore": "D"
  },
  {
@@ -1447,6 +2340,12 @@
   "gluc": 53.1,
   "lip": 29.2,
   "poids": 180,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
   "nutriscore": "D"
  },
  {
@@ -1457,6 +2356,12 @@
   "gluc": 20.3,
   "lip": 11.6,
   "poids": 60,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
   "nutriscore": "D"
  },
  {
@@ -1467,6 +2372,12 @@
   "gluc": 67.8,
   "lip": 38.6,
   "poids": 200,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
   "nutriscore": "D"
  },
  {
@@ -1477,6 +2388,7 @@
   "gluc": 7.8,
   "lip": 0.5,
   "poids": 23,
+  "allergenes": [],
   "nutriscore": null
  },
  {
@@ -1487,6 +2399,9 @@
   "gluc": 4.4,
   "lip": 8.3,
   "poids": 23,
+  "allergenes": [
+   "oeuf"
+  ],
   "nutriscore": null
  },
  {
@@ -1497,6 +2412,7 @@
   "gluc": 4.8,
   "lip": 0.5,
   "poids": 23,
+  "allergenes": [],
   "nutriscore": null
  },
  {
@@ -1507,6 +2423,9 @@
   "gluc": 24.0,
   "lip": 5.0,
   "poids": 100,
+  "allergenes": [
+   "lait"
+  ],
   "nutriscore": "C"
  },
  {
@@ -1517,6 +2436,12 @@
   "gluc": 34.3,
   "lip": 14.4,
   "poids": 122,
+  "allergenes": [
+   "arachide",
+   "fruits-a-coque",
+   "lait",
+   "soja"
+  ],
   "nutriscore": "D"
  },
  {
@@ -1527,6 +2452,9 @@
   "gluc": 36.2,
   "lip": 4.8,
   "poids": 122,
+  "allergenes": [
+   "lait"
+  ],
   "nutriscore": "D"
  },
  {
@@ -1537,6 +2465,12 @@
   "gluc": 17.1,
   "lip": 7.2,
   "poids": 61,
+  "allergenes": [
+   "arachide",
+   "fruits-a-coque",
+   "lait",
+   "soja"
+  ],
   "nutriscore": "C"
  },
  {
@@ -1547,6 +2481,9 @@
   "gluc": 19.7,
   "lip": 2.8,
   "poids": 71,
+  "allergenes": [
+   "lait"
+  ],
   "nutriscore": "D"
  },
  {
@@ -1557,6 +2494,11 @@
   "gluc": 36.2,
   "lip": 5.6,
   "poids": 122,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "soja"
+  ],
   "nutriscore": "D"
  },
  {
@@ -1567,6 +2509,11 @@
   "gluc": 18.1,
   "lip": 2.8,
   "poids": 61,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "soja"
+  ],
   "nutriscore": "D"
  },
  {
@@ -1577,6 +2524,9 @@
   "gluc": 50.9,
   "lip": 6.2,
   "poids": 167,
+  "allergenes": [
+   "lait"
+  ],
   "nutriscore": "D"
  },
  {
@@ -1587,6 +2537,7 @@
   "gluc": 8.8,
   "lip": 0.1,
   "poids": 80,
+  "allergenes": [],
   "nutriscore": "A"
  },
  {
@@ -1597,6 +2548,7 @@
   "gluc": 10.8,
   "lip": 0.5,
   "poids": 90,
+  "allergenes": [],
   "nutriscore": "A"
  },
  {
@@ -1607,6 +2559,12 @@
   "gluc": 42.6,
   "lip": 15.5,
   "poids": 70,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ],
   "nutriscore": "E"
  },
  {
@@ -1617,6 +2575,12 @@
   "gluc": 37.0,
   "lip": 22.0,
   "poids": 85,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ],
   "nutriscore": null
  },
  {
@@ -1627,6 +2591,13 @@
   "gluc": 43.9,
   "lip": 21.4,
   "poids": 88,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ],
   "nutriscore": "D"
  },
  {
@@ -1637,6 +2608,9 @@
   "gluc": 11.0,
   "lip": 2.0,
   "poids": 100,
+  "allergenes": [
+   "lait"
+  ],
   "nutriscore": "B"
  },
  {
@@ -1647,6 +2621,13 @@
   "gluc": 46.7,
   "lip": 23.4,
   "poids": 93,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ],
   "nutriscore": "D"
  },
  {
@@ -1657,6 +2638,13 @@
   "gluc": 46.7,
   "lip": 23.4,
   "poids": 93,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ],
   "nutriscore": "D"
  },
  {
@@ -1667,6 +2655,12 @@
   "gluc": 47.3,
   "lip": 25.3,
   "poids": 110,
+  "allergenes": [
+   "arachide",
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
   "nutriscore": "D"
  },
  {
@@ -1677,6 +2671,11 @@
   "gluc": 47.0,
   "lip": 25.3,
   "poids": 110,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
   "nutriscore": "D"
  },
  {
@@ -1687,6 +2686,11 @@
   "gluc": 34.3,
   "lip": 22.6,
   "poids": 78,
+  "allergenes": [
+   "gluten",
+   "oeuf",
+   "soja"
+  ],
   "nutriscore": "E"
  },
  {
@@ -1697,6 +2701,13 @@
   "gluc": 32.0,
   "lip": 12.8,
   "poids": 60,
+  "allergenes": [
+   "arachide",
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ],
   "nutriscore": "E"
  },
  {
@@ -1707,6 +2718,9 @@
   "gluc": 14.4,
   "lip": 4.6,
   "poids": 35,
+  "allergenes": [
+   "lait"
+  ],
   "nutriscore": "E"
  },
  {
@@ -1717,6 +2731,13 @@
   "gluc": 56.9,
   "lip": 13.0,
   "poids": 110,
+  "allergenes": [
+   "arachide",
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "soja"
+  ],
   "nutriscore": "D"
  },
  {
@@ -1727,6 +2748,14 @@
   "gluc": 47.6,
   "lip": 26.1,
   "poids": 163,
+  "allergenes": [
+   "arachide",
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ],
   "nutriscore": "D"
  },
  {
@@ -1737,6 +2766,13 @@
   "gluc": 45.8,
   "lip": 29.1,
   "poids": 167,
+  "allergenes": [
+   "arachide",
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ],
   "nutriscore": "D"
  },
  {
@@ -1747,6 +2783,9 @@
   "gluc": 49.6,
   "lip": 14.5,
   "poids": 167,
+  "allergenes": [
+   "lait"
+  ],
   "nutriscore": "D"
  },
  {
@@ -1757,6 +2796,12 @@
   "gluc": 32.6,
   "lip": 11.9,
   "poids": 110,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ],
   "nutriscore": "D"
  },
  {
@@ -1767,6 +2812,12 @@
   "gluc": 53.3,
   "lip": 15.5,
   "poids": 168,
+  "allergenes": [
+   "arachide",
+   "gluten",
+   "lait",
+   "soja"
+  ],
   "nutriscore": "D"
  },
  {
@@ -1777,6 +2828,12 @@
   "gluc": 54.4,
   "lip": 15.1,
   "poids": 164,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "soja"
+  ],
   "nutriscore": "D"
  },
  {
@@ -1787,6 +2844,11 @@
   "gluc": 61.7,
   "lip": 7.4,
   "poids": 168,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "soja"
+  ],
   "nutriscore": "D"
  },
  {
@@ -1797,6 +2859,11 @@
   "gluc": 60.8,
   "lip": 11.1,
   "poids": 168,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "soja"
+  ],
   "nutriscore": "D"
  },
  {
@@ -1807,6 +2874,11 @@
   "gluc": 60.0,
   "lip": 11.4,
   "poids": 168,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "soja"
+  ],
   "nutriscore": "D"
  },
  {
@@ -1817,6 +2889,13 @@
   "gluc": 51.8,
   "lip": 21.5,
   "poids": 165,
+  "allergenes": [
+   "arachide",
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "soja"
+  ],
   "nutriscore": "D"
  },
  {
@@ -1827,6 +2906,11 @@
   "gluc": 58.3,
   "lip": 16.0,
   "poids": 168,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "soja"
+  ],
   "nutriscore": "D"
  },
  {
@@ -1837,6 +2921,9 @@
   "gluc": 63.0,
   "lip": 7.2,
   "poids": 168,
+  "allergenes": [
+   "lait"
+  ],
   "nutriscore": "D"
  },
  {
@@ -1847,6 +2934,9 @@
   "gluc": 50.6,
   "lip": 7.1,
   "poids": 158,
+  "allergenes": [
+   "lait"
+  ],
   "nutriscore": "C"
  },
  {
@@ -1857,6 +2947,12 @@
   "gluc": 52.1,
   "lip": 15.6,
   "poids": 158,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "soja"
+  ],
   "nutriscore": "D"
  },
  {
@@ -1867,6 +2963,7 @@
   "gluc": 39.1,
   "lip": 4.6,
   "poids": 110,
+  "allergenes": [],
   "nutriscore": "D"
  },
  {
@@ -1877,6 +2974,12 @@
   "gluc": 23.5,
   "lip": 10.9,
   "poids": 74,
+  "allergenes": [
+   "arachide",
+   "lait",
+   "oeuf",
+   "soja"
+  ],
   "nutriscore": "E"
  },
  {
@@ -1887,6 +2990,13 @@
   "gluc": 17.4,
   "lip": 25.1,
   "poids": 232,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ],
   "nutriscore": "B"
  },
  {
@@ -1897,6 +3007,13 @@
   "gluc": 32.5,
   "lip": 22.7,
   "poids": 223,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ],
   "nutriscore": "B"
  },
  {
@@ -1907,6 +3024,14 @@
   "gluc": 38.5,
   "lip": 10.4,
   "poids": 207,
+  "allergenes": [
+   "celeri",
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ],
   "nutriscore": "A"
  },
  {
@@ -1917,6 +3042,14 @@
   "gluc": 45.7,
   "lip": 20.3,
   "poids": 203,
+  "allergenes": [
+   "celeri",
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ],
   "nutriscore": "B"
  },
  {
@@ -1927,6 +3060,14 @@
   "gluc": 26.8,
   "lip": 21.5,
   "poids": 185,
+  "allergenes": [
+   "celeri",
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ],
   "nutriscore": "B"
  },
  {
@@ -1937,6 +3078,14 @@
   "gluc": 39.6,
   "lip": 27.6,
   "poids": 192,
+  "allergenes": [
+   "celeri",
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ],
   "nutriscore": "C"
  },
  {
@@ -1947,6 +3096,14 @@
   "gluc": 17.7,
   "lip": 25.7,
   "poids": 201,
+  "allergenes": [
+   "celeri",
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ],
   "nutriscore": "B"
  },
  {
@@ -1957,6 +3114,14 @@
   "gluc": 27.2,
   "lip": 24.1,
   "poids": 170,
+  "allergenes": [
+   "celeri",
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ],
   "nutriscore": "C"
  },
  {
@@ -1967,6 +3132,13 @@
   "gluc": 15.1,
   "lip": 21.4,
   "poids": 196,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ],
   "nutriscore": "C"
  },
  {
@@ -1977,6 +3149,13 @@
   "gluc": 26.0,
   "lip": 16.4,
   "poids": 178,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ],
   "nutriscore": "C"
  },
  {
@@ -1987,6 +3166,11 @@
   "gluc": 55.5,
   "lip": 27.7,
   "poids": 182,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait"
+  ],
   "nutriscore": "D"
  },
  {
@@ -1997,6 +3181,11 @@
   "gluc": 57.0,
   "lip": 16.0,
   "poids": 40,
+  "allergenes": [
+   "arachide",
+   "lait",
+   "soja"
+  ],
   "nutriscore": "C"
  }
 ]
