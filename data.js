@@ -80,10 +80,10 @@ export const SOURCES = {
  "pokawa": {
   "enseigne": "Pokawa",
   "niveau": "officiel",
-  "document": "Carte pokawa.com, calories et macros par recette",
+  "document": "Carte pokawa.com, calories et macros par recette (relevée sur la page, pas recopiée à la main)",
   "url": "https://pokawa.com/notre-carte/",
   "verifie_le": "2026-12-01",
-  "controle": "energie recoupee avec les macros (4-4-9), poids de portion non publie"
+  "controle": "énergie recoupée avec les macros (4-4-9). Pokawa ne publie pas le poids de la portion, mais il dit sur quoi il calcule : taille MED, base riz vinaigré avec mangue. Une autre base, une autre taille, et ces chiffres-là ne sont plus les bons"
  },
  "pret": {
   "enseigne": "Pret A Manger",

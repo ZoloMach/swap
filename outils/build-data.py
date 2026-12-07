@@ -83,9 +83,13 @@ SOURCES = {
                  ' calories qu un petit'),
     'pokawa': dict(
         enseigne='Pokawa', niveau='officiel',
-        document='Carte pokawa.com, calories et macros par recette',
+        document=u'Carte pokawa.com, calories et macros par recette'
+                 u' (relevée sur la page, pas recopiée à la main)',
         url='https://pokawa.com/notre-carte/', verifie_le=AUJ,
-        controle="energie recoupee avec les macros (4-4-9), poids de portion non publie"),
+        controle=u"énergie recoupée avec les macros (4-4-9). Pokawa ne publie pas le"
+                 u" poids de la portion, mais il dit sur quoi il calcule : taille MED, base"
+                 u" riz vinaigré avec mangue. Une autre base, une autre taille, et ces"
+                 u" chiffres-là ne sont plus les bons"),
     'pret': dict(
         enseigne='Pret A Manger', niveau='officiel',
         document='Fiches produit pretamanger.fr, par portion et pour 100 g',

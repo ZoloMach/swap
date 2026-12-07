@@ -180,6 +180,17 @@ function rapport(p) {
   return { cle: 'faible', mot: 'peu de protéines pour ce que ça coûte', ton: 'alerte' };
 }
 
+// Les badges seuls : sur la carte et dans la fiche, les chiffres sont
+// juste a cote, en gros. Les repeter dans la phrase, c'est du bruit.
+function verdictCourt(p) {
+  const l = lourdeur(p);
+  const b = `<span class="badge badge-${l.cle}">${l.mot}</span>`;
+  if (!complet(p)) return b + ' <span class="badge badge-alerte">protéines non publiées</span>';
+  const r = rapport(p);
+  const t = r.ton === 'bon' ? 'badge-bon' : r.ton === 'alerte' ? 'badge-alerte' : '';
+  return b + ` <span class="badge ${t}">${r.mot}</span>`;
+}
+
 function phraseVerdict(p) {
   const l = lourdeur(p);
   if (!complet(p)) {
@@ -370,9 +381,18 @@ function carteProduit(p, { lieu = null, metres = null } = {}) {
     <span class="prod-corps">
       <span class="prod-nom">${echappe(p.nom)}</span>
       <span class="prod-meta">${bouts.join('')}</span>
-      <span class="prod-verdict">${phraseVerdict(p)}</span>
+      <span class="prod-verdict">${verdictCourt(p)}</span>
     </span>
     <span class="ajout" data-ajout="${p.id}" role="button" tabindex="0" aria-label="J'ai mangé ça">+</span>
+    <span class="prod-pied">
+      <span class="prod-chiffres">
+        <b class="n-kcal">${fmt(p.kcal)}</b> kcal
+        ${complet(p)
+          ? `<b class="n-prot">${fmt1(p.prot)} g</b> prot.`
+          : '<span class="n-vide">prot. non publiées</span>'}
+      </span>
+      <span class="prod-fiche">Fiche →</span>
+    </span>
   </button>`;
 }
 
@@ -1159,7 +1179,7 @@ function ouvrirFiche(p) {
       <div class="macro"><div class="macro-n">${p.lip !== null && p.lip !== undefined ? fmt1(p.lip) : '—'}</div><div class="macro-l">lipides</div></div>
     </div>
 
-    <p class="prod-verdict" style="margin-top:14px">${phraseVerdict(p)}</p>
+    <p class="prod-verdict" style="margin-top:14px">${verdictCourt(p)}</p>
 
     <h3>Allergènes</h3>
     ${al && al.length
@@ -1188,11 +1208,17 @@ function ouvrirFiche(p) {
       emporter. Il ne sait pas si celui-là a ce produit en rayon aujourd’hui : ça, c’est
       le rayon qui te le dira.</p>` : ''}` : ''}
 
-    <h3>D'où vient ce chiffre</h3>
-    ${p.niveau ? `<p class="note"><b>${p.niveau === 'fabricant'
-      ? 'Déposé par le fabricant' : 'Relevé sur l’étiquette'}</b> ·
-      ${PROVENANCE[p.niveau] || ''}</p>` : ''}
-    <p class="note">${echappe(s.document || '')}<br><i>${echappe(s.controle || '')}</i></p>
+    <div class="provenance">
+      <div class="provenance-tete">
+        <h3>D'où vient ce chiffre</h3>
+        <span class="badge ${s.niveau === 'officiel' ? 'badge-bon' : ''}">${
+          NIVEAUX[s.niveau] || s.niveau || ''}</span>
+      </div>
+      ${p.niveau ? `<p class="note"><b>${p.niveau === 'fabricant'
+        ? 'Déposé par le fabricant' : 'Relevé sur l’étiquette'}</b> ·
+        ${PROVENANCE[p.niveau] || ''}</p>` : ''}
+      <p class="note">${echappe(s.document || '')}<br><i>${echappe(s.controle || '')}</i></p>
+    </div>
 
     <button class="btn-primaire" data-ajout="${p.id}" type="button">J'ai mangé ça</button>
     <button class="btn-fantome" data-remplacer="${p.id}" type="button">Trouve-moi mieux</button>

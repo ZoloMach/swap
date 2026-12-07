@@ -220,10 +220,22 @@
 
 <!-- ─────────────── Barre d'onglets ─────────────── -->
 <nav class="onglets" id="onglets">
-  <button type="button" data-vue="autour"    class="onglet actif"><span class="onglet-ic">◉</span><span>Autour</span></button>
-  <button type="button" data-vue="remplacer" class="onglet"><span class="onglet-ic">⇄</span><span>Remplacer</span></button>
-  <button type="button" data-vue="produits"  class="onglet"><span class="onglet-ic">☰</span><span>Produits</span></button>
-  <button type="button" data-vue="moi"       class="onglet"><span class="onglet-ic">◍</span><span>Moi</span></button>
+  <button type="button" data-vue="autour" class="onglet actif">
+    <span class="onglet-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20.5 3.5 3.5 10.6l7.6 2.3 2.3 7.6 7.1-17Z"/></svg></span>
+    <span>Autour</span>
+  </button>
+  <button type="button" data-vue="remplacer" class="onglet">
+    <span class="onglet-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 9h13m-3.4-3.4L17 9l-3.4 3.4M20 15H7m3.4-3.4L7 15l3.4 3.4"/></svg></span>
+    <span>Remplacer</span>
+  </button>
+  <button type="button" data-vue="produits" class="onglet">
+    <span class="onglet-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="7" height="7" rx="2.2"/><rect x="13.5" y="3.5" width="7" height="7" rx="2.2"/><rect x="3.5" y="13.5" width="7" height="7" rx="2.2"/><rect x="13.5" y="13.5" width="7" height="7" rx="2.2"/></svg></span>
+    <span>Produits</span>
+  </button>
+  <button type="button" data-vue="moi" class="onglet">
+    <span class="onglet-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.6"/><path d="M4.9 20.3c0-3.7 3.2-5.9 7.1-5.9s7.1 2.2 7.1 5.9"/></svg></span>
+    <span>Moi</span>
+  </button>
 </nav>
 
 <!-- ─────────────── Feuille produit ─────────────── -->
