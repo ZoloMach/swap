@@ -14,7 +14,7 @@
    resteront servis depuis le cache.
 */
 
-const VERSION = 'swap-2026-12-07-1';
+const VERSION = 'swap-2026-12-07-3';
 const COQUILLE = `${VERSION}-coquille`;
 const TUILES = `${VERSION}-tuiles`;
 const MAX_TUILES = 400;
@@ -45,7 +45,9 @@ const FICHIERS = [
   './logos/exki.ico',
   './logos/fiveguys.svg',
   './logos/kfc.ico',
+  './logos/liife.png',
   './logos/mcdonalds.png',
+  './logos/miecaline.png',
   './logos/paul.png',
   './logos/pokawa.webp',
   './logos/pommedepain.svg',
@@ -60,7 +62,12 @@ self.addEventListener('install', (e) => {
     caches.open(COQUILLE)
       // addAll échoue en bloc si un seul fichier manque : on les prend un par un
       // pour qu'un oubli ne prive pas l'app de tout le reste.
-      .then((c) => Promise.all(FICHIERS.map((f) => c.add(f).catch(() => null))))
+      // cache: 'reload' : on veut les fichiers du serveur, pas la copie que le
+      // navigateur garde de la version précédente — sinon une nouvelle version
+      // peut s'installer avec les anciennes données.
+      .then((c) => Promise.all(FICHIERS.map(
+        (f) => c.add(new Request(f, { cache: 'reload' })).catch(() => null),
+      )))
       .then(() => self.skipWaiting()),
   );
 });

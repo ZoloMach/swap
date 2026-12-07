@@ -85,6 +85,22 @@ export const SOURCES = {
   "verifie_le": "2026-12-01",
   "controle": "énergie recoupée avec les macros (4-4-9). Pokawa ne publie pas le poids de la portion, mais il dit sur quoi il calcule : taille MED, base riz vinaigré avec mangue. Une autre base, une autre taille, et ces chiffres-là ne sont plus les bons"
  },
+ "liife": {
+  "enseigne": "Liife",
+  "niveau": "officiel",
+  "document": "Carte liife.fr/menu, calories et macros plat par plat, avec le prix",
+  "url": "https://liife.fr/menu/",
+  "verifie_le": "2026-12-01",
+  "controle": "la carte écrit Kcal, G, P, L, F : l'ordre est vérifié par le recoupement 4-4-9, et un plat qui n'y passe pas n'entre pas. Liife ne publie pas le poids de la portion. Un seul comptoir, rue des Petits Carreaux"
+ },
+ "miecaline": {
+  "enseigne": "La Mie Câline",
+  "niveau": "officiel",
+  "document": "Fiches produit lamiecaline.com : tableau pour 100 g, poids net et allergènes déclarés par le site",
+  "url": "https://www.lamiecaline.com/produits/",
+  "verifie_le": "2026-12-01",
+  "controle": "la portion est le tableau pour 100 g multiplié par le poids net publié, rien d'autre ; l'énergie doit s'accorder avec les macros (4-4-9) et la somme des macros ne peut pas peser plus que la portion. Une seule boutique à Paris, dans la gare de Lyon"
+ },
  "pret": {
   "enseigne": "Pret A Manger",
   "niveau": "officiel",
@@ -210,6 +226,16 @@ export const ENSEIGNES = {
   "nom": "PAUL",
   "couleur": "#1B3668",
   "logo": "logos/paul.png"
+ },
+ "liife": {
+  "nom": "Liife",
+  "couleur": "#1F8A70",
+  "logo": "logos/liife.png"
+ },
+ "miecaline": {
+  "nom": "La Mie Câline",
+  "couleur": "#E2001A",
+  "logo": "logos/miecaline.png"
  },
  "supermarche": {
   "nom": "Supermarché",
@@ -48909,6 +48935,118 @@ export const ADRESSES = {
    },
    "h_txt": "Mo-Sa 08:30-21:00; Su 08:30-12:30,13:00-20:00"
   }
+ ],
+ "liife": [
+  {
+   "nom": "Liife Montorgueil",
+   "adresse": "33 Rue Des Petits Carreaux",
+   "cp": "75002",
+   "ville": "Paris",
+   "lat": 48.867552,
+   "lng": 2.34725,
+   "horaires": "Mo-Fr 08:00-15:00; Sa,Su 10:00-16:00",
+   "h": {
+    "Mo": [
+     [
+      480,
+      900
+     ]
+    ],
+    "Tu": [
+     [
+      480,
+      900
+     ]
+    ],
+    "We": [
+     [
+      480,
+      900
+     ]
+    ],
+    "Th": [
+     [
+      480,
+      900
+     ]
+    ],
+    "Fr": [
+     [
+      480,
+      900
+     ]
+    ],
+    "Sa": [
+     [
+      600,
+      960
+     ]
+    ],
+    "Su": [
+     [
+      600,
+      960
+     ]
+    ]
+   },
+   "h_txt": "Mo-Fr 08:00-15:00; Sa,Su 10:00-16:00"
+  }
+ ],
+ "miecaline": [
+  {
+   "nom": "La Mie Câline Gare de Lyon",
+   "adresse": "Galerie Commerciale Metro Gare De Lyon",
+   "cp": "75012",
+   "ville": "Paris 12",
+   "lat": 48.844817,
+   "lng": 2.373162,
+   "horaires": "Mo-Sa 06:30-20:30; Su 07:30-20:00",
+   "h": {
+    "Mo": [
+     [
+      390,
+      1230
+     ]
+    ],
+    "Tu": [
+     [
+      390,
+      1230
+     ]
+    ],
+    "We": [
+     [
+      390,
+      1230
+     ]
+    ],
+    "Th": [
+     [
+      390,
+      1230
+     ]
+    ],
+    "Fr": [
+     [
+      390,
+      1230
+     ]
+    ],
+    "Sa": [
+     [
+      390,
+      1230
+     ]
+    ],
+    "Su": [
+     [
+      450,
+      1200
+     ]
+    ]
+   },
+   "h_txt": "Mo-Sa 06:30-20:30; Su 07:30-20:00"
+  }
  ]
 };
 
@@ -60084,6 +60222,269 @@ export const PRODUITS = [
   "lip": 0.1
  },
  {
+  "id": "liif-low-carb",
+  "enseigne": "liife",
+  "nom": "LOW CARB",
+  "categorie": "autre",
+  "poids_g": null,
+  "kcal": 197.0,
+  "prot": 23.0,
+  "gluc": 24.0,
+  "lip": 1.0,
+  "prix": 11.0
+ },
+ {
+  "id": "liif-green-iron",
+  "enseigne": "liife",
+  "nom": "GREEN IRON",
+  "categorie": "autre",
+  "poids_g": null,
+  "kcal": 268.0,
+  "prot": 27.0,
+  "gluc": 36.0,
+  "lip": 1.0,
+  "prix": 9.0
+ },
+ {
+  "id": "liif-chicken-waffle",
+  "enseigne": "liife",
+  "nom": "CHICKEN WAFFLE",
+  "categorie": "poulet",
+  "poids_g": null,
+  "kcal": 543.0,
+  "prot": 44.0,
+  "gluc": 34.0,
+  "lip": 25.0,
+  "prix": 15.0
+ },
+ {
+  "id": "liif-muscle-up",
+  "enseigne": "liife",
+  "nom": "MUSCLE UP",
+  "categorie": "autre",
+  "poids_g": null,
+  "kcal": 431.0,
+  "prot": 33.0,
+  "gluc": 26.0,
+  "lip": 21.0,
+  "prix": 9.0
+ },
+ {
+  "id": "liif-salade-hyper-proteinee",
+  "enseigne": "liife",
+  "nom": "SALADE HYPER PROTÉINÉE",
+  "categorie": "salade",
+  "poids_g": null,
+  "kcal": 745.0,
+  "prot": 57.0,
+  "gluc": 20.0,
+  "lip": 46.0,
+  "prix": 17.0
+ },
+ {
+  "id": "liif-badass",
+  "enseigne": "liife",
+  "nom": "BADASS",
+  "categorie": "autre",
+  "poids_g": null,
+  "kcal": 342.0,
+  "prot": 24.0,
+  "gluc": 42.0,
+  "lip": 5.0
+ },
+ {
+  "id": "liif-salmon-waffle",
+  "enseigne": "liife",
+  "nom": "SALMON WAFFLE",
+  "categorie": "autre",
+  "poids_g": null,
+  "kcal": 593.0,
+  "prot": 36.0,
+  "gluc": 35.0,
+  "lip": 35.0,
+  "prix": 15.0
+ },
+ {
+  "id": "liif-grilled-cheese-sandwich",
+  "enseigne": "liife",
+  "nom": "GRILLED CHEESE SANDWICH",
+  "categorie": "sandwich",
+  "poids_g": null,
+  "kcal": 778.0,
+  "prot": 44.0,
+  "gluc": 49.0,
+  "lip": 43.0,
+  "prix": 15.0
+ },
+ {
+  "id": "liif-scrambled-eggs-mouillettes",
+  "enseigne": "liife",
+  "nom": "SCRAMBLED EGGS \"MOUILLETTES\"",
+  "categorie": "autre",
+  "poids_g": null,
+  "kcal": 479.0,
+  "prot": 26.0,
+  "gluc": 25.0,
+  "lip": 32.0,
+  "prix": 10.0
+ },
+ {
+  "id": "liif-protein-peanut-butter-bowl",
+  "enseigne": "liife",
+  "nom": "PROTEIN PEANUT BUTTER BOWL",
+  "categorie": "bowl",
+  "poids_g": null,
+  "kcal": 608.0,
+  "prot": 30.0,
+  "gluc": 50.0,
+  "lip": 32.0,
+  "prix": 14.0
+ },
+ {
+  "id": "liif-huevos-rancheros",
+  "enseigne": "liife",
+  "nom": "HUEVOS RANCHEROS",
+  "categorie": "autre",
+  "poids_g": null,
+  "kcal": 573.0,
+  "prot": 27.0,
+  "gluc": 41.0,
+  "lip": 30.0,
+  "prix": 12.0
+ },
+ {
+  "id": "liif-turkish-eggs",
+  "enseigne": "liife",
+  "nom": "TURKISH EGGS",
+  "categorie": "autre",
+  "poids_g": null,
+  "kcal": 529.0,
+  "prot": 20.0,
+  "gluc": 17.0,
+  "lip": 38.0,
+  "prix": 14.0
+ },
+ {
+  "id": "liif-vegan-pancakes-proteines",
+  "enseigne": "liife",
+  "nom": "VEGAN PANCAKES PROTÉINÉS",
+  "categorie": "dessert",
+  "poids_g": null,
+  "kcal": 668.0,
+  "prot": 25.0,
+  "gluc": 97.0,
+  "lip": 20.0,
+  "prix": 15.0
+ },
+ {
+  "id": "liif-salad-bowl-bio-de-saison",
+  "enseigne": "liife",
+  "nom": "SALAD BOWL BIO DE SAISON",
+  "categorie": "salade",
+  "poids_g": null,
+  "kcal": 763.0,
+  "prot": 28.0,
+  "gluc": 60.0,
+  "lip": 42.0,
+  "prix": 13.0
+ },
+ {
+  "id": "liif-anti-mojito",
+  "enseigne": "liife",
+  "nom": "ANTI-MOJITO",
+  "categorie": "autre",
+  "poids_g": null,
+  "kcal": 140.0,
+  "prot": 4.0,
+  "gluc": 29.0,
+  "lip": 1.0,
+  "prix": 8.0
+ },
+ {
+  "id": "liif-avocado-toast",
+  "enseigne": "liife",
+  "nom": "AVOCADO TOAST",
+  "categorie": "sandwich",
+  "poids_g": null,
+  "kcal": 444.0,
+  "prot": 10.0,
+  "gluc": 40.0,
+  "lip": 25.0,
+  "prix": 14.0
+ },
+ {
+  "id": "liif-acai-bowl",
+  "enseigne": "liife",
+  "nom": "ACAÏ BOWL",
+  "categorie": "bowl",
+  "poids_g": null,
+  "kcal": 445.0,
+  "prot": 10.0,
+  "gluc": 51.0,
+  "lip": 23.0,
+  "prix": 13.0
+ },
+ {
+  "id": "liif-r-eve",
+  "enseigne": "liife",
+  "nom": "R.EVE",
+  "categorie": "autre",
+  "poids_g": null,
+  "kcal": 181.0,
+  "prot": 4.0,
+  "gluc": 36.0,
+  "lip": 1.0,
+  "prix": 10.0
+ },
+ {
+  "id": "liif-fluffy-pancakes",
+  "enseigne": "liife",
+  "nom": "FLUFFY PANCAKES",
+  "categorie": "dessert",
+  "poids_g": null,
+  "kcal": 603.0,
+  "prot": 12.0,
+  "gluc": 99.0,
+  "lip": 18.0,
+  "prix": 12.0
+ },
+ {
+  "id": "liif-basic-beach",
+  "enseigne": "liife",
+  "nom": "BASIC BEACH",
+  "categorie": "autre",
+  "poids_g": null,
+  "kcal": 175.0,
+  "prot": 3.0,
+  "gluc": 30.0,
+  "lip": 2.0,
+  "prix": 8.0
+ },
+ {
+  "id": "liif-bloody-berry",
+  "enseigne": "liife",
+  "nom": "BLOODY BERRY",
+  "categorie": "autre",
+  "poids_g": null,
+  "kcal": 209.0,
+  "prot": 2.0,
+  "gluc": 44.0,
+  "lip": 1.0,
+  "prix": 8.0
+ },
+ {
+  "id": "liif-verite-si-je-mangue",
+  "enseigne": "liife",
+  "nom": "VÉRITÉ SI JE MANGUE",
+  "categorie": "autre",
+  "poids_g": null,
+  "kcal": 255.0,
+  "prot": 2.0,
+  "gluc": 59.0,
+  "lip": 1.0,
+  "prix": 8.0
+ },
+ {
   "id": "mcdo-big-tasty-2-steaks-haches",
   "enseigne": "mcdonalds",
   "nom": "Big Tasty 2 steaks hachés",
@@ -60456,6 +60857,2313 @@ export const PRODUITS = [
   "page": 41
  },
  {
+  "id": "miec-club-sandwich-saumon",
+  "enseigne": "miecaline",
+  "nom": "CLUB SANDWICH SAUMON",
+  "categorie": "sandwich",
+  "poids_g": 485.0,
+  "kcal": 955.4,
+  "prot": 66.0,
+  "gluc": 23.8,
+  "lip": 65.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "poisson",
+   "sesame"
+  ]
+ },
+ {
+  "id": "miec-club-sandwich-jambon-camembert",
+  "enseigne": "miecaline",
+  "nom": "CLUB SANDWICH JAMBON CAMEMBERT",
+  "categorie": "sandwich",
+  "poids_g": 525.0,
+  "kcal": 1123.5,
+  "prot": 77.2,
+  "gluc": 10.0,
+  "lip": 85.6,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde"
+  ]
+ },
+ {
+  "id": "miec-cafe-noisette",
+  "enseigne": "miecaline",
+  "nom": "CAFE NOISETTE",
+  "categorie": "boisson",
+  "poids_g": 34.0,
+  "kcal": 144.8,
+  "prot": 9.7,
+  "gluc": 15.8,
+  "lip": 4.8,
+  "allergenes": [
+   "lait"
+  ]
+ },
+ {
+  "id": "miec-cafe-latte",
+  "enseigne": "miecaline",
+  "nom": "CAFE LATTE",
+  "categorie": "boisson",
+  "poids_g": 160.0,
+  "kcal": 681.6,
+  "prot": 45.6,
+  "gluc": 74.4,
+  "lip": 22.4,
+  "allergenes": [
+   "lait"
+  ]
+ },
+ {
+  "id": "miec-cappuccino-noisette-s",
+  "enseigne": "miecaline",
+  "nom": "CAPPUCCINO NOISETTE S",
+  "categorie": "boisson",
+  "poids_g": 139.0,
+  "kcal": 592.1,
+  "prot": 39.6,
+  "gluc": 64.6,
+  "lip": 19.5,
+  "allergenes": [
+   "lait"
+  ]
+ },
+ {
+  "id": "miec-salad-rsquo-chic-ave-cesar",
+  "enseigne": "miecaline",
+  "nom": "SALAD&rsquo; CHIC AVE CESAR",
+  "categorie": "salade",
+  "poids_g": 295.0,
+  "kcal": 413.0,
+  "prot": 24.2,
+  "gluc": 25.7,
+  "lip": 23.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "sesame"
+  ]
+ },
+ {
+  "id": "miec-sandwich-p-rsquo-tit-moelleux-jambon-emmental",
+  "enseigne": "miecaline",
+  "nom": "SANDWICH P&rsquo;TIT MOELLEUX JAMBON EMMENTAL",
+  "categorie": "sandwich",
+  "poids_g": 158.0,
+  "kcal": 382.4,
+  "prot": 22.1,
+  "gluc": 32.2,
+  "lip": 17.9,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "id": "miec-croque-poulet",
+  "enseigne": "miecaline",
+  "nom": "CROQUE POULET",
+  "categorie": "plat",
+  "poids_g": 198.0,
+  "kcal": 437.6,
+  "prot": 23.8,
+  "gluc": 43.6,
+  "lip": 18.2,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
+ },
+ {
+  "id": "miec-ptit-moelleux-pastrami-cheddar",
+  "enseigne": "miecaline",
+  "nom": "PTIT MOELLEUX PASTRAMI CHEDDAR",
+  "categorie": "sandwich",
+  "poids_g": 152.0,
+  "kcal": 342.0,
+  "prot": 18.2,
+  "gluc": 40.0,
+  "lip": 11.4,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "sulfites"
+  ]
+ },
+ {
+  "id": "miec-sandwich-malin-ciabatta-jambon-fromage",
+  "enseigne": "miecaline",
+  "nom": "SANDWICH MALIN CIABATTA JAMBON FROMAGE",
+  "categorie": "sandwich",
+  "poids_g": 239.0,
+  "kcal": 533.0,
+  "prot": 27.0,
+  "gluc": 75.5,
+  "lip": 12.7,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
+ },
+ {
+  "id": "miec-sandwich-extra-complet-jambon",
+  "enseigne": "miecaline",
+  "nom": "SANDWICH EXTRA COMPLET JAMBON",
+  "categorie": "sandwich",
+  "poids_g": 346.0,
+  "kcal": 664.3,
+  "prot": 33.6,
+  "gluc": 59.9,
+  "lip": 31.1,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "sulfites"
+  ]
+ },
+ {
+  "id": "miec-sandwich-p-rsquo-tit-creux-rosette-cornichons",
+  "enseigne": "miecaline",
+  "nom": "SANDWICH P&rsquo;TIT CREUX ROSETTE CORNICHONS",
+  "categorie": "sandwich",
+  "poids_g": 92.0,
+  "kcal": 237.4,
+  "prot": 11.9,
+  "gluc": 3.5,
+  "lip": 19.4,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "sulfites"
+  ]
+ },
+ {
+  "id": "miec-croque-monsieur",
+  "enseigne": "miecaline",
+  "nom": "CROQUE MONSIEUR",
+  "categorie": "plat",
+  "poids_g": 193.0,
+  "kcal": 432.3,
+  "prot": 21.2,
+  "gluc": 44.4,
+  "lip": 18.3,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
+ },
+ {
+  "id": "miec-sandwich-malin-jambon-emmental",
+  "enseigne": "miecaline",
+  "nom": "SANDWICH MALIN JAMBON EMMENTAL",
+  "categorie": "sandwich",
+  "poids_g": 254.0,
+  "kcal": 541.0,
+  "prot": 26.2,
+  "gluc": 70.9,
+  "lip": 16.3,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
+ },
+ {
+  "id": "miec-sandwich-extra-complet-poulet",
+  "enseigne": "miecaline",
+  "nom": "SANDWICH EXTRA COMPLET POULET",
+  "categorie": "sandwich",
+  "poids_g": 299.0,
+  "kcal": 580.1,
+  "prot": 27.8,
+  "gluc": 51.7,
+  "lip": 28.4,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "sulfites"
+  ]
+ },
+ {
+  "id": "miec-sandwich-extra-complet-thon",
+  "enseigne": "miecaline",
+  "nom": "SANDWICH EXTRA COMPLET THON",
+  "categorie": "sandwich",
+  "poids_g": 327.0,
+  "kcal": 565.7,
+  "prot": 27.1,
+  "gluc": 59.8,
+  "lip": 23.2,
+  "allergenes": [
+   "gluten",
+   "moutarde",
+   "oeuf",
+   "poisson",
+   "sulfites"
+  ]
+ },
+ {
+  "id": "miec-chocolat-s",
+  "enseigne": "miecaline",
+  "nom": "CHOCOLAT S",
+  "categorie": "boisson",
+  "poids_g": 75.0,
+  "kcal": 132.8,
+  "prot": 6.3,
+  "gluc": 21.7,
+  "lip": 2.0,
+  "allergenes": [
+   "lait"
+  ]
+ },
+ {
+  "id": "miec-calini-extra-steak-house",
+  "enseigne": "miecaline",
+  "nom": "CALINI EXTRA STEAK HOUSE",
+  "categorie": "plat",
+  "poids_g": 241.0,
+  "kcal": 650.7,
+  "prot": 30.4,
+  "gluc": 56.2,
+  "lip": 33.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ]
+ },
+ {
+  "id": "miec-sandwich-p-rsquo-tit-creux-camembert-roquette",
+  "enseigne": "miecaline",
+  "nom": "SANDWICH P&rsquo;TIT CREUX CAMEMBERT ROQUETTE",
+  "categorie": "sandwich",
+  "poids_g": 94.0,
+  "kcal": 281.1,
+  "prot": 13.1,
+  "gluc": 2.3,
+  "lip": 24.3,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
+ },
+ {
+  "id": "miec-sandwich-p-rsquo-tit-moelleux-saumon",
+  "enseigne": "miecaline",
+  "nom": "SANDWICH P&rsquo;TIT MOELLEUX SAUMON",
+  "categorie": "sandwich",
+  "poids_g": 148.0,
+  "kcal": 344.8,
+  "prot": 16.0,
+  "gluc": 35.2,
+  "lip": 15.1,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "poisson"
+  ]
+ },
+ {
+  "id": "miec-sandwich-moelleux-pastrami-cheddar",
+  "enseigne": "miecaline",
+  "nom": "SANDWICH MOELLEUX PASTRAMI CHEDDAR",
+  "categorie": "sandwich",
+  "poids_g": 180.0,
+  "kcal": 426.6,
+  "prot": 19.6,
+  "gluc": 59.8,
+  "lip": 11.3,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "sulfites"
+  ]
+ },
+ {
+  "id": "miec-sandwich-extra-serrano-tomme-de-brebis",
+  "enseigne": "miecaline",
+  "nom": "SANDWICH EXTRA SERRANO TOMME DE BREBIS",
+  "categorie": "sandwich",
+  "poids_g": 259.0,
+  "kcal": 650.1,
+  "prot": 29.3,
+  "gluc": 73.3,
+  "lip": 25.1,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
+ },
+ {
+  "id": "miec-ficelle-lardons-emmental",
+  "enseigne": "miecaline",
+  "nom": "FICELLE LARDONS EMMENTAL",
+  "categorie": "boulangerie",
+  "poids_g": 155.0,
+  "kcal": 434.0,
+  "prot": 19.5,
+  "gluc": 46.8,
+  "lip": 18.1,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
+ },
+ {
+  "id": "miec-calini-extra-fromager",
+  "enseigne": "miecaline",
+  "nom": "CALINI EXTRA FROMAGER",
+  "categorie": "plat",
+  "poids_g": 210.0,
+  "kcal": 539.7,
+  "prot": 23.9,
+  "gluc": 54.8,
+  "lip": 24.4,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
+ },
+ {
+  "id": "miec-croque-chevre",
+  "enseigne": "miecaline",
+  "nom": "CROQUE CHEVRE",
+  "categorie": "plat",
+  "poids_g": 180.0,
+  "kcal": 412.2,
+  "prot": 18.0,
+  "gluc": 43.2,
+  "lip": 18.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
+ },
+ {
+  "id": "miec-sandwich-malin-jambon",
+  "enseigne": "miecaline",
+  "nom": "SANDWICH MALIN JAMBON",
+  "categorie": "sandwich",
+  "poids_g": 230.0,
+  "kcal": 455.4,
+  "prot": 19.8,
+  "gluc": 70.6,
+  "lip": 9.4,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
+ },
+ {
+  "id": "miec-sandwich-malin-jambon-sec",
+  "enseigne": "miecaline",
+  "nom": "SANDWICH MALIN JAMBON SEC",
+  "categorie": "sandwich",
+  "poids_g": 218.0,
+  "kcal": 477.4,
+  "prot": 20.3,
+  "gluc": 70.6,
+  "lip": 11.8,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
+ },
+ {
+  "id": "miec-sandwich-malin-poulet-moutarde",
+  "enseigne": "miecaline",
+  "nom": "SANDWICH MALIN POULET MOUTARDE",
+  "categorie": "sandwich",
+  "poids_g": 205.0,
+  "kcal": 397.7,
+  "prot": 16.4,
+  "gluc": 52.1,
+  "lip": 12.7,
+  "allergenes": [
+   "gluten",
+   "moutarde",
+   "oeuf",
+   "sulfites"
+  ]
+ },
+ {
+  "id": "miec-pain-multigraines-bio",
+  "enseigne": "miecaline",
+  "nom": "PAIN MULTIGRAINES BIO",
+  "categorie": "boulangerie",
+  "poids_g": 370.0,
+  "kcal": 1076.7,
+  "prot": 44.0,
+  "gluc": 155.4,
+  "lip": 26.3,
+  "allergenes": [
+   "gluten",
+   "sesame",
+   "soja"
+  ]
+ },
+ {
+  "id": "miec-sandwich-malin-thon",
+  "enseigne": "miecaline",
+  "nom": "SANDWICH MALIN THON",
+  "categorie": "sandwich",
+  "poids_g": 253.0,
+  "kcal": 521.2,
+  "prot": 21.0,
+  "gluc": 70.1,
+  "lip": 16.4,
+  "allergenes": [
+   "gluten",
+   "moutarde",
+   "oeuf",
+   "poisson",
+   "sulfites"
+  ]
+ },
+ {
+  "id": "miec-sandwich-malin-ciabatta-poulet-curry",
+  "enseigne": "miecaline",
+  "nom": "SANDWICH MALIN CIABATTA POULET CURRY",
+  "categorie": "sandwich",
+  "poids_g": 209.0,
+  "kcal": 464.0,
+  "prot": 18.0,
+  "gluc": 61.7,
+  "lip": 15.3,
+  "allergenes": [
+   "gluten",
+   "moutarde",
+   "oeuf",
+   "soja"
+  ]
+ },
+ {
+  "id": "miec-sandwich-malin-rosette",
+  "enseigne": "miecaline",
+  "nom": "SANDWICH MALIN  ROSETTE",
+  "categorie": "sandwich",
+  "poids_g": 250.0,
+  "kcal": 537.5,
+  "prot": 20.2,
+  "gluc": 72.5,
+  "lip": 17.5,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "sulfites"
+  ]
+ },
+ {
+  "id": "miec-quiche-saumon-poireaux-nv",
+  "enseigne": "miecaline",
+  "nom": "QUICHE SAUMON POIREAUX NV",
+  "categorie": "plat",
+  "poids_g": 244.0,
+  "kcal": 505.1,
+  "prot": 18.8,
+  "gluc": 23.2,
+  "lip": 37.1,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "poisson"
+  ]
+ },
+ {
+  "id": "miec-pain-complet-bio",
+  "enseigne": "miecaline",
+  "nom": "PAIN COMPLET BIO",
+  "categorie": "boulangerie",
+  "poids_g": 380.0,
+  "kcal": 912.0,
+  "prot": 32.7,
+  "gluc": 172.5,
+  "lip": 4.9,
+  "allergenes": [
+   "gluten"
+  ]
+ },
+ {
+  "id": "miec-sandwich-extra-tomate-mozza",
+  "enseigne": "miecaline",
+  "nom": "SANDWICH EXTRA TOMATE MOZZA",
+  "categorie": "sandwich",
+  "poids_g": 324.0,
+  "kcal": 742.0,
+  "prot": 26.6,
+  "gluc": 74.2,
+  "lip": 36.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
+ },
+ {
+  "id": "miec-pain-epeautre-bio",
+  "enseigne": "miecaline",
+  "nom": "PAIN EPEAUTRE BIO",
+  "categorie": "boulangerie",
+  "poids_g": 330.0,
+  "kcal": 831.6,
+  "prot": 29.7,
+  "gluc": 162.4,
+  "lip": 4.3,
+  "allergenes": [
+   "gluten"
+  ]
+ },
+ {
+  "id": "miec-deli-croissant-pistaches",
+  "enseigne": "miecaline",
+  "nom": "DELI CROISSANT PISTACHES",
+  "categorie": "dessert",
+  "poids_g": 95.0,
+  "kcal": 564.3,
+  "prot": 20.1,
+  "gluc": 17.3,
+  "lip": 44.0,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
+ },
+ {
+  "id": "miec-la-mie-caline-graines",
+  "enseigne": "miecaline",
+  "nom": "LA MIE CALINE GRAINES",
+  "categorie": "boulangerie",
+  "poids_g": 240.0,
+  "kcal": 768.0,
+  "prot": 26.2,
+  "gluc": 139.4,
+  "lip": 9.1,
+  "allergenes": [
+   "gluten",
+   "soja"
+  ]
+ },
+ {
+  "id": "miec-pain-muesli",
+  "enseigne": "miecaline",
+  "nom": "PAIN MUESLI",
+  "categorie": "boulangerie",
+  "poids_g": 350.0,
+  "kcal": 966.0,
+  "prot": 32.2,
+  "gluc": 164.8,
+  "lip": 17.2,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "oeuf",
+   "sulfites"
+  ]
+ },
+ {
+  "id": "miec-salad-rsquo-chic-poke-te-vas",
+  "enseigne": "miecaline",
+  "nom": "SALAD&rsquo; CHIC POKE TE VAS",
+  "categorie": "salade",
+  "poids_g": 292.0,
+  "kcal": 525.6,
+  "prot": 17.2,
+  "gluc": 71.2,
+  "lip": 17.8,
+  "allergenes": [
+   "poisson",
+   "sesame",
+   "soja"
+  ]
+ },
+ {
+  "id": "miec-baguette-graines-de-lin",
+  "enseigne": "miecaline",
+  "nom": "BAGUETTE GRAINES DE LIN",
+  "categorie": "boulangerie",
+  "poids_g": 230.0,
+  "kcal": 618.7,
+  "prot": 20.2,
+  "gluc": 114.3,
+  "lip": 6.7,
+  "allergenes": [
+   "gluten"
+  ]
+ },
+ {
+  "id": "miec-mini-ptit-brioche",
+  "enseigne": "miecaline",
+  "nom": "MINI PTIT BRIOCHE",
+  "categorie": "petit-dejeuner",
+  "poids_g": 93.0,
+  "kcal": 373.9,
+  "prot": 12.2,
+  "gluc": 49.8,
+  "lip": 12.3,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "id": "miec-sandwich-extra-moelleux-poulet-curry-poivrons",
+  "enseigne": "miecaline",
+  "nom": "SANDWICH EXTRA MOELLEUX POULET CURRY POIVRONS",
+  "categorie": "sandwich",
+  "poids_g": 230.0,
+  "kcal": 538.2,
+  "prot": 17.5,
+  "gluc": 63.7,
+  "lip": 22.5,
+  "allergenes": [
+   "gluten",
+   "moutarde",
+   "oeuf"
+  ]
+ },
+ {
+  "id": "miec-pain-au-mais",
+  "enseigne": "miecaline",
+  "nom": "PAIN AU MAIS",
+  "categorie": "boulangerie",
+  "poids_g": 220.0,
+  "kcal": 602.8,
+  "prot": 19.6,
+  "gluc": 111.1,
+  "lip": 7.0,
+  "allergenes": [
+   "gluten"
+  ]
+ },
+ {
+  "id": "miec-pain-bles-anciens",
+  "enseigne": "miecaline",
+  "nom": "PAIN BLES ANCIENS",
+  "categorie": "boulangerie",
+  "poids_g": 420.0,
+  "kcal": 1054.2,
+  "prot": 34.0,
+  "gluc": 213.4,
+  "lip": 3.8,
+  "allergenes": [
+   "gluten"
+  ]
+ },
+ {
+  "id": "miec-pain-nordique",
+  "enseigne": "miecaline",
+  "nom": "PAIN NORDIQUE",
+  "categorie": "boulangerie",
+  "poids_g": 400.0,
+  "kcal": 1232.0,
+  "prot": 39.6,
+  "gluc": 172.0,
+  "lip": 36.8,
+  "allergenes": [
+   "gluten",
+   "sesame"
+  ]
+ },
+ {
+  "id": "miec-pain-le-gaulois",
+  "enseigne": "miecaline",
+  "nom": "PAIN LE GAULOIS",
+  "categorie": "boulangerie",
+  "poids_g": 400.0,
+  "kcal": 984.0,
+  "prot": 31.6,
+  "gluc": 202.0,
+  "lip": 3.2,
+  "allergenes": [
+   "gluten"
+  ]
+ },
+ {
+  "id": "miec-baguette-blanche",
+  "enseigne": "miecaline",
+  "nom": "BAGUETTE BLANCHE",
+  "categorie": "boulangerie",
+  "poids_g": 220.0,
+  "kcal": 605.0,
+  "prot": 19.4,
+  "gluc": 124.5,
+  "lip": 1.5,
+  "allergenes": [
+   "gluten"
+  ]
+ },
+ {
+  "id": "miec-p-rsquo-tit-brioche",
+  "enseigne": "miecaline",
+  "nom": "P&rsquo;TIT BRIOCHE",
+  "categorie": "dessert",
+  "poids_g": 95.0,
+  "kcal": 360.1,
+  "prot": 11.5,
+  "gluc": 48.9,
+  "lip": 11.5,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "id": "miec-baguette-la-veritable",
+  "enseigne": "miecaline",
+  "nom": "BAGUETTE LA VERITABLE",
+  "categorie": "boulangerie",
+  "poids_g": 250.0,
+  "kcal": 690.0,
+  "prot": 22.0,
+  "gluc": 141.2,
+  "lip": 2.5,
+  "allergenes": [
+   "gluten"
+  ]
+ },
+ {
+  "id": "miec-pain-chataigne-noix",
+  "enseigne": "miecaline",
+  "nom": "PAIN CHATAIGNE NOIX",
+  "categorie": "boulangerie",
+  "poids_g": 270.0,
+  "kcal": 896.4,
+  "prot": 28.4,
+  "gluc": 136.9,
+  "lip": 23.8,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten"
+  ]
+ },
+ {
+  "id": "miec-baguette-la-mie-caline",
+  "enseigne": "miecaline",
+  "nom": "BAGUETTE LA MIE CALINE",
+  "categorie": "boulangerie",
+  "poids_g": 260.0,
+  "kcal": 717.6,
+  "prot": 22.6,
+  "gluc": 147.7,
+  "lip": 2.3,
+  "allergenes": [
+   "gluten"
+  ]
+ },
+ {
+  "id": "miec-pain-boule",
+  "enseigne": "miecaline",
+  "nom": "PAIN BOULE",
+  "categorie": "boulangerie",
+  "poids_g": 400.0,
+  "kcal": 1044.0,
+  "prot": 32.8,
+  "gluc": 212.4,
+  "lip": 4.4,
+  "allergenes": [
+   "gluten"
+  ]
+ },
+ {
+  "id": "miec-petit-pain-boule",
+  "enseigne": "miecaline",
+  "nom": "PETIT PAIN BOULE",
+  "categorie": "boulangerie",
+  "poids_g": 200.0,
+  "kcal": 558.0,
+  "prot": 17.4,
+  "gluc": 113.6,
+  "lip": 2.4,
+  "allergenes": [
+   "gluten"
+  ]
+ },
+ {
+  "id": "miec-pain-bretzel",
+  "enseigne": "miecaline",
+  "nom": "PAIN BRETZEL",
+  "categorie": "boulangerie",
+  "poids_g": 90.0,
+  "kcal": 249.3,
+  "prot": 7.7,
+  "gluc": 45.0,
+  "lip": 3.3,
+  "allergenes": [
+   "gluten"
+  ]
+ },
+ {
+  "id": "miec-pain",
+  "enseigne": "miecaline",
+  "nom": "PAIN",
+  "categorie": "boulangerie",
+  "poids_g": 400.0,
+  "kcal": 1188.0,
+  "prot": 36.4,
+  "gluc": 242.0,
+  "lip": 5.2,
+  "allergenes": [
+   "gluten"
+  ]
+ },
+ {
+  "id": "miec-brioche-350-gr",
+  "enseigne": "miecaline",
+  "nom": "BRIOCHE 350 GR",
+  "categorie": "dessert",
+  "poids_g": 350.0,
+  "kcal": 1242.5,
+  "prot": 37.8,
+  "gluc": 170.5,
+  "lip": 39.9,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "id": "miec-pain-de-mie",
+  "enseigne": "miecaline",
+  "nom": "PAIN DE MIE",
+  "categorie": "boulangerie",
+  "poids_g": 260.0,
+  "kcal": 699.4,
+  "prot": 19.8,
+  "gluc": 127.4,
+  "lip": 10.7,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "id": "miec-eclair-caramel",
+  "enseigne": "miecaline",
+  "nom": "ECLAIR CARAMEL",
+  "categorie": "dessert",
+  "poids_g": 92.0,
+  "kcal": 364.3,
+  "prot": 10.3,
+  "gluc": 25.2,
+  "lip": 24.4,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
+ },
+ {
+  "id": "miec-galette-briochee-nature-6p",
+  "enseigne": "miecaline",
+  "nom": "GALETTE BRIOCHEE NATURE 6P",
+  "categorie": "dessert",
+  "poids_g": 475.0,
+  "kcal": 1572.2,
+  "prot": 44.2,
+  "gluc": 219.0,
+  "lip": 51.3,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "sulfites"
+  ]
+ },
+ {
+  "id": "miec-galette-briochee-nature-4p",
+  "enseigne": "miecaline",
+  "nom": "GALETTE BRIOCHEE NATURE 4P",
+  "categorie": "dessert",
+  "poids_g": 315.0,
+  "kcal": 1083.6,
+  "prot": 30.2,
+  "gluc": 150.9,
+  "lip": 35.3,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "sulfites"
+  ]
+ },
+ {
+  "id": "miec-pain-figues-raisins",
+  "enseigne": "miecaline",
+  "nom": "PAIN FIGUES RAISINS",
+  "categorie": "boulangerie",
+  "poids_g": 265.0,
+  "kcal": 805.6,
+  "prot": 22.3,
+  "gluc": 167.5,
+  "lip": 2.6,
+  "allergenes": [
+   "gluten"
+  ]
+ },
+ {
+  "id": "miec-eclair-cremeux-noisette",
+  "enseigne": "miecaline",
+  "nom": "ECLAIR CREMEUX NOISETTE",
+  "categorie": "dessert",
+  "poids_g": 96.0,
+  "kcal": 392.6,
+  "prot": 10.8,
+  "gluc": 27.0,
+  "lip": 26.6,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
+ },
+ {
+  "id": "miec-donut-white-038-berry",
+  "enseigne": "miecaline",
+  "nom": "DONUT WHITE &#038; BERRY",
+  "categorie": "dessert",
+  "poids_g": 61.0,
+  "kcal": 220.8,
+  "prot": 5.8,
+  "gluc": 18.3,
+  "lip": 13.4,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "soja"
+  ]
+ },
+ {
+  "id": "miec-donut-choconuts",
+  "enseigne": "miecaline",
+  "nom": "DONUT CHOCONUTS",
+  "categorie": "dessert",
+  "poids_g": 61.0,
+  "kcal": 220.8,
+  "prot": 5.8,
+  "gluc": 18.3,
+  "lip": 13.4,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "soja"
+  ]
+ },
+ {
+  "id": "miec-galette-briochee-chocolat-6p",
+  "enseigne": "miecaline",
+  "nom": "GALETTE BRIOCHEE CHOCOLAT 6P",
+  "categorie": "dessert",
+  "poids_g": 475.0,
+  "kcal": 1657.8,
+  "prot": 42.8,
+  "gluc": 225.6,
+  "lip": 57.9,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
+ },
+ {
+  "id": "miec-baguette-viennoise",
+  "enseigne": "miecaline",
+  "nom": "BAGUETTE VIENNOISE",
+  "categorie": "boulangerie",
+  "poids_g": 230.0,
+  "kcal": 655.5,
+  "prot": 16.6,
+  "gluc": 112.9,
+  "lip": 13.8,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
+ },
+ {
+  "id": "miec-donut",
+  "enseigne": "miecaline",
+  "nom": "DONUT",
+  "categorie": "dessert",
+  "poids_g": 1.0,
+  "kcal": 4.4,
+  "prot": 0.1,
+  "gluc": 0.5,
+  "lip": 0.3,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "soja"
+  ]
+ },
+ {
+  "id": "miec-cannele",
+  "enseigne": "miecaline",
+  "nom": "CANNELE",
+  "categorie": "dessert",
+  "poids_g": 50.0,
+  "kcal": 137.5,
+  "prot": 3.1,
+  "gluc": 23.0,
+  "lip": 3.6,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "id": "miec-pistolle",
+  "enseigne": "miecaline",
+  "nom": "PISTOLLE",
+  "categorie": "dessert",
+  "poids_g": 139.0,
+  "kcal": 453.1,
+  "prot": 9.9,
+  "gluc": 75.1,
+  "lip": 11.5,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "id": "miec-mini-croissant-beurre",
+  "enseigne": "miecaline",
+  "nom": "MINI CROISSANT BEURRE",
+  "categorie": "petit-dejeuner",
+  "poids_g": 28.0,
+  "kcal": 125.7,
+  "prot": 2.7,
+  "gluc": 13.4,
+  "lip": 6.6,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "id": "miec-croissant-beurre",
+  "enseigne": "miecaline",
+  "nom": "CROISSANT BEURRE",
+  "categorie": "dessert",
+  "poids_g": 72.0,
+  "kcal": 303.8,
+  "prot": 6.4,
+  "gluc": 32.5,
+  "lip": 16.1,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "id": "miec-biscuit-aperitif",
+  "enseigne": "miecaline",
+  "nom": "BISCUIT APERITIF",
+  "categorie": "autre",
+  "poids_g": 19.0,
+  "kcal": 57.4,
+  "prot": 1.2,
+  "gluc": 4.1,
+  "lip": 4.0,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "poisson"
+  ]
+ },
+ {
+  "id": "miec-gateau-basque",
+  "enseigne": "miecaline",
+  "nom": "GATEAU BASQUE",
+  "categorie": "dessert",
+  "poids_g": 176.0,
+  "kcal": 554.4,
+  "prot": 11.3,
+  "gluc": 67.2,
+  "lip": 26.0,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "id": "miec-croissant-aux-amandes",
+  "enseigne": "miecaline",
+  "nom": "CROISSANT AUX AMANDES",
+  "categorie": "dessert",
+  "poids_g": 126.0,
+  "kcal": 507.8,
+  "prot": 10.1,
+  "gluc": 51.2,
+  "lip": 28.2,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "id": "miec-maxi-pain-au-chocolat",
+  "enseigne": "miecaline",
+  "nom": "MAXI PAIN AU CHOCOLAT",
+  "categorie": "dessert",
+  "poids_g": 144.0,
+  "kcal": 617.8,
+  "prot": 12.1,
+  "gluc": 64.8,
+  "lip": 33.4,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
+ },
+ {
+  "id": "miec-pain-au-chocolat",
+  "enseigne": "miecaline",
+  "nom": "PAIN AU CHOCOLAT",
+  "categorie": "dessert",
+  "poids_g": 87.0,
+  "kcal": 403.7,
+  "prot": 7.8,
+  "gluc": 42.5,
+  "lip": 21.8,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
+ },
+ {
+  "id": "miec-cinnamon-roll",
+  "enseigne": "miecaline",
+  "nom": "CINNAMON ROLL",
+  "categorie": "dessert",
+  "poids_g": 110.0,
+  "kcal": 466.4,
+  "prot": 9.0,
+  "gluc": 56.4,
+  "lip": 22.2,
+  "allergenes": [
+   "arachide",
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
+ },
+ {
+  "id": "miec-mini-pain-choc",
+  "enseigne": "miecaline",
+  "nom": "MINI PAIN CHOC",
+  "categorie": "autre",
+  "poids_g": 27.0,
+  "kcal": 119.3,
+  "prot": 2.3,
+  "gluc": 12.3,
+  "lip": 6.6,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
+ },
+ {
+  "id": "miec-mini-pistolle",
+  "enseigne": "miecaline",
+  "nom": "MINI PISTOLLE",
+  "categorie": "autre",
+  "poids_g": 36.0,
+  "kcal": 126.4,
+  "prot": 2.4,
+  "gluc": 22.5,
+  "lip": 2.7,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "id": "miec-beignet-pomme",
+  "enseigne": "miecaline",
+  "nom": "BEIGNET POMME",
+  "categorie": "dessert",
+  "poids_g": 142.0,
+  "kcal": 451.6,
+  "prot": 8.5,
+  "gluc": 54.2,
+  "lip": 21.6,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "id": "miec-p-rsquo-tit-viennois-choconoisettes",
+  "enseigne": "miecaline",
+  "nom": "P&rsquo;TIT VIENNOIS CHOCONOISETTES",
+  "categorie": "dessert",
+  "poids_g": 81.0,
+  "kcal": 281.9,
+  "prot": 5.3,
+  "gluc": 37.3,
+  "lip": 11.9,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ]
+ },
+ {
+  "id": "miec-crookiz",
+  "enseigne": "miecaline",
+  "nom": "CROOKIZ",
+  "categorie": "dessert",
+  "poids_g": 209.0,
+  "kcal": 865.3,
+  "prot": 15.9,
+  "gluc": 112.2,
+  "lip": 38.0,
+  "allergenes": [
+   "arachide",
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
+ },
+ {
+  "id": "miec-beignet-framboise",
+  "enseigne": "miecaline",
+  "nom": "BEIGNET FRAMBOISE",
+  "categorie": "dessert",
+  "poids_g": 142.0,
+  "kcal": 472.9,
+  "prot": 8.5,
+  "gluc": 59.8,
+  "lip": 21.4,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "id": "miec-mini-pain-raisin",
+  "enseigne": "miecaline",
+  "nom": "MINI PAIN RAISIN",
+  "categorie": "autre",
+  "poids_g": 32.0,
+  "kcal": 135.0,
+  "prot": 2.4,
+  "gluc": 15.4,
+  "lip": 6.9,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "id": "miec-pain-aux-raisins",
+  "enseigne": "miecaline",
+  "nom": "PAIN AUX RAISINS",
+  "categorie": "dessert",
+  "poids_g": 147.0,
+  "kcal": 623.3,
+  "prot": 10.7,
+  "gluc": 73.9,
+  "lip": 30.7,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "id": "miec-mini-cookiz-chocolat-blanc",
+  "enseigne": "miecaline",
+  "nom": "MINI COOKIZ CHOCOLAT BLANC",
+  "categorie": "dessert",
+  "poids_g": 17.0,
+  "kcal": 70.9,
+  "prot": 1.2,
+  "gluc": 11.7,
+  "lip": 2.1,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
+ },
+ {
+  "id": "miec-beignet-chocolat-noisette",
+  "enseigne": "miecaline",
+  "nom": "BEIGNET CHOCOLAT NOISETTE",
+  "categorie": "dessert",
+  "poids_g": 142.0,
+  "kcal": 600.7,
+  "prot": 9.7,
+  "gluc": 68.3,
+  "lip": 31.2,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
+ },
+ {
+  "id": "miec-master-cookiz-framboise",
+  "enseigne": "miecaline",
+  "nom": "MASTER COOKIZ FRAMBOISE",
+  "categorie": "dessert",
+  "poids_g": 117.0,
+  "kcal": 498.4,
+  "prot": 8.0,
+  "gluc": 65.1,
+  "lip": 22.0,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
+ },
+ {
+  "id": "miec-flan-vanille-6-parts",
+  "enseigne": "miecaline",
+  "nom": "FLAN VANILLE 6 PARTS",
+  "categorie": "dessert",
+  "poids_g": 1250.0,
+  "kcal": 2325.0,
+  "prot": 36.2,
+  "gluc": 261.2,
+  "lip": 126.2,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "id": "miec-mini-cookiz-pepites",
+  "enseigne": "miecaline",
+  "nom": "MINI COOKIZ PEPITES",
+  "categorie": "autre",
+  "poids_g": 17.0,
+  "kcal": 77.2,
+  "prot": 1.2,
+  "gluc": 11.8,
+  "lip": 2.7,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
+ },
+ {
+  "id": "miec-super-cookiz-chocolat-blanc",
+  "enseigne": "miecaline",
+  "nom": "SUPER COOKIZ CHOCOLAT BLANC",
+  "categorie": "dessert",
+  "poids_g": 152.0,
+  "kcal": 643.0,
+  "prot": 9.9,
+  "gluc": 107.8,
+  "lip": 18.5,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
+ },
+ {
+  "id": "miec-super-cookiz-pop-corn",
+  "enseigne": "miecaline",
+  "nom": "SUPER COOKIZ POP CORN",
+  "categorie": "dessert",
+  "poids_g": 137.0,
+  "kcal": 583.6,
+  "prot": 8.9,
+  "gluc": 97.4,
+  "lip": 17.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "id": "miec-flan-vanille-1p",
+  "enseigne": "miecaline",
+  "nom": "FLAN VANILLE 1P",
+  "categorie": "dessert",
+  "poids_g": 209.0,
+  "kcal": 480.7,
+  "prot": 7.3,
+  "gluc": 50.0,
+  "lip": 27.6,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "id": "miec-master-cookiz-tout-choc",
+  "enseigne": "miecaline",
+  "nom": "MASTER COOKIZ TOUT CHOC",
+  "categorie": "dessert",
+  "poids_g": 132.0,
+  "kcal": 624.4,
+  "prot": 9.4,
+  "gluc": 62.8,
+  "lip": 35.9,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
+ },
+ {
+  "id": "miec-cookiz-pepites",
+  "enseigne": "miecaline",
+  "nom": "COOKIZ PEPITES",
+  "categorie": "dessert",
+  "poids_g": 61.0,
+  "kcal": 259.9,
+  "prot": 3.9,
+  "gluc": 40.3,
+  "lip": 8.9,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
+ },
+ {
+  "id": "miec-cookiz-mi-cuit-chocolat-noisette",
+  "enseigne": "miecaline",
+  "nom": "COOKIZ MI- CUIT CHOCOLAT NOISETTE",
+  "categorie": "dessert",
+  "poids_g": 110.0,
+  "kcal": 493.9,
+  "prot": 7.4,
+  "gluc": 76.6,
+  "lip": 17.1,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
+ },
+ {
+  "id": "miec-super-cookiz",
+  "enseigne": "miecaline",
+  "nom": "SUPER COOKIZ",
+  "categorie": "dessert",
+  "poids_g": 142.0,
+  "kcal": 617.7,
+  "prot": 9.2,
+  "gluc": 95.7,
+  "lip": 21.2,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
+ },
+ {
+  "id": "miec-original-cookiz-2-choc",
+  "enseigne": "miecaline",
+  "nom": "ORIGINAL COOKIZ 2 CHOC",
+  "categorie": "dessert",
+  "poids_g": 61.0,
+  "kcal": 256.8,
+  "prot": 3.8,
+  "gluc": 39.3,
+  "lip": 9.0,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
+ },
+ {
+  "id": "miec-cookiz-mi-cuit-cremeux-noisette",
+  "enseigne": "miecaline",
+  "nom": "COOKIZ MI-CUIT CREMEUX NOISETTE",
+  "categorie": "dessert",
+  "poids_g": 120.0,
+  "kcal": 556.8,
+  "prot": 8.2,
+  "gluc": 82.4,
+  "lip": 21.0,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
+ },
+ {
+  "id": "miec-coeur-cheesecake-cookiz-2p-finition-standard",
+  "enseigne": "miecaline",
+  "nom": "COEUR CHEESECAKE COOKIZ 2P FINITION STANDARD",
+  "categorie": "dessert",
+  "poids_g": 402.0,
+  "kcal": 1583.9,
+  "prot": 23.3,
+  "gluc": 229.5,
+  "lip": 61.9,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja",
+   "sulfites"
+  ]
+ },
+ {
+  "id": "miec-super-cookiz-3-chocolats",
+  "enseigne": "miecaline",
+  "nom": "SUPER COOKIZ 3 CHOCOLATS",
+  "categorie": "dessert",
+  "poids_g": 142.0,
+  "kcal": 626.2,
+  "prot": 9.2,
+  "gluc": 99.4,
+  "lip": 20.6,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
+ },
+ {
+  "id": "miec-tarte-feuilletee-aux-pommes",
+  "enseigne": "miecaline",
+  "nom": "TARTE FEUILLETEE AUX POMMES",
+  "categorie": "dessert",
+  "poids_g": 886.0,
+  "kcal": 1949.2,
+  "prot": 28.4,
+  "gluc": 239.2,
+  "lip": 94.8,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
+ },
+ {
+  "id": "miec-master-cookiz-choc-noir-pecan",
+  "enseigne": "miecaline",
+  "nom": "MASTER COOKIZ CHOC NOIR PECAN",
+  "categorie": "dessert",
+  "poids_g": 117.0,
+  "kcal": 556.9,
+  "prot": 8.1,
+  "gluc": 56.4,
+  "lip": 32.1,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "id": "miec-galette-frangipane-8p",
+  "enseigne": "miecaline",
+  "nom": "GALETTE FRANGIPANE 8P",
+  "categorie": "dessert",
+  "poids_g": 900.0,
+  "kcal": 4149.0,
+  "prot": 60.3,
+  "gluc": 265.5,
+  "lip": 310.5,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "id": "miec-galette-frangipane-4p",
+  "enseigne": "miecaline",
+  "nom": "GALETTE FRANGIPANE 4P",
+  "categorie": "dessert",
+  "poids_g": 470.0,
+  "kcal": 1941.1,
+  "prot": 28.2,
+  "gluc": 126.0,
+  "lip": 144.3,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "id": "miec-galette-frangipane-6p",
+  "enseigne": "miecaline",
+  "nom": "GALETTE FRANGIPANE 6P",
+  "categorie": "dessert",
+  "poids_g": 662.0,
+  "kcal": 3058.4,
+  "prot": 44.4,
+  "gluc": 194.6,
+  "lip": 229.1,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "id": "miec-galette-frangipane-individuelle",
+  "enseigne": "miecaline",
+  "nom": "GALETTE FRANGIPANE INDIVIDUELLE",
+  "categorie": "dessert",
+  "poids_g": 134.0,
+  "kcal": 612.4,
+  "prot": 8.8,
+  "gluc": 38.3,
+  "lip": 46.2,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "id": "miec-tartelette-citron-meringuee",
+  "enseigne": "miecaline",
+  "nom": "TARTELETTE CITRON MERINGUEE",
+  "categorie": "dessert",
+  "poids_g": 115.0,
+  "kcal": 414.0,
+  "prot": 5.9,
+  "gluc": 53.8,
+  "lip": 19.1,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "sulfites"
+  ]
+ },
+ {
+  "id": "miec-tarte-citron-meringuee",
+  "enseigne": "miecaline",
+  "nom": "TARTE CITRON MERINGUEE",
+  "categorie": "dessert",
+  "poids_g": 902.0,
+  "kcal": 3184.1,
+  "prot": 45.1,
+  "gluc": 396.0,
+  "lip": 155.1,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
+ },
+ {
+  "id": "miec-bulle-panacotta-fruits-rouges",
+  "enseigne": "miecaline",
+  "nom": "BULLE PANACOTTA FRUITS ROUGES",
+  "categorie": "dessert",
+  "poids_g": 180.0,
+  "kcal": 336.6,
+  "prot": 4.7,
+  "gluc": 27.9,
+  "lip": 22.5,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "sulfites"
+  ]
+ },
+ {
+  "id": "miec-muffin-pistache",
+  "enseigne": "miecaline",
+  "nom": "MUFFIN PISTACHE",
+  "categorie": "dessert",
+  "poids_g": 125.0,
+  "kcal": 540.0,
+  "prot": 7.5,
+  "gluc": 54.2,
+  "lip": 32.1,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
+ },
+ {
+  "id": "miec-flan-caramel-au-beurre-sale-6p",
+  "enseigne": "miecaline",
+  "nom": "FLAN CARAMEL AU BEURRE SALE 6P",
+  "categorie": "dessert",
+  "poids_g": 1280.0,
+  "kcal": 3507.2,
+  "prot": 48.6,
+  "gluc": 366.1,
+  "lip": 203.5,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
+ },
+ {
+  "id": "miec-bulle-panacotta-fruits-exotiques",
+  "enseigne": "miecaline",
+  "nom": "BULLE PANACOTTA FRUITS EXOTIQUES",
+  "categorie": "dessert",
+  "poids_g": 180.0,
+  "kcal": 347.4,
+  "prot": 4.7,
+  "gluc": 31.1,
+  "lip": 22.5,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "sulfites"
+  ]
+ },
+ {
+  "id": "miec-tartelette-chocolat",
+  "enseigne": "miecaline",
+  "nom": "TARTELETTE CHOCOLAT",
+  "categorie": "dessert",
+  "poids_g": 123.0,
+  "kcal": 515.4,
+  "prot": 6.9,
+  "gluc": 41.1,
+  "lip": 35.3,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja",
+   "sulfites"
+  ]
+ },
+ {
+  "id": "miec-galette-poire-chocolat-6p",
+  "enseigne": "miecaline",
+  "nom": "GALETTE POIRE CHOCOLAT 6P",
+  "categorie": "dessert",
+  "poids_g": 697.0,
+  "kcal": 2725.3,
+  "prot": 36.2,
+  "gluc": 195.2,
+  "lip": 195.9,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
+ },
+ {
+  "id": "miec-tartelette-citron",
+  "enseigne": "miecaline",
+  "nom": "TARTELETTE CITRON",
+  "categorie": "dessert",
+  "poids_g": 100.0,
+  "kcal": 362.0,
+  "prot": 4.8,
+  "gluc": 47.0,
+  "lip": 16.8,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "sulfites"
+  ]
+ },
+ {
+  "id": "miec-galette-chocaline-6p",
+  "enseigne": "miecaline",
+  "nom": "GALETTE CHOCALINE 6P",
+  "categorie": "dessert",
+  "poids_g": 654.0,
+  "kcal": 2491.7,
+  "prot": 32.7,
+  "gluc": 199.5,
+  "lip": 170.7,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
+ },
+ {
+  "id": "miec-cookiz-caramel-chocolat",
+  "enseigne": "miecaline",
+  "nom": "COOKIZ CARAMEL CHOCOLAT",
+  "categorie": "dessert",
+  "poids_g": 61.0,
+  "kcal": 259.2,
+  "prot": 3.4,
+  "gluc": 41.2,
+  "lip": 8.6,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
+ },
+ {
+  "id": "miec-galette-chocaline-individuelle",
+  "enseigne": "miecaline",
+  "nom": "GALETTE CHOCALINE INDIVIDUELLE",
+  "categorie": "dessert",
+  "poids_g": 126.0,
+  "kcal": 543.1,
+  "prot": 7.1,
+  "gluc": 41.5,
+  "lip": 38.1,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
+ },
+ {
+  "id": "miec-master-cookiz-au-daim",
+  "enseigne": "miecaline",
+  "nom": "MASTER COOKIZ AU DAIM",
+  "categorie": "dessert",
+  "poids_g": 117.0,
+  "kcal": 552.2,
+  "prot": 7.1,
+  "gluc": 69.3,
+  "lip": 26.9,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
+ },
+ {
+  "id": "miec-muffin-cremeux-noisette",
+  "enseigne": "miecaline",
+  "nom": "MUFFIN CREMEUX NOISETTE",
+  "categorie": "dessert",
+  "poids_g": 138.0,
+  "kcal": 654.1,
+  "prot": 8.4,
+  "gluc": 58.4,
+  "lip": 42.5,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
+ },
+ {
+  "id": "miec-tartelette-fraise",
+  "enseigne": "miecaline",
+  "nom": "TARTELETTE FRAISE",
+  "categorie": "dessert",
+  "poids_g": 120.0,
+  "kcal": 290.4,
+  "prot": 3.7,
+  "gluc": 31.9,
+  "lip": 16.1,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "id": "miec-flan-caramel-au-beurre-sale-1p",
+  "enseigne": "miecaline",
+  "nom": "FLAN CARAMEL AU BEURRE SALE 1P",
+  "categorie": "dessert",
+  "poids_g": 219.0,
+  "kcal": 643.9,
+  "prot": 8.1,
+  "gluc": 84.8,
+  "lip": 30.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
+ },
+ {
+  "id": "miec-muffin-coeur-choconoisette",
+  "enseigne": "miecaline",
+  "nom": "MUFFIN COEUR CHOCONOISETTE",
+  "categorie": "dessert",
+  "poids_g": 134.0,
+  "kcal": 615.1,
+  "prot": 7.2,
+  "gluc": 55.7,
+  "lip": 39.7,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "id": "miec-galette-framboise-6p",
+  "enseigne": "miecaline",
+  "nom": "GALETTE FRAMBOISE 6P",
+  "categorie": "dessert",
+  "poids_g": 662.0,
+  "kcal": 2118.4,
+  "prot": 23.8,
+  "gluc": 182.7,
+  "lip": 139.7,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "id": "miec-brownie",
+  "enseigne": "miecaline",
+  "nom": "BROWNIE",
+  "categorie": "dessert",
+  "poids_g": 99.0,
+  "kcal": 427.7,
+  "prot": 4.8,
+  "gluc": 50.2,
+  "lip": 22.4,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
+ },
+ {
+  "id": "miec-chausson-aux-pommes",
+  "enseigne": "miecaline",
+  "nom": "CHAUSSON AUX POMMES",
+  "categorie": "dessert",
+  "poids_g": 150.0,
+  "kcal": 517.5,
+  "prot": 5.7,
+  "gluc": 42.5,
+  "lip": 35.4,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "id": "miec-rocher-vanille-caramel-1p",
+  "enseigne": "miecaline",
+  "nom": "ROCHER VANILLE CARAMEL 1P",
+  "categorie": "dessert",
+  "poids_g": 100.0,
+  "kcal": 376.0,
+  "prot": 4.0,
+  "gluc": 32.4,
+  "lip": 25.5,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja",
+   "sulfites"
+  ]
+ },
+ {
+  "id": "miec-galette-pommes-4p",
+  "enseigne": "miecaline",
+  "nom": "GALETTE POMMES 4P",
+  "categorie": "dessert",
+  "poids_g": 520.0,
+  "kcal": 1632.8,
+  "prot": 17.2,
+  "gluc": 127.9,
+  "lip": 114.9,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "id": "miec-bulle-cheesecake-framboise",
+  "enseigne": "miecaline",
+  "nom": "BULLE CHEESECAKE FRAMBOISE",
+  "categorie": "dessert",
+  "poids_g": 120.0,
+  "kcal": 237.6,
+  "prot": 2.5,
+  "gluc": 18.5,
+  "lip": 16.9,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "sulfites"
+  ]
+ },
+ {
+  "id": "miec-galette-pommes-6p",
+  "enseigne": "miecaline",
+  "nom": "GALETTE POMMES 6P",
+  "categorie": "dessert",
+  "poids_g": 760.0,
+  "kcal": 2401.6,
+  "prot": 25.1,
+  "gluc": 187.7,
+  "lip": 169.5,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "id": "miec-cheesecake-speculoos-6-8-parts",
+  "enseigne": "miecaline",
+  "nom": "CHEESECAKE SPECULOOS 6/8 PARTS",
+  "categorie": "dessert",
+  "poids_g": 675.0,
+  "kcal": 2490.8,
+  "prot": 24.3,
+  "gluc": 170.1,
+  "lip": 189.7,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "soja",
+   "sulfites"
+  ]
+ },
+ {
+  "id": "miec-cheesecake-speculoos-ind",
+  "enseigne": "miecaline",
+  "nom": "CHEESECAKE SPECULOOS IND",
+  "categorie": "dessert",
+  "poids_g": 62.0,
+  "kcal": 225.7,
+  "prot": 2.2,
+  "gluc": 15.9,
+  "lip": 17.1,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "soja",
+   "sulfites"
+  ]
+ },
+ {
+  "id": "miec-bulle-chocolat-caramel",
+  "enseigne": "miecaline",
+  "nom": "BULLE CHOCOLAT CARAMEL",
+  "categorie": "dessert",
+  "poids_g": 124.0,
+  "kcal": 441.4,
+  "prot": 4.0,
+  "gluc": 33.1,
+  "lip": 32.1,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
+ },
+ {
+  "id": "miec-eclair-chocolat",
+  "enseigne": "miecaline",
+  "nom": "ECLAIR CHOCOLAT",
+  "categorie": "dessert",
+  "poids_g": 92.0,
+  "kcal": 249.3,
+  "prot": 2.2,
+  "gluc": 32.5,
+  "lip": 11.8,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
+ },
+ {
+  "id": "miec-eclair-cafe",
+  "enseigne": "miecaline",
+  "nom": "ECLAIR CAFE",
+  "categorie": "dessert",
+  "poids_g": 90.0,
+  "kcal": 179.1,
+  "prot": 1.4,
+  "gluc": 30.1,
+  "lip": 5.9,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "id": "miec-bulle-banoffee",
+  "enseigne": "miecaline",
+  "nom": "BULLE BANOFFEE",
+  "categorie": "dessert",
+  "poids_g": 123.0,
+  "kcal": 360.4,
+  "prot": 2.7,
+  "gluc": 30.4,
+  "lip": 25.1,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "sulfites"
+  ]
+ },
+ {
+  "id": "miec-buche-divine-chocolat-praline",
+  "enseigne": "miecaline",
+  "nom": "BUCHE DIVINE CHOCOLAT PRALINE",
+  "categorie": "dessert",
+  "poids_g": 626.0,
+  "kcal": 3167.6,
+  "prot": 21.3,
+  "gluc": 200.9,
+  "lip": 251.7,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
+ },
+ {
+  "id": "miec-latte-caramel-cookiz",
+  "enseigne": "miecaline",
+  "nom": "LATTE CARAMEL COOKIZ",
+  "categorie": "boisson",
+  "poids_g": 99.0,
+  "kcal": 342.5,
+  "prot": 2.2,
+  "gluc": 20.8,
+  "lip": 27.8,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "id": "miec-eclair-vanille",
+  "enseigne": "miecaline",
+  "nom": "ECLAIR VANILLE",
+  "categorie": "dessert",
+  "poids_g": 91.0,
+  "kcal": 173.8,
+  "prot": 1.0,
+  "gluc": 28.6,
+  "lip": 6.2,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
   "id": "paul-la-salade-au-thon",
   "enseigne": "paul",
   "nom": "La salade au thon",
@@ -60557,22 +63265,6 @@ export const PRODUITS = [
    "lait"
   ],
   "maison": true
- },
- {
-  "id": "paul-le-sandwich-foccacia-jambon-cru-mozza",
-  "enseigne": "paul",
-  "nom": "Le sandwich foccacia jambon cru mozza",
-  "categorie": "sandwich",
-  "poids_g": 218.0,
-  "kcal": 140.2,
-  "prot": 9.9,
-  "gluc": 3.5,
-  "lip": 9.4,
-  "allergenes": [
-   "gluten",
-   "lait",
-   "sulfites"
-  ]
  },
  {
   "id": "paul-la-salade-paul",
@@ -61674,25 +64366,6 @@ export const PRODUITS = [
    "oeuf",
    "soja"
   ]
- },
- {
-  "id": "paul-le-plateau-de-mini-wraps",
-  "enseigne": "paul",
-  "nom": "Le plateau de mini wraps",
-  "categorie": "sandwich",
-  "poids_g": 364.0,
-  "kcal": 31.2,
-  "prot": 1.2,
-  "gluc": 2.7,
-  "lip": 1.7,
-  "allergenes": [
-   "gluten",
-   "lait",
-   "moutarde",
-   "poisson"
-  ],
-  "maison": true,
-  "prix": 24.5
  },
  {
   "id": "paul-le-paulisson-chevre",

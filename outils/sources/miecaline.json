@@ -1,0 +1,2183 @@
+[
+ {
+  "nom": "MINI PISTOLLE",
+  "poids_g": 36.0,
+  "kcal": 126.4,
+  "prot": 2.4,
+  "gluc": 22.5,
+  "lip": 2.7,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "cat": "Traiteur &amp; Réception",
+  "url": "https://www.lamiecaline.com/produits/mini-pistolle/"
+ },
+ {
+  "nom": "MINI PTIT BRIOCHE",
+  "poids_g": 93.0,
+  "kcal": 373.9,
+  "prot": 12.2,
+  "gluc": 49.8,
+  "lip": 12.3,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "cat": "Traiteur &amp; Réception",
+  "url": "https://www.lamiecaline.com/produits/mini-ptit-brioche/"
+ },
+ {
+  "nom": "SANDWICH P&rsquo;TIT CREUX CAMEMBERT ROQUETTE",
+  "poids_g": 94.0,
+  "kcal": 281.1,
+  "prot": 13.1,
+  "gluc": 2.3,
+  "lip": 24.3,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ],
+  "cat": "Nos sandwichs",
+  "url": "https://www.lamiecaline.com/produits/sandwich-ptit-creux-camembert-roquette/"
+ },
+ {
+  "nom": "SANDWICH EXTRA COMPLET THON",
+  "poids_g": 327.0,
+  "kcal": 565.7,
+  "prot": 27.1,
+  "gluc": 59.8,
+  "lip": 23.2,
+  "allergenes": [
+   "gluten",
+   "moutarde",
+   "oeuf",
+   "poisson",
+   "sulfites"
+  ],
+  "cat": "Nos sandwichs",
+  "url": "https://www.lamiecaline.com/produits/sandwich-extra-complet-thon/"
+ },
+ {
+  "nom": "SANDWICH EXTRA COMPLET POULET",
+  "poids_g": 299.0,
+  "kcal": 580.1,
+  "prot": 27.8,
+  "gluc": 51.7,
+  "lip": 28.4,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "sulfites"
+  ],
+  "cat": "Nos sandwichs",
+  "url": "https://www.lamiecaline.com/produits/sandwich-extra-complet-poulet/"
+ },
+ {
+  "nom": "SANDWICH EXTRA COMPLET JAMBON",
+  "poids_g": 346.0,
+  "kcal": 664.3,
+  "prot": 33.6,
+  "gluc": 59.9,
+  "lip": 31.1,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "sulfites"
+  ],
+  "cat": "Nos sandwichs",
+  "url": "https://www.lamiecaline.com/produits/sandwich-extra-complet-jambon/"
+ },
+ {
+  "nom": "SANDWICH MALIN CIABATTA POULET CURRY",
+  "poids_g": 209.0,
+  "kcal": 464.0,
+  "prot": 18.0,
+  "gluc": 61.7,
+  "lip": 15.3,
+  "allergenes": [
+   "gluten",
+   "moutarde",
+   "oeuf",
+   "soja"
+  ],
+  "cat": "Nos sandwichs",
+  "url": "https://www.lamiecaline.com/produits/sandwich-malin-ciabatta-poulet-curry/"
+ },
+ {
+  "nom": "SANDWICH MALIN CIABATTA JAMBON FROMAGE",
+  "poids_g": 239.0,
+  "kcal": 533.0,
+  "prot": 27.0,
+  "gluc": 75.5,
+  "lip": 12.7,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ],
+  "cat": "Nos sandwichs",
+  "url": "https://www.lamiecaline.com/produits/sandwich-malin-ciabatta-jambon-fromage/"
+ },
+ {
+  "nom": "SANDWICH MALIN POULET MOUTARDE",
+  "poids_g": 205.0,
+  "kcal": 397.7,
+  "prot": 16.4,
+  "gluc": 52.1,
+  "lip": 12.7,
+  "allergenes": [
+   "gluten",
+   "moutarde",
+   "oeuf",
+   "sulfites"
+  ],
+  "cat": "Nos sandwichs",
+  "url": "https://www.lamiecaline.com/produits/sandwich-malin-poulet-moutarde/"
+ },
+ {
+  "nom": "GALETTE BRIOCHEE NATURE 4P",
+  "poids_g": 315.0,
+  "kcal": 1083.6,
+  "prot": 30.2,
+  "gluc": 150.9,
+  "lip": 35.3,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "sulfites"
+  ],
+  "cat": "Nos douceurs",
+  "url": "https://www.lamiecaline.com/produits/galette-briochee-nature-4p/"
+ },
+ {
+  "nom": "GALETTE BRIOCHEE CHOCOLAT 6P",
+  "poids_g": 475.0,
+  "kcal": 1657.8,
+  "prot": 42.8,
+  "gluc": 225.6,
+  "lip": 57.9,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ],
+  "cat": "Nos douceurs",
+  "url": "https://www.lamiecaline.com/produits/galette-briochee-chocolat-6p/"
+ },
+ {
+  "nom": "GALETTE BRIOCHEE NATURE 6P",
+  "poids_g": 475.0,
+  "kcal": 1572.2,
+  "prot": 44.2,
+  "gluc": 219.0,
+  "lip": 51.3,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "sulfites"
+  ],
+  "cat": "Nos douceurs",
+  "url": "https://www.lamiecaline.com/produits/galette-briochee-nature-6p/"
+ },
+ {
+  "nom": "GALETTE FRAMBOISE 6P",
+  "poids_g": 662.0,
+  "kcal": 2118.4,
+  "prot": 23.8,
+  "gluc": 182.7,
+  "lip": 139.7,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "cat": "Nos douceurs",
+  "url": "https://www.lamiecaline.com/produits/galette-framboise-6p/"
+ },
+ {
+  "nom": "CROQUE CHEVRE",
+  "poids_g": 180.0,
+  "kcal": 412.2,
+  "prot": 18.0,
+  "gluc": 43.2,
+  "lip": 18.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ],
+  "cat": "Nos plats chauds",
+  "url": "https://www.lamiecaline.com/produits/croque-chevre/"
+ },
+ {
+  "nom": "CROQUE POULET",
+  "poids_g": 198.0,
+  "kcal": 437.6,
+  "prot": 23.8,
+  "gluc": 43.6,
+  "lip": 18.2,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ],
+  "cat": "Nos plats chauds",
+  "url": "https://www.lamiecaline.com/produits/croque-poulet/"
+ },
+ {
+  "nom": "COOKIZ CARAMEL CHOCOLAT",
+  "poids_g": 61.0,
+  "kcal": 259.2,
+  "prot": 3.4,
+  "gluc": 41.2,
+  "lip": 8.6,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ],
+  "cat": "Nos douceurs",
+  "url": "https://www.lamiecaline.com/produits/cookiz-caramel-chocolat/"
+ },
+ {
+  "nom": "SANDWICH MALIN JAMBON EMMENTAL",
+  "poids_g": 254.0,
+  "kcal": 541.0,
+  "prot": 26.2,
+  "gluc": 70.9,
+  "lip": 16.3,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ],
+  "cat": "Nos sandwichs",
+  "url": "https://www.lamiecaline.com/produits/sandwich-malin-jambon-emmental/"
+ },
+ {
+  "nom": "SANDWICH MALIN JAMBON",
+  "poids_g": 230.0,
+  "kcal": 455.4,
+  "prot": 19.8,
+  "gluc": 70.6,
+  "lip": 9.4,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ],
+  "cat": "Nos sandwichs",
+  "url": "https://www.lamiecaline.com/produits/sandwich-malin-jambon/"
+ },
+ {
+  "nom": "SUPER COOKIZ",
+  "poids_g": 142.0,
+  "kcal": 617.7,
+  "prot": 9.2,
+  "gluc": 95.7,
+  "lip": 21.2,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ],
+  "cat": "Nos douceurs",
+  "url": "https://www.lamiecaline.com/produits/super-cookiz/"
+ },
+ {
+  "nom": "CROQUE MONSIEUR",
+  "poids_g": 193.0,
+  "kcal": 432.3,
+  "prot": 21.2,
+  "gluc": 44.4,
+  "lip": 18.3,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ],
+  "cat": "Nos plats chauds",
+  "url": "https://www.lamiecaline.com/produits/croque-monsieur/"
+ },
+ {
+  "nom": "GALETTE CHOCALINE INDIVIDUELLE",
+  "poids_g": 126.0,
+  "kcal": 543.1,
+  "prot": 7.1,
+  "gluc": 41.5,
+  "lip": 38.1,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ],
+  "cat": "Nos douceurs",
+  "url": "https://www.lamiecaline.com/produits/galette-chocaline-individuelle/"
+ },
+ {
+  "nom": "P&rsquo;TIT BRIOCHE",
+  "poids_g": 95.0,
+  "kcal": 360.1,
+  "prot": 11.5,
+  "gluc": 48.9,
+  "lip": 11.5,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "cat": "Nos douceurs",
+  "url": "https://www.lamiecaline.com/produits/ptit-brioche/"
+ },
+ {
+  "nom": "GATEAU BASQUE",
+  "poids_g": 176.0,
+  "kcal": 554.4,
+  "prot": 11.3,
+  "gluc": 67.2,
+  "lip": 26.0,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "cat": "Nos douceurs",
+  "url": "https://www.lamiecaline.com/produits/gateau-basque/"
+ },
+ {
+  "nom": "MINI COOKIZ PEPITES",
+  "poids_g": 17.0,
+  "kcal": 77.2,
+  "prot": 1.2,
+  "gluc": 11.8,
+  "lip": 2.7,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ],
+  "cat": "Traiteur &amp; Réception",
+  "url": "https://www.lamiecaline.com/produits/mini-cookiz-pepites/"
+ },
+ {
+  "nom": "PTIT MOELLEUX PASTRAMI CHEDDAR",
+  "poids_g": 152.0,
+  "kcal": 342.0,
+  "prot": 18.2,
+  "gluc": 40.0,
+  "lip": 11.4,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "sulfites"
+  ],
+  "cat": "Nos sandwichs",
+  "url": "https://www.lamiecaline.com/produits/ptit-moelleux-pastrami-cheddar/"
+ },
+ {
+  "nom": "SANDWICH MOELLEUX PASTRAMI CHEDDAR",
+  "poids_g": 180.0,
+  "kcal": 426.6,
+  "prot": 19.6,
+  "gluc": 59.8,
+  "lip": 11.3,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "sulfites"
+  ],
+  "cat": "Nos sandwichs",
+  "url": "https://www.lamiecaline.com/produits/sandwich-moelleux-pastrami-cheddar/"
+ },
+ {
+  "nom": "CLUB SANDWICH SAUMON",
+  "poids_g": 485.0,
+  "kcal": 955.4,
+  "prot": 66.0,
+  "gluc": 23.8,
+  "lip": 65.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "poisson",
+   "sesame"
+  ],
+  "cat": "Nos sandwichs",
+  "url": "https://www.lamiecaline.com/produits/club-sandwich-saumon/"
+ },
+ {
+  "nom": "BULLE PANACOTTA FRUITS EXOTIQUES",
+  "poids_g": 180.0,
+  "kcal": 347.4,
+  "prot": 4.7,
+  "gluc": 31.1,
+  "lip": 22.5,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "sulfites"
+  ],
+  "cat": "Nos douceurs",
+  "url": "https://www.lamiecaline.com/produits/bulle-panacotta-fruits-exotiques/"
+ },
+ {
+  "nom": "MUFFIN PISTACHE",
+  "poids_g": 125.0,
+  "kcal": 540.0,
+  "prot": 7.5,
+  "gluc": 54.2,
+  "lip": 32.1,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ],
+  "cat": "Nos douceurs",
+  "url": "https://www.lamiecaline.com/produits/muffin-pistache/"
+ },
+ {
+  "nom": "TARTELETTE CHOCOLAT",
+  "poids_g": 123.0,
+  "kcal": 515.4,
+  "prot": 6.9,
+  "gluc": 41.1,
+  "lip": 35.3,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja",
+   "sulfites"
+  ],
+  "cat": "Nos douceurs",
+  "url": "https://www.lamiecaline.com/produits/tartelette-chocolat/"
+ },
+ {
+  "nom": "ECLAIR CARAMEL",
+  "poids_g": 92.0,
+  "kcal": 364.3,
+  "prot": 10.3,
+  "gluc": 25.2,
+  "lip": 24.4,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ],
+  "cat": "Nos douceurs",
+  "url": "https://www.lamiecaline.com/produits/eclair-caramel/"
+ },
+ {
+  "nom": "ECLAIR CREMEUX NOISETTE",
+  "poids_g": 96.0,
+  "kcal": 392.6,
+  "prot": 10.8,
+  "gluc": 27.0,
+  "lip": 26.6,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ],
+  "cat": "Nos douceurs",
+  "url": "https://www.lamiecaline.com/produits/eclair-cremeux-noisette/"
+ },
+ {
+  "nom": "FLAN CARAMEL AU BEURRE SALE 1P",
+  "poids_g": 219.0,
+  "kcal": 643.9,
+  "prot": 8.1,
+  "gluc": 84.8,
+  "lip": 30.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ],
+  "cat": "Nos douceurs",
+  "url": "https://www.lamiecaline.com/produits/flan-caramel-au-beurre-sale-1p-2/"
+ },
+ {
+  "nom": "FLAN CARAMEL AU BEURRE SALE 6P",
+  "poids_g": 1280.0,
+  "kcal": 3507.2,
+  "prot": 48.6,
+  "gluc": 366.1,
+  "lip": 203.5,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ],
+  "cat": "Nos douceurs",
+  "url": "https://www.lamiecaline.com/produits/flan-caramel-au-beurre-sale-6p/"
+ },
+ {
+  "nom": "TARTELETTE FRAISE",
+  "poids_g": 120.0,
+  "kcal": 290.4,
+  "prot": 3.7,
+  "gluc": 31.9,
+  "lip": 16.1,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "cat": "Nos douceurs",
+  "url": "https://www.lamiecaline.com/produits/tartelette-fraise/"
+ },
+ {
+  "nom": "TARTELETTE CITRON",
+  "poids_g": 100.0,
+  "kcal": 362.0,
+  "prot": 4.8,
+  "gluc": 47.0,
+  "lip": 16.8,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "sulfites"
+  ],
+  "cat": "Nos douceurs",
+  "url": "https://www.lamiecaline.com/produits/tartelette-citron-2/"
+ },
+ {
+  "nom": "CLUB SANDWICH JAMBON CAMEMBERT",
+  "poids_g": 525.0,
+  "kcal": 1123.5,
+  "prot": 77.2,
+  "gluc": 10.0,
+  "lip": 85.6,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde"
+  ],
+  "cat": "Nos sandwichs",
+  "url": "https://www.lamiecaline.com/produits/club-sandwich-jambon-camembert/"
+ },
+ {
+  "nom": "EXTRA SANDWICH MME LOIK JAMBON",
+  "poids_g": 355.0,
+  "kcal": 276.9,
+  "prot": 26.6,
+  "gluc": 5.7,
+  "lip": 16.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "sesame"
+  ],
+  "cat": "Nos sandwichs",
+  "url": "https://www.lamiecaline.com/produits/extra-sandwich-mme-loik-jambon/"
+ },
+ {
+  "nom": "MASTER COOKIZ TOUT CHOC",
+  "poids_g": 132.0,
+  "kcal": 624.4,
+  "prot": 9.4,
+  "gluc": 62.8,
+  "lip": 35.9,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ],
+  "cat": "Nos douceurs",
+  "url": "https://www.lamiecaline.com/produits/master-cookiz-tout-choc/"
+ },
+ {
+  "nom": "COOKIZ MI-CUIT CREMEUX NOISETTE",
+  "poids_g": 120.0,
+  "kcal": 556.8,
+  "prot": 8.2,
+  "gluc": 82.4,
+  "lip": 21.0,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ],
+  "cat": "Nos douceurs",
+  "url": "https://www.lamiecaline.com/produits/cookiz-mi-cuit-cremeux-noisette/"
+ },
+ {
+  "nom": "MASTER COOKIZ FRAMBOISE",
+  "poids_g": 117.0,
+  "kcal": 498.4,
+  "prot": 8.0,
+  "gluc": 65.1,
+  "lip": 22.0,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ],
+  "cat": "Nos douceurs",
+  "url": "https://www.lamiecaline.com/produits/master-cookiz-framboise/"
+ },
+ {
+  "nom": "MASTER COOKIZ CHOC NOIR PECAN",
+  "poids_g": 117.0,
+  "kcal": 556.9,
+  "prot": 8.1,
+  "gluc": 56.4,
+  "lip": 32.1,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "cat": "Nos douceurs",
+  "url": "https://www.lamiecaline.com/produits/master-cookiz-choc-noir-pecan/"
+ },
+ {
+  "nom": "MASTER COOKIZ AU DAIM",
+  "poids_g": 117.0,
+  "kcal": 552.2,
+  "prot": 7.1,
+  "gluc": 69.3,
+  "lip": 26.9,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ],
+  "cat": "Nos douceurs",
+  "url": "https://www.lamiecaline.com/produits/master-cookiz-au-daim/"
+ },
+ {
+  "nom": "PAIN EPEAUTRE BIO",
+  "poids_g": 330.0,
+  "kcal": 831.6,
+  "prot": 29.7,
+  "gluc": 162.4,
+  "lip": 4.3,
+  "allergenes": [
+   "gluten"
+  ],
+  "cat": "Nos pains",
+  "url": "https://www.lamiecaline.com/produits/pain-epeautre-bio-2/"
+ },
+ {
+  "nom": "COOKIZ MI- CUIT CHOCOLAT NOISETTE",
+  "poids_g": 110.0,
+  "kcal": 493.9,
+  "prot": 7.4,
+  "gluc": 76.6,
+  "lip": 17.1,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ],
+  "cat": "Nos douceurs",
+  "url": "https://www.lamiecaline.com/produits/cookiz-mi-cuit-chocolat-noisette/"
+ },
+ {
+  "nom": "P&rsquo;TIT VIENNOIS CHOCONOISETTES",
+  "poids_g": 81.0,
+  "kcal": 281.9,
+  "prot": 5.3,
+  "gluc": 37.3,
+  "lip": 11.9,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
+  "cat": "Nos douceurs",
+  "url": "https://www.lamiecaline.com/produits/ptit-viennois-choconoisettes/"
+ },
+ {
+  "nom": "QUICHE SAUMON POIREAUX NV",
+  "poids_g": 244.0,
+  "kcal": 505.1,
+  "prot": 18.8,
+  "gluc": 23.2,
+  "lip": 37.1,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "poisson"
+  ],
+  "cat": "Nos plats chauds",
+  "url": "https://www.lamiecaline.com/produits/quiche-saumon-poireaux-nv/"
+ },
+ {
+  "nom": "TARTELETTE CITRON MERINGUEE",
+  "poids_g": 115.0,
+  "kcal": 414.0,
+  "prot": 5.9,
+  "gluc": 53.8,
+  "lip": 19.1,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "sulfites"
+  ],
+  "cat": "Nos douceurs",
+  "url": "https://www.lamiecaline.com/produits/tartelette-citron-meringuee-2/"
+ },
+ {
+  "nom": "BULLE PANACOTTA FRUITS ROUGES",
+  "poids_g": 180.0,
+  "kcal": 336.6,
+  "prot": 4.7,
+  "gluc": 27.9,
+  "lip": 22.5,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "sulfites"
+  ],
+  "cat": "Nos douceurs",
+  "url": "https://www.lamiecaline.com/produits/bulle-panacotta-fruits-rouges/"
+ },
+ {
+  "nom": "MUFFIN CREMEUX NOISETTE",
+  "poids_g": 138.0,
+  "kcal": 654.1,
+  "prot": 8.4,
+  "gluc": 58.4,
+  "lip": 42.5,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ],
+  "cat": "Nos douceurs",
+  "url": "https://www.lamiecaline.com/produits/muffin-cremeux-noisette/"
+ },
+ {
+  "nom": "DELI CROISSANT PISTACHES",
+  "poids_g": 95.0,
+  "kcal": 564.3,
+  "prot": 20.1,
+  "gluc": 17.3,
+  "lip": 44.0,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ],
+  "cat": "Nos douceurs",
+  "url": "https://www.lamiecaline.com/produits/deli-croissant-pistaches/"
+ },
+ {
+  "nom": "ORIGINAL COOKIZ 2 CHOC",
+  "poids_g": 61.0,
+  "kcal": 256.8,
+  "prot": 3.8,
+  "gluc": 39.3,
+  "lip": 9.0,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ],
+  "cat": "Nos douceurs",
+  "url": "https://www.lamiecaline.com/produits/original-cookiz-2-choc/"
+ },
+ {
+  "nom": "BISCUIT APERITIF",
+  "poids_g": 19.0,
+  "kcal": 57.4,
+  "prot": 1.2,
+  "gluc": 4.1,
+  "lip": 4.0,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "poisson"
+  ],
+  "cat": "Traiteur &amp; Réception",
+  "url": "https://www.lamiecaline.com/produits/biscuit-aperitif/"
+ },
+ {
+  "nom": "CALINI EXTRA STEAK HOUSE",
+  "poids_g": 241.0,
+  "kcal": 650.7,
+  "prot": 30.4,
+  "gluc": 56.2,
+  "lip": 33.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
+  "cat": "Nos plats chauds",
+  "url": "https://www.lamiecaline.com/produits/calini-extra-steak-house/"
+ },
+ {
+  "nom": "CALINI EXTRA FROMAGER",
+  "poids_g": 210.0,
+  "kcal": 539.7,
+  "prot": 23.9,
+  "gluc": 54.8,
+  "lip": 24.4,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ],
+  "cat": "Nos plats chauds",
+  "url": "https://www.lamiecaline.com/produits/calini-extra-fromager/"
+ },
+ {
+  "nom": "DONUT WHITE &#038; BERRY",
+  "poids_g": 61.0,
+  "kcal": 220.8,
+  "prot": 5.8,
+  "gluc": 18.3,
+  "lip": 13.4,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "soja"
+  ],
+  "cat": "Nos douceurs",
+  "url": "https://www.lamiecaline.com/produits/donut-white-berry/"
+ },
+ {
+  "nom": "GALETTE POIRE CHOCOLAT 6P",
+  "poids_g": 697.0,
+  "kcal": 2725.3,
+  "prot": 36.2,
+  "gluc": 195.2,
+  "lip": 195.9,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ],
+  "cat": "Nos douceurs",
+  "url": "https://www.lamiecaline.com/produits/galette-poire-chocolat-6p/"
+ },
+ {
+  "nom": "DONUT CHOCONUTS",
+  "poids_g": 61.0,
+  "kcal": 220.8,
+  "prot": 5.8,
+  "gluc": 18.3,
+  "lip": 13.4,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "soja"
+  ],
+  "cat": "Nos douceurs",
+  "url": "https://www.lamiecaline.com/produits/donut-choconuts/"
+ },
+ {
+  "nom": "SUPER COOKIZ POP CORN",
+  "poids_g": 137.0,
+  "kcal": 583.6,
+  "prot": 8.9,
+  "gluc": 97.4,
+  "lip": 17.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "cat": "Nos douceurs",
+  "url": "https://www.lamiecaline.com/produits/super-cookiz-pop-corn/"
+ },
+ {
+  "nom": "BULLE CHOCOLAT CARAMEL",
+  "poids_g": 124.0,
+  "kcal": 441.4,
+  "prot": 4.0,
+  "gluc": 33.1,
+  "lip": 32.1,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ],
+  "cat": "Nos douceurs",
+  "url": "https://www.lamiecaline.com/produits/bulle-chocolat-caramel/"
+ },
+ {
+  "nom": "CROOKIZ",
+  "poids_g": 209.0,
+  "kcal": 865.3,
+  "prot": 15.9,
+  "gluc": 112.2,
+  "lip": 38.0,
+  "allergenes": [
+   "arachide",
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ],
+  "cat": "Nos douceurs",
+  "url": "https://www.lamiecaline.com/produits/crookiz/"
+ },
+ {
+  "nom": "PAIN MUESLI",
+  "poids_g": 350.0,
+  "kcal": 966.0,
+  "prot": 32.2,
+  "gluc": 164.8,
+  "lip": 17.2,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "oeuf",
+   "sulfites"
+  ],
+  "cat": "Nos pains",
+  "url": "https://www.lamiecaline.com/produits/pain-muesli-2/"
+ },
+ {
+  "nom": "ROCHER VANILLE CARAMEL 1P",
+  "poids_g": 100.0,
+  "kcal": 376.0,
+  "prot": 4.0,
+  "gluc": 32.4,
+  "lip": 25.5,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja",
+   "sulfites"
+  ],
+  "cat": "Nos douceurs",
+  "url": "https://www.lamiecaline.com/produits/rocher-vanille-caramel-1p/"
+ },
+ {
+  "nom": "BULLE CHEESECAKE FRAMBOISE",
+  "poids_g": 120.0,
+  "kcal": 237.6,
+  "prot": 2.5,
+  "gluc": 18.5,
+  "lip": 16.9,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "sulfites"
+  ],
+  "cat": "Nos douceurs",
+  "url": "https://www.lamiecaline.com/produits/bulle-cheesecake-framboise/"
+ },
+ {
+  "nom": "PAIN BLES ANCIENS",
+  "poids_g": 420.0,
+  "kcal": 1054.2,
+  "prot": 34.0,
+  "gluc": 213.4,
+  "lip": 3.8,
+  "allergenes": [
+   "gluten"
+  ],
+  "cat": "Nos pains",
+  "url": "https://www.lamiecaline.com/produits/pain-bles-anciens/"
+ },
+ {
+  "nom": "LA MIE CALINE GRAINES",
+  "poids_g": 240.0,
+  "kcal": 768.0,
+  "prot": 26.2,
+  "gluc": 139.4,
+  "lip": 9.1,
+  "allergenes": [
+   "gluten",
+   "soja"
+  ],
+  "cat": "Nos pains",
+  "url": "https://www.lamiecaline.com/produits/la-mie-caline-graines/"
+ },
+ {
+  "nom": "PAIN DE MIE",
+  "poids_g": 260.0,
+  "kcal": 699.4,
+  "prot": 19.8,
+  "gluc": 127.4,
+  "lip": 10.7,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "cat": "Nos pains",
+  "url": "https://www.lamiecaline.com/produits/pain-de-mie/"
+ },
+ {
+  "nom": "CINNAMON ROLL",
+  "poids_g": 110.0,
+  "kcal": 466.4,
+  "prot": 9.0,
+  "gluc": 56.4,
+  "lip": 22.2,
+  "allergenes": [
+   "arachide",
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ],
+  "cat": "Nos douceurs",
+  "url": "https://www.lamiecaline.com/produits/cinnamon-roll/"
+ },
+ {
+  "nom": "MINI PAIN RAISIN",
+  "poids_g": 32.0,
+  "kcal": 135.0,
+  "prot": 2.4,
+  "gluc": 15.4,
+  "lip": 6.9,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "cat": "Traiteur &amp; Réception",
+  "url": "https://www.lamiecaline.com/produits/mini-pain-raisin/"
+ },
+ {
+  "nom": "SANDWICH P&rsquo;TIT CREUX ROSETTE CORNICHONS",
+  "poids_g": 92.0,
+  "kcal": 237.4,
+  "prot": 11.9,
+  "gluc": 3.5,
+  "lip": 19.4,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "sulfites"
+  ],
+  "cat": "Nos sandwichs",
+  "url": "https://www.lamiecaline.com/produits/sandwich-ptit-creux-rosette-cornichons/"
+ },
+ {
+  "nom": "SANDWICH EXTRA SERRANO TOMME DE BREBIS",
+  "poids_g": 259.0,
+  "kcal": 650.1,
+  "prot": 29.3,
+  "gluc": 73.3,
+  "lip": 25.1,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ],
+  "cat": "Nos sandwichs",
+  "url": "https://www.lamiecaline.com/produits/sandwich-extra-serrano-tomme-de-brebis/"
+ },
+ {
+  "nom": "PAIN AU MAIS",
+  "poids_g": 220.0,
+  "kcal": 602.8,
+  "prot": 19.6,
+  "gluc": 111.1,
+  "lip": 7.0,
+  "allergenes": [
+   "gluten"
+  ],
+  "cat": "Nos pains",
+  "url": "https://www.lamiecaline.com/produits/pain-au-mais/"
+ },
+ {
+  "nom": "FLAN VANILLE 1P",
+  "poids_g": 209.0,
+  "kcal": 480.7,
+  "prot": 7.3,
+  "gluc": 50.0,
+  "lip": 27.6,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "cat": "Nos douceurs",
+  "url": "https://www.lamiecaline.com/produits/flan-vanille-1p/"
+ },
+ {
+  "nom": "CHOCOLAT S",
+  "poids_g": 75.0,
+  "kcal": 132.8,
+  "prot": 6.3,
+  "gluc": 21.7,
+  "lip": 2.0,
+  "allergenes": [
+   "lait"
+  ],
+  "cat": "Nos boissons",
+  "url": "https://www.lamiecaline.com/produits/chocolat-s/"
+ },
+ {
+  "nom": "CAPPUCCINO NOISETTE S",
+  "poids_g": 139.0,
+  "kcal": 592.1,
+  "prot": 39.6,
+  "gluc": 64.6,
+  "lip": 19.5,
+  "allergenes": [
+   "lait"
+  ],
+  "cat": "Nos boissons",
+  "url": "https://www.lamiecaline.com/produits/cappuccino-noisette-s/"
+ },
+ {
+  "nom": "CAFE NOISETTE",
+  "poids_g": 34.0,
+  "kcal": 144.8,
+  "prot": 9.7,
+  "gluc": 15.8,
+  "lip": 4.8,
+  "allergenes": [
+   "lait"
+  ],
+  "cat": "Nos boissons",
+  "url": "https://www.lamiecaline.com/produits/cafe-noisette/"
+ },
+ {
+  "nom": "CAFE LATTE",
+  "poids_g": 160.0,
+  "kcal": 681.6,
+  "prot": 45.6,
+  "gluc": 74.4,
+  "lip": 22.4,
+  "allergenes": [
+   "lait"
+  ],
+  "cat": "Nos boissons",
+  "url": "https://www.lamiecaline.com/produits/cafe-latte/"
+ },
+ {
+  "nom": "LATTE CARAMEL COOKIZ",
+  "poids_g": 99.0,
+  "kcal": 342.5,
+  "prot": 2.2,
+  "gluc": 20.8,
+  "lip": 27.8,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "cat": "Nos boissons",
+  "url": "https://www.lamiecaline.com/produits/latte-caramel-cookiz/"
+ },
+ {
+  "nom": "SALAD&rsquo; CHIC AVE CESAR",
+  "poids_g": 295.0,
+  "kcal": 413.0,
+  "prot": 24.2,
+  "gluc": 25.7,
+  "lip": 23.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "sesame"
+  ],
+  "cat": "Nos salades",
+  "url": "https://www.lamiecaline.com/produits/salad-chic-ave-cesar/"
+ },
+ {
+  "nom": "FLAN VANILLE 6 PARTS",
+  "poids_g": 1250.0,
+  "kcal": 2325.0,
+  "prot": 36.2,
+  "gluc": 261.2,
+  "lip": 126.2,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "cat": "Nos douceurs",
+  "url": "https://www.lamiecaline.com/produits/flan-vanille-6-parts/"
+ },
+ {
+  "nom": "SALAD&rsquo; CHIC POKE TE VAS",
+  "poids_g": 292.0,
+  "kcal": 525.6,
+  "prot": 17.2,
+  "gluc": 71.2,
+  "lip": 17.8,
+  "allergenes": [
+   "poisson",
+   "sesame",
+   "soja"
+  ],
+  "cat": "Nos salades",
+  "url": "https://www.lamiecaline.com/produits/salad-chic-poke-te-vas/"
+ },
+ {
+  "nom": "BAGUETTE GRAINES DE LIN",
+  "poids_g": 230.0,
+  "kcal": 618.7,
+  "prot": 20.2,
+  "gluc": 114.3,
+  "lip": 6.7,
+  "allergenes": [
+   "gluten"
+  ],
+  "cat": "Nos pains",
+  "url": "https://www.lamiecaline.com/produits/baguette-graines-de-lin/"
+ },
+ {
+  "nom": "BULLE BANOFFEE",
+  "poids_g": 123.0,
+  "kcal": 360.4,
+  "prot": 2.7,
+  "gluc": 30.4,
+  "lip": 25.1,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "sulfites"
+  ],
+  "cat": "Nos douceurs",
+  "url": "https://www.lamiecaline.com/produits/bulle-banoffee/"
+ },
+ {
+  "nom": "FICELLE LARDONS EMMENTAL",
+  "poids_g": 155.0,
+  "kcal": 434.0,
+  "prot": 19.5,
+  "gluc": 46.8,
+  "lip": 18.1,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ],
+  "cat": "Nos pains",
+  "url": "https://www.lamiecaline.com/produits/ficelle-lardons-emmental/"
+ },
+ {
+  "nom": "MUFFIN COEUR CHOCONOISETTE",
+  "poids_g": 134.0,
+  "kcal": 615.1,
+  "prot": 7.2,
+  "gluc": 55.7,
+  "lip": 39.7,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "cat": "Nos douceurs",
+  "url": "https://www.lamiecaline.com/produits/muffin-coeur-choconoisette/"
+ },
+ {
+  "nom": "SANDWICH EXTRA TOMATE MOZZA",
+  "poids_g": 324.0,
+  "kcal": 742.0,
+  "prot": 26.6,
+  "gluc": 74.2,
+  "lip": 36.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ],
+  "cat": "Nos sandwichs",
+  "url": "https://www.lamiecaline.com/produits/sandwich-extra-tomate-mozza/"
+ },
+ {
+  "nom": "SANDWICH P&rsquo;TIT MOELLEUX JAMBON EMMENTAL",
+  "poids_g": 158.0,
+  "kcal": 382.4,
+  "prot": 22.1,
+  "gluc": 32.2,
+  "lip": 17.9,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "cat": "Nos sandwichs",
+  "url": "https://www.lamiecaline.com/produits/sandwich-ptit-moelleux-jambon-emmental/"
+ },
+ {
+  "nom": "SANDWICH P&rsquo;TIT MOELLEUX SAUMON",
+  "poids_g": 148.0,
+  "kcal": 344.8,
+  "prot": 16.0,
+  "gluc": 35.2,
+  "lip": 15.1,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "poisson"
+  ],
+  "cat": "Nos sandwichs",
+  "url": "https://www.lamiecaline.com/produits/sandwich-ptit-moelleux-saumon-2/"
+ },
+ {
+  "nom": "COEUR CHEESECAKE COOKIZ 2P FINITION STANDARD",
+  "poids_g": 402.0,
+  "kcal": 1583.9,
+  "prot": 23.3,
+  "gluc": 229.5,
+  "lip": 61.9,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja",
+   "sulfites"
+  ],
+  "cat": "Nos douceurs",
+  "url": "https://www.lamiecaline.com/produits/coeur-cheesecake-cookiz-2p-finition-standard/"
+ },
+ {
+  "nom": "BAGUETTE LA VERITABLE",
+  "poids_g": 250.0,
+  "kcal": 690.0,
+  "prot": 22.0,
+  "gluc": 141.2,
+  "lip": 2.5,
+  "allergenes": [
+   "gluten"
+  ],
+  "cat": "Nos pains",
+  "url": "https://www.lamiecaline.com/produits/baguette-la-veritable/"
+ },
+ {
+  "nom": "BAGUETTE LA MIE CALINE",
+  "poids_g": 260.0,
+  "kcal": 717.6,
+  "prot": 22.6,
+  "gluc": 147.7,
+  "lip": 2.3,
+  "allergenes": [
+   "gluten"
+  ],
+  "cat": "Nos pains",
+  "url": "https://www.lamiecaline.com/produits/baguette-la-mie-caline/"
+ },
+ {
+  "nom": "GALETTE POMMES 6P",
+  "poids_g": 760.0,
+  "kcal": 2401.6,
+  "prot": 25.1,
+  "gluc": 187.7,
+  "lip": 169.5,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "cat": "Nos douceurs",
+  "url": "https://www.lamiecaline.com/produits/galette-pommes-6p/"
+ },
+ {
+  "nom": "GALETTE POMMES 4P",
+  "poids_g": 520.0,
+  "kcal": 1632.8,
+  "prot": 17.2,
+  "gluc": 127.9,
+  "lip": 114.9,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "cat": "Nos douceurs",
+  "url": "https://www.lamiecaline.com/produits/galette-pommes-4p/"
+ },
+ {
+  "nom": "GALETTE FRANGIPANE 8P",
+  "poids_g": 900.0,
+  "kcal": 4149.0,
+  "prot": 60.3,
+  "gluc": 265.5,
+  "lip": 310.5,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "cat": "Nos douceurs",
+  "url": "https://www.lamiecaline.com/produits/galette-frangipane-8p/"
+ },
+ {
+  "nom": "GALETTE FRANGIPANE 6P",
+  "poids_g": 662.0,
+  "kcal": 3058.4,
+  "prot": 44.4,
+  "gluc": 194.6,
+  "lip": 229.1,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "cat": "Nos douceurs",
+  "url": "https://www.lamiecaline.com/produits/galette-frangipane-6p/"
+ },
+ {
+  "nom": "GALETTE FRANGIPANE 4P",
+  "poids_g": 470.0,
+  "kcal": 1941.1,
+  "prot": 28.2,
+  "gluc": 126.0,
+  "lip": 144.3,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "cat": "Nos douceurs",
+  "url": "https://www.lamiecaline.com/produits/galette-frangipane-4p/"
+ },
+ {
+  "nom": "GALETTE FRANGIPANE INDIVIDUELLE",
+  "poids_g": 134.0,
+  "kcal": 612.4,
+  "prot": 8.8,
+  "gluc": 38.3,
+  "lip": 46.2,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "cat": "Nos douceurs",
+  "url": "https://www.lamiecaline.com/produits/galette-frangipane-individuelle/"
+ },
+ {
+  "nom": "GALETTE CHOCALINE 6P",
+  "poids_g": 654.0,
+  "kcal": 2491.7,
+  "prot": 32.7,
+  "gluc": 199.5,
+  "lip": 170.7,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ],
+  "cat": "Nos douceurs",
+  "url": "https://www.lamiecaline.com/produits/galette-chocaline-6p/"
+ },
+ {
+  "nom": "CHEESECAKE SPECULOOS IND",
+  "poids_g": 62.0,
+  "kcal": 225.7,
+  "prot": 2.2,
+  "gluc": 15.9,
+  "lip": 17.1,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "soja",
+   "sulfites"
+  ],
+  "cat": "Nos douceurs",
+  "url": "https://www.lamiecaline.com/produits/cheesecake-speculoos-ind/"
+ },
+ {
+  "nom": "CHEESECAKE SPECULOOS 6/8 PARTS",
+  "poids_g": 675.0,
+  "kcal": 2490.8,
+  "prot": 24.3,
+  "gluc": 170.1,
+  "lip": 189.7,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "soja",
+   "sulfites"
+  ],
+  "cat": "Nos douceurs",
+  "url": "https://www.lamiecaline.com/produits/cheesecake-speculoos-6-8-parts/"
+ },
+ {
+  "nom": "SANDWICH EXTRA MOELLEUX POULET CURRY POIVRONS",
+  "poids_g": 230.0,
+  "kcal": 538.2,
+  "prot": 17.5,
+  "gluc": 63.7,
+  "lip": 22.5,
+  "allergenes": [
+   "gluten",
+   "moutarde",
+   "oeuf"
+  ],
+  "cat": "Nos sandwichs",
+  "url": "https://www.lamiecaline.com/produits/sandwich-extra-moelleux-poulet-curry-poivrons/"
+ },
+ {
+  "nom": "PAIN CHATAIGNE NOIX",
+  "poids_g": 270.0,
+  "kcal": 896.4,
+  "prot": 28.4,
+  "gluc": 136.9,
+  "lip": 23.8,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten"
+  ],
+  "cat": "Nos pains",
+  "url": "https://www.lamiecaline.com/produits/pain-chataigne-noix/"
+ },
+ {
+  "nom": "PAIN BRETZEL",
+  "poids_g": 90.0,
+  "kcal": 249.3,
+  "prot": 7.7,
+  "gluc": 45.0,
+  "lip": 3.3,
+  "allergenes": [
+   "gluten"
+  ],
+  "cat": "Nos pains",
+  "url": "https://www.lamiecaline.com/produits/pain-bretzel/"
+ },
+ {
+  "nom": "PAIN LE GAULOIS",
+  "poids_g": 400.0,
+  "kcal": 984.0,
+  "prot": 31.6,
+  "gluc": 202.0,
+  "lip": 3.2,
+  "allergenes": [
+   "gluten"
+  ],
+  "cat": "Nos pains",
+  "url": "https://www.lamiecaline.com/produits/pain-le-gaulois/"
+ },
+ {
+  "nom": "TARTE FEUILLETEE AUX POMMES",
+  "poids_g": 886.0,
+  "kcal": 1949.2,
+  "prot": 28.4,
+  "gluc": 239.2,
+  "lip": 94.8,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ],
+  "cat": "Nos douceurs",
+  "url": "https://www.lamiecaline.com/produits/tarte-feuilletee-aux-pommes/"
+ },
+ {
+  "nom": "TARTE CITRON MERINGUEE",
+  "poids_g": 902.0,
+  "kcal": 3184.1,
+  "prot": 45.1,
+  "gluc": 396.0,
+  "lip": 155.1,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ],
+  "cat": "Nos douceurs",
+  "url": "https://www.lamiecaline.com/produits/tarte-citron-meringuee/"
+ },
+ {
+  "nom": "PAIN NORDIQUE",
+  "poids_g": 400.0,
+  "kcal": 1232.0,
+  "prot": 39.6,
+  "gluc": 172.0,
+  "lip": 36.8,
+  "allergenes": [
+   "gluten",
+   "sesame"
+  ],
+  "cat": "Nos pains",
+  "url": "https://www.lamiecaline.com/produits/pain-nordique/"
+ },
+ {
+  "nom": "MINI COOKIZ CHOCOLAT BLANC",
+  "poids_g": 17.0,
+  "kcal": 70.9,
+  "prot": 1.2,
+  "gluc": 11.7,
+  "lip": 2.1,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ],
+  "cat": "Traiteur &amp; Réception",
+  "url": "https://www.lamiecaline.com/produits/mini-cookiz-chocolat-blanc/"
+ },
+ {
+  "nom": "SUPER COOKIZ 3 CHOCOLATS",
+  "poids_g": 142.0,
+  "kcal": 626.2,
+  "prot": 9.2,
+  "gluc": 99.4,
+  "lip": 20.6,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ],
+  "cat": "Nos douceurs",
+  "url": "https://www.lamiecaline.com/produits/super-cookiz-3-chocolats/"
+ },
+ {
+  "nom": "SANDWICH MALIN THON",
+  "poids_g": 253.0,
+  "kcal": 521.2,
+  "prot": 21.0,
+  "gluc": 70.1,
+  "lip": 16.4,
+  "allergenes": [
+   "gluten",
+   "moutarde",
+   "oeuf",
+   "poisson",
+   "sulfites"
+  ],
+  "cat": "Nos sandwichs",
+  "url": "https://www.lamiecaline.com/produits/sandwich-malin-thon/"
+ },
+ {
+  "nom": "DONUT",
+  "poids_g": 1.0,
+  "kcal": 4.4,
+  "prot": 0.1,
+  "gluc": 0.5,
+  "lip": 0.3,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "soja"
+  ],
+  "cat": "Nos douceurs",
+  "url": "https://www.lamiecaline.com/produits/donut/"
+ },
+ {
+  "nom": "SANDWICH MALIN  ROSETTE",
+  "poids_g": 250.0,
+  "kcal": 537.5,
+  "prot": 20.2,
+  "gluc": 72.5,
+  "lip": 17.5,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "sulfites"
+  ],
+  "cat": "Nos sandwichs",
+  "url": "https://www.lamiecaline.com/produits/sandwich-malin-rosette/"
+ },
+ {
+  "nom": "SANDWICH MALIN JAMBON SEC",
+  "poids_g": 218.0,
+  "kcal": 477.4,
+  "prot": 20.3,
+  "gluc": 70.6,
+  "lip": 11.8,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ],
+  "cat": "Nos sandwichs",
+  "url": "https://www.lamiecaline.com/produits/sandwich-malin-jambon-sec/"
+ },
+ {
+  "nom": "PAIN FIGUES RAISINS",
+  "poids_g": 265.0,
+  "kcal": 805.6,
+  "prot": 22.3,
+  "gluc": 167.5,
+  "lip": 2.6,
+  "allergenes": [
+   "gluten"
+  ],
+  "cat": "Nos pains",
+  "url": "https://www.lamiecaline.com/produits/pain-figues-raisins/"
+ },
+ {
+  "nom": "BUCHE DIVINE CHOCOLAT PRALINE",
+  "poids_g": 626.0,
+  "kcal": 3167.6,
+  "prot": 21.3,
+  "gluc": 200.9,
+  "lip": 251.7,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ],
+  "cat": "Nos douceurs",
+  "url": "https://www.lamiecaline.com/produits/buche-divine-chocolat-praline/"
+ },
+ {
+  "nom": "SUPER COOKIZ CHOCOLAT BLANC",
+  "poids_g": 152.0,
+  "kcal": 643.0,
+  "prot": 9.9,
+  "gluc": 107.8,
+  "lip": 18.5,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ],
+  "cat": "Nos douceurs",
+  "url": "https://www.lamiecaline.com/produits/super-cookiz-chocolat-blanc/"
+ },
+ {
+  "nom": "ECLAIR CAFE",
+  "poids_g": 90.0,
+  "kcal": 179.1,
+  "prot": 1.4,
+  "gluc": 30.1,
+  "lip": 5.9,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "cat": "Nos douceurs",
+  "url": "https://www.lamiecaline.com/produits/eclair-cafe/"
+ },
+ {
+  "nom": "CANNELE",
+  "poids_g": 50.0,
+  "kcal": 137.5,
+  "prot": 3.1,
+  "gluc": 23.0,
+  "lip": 3.6,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "cat": "Nos douceurs",
+  "url": "https://www.lamiecaline.com/produits/cannele/"
+ },
+ {
+  "nom": "CROISSANT AUX AMANDES",
+  "poids_g": 126.0,
+  "kcal": 507.8,
+  "prot": 10.1,
+  "gluc": 51.2,
+  "lip": 28.2,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "cat": "Nos douceurs",
+  "url": "https://www.lamiecaline.com/produits/croissant-aux-amandes/"
+ },
+ {
+  "nom": "COOKIZ PEPITES",
+  "poids_g": 61.0,
+  "kcal": 259.9,
+  "prot": 3.9,
+  "gluc": 40.3,
+  "lip": 8.9,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ],
+  "cat": "Nos douceurs",
+  "url": "https://www.lamiecaline.com/produits/cookiz-pepites/"
+ },
+ {
+  "nom": "CHAUSSON AUX POMMES",
+  "poids_g": 150.0,
+  "kcal": 517.5,
+  "prot": 5.7,
+  "gluc": 42.5,
+  "lip": 35.4,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "cat": "Nos douceurs",
+  "url": "https://www.lamiecaline.com/produits/chausson-aux-pommes/"
+ },
+ {
+  "nom": "BEIGNET POMME",
+  "poids_g": 142.0,
+  "kcal": 451.6,
+  "prot": 8.5,
+  "gluc": 54.2,
+  "lip": 21.6,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "cat": "Nos douceurs",
+  "url": "https://www.lamiecaline.com/produits/beignet-pomme/"
+ },
+ {
+  "nom": "BEIGNET FRAMBOISE",
+  "poids_g": 142.0,
+  "kcal": 472.9,
+  "prot": 8.5,
+  "gluc": 59.8,
+  "lip": 21.4,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "cat": "Nos douceurs",
+  "url": "https://www.lamiecaline.com/produits/beignet-framboise/"
+ },
+ {
+  "nom": "BEIGNET CHOCOLAT NOISETTE",
+  "poids_g": 142.0,
+  "kcal": 600.7,
+  "prot": 9.7,
+  "gluc": 68.3,
+  "lip": 31.2,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ],
+  "cat": "Nos douceurs",
+  "url": "https://www.lamiecaline.com/produits/beignet-chocolat-noisette/"
+ },
+ {
+  "nom": "BAGUETTE VIENNOISE",
+  "poids_g": 230.0,
+  "kcal": 655.5,
+  "prot": 16.6,
+  "gluc": 112.9,
+  "lip": 13.8,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ],
+  "cat": "Nos pains",
+  "url": "https://www.lamiecaline.com/produits/baguette-viennoise/"
+ },
+ {
+  "nom": "PISTOLLE",
+  "poids_g": 139.0,
+  "kcal": 453.1,
+  "prot": 9.9,
+  "gluc": 75.1,
+  "lip": 11.5,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "cat": "Nos douceurs",
+  "url": "https://www.lamiecaline.com/produits/pistolle/"
+ },
+ {
+  "nom": "MINI PAIN CHOC",
+  "poids_g": 27.0,
+  "kcal": 119.3,
+  "prot": 2.3,
+  "gluc": 12.3,
+  "lip": 6.6,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ],
+  "cat": "Traiteur &amp; Réception",
+  "url": "https://www.lamiecaline.com/produits/mini-pain-choc/"
+ },
+ {
+  "nom": "MINI CROISSANT BEURRE",
+  "poids_g": 28.0,
+  "kcal": 125.7,
+  "prot": 2.7,
+  "gluc": 13.4,
+  "lip": 6.6,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "cat": "Traiteur &amp; Réception",
+  "url": "https://www.lamiecaline.com/produits/mini-croissant-beurre/"
+ },
+ {
+  "nom": "PAIN AUX RAISINS",
+  "poids_g": 147.0,
+  "kcal": 623.3,
+  "prot": 10.7,
+  "gluc": 73.9,
+  "lip": 30.7,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "cat": "Nos douceurs",
+  "url": "https://www.lamiecaline.com/produits/pain-aux-raisins/"
+ },
+ {
+  "nom": "MAXI PAIN AU CHOCOLAT",
+  "poids_g": 144.0,
+  "kcal": 617.8,
+  "prot": 12.1,
+  "gluc": 64.8,
+  "lip": 33.4,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ],
+  "cat": "Nos douceurs",
+  "url": "https://www.lamiecaline.com/produits/maxi-pain-au-chocolat/"
+ },
+ {
+  "nom": "CROISSANT BEURRE",
+  "poids_g": 72.0,
+  "kcal": 303.8,
+  "prot": 6.4,
+  "gluc": 32.5,
+  "lip": 16.1,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "cat": "Nos douceurs",
+  "url": "https://www.lamiecaline.com/produits/croissant-beurre/"
+ },
+ {
+  "nom": "BROWNIE",
+  "poids_g": 99.0,
+  "kcal": 427.7,
+  "prot": 4.8,
+  "gluc": 50.2,
+  "lip": 22.4,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ],
+  "cat": "Nos douceurs",
+  "url": "https://www.lamiecaline.com/produits/brownie/"
+ },
+ {
+  "nom": "ECLAIR VANILLE",
+  "poids_g": 91.0,
+  "kcal": 173.8,
+  "prot": 1.0,
+  "gluc": 28.6,
+  "lip": 6.2,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "cat": "Nos douceurs",
+  "url": "https://www.lamiecaline.com/produits/eclair-vanille/"
+ },
+ {
+  "nom": "ECLAIR CHOCOLAT",
+  "poids_g": 92.0,
+  "kcal": 249.3,
+  "prot": 2.2,
+  "gluc": 32.5,
+  "lip": 11.8,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ],
+  "cat": "Nos douceurs",
+  "url": "https://www.lamiecaline.com/produits/eclair-chocolat/"
+ },
+ {
+  "nom": "PAIN BOULE",
+  "poids_g": 400.0,
+  "kcal": 1044.0,
+  "prot": 32.8,
+  "gluc": 212.4,
+  "lip": 4.4,
+  "allergenes": [
+   "gluten"
+  ],
+  "cat": "Nos pains",
+  "url": "https://www.lamiecaline.com/produits/pain-boule/"
+ },
+ {
+  "nom": "PAIN MULTIGRAINES BIO",
+  "poids_g": 370.0,
+  "kcal": 1076.7,
+  "prot": 44.0,
+  "gluc": 155.4,
+  "lip": 26.3,
+  "allergenes": [
+   "gluten",
+   "sesame",
+   "soja"
+  ],
+  "cat": "Nos pains",
+  "url": "https://www.lamiecaline.com/produits/pain-multigraines-bio/"
+ },
+ {
+  "nom": "PAIN COMPLET BIO",
+  "poids_g": 380.0,
+  "kcal": 912.0,
+  "prot": 32.7,
+  "gluc": 172.5,
+  "lip": 4.9,
+  "allergenes": [
+   "gluten"
+  ],
+  "cat": "Nos pains",
+  "url": "https://www.lamiecaline.com/produits/pain-complet-bio/"
+ },
+ {
+  "nom": "PETIT PAIN BOULE",
+  "poids_g": 200.0,
+  "kcal": 558.0,
+  "prot": 17.4,
+  "gluc": 113.6,
+  "lip": 2.4,
+  "allergenes": [
+   "gluten"
+  ],
+  "cat": "Nos pains",
+  "url": "https://www.lamiecaline.com/produits/petit-pain-boule/"
+ },
+ {
+  "nom": "PAIN",
+  "poids_g": 400.0,
+  "kcal": 1188.0,
+  "prot": 36.4,
+  "gluc": 242.0,
+  "lip": 5.2,
+  "allergenes": [
+   "gluten"
+  ],
+  "cat": "Nos pains",
+  "url": "https://www.lamiecaline.com/produits/pain/"
+ },
+ {
+  "nom": "BRIOCHE 350 GR",
+  "poids_g": 350.0,
+  "kcal": 1242.5,
+  "prot": 37.8,
+  "gluc": 170.5,
+  "lip": 39.9,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "cat": "Nos douceurs",
+  "url": "https://www.lamiecaline.com/produits/brioche-350-gr/"
+ },
+ {
+  "nom": "PAIN AU CHOCOLAT",
+  "poids_g": 87.0,
+  "kcal": 403.7,
+  "prot": 7.8,
+  "gluc": 42.5,
+  "lip": 21.8,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ],
+  "cat": "Nos douceurs",
+  "url": "https://www.lamiecaline.com/produits/pain-au-chocolat/"
+ },
+ {
+  "nom": "BAGUETTE BLANCHE",
+  "poids_g": 220.0,
+  "kcal": 605.0,
+  "prot": 19.4,
+  "gluc": 124.5,
+  "lip": 1.5,
+  "allergenes": [
+   "gluten"
+  ],
+  "cat": "Nos pains",
+  "url": "https://www.lamiecaline.com/produits/baguette-blanche/"
+ }
+]

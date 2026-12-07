@@ -33,6 +33,8 @@ SITES = {
     'classcroute': 'https://www.classcroute.com/',
     'pommedepain': 'https://www.pommedepain.fr/',
     'paul': 'https://www.paul.fr/',
+    'liife': 'https://liife.fr/',
+    'miecaline': 'https://www.lamiecaline.com/',
 }
 
 
@@ -69,7 +71,7 @@ def icones(html, base):
     """Les icones declarees par la page, de la plus grande a la plus petite."""
     sortie = []
     for balise in re.findall(r'<link[^>]+>', html, re.I):
-        if not re.search(r'rel=["\'][^"\']*\bicon\b', balise, re.I):
+        if not re.search(r'rel=["\']?[^"\'>]*\bicon\b', balise, re.I):
             continue
         m = re.search(r'href=["\']([^"\']+)', balise, re.I)
         if not m:

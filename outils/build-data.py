@@ -90,6 +90,24 @@ SOURCES = {
                  u" poids de la portion, mais il dit sur quoi il calcule : taille MED, base"
                  u" riz vinaigré avec mangue. Une autre base, une autre taille, et ces"
                  u" chiffres-là ne sont plus les bons"),
+    'liife': dict(
+        enseigne='Liife', niveau='officiel',
+        document=u'Carte liife.fr/menu, calories et macros plat par plat,'
+                 u' avec le prix',
+        url='https://liife.fr/menu/', verifie_le=AUJ,
+        controle=u"la carte écrit Kcal, G, P, L, F : l'ordre est vérifié par le"
+                 u" recoupement 4-4-9, et un plat qui n'y passe pas n'entre pas."
+                 u" Liife ne publie pas le poids de la portion. Un seul comptoir,"
+                 u" rue des Petits Carreaux"),
+    'miecaline': dict(
+        enseigne=u'La Mie Câline', niveau='officiel',
+        document=u'Fiches produit lamiecaline.com : tableau pour 100 g, poids net'
+                 u' et allergènes déclarés par le site',
+        url='https://www.lamiecaline.com/produits/', verifie_le=AUJ,
+        controle=u"la portion est le tableau pour 100 g multiplié par le poids net"
+                 u" publié, rien d'autre ; l'énergie doit s'accorder avec les macros"
+                 u" (4-4-9) et la somme des macros ne peut pas peser plus que la"
+                 u" portion. Une seule boutique à Paris, dans la gare de Lyon"),
     'pret': dict(
         enseigne='Pret A Manger', niveau='officiel',
         document='Fiches produit pretamanger.fr, par portion et pour 100 g',
@@ -167,6 +185,8 @@ ENSEIGNES = {
     'classcroute': dict(nom="class'croute", couleur='#F28C00'),
     'pommedepain': dict(nom='Pomme de Pain', couleur='#B3122B'),
     'paul':       dict(nom='PAUL',         couleur='#1B3668'),
+    'liife':      dict(nom='Liife',        couleur='#1F8A70'),
+    'miecaline':  dict(nom=u'La Mie Câline', couleur='#E2001A'),
     'supermarche': dict(nom='Supermarché', couleur='#5B6CFF'),
 }
 
@@ -425,6 +445,26 @@ for r in jload('paul.json'):
 for r in jload('pokawa.json'):
     ajoute('pokawa', r['nom'], r['kcal'], r['prot'], r['gluc'], r['lip'], None)
 
+# ── Liife (pas de poids publie, mais le prix l'est) ───────────────────────
+for r in jload('liife.json'):
+    extra = {'prix': r['prix']} if r.get('prix') is not None else None
+    ajoute('liife', r['nom'], r['kcal'], r['prot'], r['gluc'], r['lip'], None,
+           extra=extra)
+
+# ── La Mie Câline (portion calculee du tableau 100 g et du poids net) ─────
+# Le rayon de leur propre carte tranche avant les regles de nom : sans ca, un
+# « MASTER COOKIZ » tombe dans la regle des burgers de Burger King, ou le mot
+# « master » designe un sandwich.
+RAYONS_MIECALINE = {
+    'nos douceurs': 'dessert', 'nos sandwichs': 'sandwich',
+    'nos pains': 'boulangerie', 'nos plats chauds': 'plat',
+    'nos boissons': 'boisson', 'nos salades': 'salade',
+}
+for r in jload('miecaline.json'):
+    rayon = (r.get('cat') or '').replace('&amp;', '&').strip().lower()
+    ajoute('miecaline', r['nom'], r['kcal'], r['prot'], r['gluc'], r['lip'],
+           r.get('poids_g'), RAYONS_MIECALINE.get(rayon), allergenes=r.get('allergenes'))
+
 # ── garde-fou final : energie vs macros ───────────────────────────────────
 garde = []
 for p in produits:
@@ -502,6 +542,16 @@ for r in jload('supermarche.json'):
 # Quand une fiche dit l'impossible, on ne choisit pas lequel de ses chiffres
 # est faux : le produit sort du catalogue.
 CUISINE = {'salade', 'bowl', 'burger', 'poulet', 'poisson', 'plat', 'pizza', 'sandwich'}
+
+# Ce qui est fait avec du pain ne peut pas etre leger au kilo : la farine
+# cuite tourne autour de 260 kcal aux 100 g, et il y en a toujours une bonne
+# part dans un sandwich. Sur les 287 produits a base de pain de l'app, le
+# cinquieme le plus leger est encore a 192 kcal aux 100 g. En dessous de 130,
+# ce n'est plus un sandwich leger : c'est un tableau recopie pour autre chose
+# que la portion - l'ingredient seul, ou une piece du plateau.
+PAIN = re.compile(r'sandwich|wrap|burger|pizza|baguette|panini|croque|croque-m'
+                  r'|bagel|foc+acia|hot.?dog|kebab|tacos|bruschetta', re.I)
+PAIN_MINI_KCAL_100G = 130.0
 impossibles = []
 for p in list(produits):
     w = p.get('poids_g')
@@ -515,7 +565,8 @@ for p in list(produits):
     # tableau recopie pour une autre quantite. Les petits formats secs (moins
     # de 80 g : noix de cajou, chips, mini-sandwich) ne sont pas concernes.
     sec = (p['categorie'] in CUISINE and w >= 80.0 and matiere > 0.72 * w)
-    if matiere > w or trop_dense or sec:
+    creux = PAIN.search(p['nom']) and p['kcal'] / w * 100.0 < PAIN_MINI_KCAL_100G
+    if matiere > w or trop_dense or sec or creux:
         produits.remove(p)
         impossibles.append((p['enseigne'], p['nom'],
                             '%.0f g de macros pour %.0f g de portion' % (matiere, w)
@@ -523,7 +574,9 @@ for p in list(produits):
                             '%.1f g de proteines aux 100 g' % (p['prot'] / w * 100.0)
                             if trop_dense else
                             '%.0f %% de matiere seche dans un plat cuisine'
-                            % (matiere / w * 100.0)))
+                            % (matiere / w * 100.0) if sec else
+                            '%.0f kcal aux 100 g pour quelque chose au pain'
+                            % (p['kcal'] / w * 100.0)))
 
 # doublons d'identifiant
 vus = {}

@@ -1,0 +1,200 @@
+[
+ {
+  "nom": "SCRAMBLED EGGS \"MOUILLETTES\"",
+  "desc": "Œufs brouillés bio, cream cheese aux herbes et champignons grillés, huile pimentée maison, mouilette de pain de mie japonais de la boulangerie du Nil",
+  "kcal": 479.0,
+  "prot": 26.0,
+  "lip": 32.0,
+  "gluc": 25.0,
+  "prix": 10.0
+ },
+ {
+  "nom": "TURKISH EGGS",
+  "desc": "Yaourt grec au citron et ail, œufs mollets bio, compotée d’oignon, olive de kalamata, fondue de poireaux sauce soja, jeune pousse d’épinard, « chili oil » maison et spicy muesli",
+  "kcal": 529.0,
+  "prot": 20.0,
+  "lip": 38.0,
+  "gluc": 17.0,
+  "prix": 14.0
+ },
+ {
+  "nom": "HUEVOS RANCHEROS",
+  "desc": "Tortillas de maïs croustillantes, 2 œufs au plat bio, haricots noirs crémeux au cumin, salsa ranchera rôtie au piment jalapeño, avocat, feta, coriandre fraîche et zeste de citron vert",
+  "kcal": 573.0,
+  "prot": 27.0,
+  "lip": 30.0,
+  "gluc": 41.0,
+  "prix": 12.0
+ },
+ {
+  "nom": "AVOCADO TOAST",
+  "desc": "Guacamole d’avocat, cumin, coriandre, citron vert, feta, pickle oignon rouge. Pain semi complet de la boulangerie du Nil",
+  "kcal": 444.0,
+  "prot": 10.0,
+  "lip": 25.0,
+  "gluc": 40.0,
+  "prix": 14.0
+ },
+ {
+  "nom": "SALAD BOWL BIO DE SAISON",
+  "desc": "Salade de quinoa, jeune pousse d’épinard, patate douce rôtie au miel et gingembre, crispy pois chiche au soja miso et sésame, champignons grillés, segment d’orange, sauce amande cresson",
+  "kcal": 763.0,
+  "prot": 28.0,
+  "lip": 42.0,
+  "gluc": 60.0,
+  "prix": 13.0
+ },
+ {
+  "nom": "SALADE HYPER PROTÉINÉE",
+  "desc": "Effiloché de poulet mariné, oeuf mollet mariné au soja, chou-fleur miel zaatar, carottes rôties et carottes pickles, oignons rouges confits, sauce yaourt grec curcuma moutarde, graines de courge, pécan, cranberries",
+  "kcal": 745.0,
+  "prot": 57.0,
+  "lip": 46.0,
+  "gluc": 20.0,
+  "prix": 17.0
+ },
+ {
+  "nom": "GRILLED CHEESE SANDWICH",
+  "desc": "Cheddar, effiloché de poulet mariné à la moutarde, légumes de saison rôtis, pesto d’herbe au parmesan. Pain semi complet de la boulangerie du Nil",
+  "kcal": 778.0,
+  "prot": 44.0,
+  "lip": 43.0,
+  "gluc": 49.0,
+  "prix": 15.0
+ },
+ {
+  "nom": "SALMON WAFFLE",
+  "desc": "saumon fumé ou effiloché de poulet français mariné à la moutarde",
+  "kcal": 593.0,
+  "prot": 36.0,
+  "lip": 35.0,
+  "gluc": 35.0,
+  "prix": 15.0
+ },
+ {
+  "nom": "CHICKEN WAFFLE",
+  "desc": "saumon fumé ou effiloché de poulet français mariné à la moutarde",
+  "kcal": 543.0,
+  "prot": 44.0,
+  "lip": 25.0,
+  "gluc": 34.0,
+  "prix": 15.0
+ },
+ {
+  "nom": "FLUFFY PANCAKES",
+  "desc": "Pancakes ultra fluffy, crème de mascarpone, fruit de saison rôti caramélisé, granola maison et sirop d’érable",
+  "kcal": 603.0,
+  "prot": 12.0,
+  "lip": 18.0,
+  "gluc": 99.0,
+  "prix": 12.0
+ },
+ {
+  "nom": "VEGAN PANCAKES PROTÉINÉS",
+  "desc": "Pancakes vegan à la banane, protéine végétale cacao, banane, peanut butter, crème fouettée coco et sirop d’érable",
+  "kcal": 668.0,
+  "prot": 25.0,
+  "lip": 20.0,
+  "gluc": 97.0,
+  "prix": 15.0
+ },
+ {
+  "nom": "PROTEIN PEANUT BUTTER BOWL",
+  "desc": "Banane bio, peanut butter, lait d’amande bio, protéine végétale cacao, granola maison et fruit frais",
+  "kcal": 608.0,
+  "prot": 30.0,
+  "lip": 32.0,
+  "gluc": 50.0,
+  "prix": 14.0
+ },
+ {
+  "nom": "ACAÏ BOWL",
+  "desc": "Baie d’acaï du Brésil et banane bio mixées, granola maison, graine de chia, baie de goji et fruit frais",
+  "kcal": 445.0,
+  "prot": 10.0,
+  "lip": 23.0,
+  "gluc": 51.0,
+  "prix": 13.0
+ },
+ {
+  "nom": "BASIC BEACH",
+  "desc": "Carotte, gingembre, citron vert, curcuma, poivre noir, graine de chia",
+  "kcal": 175.0,
+  "prot": 3.0,
+  "lip": 2.0,
+  "gluc": 30.0,
+  "prix": 8.0
+ },
+ {
+  "nom": "VÉRITÉ SI JE MANGUE",
+  "desc": "Pomme, mangue, banane, maca",
+  "kcal": 255.0,
+  "prot": 2.0,
+  "lip": 1.0,
+  "gluc": 59.0,
+  "prix": 8.0
+ },
+ {
+  "nom": "R.EVE",
+  "desc": "Pomme, concombre, épinard, citron vert, collagène marin",
+  "kcal": 181.0,
+  "prot": 4.0,
+  "lip": 1.0,
+  "gluc": 36.0,
+  "prix": 10.0
+ },
+ {
+  "nom": "BLOODY BERRY",
+  "desc": "Pomme, myrtille, framboise, chaga MAISON FUNGI",
+  "kcal": 209.0,
+  "prot": 2.0,
+  "lip": 1.0,
+  "gluc": 44.0,
+  "prix": 8.0
+ },
+ {
+  "nom": "ANTI-MOJITO",
+  "desc": "Pomme, concombre, gingembre, spiruline, menthe",
+  "kcal": 140.0,
+  "prot": 4.0,
+  "lip": 1.0,
+  "gluc": 29.0,
+  "prix": 8.0
+ },
+ {
+  "nom": "MUSCLE UP",
+  "desc": "Lait d’amande, banane, peanut butter, protéine végétale chocolat",
+  "kcal": 431.0,
+  "prot": 33.0,
+  "lip": 21.0,
+  "gluc": 26.0,
+  "prix": 9.0
+ },
+ {
+  "nom": "LOW CARB",
+  "desc": "Eau de coco, myrtille, framboise, protéine végétale nature, créatine LABEL CREAPURE",
+  "kcal": 197.0,
+  "prot": 23.0,
+  "lip": 1.0,
+  "gluc": 24.0,
+  "prix": 11.0
+ },
+ {
+  "nom": "GREEN IRON",
+  "desc": "Pomme, banane, épinard, citron vert, protéine végétale nature, spiruline",
+  "kcal": 268.0,
+  "prot": 27.0,
+  "lip": 1.0,
+  "gluc": 36.0,
+  "prix": 9.0
+ },
+ {
+  "nom": "BADASS",
+  "desc": "Lait d’amande, pomme, banane, myrtille, framboise, protéine végétale chocolat",
+  "kcal": 342.0,
+  "prot": 24.0,
+  "lip": 5.0,
+  "gluc": 42.0,
+  "prix": null
+ }
+]

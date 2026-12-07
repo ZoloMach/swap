@@ -11765,5 +11765,27 @@
    "source": "osm+ban",
    "marque": "Auchan Supermarché"
   }
+ ],
+ "liife": [
+  {
+   "nom": "Liife Montorgueil",
+   "adresse": "33 Rue Des Petits Carreaux",
+   "cp": "75002",
+   "ville": "Paris",
+   "lat": 48.867552,
+   "lng": 2.34725,
+   "horaires": "Mo-Fr 08:00-15:00; Sa,Su 10:00-16:00"
+  }
+ ],
+ "miecaline": [
+  {
+   "nom": "La Mie Câline Gare de Lyon",
+   "adresse": "Galerie Commerciale Metro Gare De Lyon",
+   "cp": "75012",
+   "ville": "Paris 12",
+   "lat": 48.844817,
+   "lng": 2.373162,
+   "horaires": "Mo-Sa 06:30-20:30; Su 07:30-20:00"
+  }
  ]
 }
