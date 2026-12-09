@@ -112,10 +112,10 @@ export const SOURCES = {
  "quick": {
   "enseigne": "Quick",
   "niveau": "officiel",
-  "document": "Declaration nutritionnelle des produits Quick (PDF du site), valable a partir du 10 novembre 2026",
+  "document": "Declaration nutritionnelle des produits Quick (PDF du site), valable a partir du 10 novembre 2026 ; allergenes tires du tableau << Allergenes des produits Quick >> du meme site, valable a partir du 10 novembre 2026",
   "url": "https://www.quick.fr/produits",
   "verifie_le": "2026-12-01",
-  "controle": "chaque chiffre est lu comme l'intervalle que son arrondi autorise ; les calories, les proteines, les glucides et les lipides doivent alors donner quatre fourchettes de poids qui se recoupent, sinon les deux blocs se contredisent vraiment. Plus le rapport kJ/kcal a 4,184 sur les deux blocs et le recoupement energie/macros (4-4-9)"
+  "controle": "chaque chiffre est lu comme l'intervalle que son arrondi autorise ; les calories, les proteines, les glucides et les lipides doivent alors donner quatre fourchettes de poids qui se recoupent, sinon les deux blocs se contredisent vraiment. Plus le rapport kJ/kcal a 4,184 sur les deux blocs et le recoupement energie/macros (4-4-9). Cote allergenes, le tableau marque chaque case d'une pastille pleine (presence) ou creuse (traces) : seule la presence est publiee, et chaque pastille doit tomber sur une colonne de l'en-tete, sinon la page est jugee illisible"
  },
  "classcroute": {
   "enseigne": "class'croute",
@@ -72642,7 +72642,10 @@ export const PRODUITS = [
   "kcal": 9.0,
   "prot": 1.0,
   "gluc": 1.0,
-  "lip": 0.0
+  "lip": 0.0,
+  "allergenes": [
+   "lait"
+  ]
  },
  {
   "id": "quic-chicken-wings-par-5",
@@ -72653,7 +72656,10 @@ export const PRODUITS = [
   "kcal": 294.0,
   "prot": 29.0,
   "gluc": 2.0,
-  "lip": 18.0
+  "lip": 18.0,
+  "allergenes": [
+   "gluten"
+  ]
  },
  {
   "id": "quic-petite-salade",
@@ -72675,7 +72681,12 @@ export const PRODUITS = [
   "kcal": 309.0,
   "prot": 28.0,
   "gluc": 8.0,
-  "lip": 19.0
+  "lip": 19.0,
+  "allergenes": [
+   "gluten",
+   "sesame",
+   "soja"
+  ]
  },
  {
   "id": "quic-la-quick-box-triangle-nacho-cheese-chicken-dips-",
@@ -72719,7 +72730,10 @@ export const PRODUITS = [
   "kcal": 178.0,
   "prot": 11.0,
   "gluc": 15.0,
-  "lip": 8.0
+  "lip": 8.0,
+  "allergenes": [
+   "gluten"
+  ]
  },
  {
   "id": "quic-double-cheeseburger",
@@ -72730,7 +72744,13 @@ export const PRODUITS = [
   "kcal": 407.0,
   "prot": 25.0,
   "gluc": 29.0,
-  "lip": 21.0
+  "lip": 21.0,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "moutarde"
+  ]
  },
  {
   "id": "quic-chicken-dips-par-7",
@@ -72741,7 +72761,10 @@ export const PRODUITS = [
   "kcal": 311.0,
   "prot": 19.0,
   "gluc": 26.0,
-  "lip": 14.0
+  "lip": 14.0,
+  "allergenes": [
+   "gluten"
+  ]
  },
  {
   "id": "quic-double-cheeseburger-bacon",
@@ -72752,7 +72775,13 @@ export const PRODUITS = [
   "kcal": 446.0,
   "prot": 27.0,
   "gluc": 29.0,
-  "lip": 21.0
+  "lip": 21.0,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "moutarde"
+  ]
  },
  {
   "id": "quic-chicken-dips-par-20",
@@ -72763,7 +72792,10 @@ export const PRODUITS = [
   "kcal": 889.0,
   "prot": 53.0,
   "gluc": 73.0,
-  "lip": 41.0
+  "lip": 41.0,
+  "allergenes": [
+   "gluten"
+  ]
  },
  {
   "id": "quic-hamburger",
@@ -72774,7 +72806,12 @@ export const PRODUITS = [
   "kcal": 238.0,
   "prot": 13.0,
   "gluc": 28.0,
-  "lip": 8.0
+  "lip": 8.0,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "moutarde"
+  ]
  },
  {
   "id": "quic-cheeseburger",
@@ -72785,7 +72822,13 @@ export const PRODUITS = [
   "kcal": 279.0,
   "prot": 15.0,
   "gluc": 28.0,
-  "lip": 11.0
+  "lip": 11.0,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "moutarde"
+  ]
  },
  {
   "id": "quic-mega-giant",
@@ -72796,7 +72839,12 @@ export const PRODUITS = [
   "kcal": 859.0,
   "prot": 46.0,
   "gluc": 38.0,
-  "lip": 58.0
+  "lip": 58.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
  },
  {
   "id": "quic-long-bacon-bacon-de-poulet",
@@ -72807,7 +72855,13 @@ export const PRODUITS = [
   "kcal": 584.0,
   "prot": 31.0,
   "gluc": 37.0,
-  "lip": 29.0
+  "lip": 29.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ]
  },
  {
   "id": "quic-classiq-crispy-onion-beef",
@@ -72818,7 +72872,14 @@ export const PRODUITS = [
   "kcal": 435.0,
   "prot": 23.0,
   "gluc": 29.0,
-  "lip": 25.0
+  "lip": 25.0,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ]
  },
  {
   "id": "quic-supreme-classiq",
@@ -72829,7 +72890,15 @@ export const PRODUITS = [
   "kcal": 795.0,
   "prot": 42.0,
   "gluc": 48.0,
-  "lip": 51.0
+  "lip": 51.0,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "sesame"
+  ]
  },
  {
   "id": "quic-burger-micro-ondable",
@@ -72851,7 +72920,13 @@ export const PRODUITS = [
   "kcal": 730.0,
   "prot": 37.0,
   "gluc": 40.0,
-  "lip": 50.0
+  "lip": 50.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ]
  },
  {
   "id": "quic-mocha-lavazza",
@@ -72862,7 +72937,10 @@ export const PRODUITS = [
   "kcal": 80.0,
   "prot": 4.0,
   "gluc": 14.0,
-  "lip": 1.0
+  "lip": 1.0,
+  "allergenes": [
+   "lait"
+  ]
  },
  {
   "id": "quic-qrunchy-doritos-nacho-cheese-b-uf",
@@ -72873,7 +72951,13 @@ export const PRODUITS = [
   "kcal": 563.0,
   "prot": 28.0,
   "gluc": 46.0,
-  "lip": 29.0
+  "lip": 29.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ]
  },
  {
   "id": "quic-long-fish",
@@ -72884,7 +72968,14 @@ export const PRODUITS = [
   "kcal": 503.0,
   "prot": 25.0,
   "gluc": 45.0,
-  "lip": 24.0
+  "lip": 24.0,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "oeuf",
+   "poisson"
+  ]
  },
  {
   "id": "quic-giant-original",
@@ -72895,7 +72986,12 @@ export const PRODUITS = [
   "kcal": 545.0,
   "prot": 27.0,
   "gluc": 27.0,
-  "lip": 36.0
+  "lip": 36.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
  },
  {
   "id": "quic-quick-n-toast-bacon-de-poulet",
@@ -72906,7 +73002,13 @@ export const PRODUITS = [
   "kcal": 626.0,
   "prot": 31.0,
   "gluc": 47.0,
-  "lip": 31.0
+  "lip": 31.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ]
  },
  {
   "id": "quic-la-quick-box-cheessy-rolls-chicken-dips-chicken-",
@@ -72928,7 +73030,13 @@ export const PRODUITS = [
   "kcal": 876.0,
   "prot": 43.0,
   "gluc": 58.0,
-  "lip": 48.0
+  "lip": 48.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ]
  },
  {
   "id": "quic-qarre-b-uf",
@@ -72939,7 +73047,13 @@ export const PRODUITS = [
   "kcal": 326.0,
   "prot": 16.0,
   "gluc": 27.0,
-  "lip": 17.0
+  "lip": 17.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ]
  },
  {
   "id": "quic-remarquable-raclette-bacon",
@@ -72950,7 +73064,13 @@ export const PRODUITS = [
   "kcal": 868.0,
   "prot": 42.0,
   "gluc": 43.0,
-  "lip": 58.0
+  "lip": 58.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ]
  },
  {
   "id": "quic-mini-yop-fraise-100-gr",
@@ -72961,7 +73081,10 @@ export const PRODUITS = [
   "kcal": 64.0,
   "prot": 3.0,
   "gluc": 10.0,
-  "lip": 1.0
+  "lip": 1.0,
+  "allergenes": [
+   "lait"
+  ]
  },
  {
   "id": "quic-supreme-bacon-bacon-de-poulet",
@@ -72972,7 +73095,15 @@ export const PRODUITS = [
   "kcal": 882.0,
   "prot": 41.0,
   "gluc": 53.0,
-  "lip": 52.0
+  "lip": 52.0,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "sesame"
+  ]
  },
  {
   "id": "quic-q-pop-burger-qorean-beef",
@@ -72983,7 +73114,15 @@ export const PRODUITS = [
   "kcal": 672.0,
   "prot": 31.0,
   "gluc": 46.0,
-  "lip": 40.0
+  "lip": 40.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "sesame",
+   "soja"
+  ]
  },
  {
   "id": "quic-junior-giant",
@@ -72994,7 +73133,12 @@ export const PRODUITS = [
   "kcal": 352.0,
   "prot": 16.0,
   "gluc": 26.0,
-  "lip": 20.0
+  "lip": 20.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
  },
  {
   "id": "quic-remarquable-raclette-bacon-supl-raclette",
@@ -73005,7 +73149,13 @@ export const PRODUITS = [
   "kcal": 1124.0,
   "prot": 51.0,
   "gluc": 67.0,
-  "lip": 72.0
+  "lip": 72.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ]
  },
  {
   "id": "quic-chocolat-chaud",
@@ -73016,7 +73166,10 @@ export const PRODUITS = [
   "kcal": 113.0,
   "prot": 5.0,
   "gluc": 20.0,
-  "lip": 1.0
+  "lip": 1.0,
+  "allergenes": [
+   "lait"
+  ]
  },
  {
   "id": "quic-qrunchy-doritos-b-uf-n-qrispy",
@@ -73027,7 +73180,13 @@ export const PRODUITS = [
   "kcal": 800.0,
   "prot": 35.0,
   "gluc": 68.0,
-  "lip": 43.0
+  "lip": 43.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ]
  },
  {
   "id": "quic-salade-qreative-chicken",
@@ -73038,7 +73197,11 @@ export const PRODUITS = [
   "kcal": 436.0,
   "prot": 19.0,
   "gluc": 22.0,
-  "lip": 29.0
+  "lip": 29.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "quic-giant-max",
@@ -73049,7 +73212,12 @@ export const PRODUITS = [
   "kcal": 657.0,
   "prot": 28.0,
   "gluc": 38.0,
-  "lip": 43.0
+  "lip": 43.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
  },
  {
   "id": "quic-cheesy-snack-balls-depannage-par-20",
@@ -73071,7 +73239,13 @@ export const PRODUITS = [
   "kcal": 528.0,
   "prot": 22.0,
   "gluc": 50.0,
-  "lip": 26.0
+  "lip": 26.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ]
  },
  {
   "id": "quic-supreme-spicy-chicken",
@@ -73082,7 +73256,14 @@ export const PRODUITS = [
   "kcal": 758.0,
   "prot": 31.0,
   "gluc": 71.0,
-  "lip": 38.0
+  "lip": 38.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "sesame"
+  ]
  },
  {
   "id": "quic-chocolat-chaud-cerise",
@@ -73093,7 +73274,10 @@ export const PRODUITS = [
   "kcal": 492.0,
   "prot": 20.0,
   "gluc": 77.0,
-  "lip": 12.0
+  "lip": 12.0,
+  "allergenes": [
+   "lait"
+  ]
  },
  {
   "id": "quic-wrap-cheese-et-bacon-bacon-de-poulet",
@@ -73104,7 +73288,13 @@ export const PRODUITS = [
   "kcal": 542.0,
   "prot": 22.0,
   "gluc": 46.0,
-  "lip": 30.0
+  "lip": 30.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ]
  },
  {
   "id": "quic-cheesy-snack-balls-depannage-par-6",
@@ -73126,7 +73316,12 @@ export const PRODUITS = [
   "kcal": 374.0,
   "prot": 15.0,
   "gluc": 21.0,
-  "lip": 24.0
+  "lip": 24.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
  },
  {
   "id": "quic-qarre-veggie",
@@ -73137,7 +73332,13 @@ export const PRODUITS = [
   "kcal": 357.0,
   "prot": 14.0,
   "gluc": 39.0,
-  "lip": 15.0
+  "lip": 15.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ]
  },
  {
   "id": "quic-q-pop-burger-qorean-beef-galette-de-riz",
@@ -73148,7 +73349,15 @@ export const PRODUITS = [
   "kcal": 842.0,
   "prot": 33.0,
   "gluc": 65.0,
-  "lip": 50.0
+  "lip": 50.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "sesame",
+   "soja"
+  ]
  },
  {
   "id": "quic-salade-qreative-cheesy",
@@ -73159,7 +73368,12 @@ export const PRODUITS = [
   "kcal": 439.0,
   "prot": 17.0,
   "gluc": 27.0,
-  "lip": 28.0
+  "lip": 28.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
  },
  {
   "id": "quic-qrunchy-doritos-hot-salsa-poulet",
@@ -73170,7 +73384,13 @@ export const PRODUITS = [
   "kcal": 676.0,
   "prot": 26.0,
   "gluc": 65.0,
-  "lip": 34.0
+  "lip": 34.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ]
  },
  {
   "id": "quic-qarre-poulet",
@@ -73181,7 +73401,13 @@ export const PRODUITS = [
   "kcal": 372.0,
   "prot": 14.0,
   "gluc": 38.0,
-  "lip": 17.0
+  "lip": 17.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ]
  },
  {
   "id": "quic-qrunchy-doritos-poulet-n-qrispy",
@@ -73192,7 +73418,13 @@ export const PRODUITS = [
   "kcal": 913.0,
   "prot": 33.0,
   "gluc": 86.0,
-  "lip": 48.0
+  "lip": 48.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ]
  },
  {
   "id": "quic-long-cordon-bleu",
@@ -73203,7 +73435,14 @@ export const PRODUITS = [
   "kcal": 631.0,
   "prot": 22.0,
   "gluc": 51.0,
-  "lip": 37.0
+  "lip": 37.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "soja"
+  ]
  },
  {
   "id": "quic-classiq-crispy-onion-chicken",
@@ -73214,7 +73453,14 @@ export const PRODUITS = [
   "kcal": 411.0,
   "prot": 14.0,
   "gluc": 40.0,
-  "lip": 20.0
+  "lip": 20.0,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ]
  },
  {
   "id": "quic-giant-max-chicken",
@@ -73225,7 +73471,12 @@ export const PRODUITS = [
   "kcal": 700.0,
   "prot": 23.0,
   "gluc": 54.0,
-  "lip": 42.0
+  "lip": 42.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
  },
  {
   "id": "quic-cheesy-roll-emmental-par-3",
@@ -73247,7 +73498,15 @@ export const PRODUITS = [
   "kcal": 870.0,
   "prot": 28.0,
   "gluc": 79.0,
-  "lip": 49.0
+  "lip": 49.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "sesame",
+   "soja"
+  ]
  },
  {
   "id": "quic-q-pop-burger-qorean-chicken",
@@ -73258,7 +73517,15 @@ export const PRODUITS = [
   "kcal": 885.0,
   "prot": 28.0,
   "gluc": 81.0,
-  "lip": 49.0
+  "lip": 49.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "sesame",
+   "soja"
+  ]
  },
  {
   "id": "quic-cheesy-roll-emmental-par-10",
@@ -73280,7 +73547,12 @@ export const PRODUITS = [
   "kcal": 462.0,
   "prot": 13.0,
   "gluc": 40.0,
-  "lip": 27.0
+  "lip": 27.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
  },
  {
   "id": "quic-triangle-nacho-cheese-par-10",
@@ -73302,7 +73574,10 @@ export const PRODUITS = [
   "kcal": 199.0,
   "prot": 5.0,
   "gluc": 37.0,
-  "lip": 4.0
+  "lip": 4.0,
+  "allergenes": [
+   "lait"
+  ]
  },
  {
   "id": "quic-triangle-nacho-cheese-par-3",
@@ -73324,7 +73599,10 @@ export const PRODUITS = [
   "kcal": 214.0,
   "prot": 5.0,
   "gluc": 40.0,
-  "lip": 4.0
+  "lip": 4.0,
+  "allergenes": [
+   "lait"
+  ]
  },
  {
   "id": "quic-accompagnement-cup-kiri",
@@ -73335,7 +73613,10 @@ export const PRODUITS = [
   "kcal": 44.0,
   "prot": 1.0,
   "gluc": 0.0,
-  "lip": 4.0
+  "lip": 4.0,
+  "allergenes": [
+   "lait"
+  ]
  },
  {
   "id": "quic-milkshake-parfum-caramel-sale",
@@ -73346,7 +73627,10 @@ export const PRODUITS = [
   "kcal": 224.0,
   "prot": 5.0,
   "gluc": 43.0,
-  "lip": 4.0
+  "lip": 4.0,
+  "allergenes": [
+   "lait"
+  ]
  },
  {
   "id": "quic-milkshake-parfum-chocolat",
@@ -73357,7 +73641,10 @@ export const PRODUITS = [
   "kcal": 224.0,
   "prot": 5.0,
   "gluc": 43.0,
-  "lip": 4.0
+  "lip": 4.0,
+  "allergenes": [
+   "lait"
+  ]
  },
  {
   "id": "quic-milkshake-parfum-mangue-fruit-du-dragon",
@@ -73368,7 +73655,10 @@ export const PRODUITS = [
   "kcal": 225.0,
   "prot": 5.0,
   "gluc": 43.0,
-  "lip": 4.0
+  "lip": 4.0,
+  "allergenes": [
+   "lait"
+  ]
  },
  {
   "id": "quic-cornet-softy-nature-creme-glacee-cornet",
@@ -73379,7 +73669,12 @@ export const PRODUITS = [
   "kcal": 138.0,
   "prot": 3.0,
   "gluc": 22.0,
-  "lip": 4.0
+  "lip": 4.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "soja"
+  ]
  },
  {
   "id": "quic-pumpkin-spice-latte",
@@ -73390,7 +73685,10 @@ export const PRODUITS = [
   "kcal": 143.0,
   "prot": 3.0,
   "gluc": 15.0,
-  "lip": 8.0
+  "lip": 8.0,
+  "allergenes": [
+   "lait"
+  ]
  },
  {
   "id": "quic-frappe-caramel-expresso",
@@ -73401,7 +73699,10 @@ export const PRODUITS = [
   "kcal": 247.0,
   "prot": 5.0,
   "gluc": 47.0,
-  "lip": 4.0
+  "lip": 4.0,
+  "allergenes": [
+   "lait"
+  ]
  },
  {
   "id": "quic-softy-nature",
@@ -73412,7 +73713,10 @@ export const PRODUITS = [
   "kcal": 149.0,
   "prot": 3.0,
   "gluc": 23.0,
-  "lip": 5.0
+  "lip": 5.0,
+  "allergenes": [
+   "lait"
+  ]
  },
  {
   "id": "quic-moyenne-rustiques",
@@ -73423,7 +73727,10 @@ export const PRODUITS = [
   "kcal": 261.0,
   "prot": 5.0,
   "gluc": 33.0,
-  "lip": 11.0
+  "lip": 11.0,
+  "allergenes": [
+   "gluten"
+  ]
  },
  {
   "id": "quic-grande-rustiques-supplement-sauce-cheddar",
@@ -73445,7 +73752,14 @@ export const PRODUITS = [
   "kcal": 321.0,
   "prot": 6.0,
   "gluc": 33.0,
-  "lip": 18.0
+  "lip": 18.0,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
  },
  {
   "id": "quic-qarre-donut-sucre-pre-emballe",
@@ -73467,7 +73781,10 @@ export const PRODUITS = [
   "kcal": 384.0,
   "prot": 7.0,
   "gluc": 48.0,
-  "lip": 17.0
+  "lip": 17.0,
+  "allergenes": [
+   "gluten"
+  ]
  },
  {
   "id": "quic-petite-rustiques",
@@ -73478,7 +73795,10 @@ export const PRODUITS = [
   "kcal": 167.0,
   "prot": 3.0,
   "gluc": 21.0,
-  "lip": 7.0
+  "lip": 7.0,
+  "allergenes": [
+   "gluten"
+  ]
  },
  {
   "id": "quic-softy-choco",
@@ -73489,7 +73809,12 @@ export const PRODUITS = [
   "kcal": 224.0,
   "prot": 4.0,
   "gluc": 33.0,
-  "lip": 8.0
+  "lip": 8.0,
+  "allergenes": [
+   "fruits-a-coque",
+   "lait",
+   "soja"
+  ]
  },
  {
   "id": "quic-cheesy-donuts-cheddar-par-10",
@@ -73621,7 +73946,13 @@ export const PRODUITS = [
   "kcal": 330.0,
   "prot": 5.0,
   "gluc": 30.0,
-  "lip": 21.0
+  "lip": 21.0,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "soja"
+  ]
  },
  {
   "id": "quic-milshake-bubble-gum",
@@ -73632,7 +73963,10 @@ export const PRODUITS = [
   "kcal": 335.0,
   "prot": 5.0,
   "gluc": 54.0,
-  "lip": 11.0
+  "lip": 11.0,
+  "allergenes": [
+   "lait"
+  ]
  },
  {
   "id": "quic-churros-nappage-kit-kat-par-5",
@@ -73665,7 +73999,10 @@ export const PRODUITS = [
   "kcal": 204.0,
   "prot": 3.0,
   "gluc": 29.0,
-  "lip": 8.0
+  "lip": 8.0,
+  "allergenes": [
+   "lait"
+  ]
  },
  {
   "id": "quic-churros-qpop",
@@ -73687,7 +74024,13 @@ export const PRODUITS = [
   "kcal": 274.0,
   "prot": 4.0,
   "gluc": 29.0,
-  "lip": 15.0
+  "lip": 15.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
  },
  {
   "id": "quic-cheesy-donuts-cheddar-par-3",
@@ -73709,7 +74052,10 @@ export const PRODUITS = [
   "kcal": 346.0,
   "prot": 5.0,
   "gluc": 46.0,
-  "lip": 14.0
+  "lip": 14.0,
+  "allergenes": [
+   "gluten"
+  ]
  },
  {
   "id": "quic-cannette-minute-maid-orange",
@@ -73731,7 +74077,11 @@ export const PRODUITS = [
   "kcal": 348.0,
   "prot": 5.0,
   "gluc": 40.0,
-  "lip": 18.0
+  "lip": 18.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "quic-churros-par-10",
@@ -73742,7 +74092,11 @@ export const PRODUITS = [
   "kcal": 697.0,
   "prot": 10.0,
   "gluc": 81.0,
-  "lip": 36.0
+  "lip": 36.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "quic-softy-facon-pomme-d-amour",
@@ -73775,7 +74129,14 @@ export const PRODUITS = [
   "kcal": 362.0,
   "prot": 5.0,
   "gluc": 40.0,
-  "lip": 20.0
+  "lip": 20.0,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
  },
  {
   "id": "quic-softy-caramel",
@@ -73786,7 +74147,11 @@ export const PRODUITS = [
   "kcal": 219.0,
   "prot": 3.0,
   "gluc": 33.0,
-  "lip": 7.0
+  "lip": 7.0,
+  "allergenes": [
+   "fruits-a-coque",
+   "lait"
+  ]
  },
  {
   "id": "quic-mix-mania-m-m-s-choco-creme-glacee-nappage-choco",
@@ -73797,7 +74162,12 @@ export const PRODUITS = [
   "kcal": 365.0,
   "prot": 5.0,
   "gluc": 57.0,
-  "lip": 12.0
+  "lip": 12.0,
+  "allergenes": [
+   "arachide",
+   "lait",
+   "soja"
+  ]
  },
  {
   "id": "quic-churros-nappage-kit-kat-par-10",
@@ -73842,6 +74212,12 @@ export const PRODUITS = [
   "prot": 1.0,
   "gluc": 4.0,
   "lip": 6.0,
+  "allergenes": [
+   "lait",
+   "moutarde",
+   "oeuf",
+   "sulfites"
+  ],
   "composant": true
  },
  {
@@ -73853,7 +74229,13 @@ export const PRODUITS = [
   "kcal": 613.0,
   "prot": 8.0,
   "gluc": 61.0,
-  "lip": 36.0
+  "lip": 36.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ]
  },
  {
   "id": "quic-cookie-trois-choco",
@@ -73864,7 +74246,13 @@ export const PRODUITS = [
   "kcal": 307.0,
   "prot": 4.0,
   "gluc": 42.0,
-  "lip": 14.0
+  "lip": 14.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
  },
  {
   "id": "quic-grande-rustiques-supplement-sauce-nacho-cheese",
@@ -73919,7 +74307,11 @@ export const PRODUITS = [
   "kcal": 244.0,
   "prot": 3.0,
   "gluc": 29.0,
-  "lip": 13.0
+  "lip": 13.0,
+  "allergenes": [
+   "fruits-a-coque",
+   "lait"
+  ]
  },
  {
   "id": "quic-grand-softy-gourmand-chocolat-fouettee-nappagech",
@@ -73930,7 +74322,12 @@ export const PRODUITS = [
   "kcal": 246.0,
   "prot": 3.0,
   "gluc": 27.0,
-  "lip": 13.0
+  "lip": 13.0,
+  "allergenes": [
+   "fruits-a-coque",
+   "lait",
+   "soja"
+  ]
  },
  {
   "id": "quic-petite-frites",
@@ -73974,7 +74371,10 @@ export const PRODUITS = [
   "kcal": 196.0,
   "prot": 2.0,
   "gluc": 24.0,
-  "lip": 10.0
+  "lip": 10.0,
+  "allergenes": [
+   "gluten"
+  ]
  },
  {
   "id": "quic-grande-frites-supplement-sauce-nacho-cheese",
@@ -74007,7 +74407,13 @@ export const PRODUITS = [
   "kcal": 290.0,
   "prot": 1.0,
   "gluc": 8.0,
-  "lip": 29.0
+  "lip": 29.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ]
  },
  {
   "id": "quic-quick-n-toast-lesieur-squeeze",
@@ -74018,7 +74424,12 @@ export const PRODUITS = [
   "kcal": 935.0,
   "prot": 3.0,
   "gluc": 19.0,
-  "lip": 92.0
+  "lip": 92.0,
+  "allergenes": [
+   "lait",
+   "moutarde",
+   "oeuf"
+  ]
  },
  {
   "id": "quic-supreme-squeeze",
@@ -74029,7 +74440,12 @@ export const PRODUITS = [
   "kcal": 944.0,
   "prot": 3.0,
   "gluc": 20.0,
-  "lip": 95.0
+  "lip": 95.0,
+  "allergenes": [
+   "lait",
+   "moutarde",
+   "oeuf"
+  ]
  },
  {
   "id": "quic-sauce-cup-xxl-giant",
@@ -74051,7 +74467,10 @@ export const PRODUITS = [
   "kcal": 1485.0,
   "prot": 2.0,
   "gluc": 8.0,
-  "lip": 161.0
+  "lip": 161.0,
+  "allergenes": [
+   "oeuf"
+  ]
  },
  {
   "id": "quic-dosette-sauce-salade-vinaigre-balsamique",
@@ -74063,6 +74482,9 @@ export const PRODUITS = [
   "prot": 0.0,
   "gluc": 4.0,
   "lip": 6.0,
+  "allergenes": [
+   "sulfites"
+  ],
   "composant": true
  },
  {
@@ -74118,7 +74540,10 @@ export const PRODUITS = [
   "kcal": 148.0,
   "prot": 0.0,
   "gluc": 2.0,
-  "lip": 15.0
+  "lip": 15.0,
+  "allergenes": [
+   "oeuf"
+  ]
  },
  {
   "id": "quic-sauce-cup-giant",
@@ -74129,7 +74554,10 @@ export const PRODUITS = [
   "kcal": 135.0,
   "prot": 0.0,
   "gluc": 1.0,
-  "lip": 15.0
+  "lip": 15.0,
+  "allergenes": [
+   "oeuf"
+  ]
  },
  {
   "id": "quic-sauce-cup-long-bacon",
@@ -74140,7 +74568,10 @@ export const PRODUITS = [
   "kcal": 66.0,
   "prot": 0.0,
   "gluc": 2.0,
-  "lip": 6.0
+  "lip": 6.0,
+  "allergenes": [
+   "oeuf"
+  ]
  },
  {
   "id": "quic-sauce-cup-quick-n-toast",
@@ -74151,7 +74582,12 @@ export const PRODUITS = [
   "kcal": 85.0,
   "prot": 0.0,
   "gluc": 2.0,
-  "lip": 8.0
+  "lip": 8.0,
+  "allergenes": [
+   "lait",
+   "moutarde",
+   "oeuf"
+  ]
  },
  {
   "id": "quic-sauce-cup-supreme-spicy",
@@ -74162,7 +74598,12 @@ export const PRODUITS = [
   "kcal": 86.0,
   "prot": 0.0,
   "gluc": 2.0,
-  "lip": 9.0
+  "lip": 9.0,
+  "allergenes": [
+   "lait",
+   "moutarde",
+   "oeuf"
+  ]
  },
  {
   "id": "quic-sauce-cup-tartare",
@@ -74173,7 +74614,11 @@ export const PRODUITS = [
   "kcal": 159.0,
   "prot": 0.0,
   "gluc": 1.0,
-  "lip": 17.0
+  "lip": 17.0,
+  "allergenes": [
+   "moutarde",
+   "oeuf"
+  ]
  },
  {
   "id": "quic-coca-cola",
@@ -74327,7 +74772,10 @@ export const PRODUITS = [
   "kcal": 6.0,
   "prot": 0.0,
   "gluc": 1.0,
-  "lip": 0.0
+  "lip": 0.0,
+  "allergenes": [
+   "lait"
+  ]
  },
  {
   "id": "quic-gourde-andros-pommes",

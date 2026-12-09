@@ -14,7 +14,7 @@
    resteront servis depuis le cache.
 */
 
-const VERSION = 'swap-2026-12-09-2';
+const VERSION = 'swap-2026-12-09-3';
 const COQUILLE = `${VERSION}-coquille`;
 const TUILES = `${VERSION}-tuiles`;
 const MAX_TUILES = 400;

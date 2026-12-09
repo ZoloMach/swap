@@ -1,0 +1,806 @@
+{
+ "source": "PDF « Allergènes des produits Quick », valable à partir du 10-11-2026, quick.fr",
+ "lecture": "grille de pastilles lue par la géométrie : pastille pleine = présence, pastille creuse = traces. Seule la présence est publiée ; Quick écrit lui-même que les traces couvrent le risque de contamination croisée en cuisine.",
+ "produits": {
+  "Giant Original": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf"
+   ],
+   "ligne": "Giant / Giant Max / Méga Giant"
+  },
+  "Giant Max": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf"
+   ],
+   "ligne": "Giant / Giant Max / Méga Giant"
+  },
+  "Méga Giant": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf"
+   ],
+   "ligne": "Giant / Giant Max / Méga Giant"
+  },
+  "Giant Max Chicken": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf"
+   ],
+   "ligne": "Giant Max Chicken"
+  },
+  "Suprême bacon - bacon de poulet": {
+   "allergenes": [
+    "celeri",
+    "gluten",
+    "lait",
+    "moutarde",
+    "oeuf",
+    "sesame"
+   ],
+   "ligne": "Suprême Bacon - bacon de poulet"
+  },
+  "Suprême Spicy Chicken": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "moutarde",
+    "oeuf",
+    "sesame"
+   ],
+   "ligne": "Suprême Chicken Spicy"
+  },
+  "Suprême classiQ": {
+   "allergenes": [
+    "celeri",
+    "gluten",
+    "lait",
+    "moutarde",
+    "oeuf",
+    "sesame"
+   ],
+   "ligne": "Suprême ClassiQ"
+  },
+  "Quick'n toast - bacon de poulet": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "moutarde",
+    "oeuf"
+   ],
+   "ligne": "Quick'n Toast - bacon de poulet"
+  },
+  "Long Bacon - Bacon de poulet": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "moutarde",
+    "oeuf"
+   ],
+   "ligne": "Long Bacon - bacon de poulet"
+  },
+  "Long chicken": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "moutarde",
+    "oeuf"
+   ],
+   "ligne": "Long Chicken"
+  },
+  "Long fish": {
+   "allergenes": [
+    "celeri",
+    "gluten",
+    "lait",
+    "oeuf",
+    "poisson"
+   ],
+   "ligne": "Long Fish"
+  },
+  "Long Cordon Bleu": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "moutarde",
+    "oeuf",
+    "soja"
+   ],
+   "ligne": "Long Cordon Bleu /"
+  },
+  "ClassiQ Crispy Onion beef": {
+   "allergenes": [
+    "celeri",
+    "gluten",
+    "lait",
+    "moutarde",
+    "oeuf"
+   ],
+   "ligne": "ClassiQ Crispy Onion beef"
+  },
+  "ClassiQ Crispy Onion Chicken": {
+   "allergenes": [
+    "celeri",
+    "gluten",
+    "lait",
+    "moutarde",
+    "oeuf"
+   ],
+   "ligne": "ClassiQ Crispy Onion Chicken"
+  },
+  "Cheeseburger": {
+   "allergenes": [
+    "celeri",
+    "gluten",
+    "lait",
+    "moutarde"
+   ],
+   "ligne": "Cheeseburger / Double Cheeseburger"
+  },
+  "Double Cheeseburger": {
+   "allergenes": [
+    "celeri",
+    "gluten",
+    "lait",
+    "moutarde"
+   ],
+   "ligne": "Cheeseburger / Double Cheeseburger"
+  },
+  "Double Cheeseburger Bacon": {
+   "allergenes": [
+    "celeri",
+    "gluten",
+    "lait",
+    "moutarde"
+   ],
+   "ligne": "Double Cheeseburger Bacon - Bacon de poulet"
+  },
+  "Hamburger": {
+   "allergenes": [
+    "celeri",
+    "gluten",
+    "moutarde"
+   ],
+   "ligne": "Hamburger"
+  },
+  "Junior Giant": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf"
+   ],
+   "ligne": "Junior Giant"
+  },
+  "Wrap Giant Veggie": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf"
+   ],
+   "ligne": "Wrap Giant Veggie"
+  },
+  "Wrap Cheese et Bacon - bacon de poulet": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "moutarde",
+    "oeuf"
+   ],
+   "ligne": "Wrap Cheese et Bacon - Bacon de poulet"
+  },
+  "Qrunchy Doritos Nacho Cheese Bœuf": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "moutarde",
+    "oeuf"
+   ],
+   "ligne": "Qrunchy Doritos® Nacho Cheese Bœuf"
+  },
+  "Qrunchy Doritos Bœuf'N Qrispy": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "moutarde",
+    "oeuf"
+   ],
+   "ligne": "Qrunchy Doritos® Bœuf’N Qrispy"
+  },
+  "Qrunchy Doritos Hot Salsa Poulet": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "moutarde",
+    "oeuf"
+   ],
+   "ligne": "Qrunchy Doritos® Hot Salsa Poulet"
+  },
+  "Qrunchy Doritos Poulet 'N Qrispy": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "moutarde",
+    "oeuf"
+   ],
+   "ligne": "Qrunchy Doritos® Poulet ‘N Qrispy"
+  },
+  "Remarquable Raclette Bacon": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "moutarde",
+    "oeuf"
+   ],
+   "ligne": "Remarquable Raclette bacon"
+  },
+  "Remarquable Raclette Bacon supl. Raclette": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "moutarde",
+    "oeuf"
+   ],
+   "ligne": "Remarquable Raclette bacon Supl. raclette"
+  },
+  "RemarQuable Raclette à la Truffe": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "moutarde",
+    "oeuf"
+   ],
+   "ligne": "RemarQuable Raclette à la Truffe*"
+  },
+  "Remarquable Poulet raclette bacon": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "moutarde",
+    "oeuf"
+   ],
+   "ligne": "Remarquable Poulet raclette bacon"
+  },
+  "Q-Pop burger Qorean Beef": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "moutarde",
+    "oeuf",
+    "sesame",
+    "soja"
+   ],
+   "ligne": "Q-Pop Burger Qorean Beef"
+  },
+  "Q-Pop burger Qorean Beef + Galette de riz": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "moutarde",
+    "oeuf",
+    "sesame",
+    "soja"
+   ],
+   "ligne": "Q-Pop Burger Qorean Beef + Galette de Riz"
+  },
+  "Q-Pop burger Qorean Chicken": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "moutarde",
+    "oeuf",
+    "sesame",
+    "soja"
+   ],
+   "ligne": "Q-Pop Burger Qorean Chicken"
+  },
+  "Q-Pop burger Qorean Chicken + Galette de riz": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "moutarde",
+    "oeuf",
+    "sesame",
+    "soja"
+   ],
+   "ligne": "Q-Pop Burger Qorean Chicken + Galette de Riz"
+  },
+  "Qarré bœuf": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "moutarde",
+    "oeuf"
+   ],
+   "ligne": "Qarré Bœuf"
+  },
+  "Qarré Poulet": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "moutarde",
+    "oeuf"
+   ],
+   "ligne": "Qarré Poulet"
+  },
+  "Qarré Veggie": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "moutarde",
+    "oeuf"
+   ],
+   "ligne": "Qarré Véggie"
+  },
+  "Petite Frites": {
+   "allergenes": [],
+   "ligne": "Frites"
+  },
+  "Moyenne Frites": {
+   "allergenes": [],
+   "ligne": "Frites"
+  },
+  "Grande Frites": {
+   "allergenes": [],
+   "ligne": "Frites"
+  },
+  "Petite Rustiques": {
+   "allergenes": [
+    "gluten"
+   ],
+   "ligne": "Rustiques"
+  },
+  "Moyenne Rustiques": {
+   "allergenes": [
+    "gluten"
+   ],
+   "ligne": "Rustiques"
+  },
+  "Grande Rustiques": {
+   "allergenes": [
+    "gluten"
+   ],
+   "ligne": "Rustiques"
+  },
+  "Salade Qréative - Cheesy": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf"
+   ],
+   "ligne": "Salade Qréative - CHEESY"
+  },
+  "Salade Qréative - Veggie": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf"
+   ],
+   "ligne": "Salade Qréative - VEGGIE"
+  },
+  "Salade Qréative - Chicken": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ],
+   "ligne": "Salade Qréative - CHICKEN"
+  },
+  "Dosette sauce salade Fromage blanc ciboulette": {
+   "allergenes": [
+    "lait",
+    "moutarde",
+    "oeuf",
+    "sulfites"
+   ],
+   "ligne": "Sauce fromage blanc ciboulette (**)"
+  },
+  "Dosette sauce salade vinaigre balsamique": {
+   "allergenes": [
+    "sulfites"
+   ],
+   "ligne": "Vinaigrette balsamique dosette (**)"
+  },
+  "Accompagnement cup kiri": {
+   "allergenes": [
+    "lait"
+   ],
+   "ligne": "Cup Kiri (**)"
+  },
+  "Doritos Loaded Nacho Cheese": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "moutarde",
+    "oeuf"
+   ],
+   "ligne": "Doritos® Loaded Nacho Cheese"
+  },
+  "Onion rings (par 5)": {
+   "allergenes": [
+    "gluten"
+   ],
+   "ligne": "Onion Rings"
+  },
+  "Onion rings (par 9)": {
+   "allergenes": [
+    "gluten"
+   ],
+   "ligne": "Onion Rings"
+  },
+  "Chicken dips (par 4)": {
+   "allergenes": [
+    "gluten"
+   ],
+   "ligne": "Chicken Dips"
+  },
+  "Chicken dips (par 7)": {
+   "allergenes": [
+    "gluten"
+   ],
+   "ligne": "Chicken Dips"
+  },
+  "Chicken dips (par 20)": {
+   "allergenes": [
+    "gluten"
+   ],
+   "ligne": "Chicken Dips"
+  },
+  "Chicken wings (par 5)": {
+   "allergenes": [
+    "gluten"
+   ],
+   "ligne": "Chicken Wings"
+  },
+  "Qoréan Chicken Wings": {
+   "allergenes": [
+    "gluten",
+    "sesame",
+    "soja"
+   ],
+   "ligne": "Qorean Chicken Wings"
+  },
+  "Giant Lesieur SQUEEZE": {
+   "allergenes": [
+    "oeuf"
+   ],
+   "ligne": "Sauce squeeze Giant"
+  },
+  "Quick'n Toast Lesieur SQUEEZE": {
+   "allergenes": [
+    "lait",
+    "moutarde",
+    "oeuf"
+   ],
+   "ligne": "Sauce squeeze Quick N'TOAST"
+  },
+  "Suprême SQUEEZE": {
+   "allergenes": [
+    "lait",
+    "moutarde",
+    "oeuf"
+   ],
+   "ligne": "Sauce squeeze Suprême spicy"
+  },
+  "Sauce Cup Curry Mango": {
+   "allergenes": [
+    "oeuf"
+   ],
+   "ligne": "Cup Curry mango / Cup giant / Cup long bacon (**)"
+  },
+  "Sauce Cup GIANT": {
+   "allergenes": [
+    "oeuf"
+   ],
+   "ligne": "Cup Curry mango / Cup giant / Cup long bacon (**)"
+  },
+  "Sauce Cup Long Bacon": {
+   "allergenes": [
+    "oeuf"
+   ],
+   "ligne": "Cup Curry mango / Cup giant / Cup long bacon (**)"
+  },
+  "Sauce Cup Quick'N Toast": {
+   "allergenes": [
+    "lait",
+    "moutarde",
+    "oeuf"
+   ],
+   "ligne": "Cup Quick'n toast / Cup suprême spicy (**)"
+  },
+  "Sauce Cup Suprême Spicy": {
+   "allergenes": [
+    "lait",
+    "moutarde",
+    "oeuf"
+   ],
+   "ligne": "Cup Quick'n toast / Cup suprême spicy (**)"
+  },
+  "Sauce Cup Tartare": {
+   "allergenes": [
+    "moutarde",
+    "oeuf"
+   ],
+   "ligne": "Cup tartare (**)"
+  },
+  "Sauce Cup XXL façon nacho cheese": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "moutarde",
+    "oeuf"
+   ],
+   "ligne": "Cup Sauce Façon Nacho Cheese XXL"
+  },
+  "Mocha Lavazza": {
+   "allergenes": [
+    "lait"
+   ],
+   "ligne": "Mocha, Chocolat, Cappuccino"
+  },
+  "Chocolat Chaud": {
+   "allergenes": [
+    "lait"
+   ],
+   "ligne": "Mocha, Chocolat, Cappuccino"
+  },
+  "Cappuccino Lavazza": {
+   "allergenes": [
+    "lait"
+   ],
+   "ligne": "Mocha, Chocolat, Cappuccino"
+  },
+  "Café latte": {
+   "allergenes": [
+    "lait"
+   ],
+   "ligne": "Latte / Coupelle de lait"
+  },
+  "Chocolat chaud cerise": {
+   "allergenes": [
+    "lait"
+   ],
+   "ligne": "Chocolat Chaud Cerise"
+  },
+  "Pumpkin spice latte": {
+   "allergenes": [
+    "lait"
+   ],
+   "ligne": "Latte Pumpkin Spice"
+  },
+  "Frappé Caramel Expresso": {
+   "allergenes": [
+    "lait"
+   ],
+   "ligne": "Frappé Caramel Espresso"
+  },
+  "Cornet Softy nature (Crème glacée + cornet)": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "soja"
+   ],
+   "ligne": "Cornet Softy nature (Crème glacée + cornet)"
+  },
+  "Softy Bubble Gum": {
+   "allergenes": [
+    "lait"
+   ],
+   "ligne": "Softy Bubble Gum (Crème glacée + Sauce bubble gum avec inclusion de"
+  },
+  "Softy nature": {
+   "allergenes": [
+    "lait"
+   ],
+   "ligne": "Softy NATURE"
+  },
+  "Softy CARAMEL": {
+   "allergenes": [
+    "fruits-a-coque",
+    "lait"
+   ],
+   "ligne": "Softy CARAMEL (Crème glacée + nappage caramel + noisettes camélisées)"
+  },
+  "Softy CHOCO": {
+   "allergenes": [
+    "fruits-a-coque",
+    "lait",
+    "soja"
+   ],
+   "ligne": "Softy CHOCO (Crème glacée + nappage choco + noisettes camélisées) ACCORD DATE"
+  },
+  "Grand Softy Gourmand CARAMEL fouettée + nappage CARAMEL + noisettes": {
+   "allergenes": [
+    "fruits-a-coque",
+    "lait"
+   ],
+   "ligne": "Grand Softy Gourmand CARAMEL (Nappage caramel + crème glacée + crème fouettée + nappage caramel + noisettes caramélisées)"
+  },
+  "Grand Softy Gourmand CHOCOLAT fouettée + nappageCHOCOLAT + noisettes": {
+   "allergenes": [
+    "fruits-a-coque",
+    "lait",
+    "soja"
+   ],
+   "ligne": "Grand Softy Gourmand CHOCO (Nappage chocolat + crème glacée + crème fouettée + nappage chocolat + noisettes caramélisées)"
+  },
+  "MIX MANIA M&M's Choco (Crème glacée - nappage choco - topping M&M's)": {
+   "allergenes": [
+    "arachide",
+    "lait",
+    "soja"
+   ],
+   "ligne": "MIX MANIA M&M’s Choco (Crème glacée - nappage choco - topping M&M’s)"
+  },
+  "Milkshake parfum Caramel salé": {
+   "allergenes": [
+    "lait"
+   ],
+   "ligne": "Milkshake Parfum Caramel Salé / Milkshake Parfum Fraise"
+  },
+  "Milkshake parfum Fraise": {
+   "allergenes": [
+    "lait"
+   ],
+   "ligne": "Milkshake Parfum Caramel Salé / Milkshake Parfum Fraise"
+  },
+  "Milkshake parfum Chocolat": {
+   "allergenes": [
+    "lait"
+   ],
+   "ligne": "Milkshake Parfum Chocolat / Milkshake Parfum Vanille"
+  },
+  "Milkshake parfum Vanille": {
+   "allergenes": [
+    "lait"
+   ],
+   "ligne": "Milkshake Parfum Chocolat / Milkshake Parfum Vanille"
+  },
+  "Milkshake parfum Mangue Fruit du Dragon": {
+   "allergenes": [
+    "lait"
+   ],
+   "ligne": "Milkshake Parfum Mangue Fruit du Dragon"
+  },
+  "Milshake Bubble Gum": {
+   "allergenes": [
+    "lait"
+   ],
+   "ligne": "Milkshake Parfum Bubble gum"
+  },
+  "Mini yop Fraise 100 gr": {
+   "allergenes": [
+    "lait"
+   ],
+   "ligne": "Mini Yop fraise (**)"
+  },
+  "Donut façon dubaï": {
+   "allergenes": [
+    "fruits-a-coque",
+    "gluten",
+    "lait",
+    "soja"
+   ],
+   "ligne": "Donut façon dubaî"
+  },
+  "Churros (par 5)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ],
+   "ligne": "Churros / Churros nappage Kit Kat ACCORD DATE"
+  },
+  "Churros (par 10)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ],
+   "ligne": "Churros / Churros nappage Kit Kat ACCORD DATE"
+  },
+  "Fondant chocolat": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf",
+    "soja"
+   ],
+   "ligne": "Fondant chocolat"
+  },
+  "Trio mini Beignets Chocolat": {
+   "allergenes": [
+    "fruits-a-coque",
+    "gluten",
+    "lait",
+    "oeuf",
+    "soja"
+   ],
+   "ligne": "Trio mini Beignets Chocolat / Bigoût Choco"
+  },
+  "Bigoût Choco": {
+   "allergenes": [
+    "fruits-a-coque",
+    "gluten",
+    "lait",
+    "oeuf",
+    "soja"
+   ],
+   "ligne": "Trio mini Beignets Chocolat / Bigoût Choco"
+  },
+  "Cookie Trois Choco": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf",
+    "soja"
+   ],
+   "ligne": "Cookie Trois Choco"
+  }
+ },
+ "sans_ligne_dans_le_pdf": [
+  "Accompagnement Funny Carottes",
+  "Bonbons Dragibus",
+  "Burger micro-ondable",
+  "Cannette Minute Maid Multifruit",
+  "Cannette Minute Maid Nectar de Pomme",
+  "Cannette Minute Maid Pomme",
+  "Cannette Minute Maid orange",
+  "Cheesy Donuts Cheddar (par 10)",
+  "Cheesy Donuts Cheddar (par 3)",
+  "Cheesy Roll Emmental (par 10)",
+  "Cheesy Roll Emmental (par 3)",
+  "Cheesy snack balls dépannage (par 20)",
+  "Cheesy snack balls dépannage (par 6)",
+  "Churros Qpop",
+  "Churros nappage Kit Kat (par 10)",
+  "Churros nappage Kit Kat (par 5)",
+  "Coca Cola",
+  "Donuts Fraise vermicelles",
+  "Donuts Yellow frutti",
+  "Fanta",
+  "Fizz Fruit du Dragon 35cl",
+  "Fizz Fruit du Dragon 50cl",
+  "Fizz Pumpkin Spice 35cl",
+  "Fizz Pumpkin Spice 50cl",
+  "Fruits en sachet",
+  "Fuze Tea",
+  "Gourde Andros Pommes",
+  "Grand Softy Gourmand FRAISE",
+  "Grande Frites Supplément Sauce Chef Signature César",
+  "Grande Frites Supplément Sauce Nacho Cheese",
+  "Grande Frites supplément Sauce Cheddar",
+  "Grande Rustiques Supplément Sauce Chef Signature César",
+  "Grande Rustiques Supplément Sauce Nacho Cheese",
+  "Grande Rustiques supplément Sauce Cheddar",
+  "La Quick Box (Cheessy Donuts, Chicken Dips, chicken Wings)",
+  "La Quick Box (Cheessy Rolls, Chicken Dips, chicken Wings)",
+  "La Quick Box (Cheesy snack balls dépannage, Chicken Dips, chicken Wings)",
+  "La Quick Box (Triangle Nacho Cheese, Chicken Dips, chicken Wings)",
+  "MIX MANIA",
+  "MIX MANIA DORITOS",
+  "MIX MANIA KitKat",
+  "MIX MANIA M&M's Cacahuète",
+  "MIX MANIA SKITTLES",
+  "MilkShake Gourmand parfum (Milkshake fraise + nappage fraise +crème fouettée +",
+  "MilkShake Gourmand parfum Mangue Fruit du Dragon",
+  "MilkShake Gourmand parfum Vanille",
+  "Milkshake Gourmand parfum Caramel (Milkshake caramel + nappage caramel +crème",
+  "Milkshake Gourmand parfum Chocolat",
+  "Petite Salade",
+  "Qarré Donut sucre Pré-emballé",
+  "Sauce Cup Barbecue",
+  "Sauce Cup Hot Salsa",
+  "Sauce Cup XXL GIANT",
+  "Softy Qrousty Rice Sweet'n Spicy",
+  "Softy façon pomme d'amour",
+  "Sprite",
+  "Thé Glacé Cerise 35cl",
+  "Thé Glacé Cerise 50cl",
+  "Tomates cerises",
+  "Triangle Nacho Cheese (par 10)",
+  "Triangle Nacho Cheese (par 3)",
+  "Tropico"
+ ]
+}

@@ -135,13 +135,19 @@ SOURCES = {
     'quick': dict(
         enseigne='Quick', niveau='officiel',
         document='Declaration nutritionnelle des produits Quick (PDF du site),'
+                 ' valable a partir du 10 novembre 2026 ; allergenes tires du'
+                 ' tableau << Allergenes des produits Quick >> du meme site,'
                  ' valable a partir du 10 novembre 2026',
         url='https://www.quick.fr/produits', verifie_le=AUJ,
         controle="chaque chiffre est lu comme l'intervalle que son arrondi autorise ;"
                  " les calories, les proteines, les glucides et les lipides doivent alors"
                  " donner quatre fourchettes de poids qui se recoupent, sinon les deux"
                  " blocs se contredisent vraiment. Plus le rapport kJ/kcal a 4,184 sur"
-                 " les deux blocs et le recoupement energie/macros (4-4-9)"),
+                 " les deux blocs et le recoupement energie/macros (4-4-9). Cote"
+                 " allergenes, le tableau marque chaque case d'une pastille pleine"
+                 " (presence) ou creuse (traces) : seule la presence est publiee, et"
+                 " chaque pastille doit tomber sur une colonne de l'en-tete, sinon la"
+                 " page est jugee illisible"),
     'classcroute': dict(
         enseigne="class'croute", niveau='officiel',
         document="Carte classcroute.com, fiches produit de leurs pages de rayon"
@@ -452,9 +458,15 @@ for r in jload('pret.json'):
            None, r['cat'])
 
 # ── Quick (rayon donne par les intertitres de leur PDF) ───────────────────
+# Les allergenes viennent d'un second PDF, une grille de pastilles pleines
+# (presence) et creuses (traces), lue par parse_quick_allergenes.py. Seules
+# les pleines arrivent ici.
+ALLERG_QUICK = jload('quick-allergenes.json')['produits']
 for r in jload('quick.json'):
+    a = ALLERG_QUICK.get(r['nom'])
     ajoute('quick', r['nom'], r['kcal'], r['prot'], r['gluc'], r['lip'],
-           r.get('poids'), r.get('cat'))
+           r.get('poids'), r.get('cat'),
+           allergenes=(a or {}).get('allergenes'))
 
 # ── class'croute (rayon donne par leur carte, poids net declare) ──────────
 for r in jload('classcroute.json'):
