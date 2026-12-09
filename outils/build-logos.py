@@ -22,6 +22,7 @@ SITES = {
     'burgerking': 'https://www.burgerking.fr/',
     'kfc': 'https://www.kfc.fr/',
     'cojean': 'https://www.cojean.fr/',
+    'briochedoree': 'https://www.briochedoree.fr/',
     'exki': 'https://www.exki.com/fr',
     'pokawa': 'https://pokawa.com/',
     'fiveguys': 'https://www.fiveguys.fr/',

@@ -47,6 +47,22 @@ SOURCES = {
                  " donner le meme poids de portion (8 %), rapport kJ/kcal a 4,184 sur les"
                  " deux colonnes, recoupement energie/macros (4-4-9), et un grand format"
                  " doit peser plus que le petit qu il contient"),
+    'briochedoree': dict(
+        enseigne='Brioche Dorée', niveau='officiel',
+        document='PDF "INFORMATIONS NUTRITIONNELLES" de briochedoree.fr'
+                 ' (edition octobre 2026) ; allergenes tires de leur "Guide des'
+                 ' allergenes" gamme automne-hiver 2026, mis a jour le'
+                 ' 16/09/2026',
+        url='https://www.briochedoree.fr/nos-sandwichs',
+        verifie_le='2026-12-09',
+        controle="leur tableau imprime chaque valeur deux fois, pour 100 g et"
+                 " par portion : les deux colonnes doivent se repondre (8 %)."
+                 " S y ajoutent le rapport kJ/kcal a 4,184 et le recoupement"
+                 " energie/macros (4-4-9). Cote allergenes, la grille est lue"
+                 " a la position de chaque croix, pas au comptage des espaces,"
+                 " et une croix qui ne tombe pas sur une colonne arrete la"
+                 " lecture. Le guide ne marque que les ingredients"
+                 " volontairement incorpores : aucune trace n est publiee"),
     'cojean': dict(
         enseigne='Cojean', niveau='officiel',
         document='Fiches produit cojean.fr, tableau pour 100 g et par portion ;'
@@ -229,6 +245,7 @@ ENSEIGNES = {
     'burgerking': dict(nom='Burger King', couleur='#D62300'),
     'kfc':        dict(nom='KFC',         couleur='#A6192E'),
     'cojean':     dict(nom='Cojean',      couleur='#0F87D2'),
+    'briochedoree': dict(nom='Brioche Dorée', couleur='#C8102E'),
     'exki':       dict(nom='EXKi',        couleur='#8CC63F'),
     'pokawa':     dict(nom='Pokawa',      couleur='#F2A33C'),
     'fiveguys':   dict(nom='Five Guys',   couleur='#ED1C24'),
@@ -454,6 +471,18 @@ for r in jload('cojean.json'):
     ajoute('cojean', r['nom'], r['kcal'], r['prot'], r['gluc'], r['lip'],
            r['poids'], cat_src, allergenes=(a or {}).get('allergenes'))
 
+# ── Brioche Doree ─────────────────────────────────────────────────────────
+# Deux documents de leur site : le tableau nutritionnel et le guide des
+# allergenes. Ils ne nomment pas les produits pareil, et le rapprochement est
+# fait par regles mecaniques (une barre oblique separe deux produits, une
+# liste de tailles se deplie). Ce qui ne tombe pas exactement ne recoit aucun
+# allergene : l app dira << non publies >>.
+ALLERG_BD = jload('briochedoree-allergenes.json')['produits']
+for r in jload('briochedoree.json'):
+    a = ALLERG_BD.get(r['nom'])
+    ajoute('briochedoree', r['nom'], r['kcal'], r['prot'], r['gluc'], r['lip'],
+           r['poids'], r['cat'], allergenes=(a or {}).get('allergenes'))
+
 # ── EXKi ──────────────────────────────────────────────────────────────────
 for r in jload('exki.json'):
     ajoute('exki', r['nom'], r['kcal'], r['prot'], r['gluc'], r['lip'], r['poids'], r.get('categorie'))
@@ -631,7 +660,7 @@ for p in list(garde):
 # fiche mal rangee, et elle entrerait en concurrence avec nos propres chiffres.
 MARQUES_ENSEIGNES = re.compile(
     r"^(kfc|mcdonald|burger king|starbucks|subway|domino|quick|five guys|exki"
-    r"|cojean|pokawa|paul|pret a manger|class.croute|pomme de pain)\b", re.I)
+    r"|cojean|pokawa|paul|pret a manger|class.croute|pomme de pain|brioche doree|brioche dor)\b", re.I)
 
 
 def marque_propre(m):

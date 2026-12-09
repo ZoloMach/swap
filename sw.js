@@ -14,7 +14,7 @@
    resteront servis depuis le cache.
 */
 
-const VERSION = 'swap-2026-12-09-6';
+const VERSION = 'swap-2026-12-09-7';
 const COQUILLE = `${VERSION}-coquille`;
 const TUILES = `${VERSION}-tuiles`;
 const MAX_TUILES = 400;
@@ -38,6 +38,7 @@ const FICHIERS = [
   './icones/icone-192.png',
   './icones/icone-512.png',
   // Les logos des enseignes : sans eux, une liste hors ligne n'a plus de visages.
+  './logos/briochedoree.ico',
   './logos/burgerking.ico',
   './logos/classcroute.ico',
   './logos/cojean.ico',
@@ -48,7 +49,7 @@ const FICHIERS = [
   './logos/liife.png',
   './logos/mcdonalds.png',
   './logos/miecaline.png',
-  './logos/paul.png',
+  './logos/paul.ico',
   './logos/pokawa.webp',
   './logos/pommedepain.svg',
   './logos/pret.svg',

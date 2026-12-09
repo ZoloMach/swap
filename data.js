@@ -29,6 +29,14 @@ export const SOURCES = {
   "verifie_le": "2026-12-01",
   "controle": "les calories, les proteines, les glucides et les lipides doivent tous donner le meme poids de portion (8 %), rapport kJ/kcal a 4,184 sur les deux colonnes, recoupement energie/macros (4-4-9), et un grand format doit peser plus que le petit qu il contient"
  },
+ "briochedoree": {
+  "enseigne": "Brioche Dorée",
+  "niveau": "officiel",
+  "document": "PDF \"INFORMATIONS NUTRITIONNELLES\" de briochedoree.fr (edition octobre 2026) ; allergenes tires de leur \"Guide des allergenes\" gamme automne-hiver 2026, mis a jour le 16/09/2026",
+  "url": "https://www.briochedoree.fr/nos-sandwichs",
+  "verifie_le": "2026-12-09",
+  "controle": "leur tableau imprime chaque valeur deux fois, pour 100 g et par portion : les deux colonnes doivent se repondre (8 %). S y ajoutent le rapport kJ/kcal a 4,184 et le recoupement energie/macros (4-4-9). Cote allergenes, la grille est lue a la position de chaque croix, pas au comptage des espaces, et une croix qui ne tombe pas sur une colonne arrete la lecture. Le guide ne marque que les ingredients volontairement incorpores : aucune trace n est publiee"
+ },
  "cojean": {
   "enseigne": "Cojean",
   "niveau": "officiel",
@@ -172,6 +180,11 @@ export const ENSEIGNES = {
   "couleur": "#0F87D2",
   "logo": "logos/cojean.ico"
  },
+ "briochedoree": {
+  "nom": "Brioche Dorée",
+  "couleur": "#C8102E",
+  "logo": "logos/briochedoree.ico"
+ },
  "exki": {
   "nom": "EXKi",
   "couleur": "#8CC63F",
@@ -225,7 +238,7 @@ export const ENSEIGNES = {
  "paul": {
   "nom": "PAUL",
   "couleur": "#1B3668",
-  "logo": "logos/paul.png"
+  "logo": "logos/paul.ico"
  },
  "liife": {
   "nom": "Liife",
@@ -49047,10 +49060,4283 @@ export const ADRESSES = {
    },
    "h_txt": "Mo-Sa 06:30-20:30; Su 07:30-20:00"
   }
+ ],
+ "briochedoree": [
+  {
+   "nom": "Brioche Dorée Paris - Carrousel Du Louvre",
+   "adresse": "Carrousel du Louvre - 99 Rue de Rivoli",
+   "cp": "75001",
+   "ville": "",
+   "lat": 48.86226,
+   "lng": 2.33423,
+   "source": "site officiel",
+   "horaires": "Mo 09:30-19:00; We-Su 09:30-19:00",
+   "h": {
+    "Mo": [
+     [
+      570,
+      1140
+     ]
+    ],
+    "We": [
+     [
+      570,
+      1140
+     ]
+    ],
+    "Th": [
+     [
+      570,
+      1140
+     ]
+    ],
+    "Fr": [
+     [
+      570,
+      1140
+     ]
+    ],
+    "Sa": [
+     [
+      570,
+      1140
+     ]
+    ],
+    "Su": [
+     [
+      570,
+      1140
+     ]
+    ]
+   },
+   "h_txt": "Mo 09:30-19:00; We-Su 09:30-19:00"
+  },
+  {
+   "nom": "Brioche Dorée Paris - Station Rer/Metro Chatelet",
+   "adresse": "11 Rue de Turbigo",
+   "cp": "75001",
+   "ville": "",
+   "lat": 48.86186,
+   "lng": 2.34685,
+   "source": "site officiel",
+   "horaires": "Mo-Fr 06:00-20:00; Sa 06:00-19:30; Su 09:00-17:00",
+   "h": {
+    "Mo": [
+     [
+      360,
+      1200
+     ]
+    ],
+    "Tu": [
+     [
+      360,
+      1200
+     ]
+    ],
+    "We": [
+     [
+      360,
+      1200
+     ]
+    ],
+    "Th": [
+     [
+      360,
+      1200
+     ]
+    ],
+    "Fr": [
+     [
+      360,
+      1200
+     ]
+    ],
+    "Sa": [
+     [
+      360,
+      1170
+     ]
+    ],
+    "Su": [
+     [
+      540,
+      1020
+     ]
+    ]
+   },
+   "h_txt": "Mo-Fr 06:00-20:00; Sa 06:00-19:30; Su 09:00-17:00"
+  },
+  {
+   "nom": "Brioche Dorée Paris 1Er - Forum Des Halles, 1 Rue Basse",
+   "adresse": "1 Rue Basse",
+   "cp": "75001",
+   "ville": "",
+   "lat": 48.86176,
+   "lng": 2.34637,
+   "source": "site officiel",
+   "horaires": "Mo-Sa 08:00-20:00; Su 09:00-19:30",
+   "h": {
+    "Mo": [
+     [
+      480,
+      1200
+     ]
+    ],
+    "Tu": [
+     [
+      480,
+      1200
+     ]
+    ],
+    "We": [
+     [
+      480,
+      1200
+     ]
+    ],
+    "Th": [
+     [
+      480,
+      1200
+     ]
+    ],
+    "Fr": [
+     [
+      480,
+      1200
+     ]
+    ],
+    "Sa": [
+     [
+      480,
+      1200
+     ]
+    ],
+    "Su": [
+     [
+      540,
+      1170
+     ]
+    ]
+   },
+   "h_txt": "Mo-Sa 08:00-20:00; Su 09:00-19:30"
+  },
+  {
+   "nom": "Brioche Dorée Paris - 4 Place De L'Opéra",
+   "adresse": "4 Place de l'Opéra",
+   "cp": "75002",
+   "ville": "",
+   "lat": 48.87038,
+   "lng": 2.33279,
+   "source": "site officiel",
+   "horaires": "Mo-Fr 07:00-20:00; Sa-Su 07:00-20:30",
+   "h": {
+    "Mo": [
+     [
+      420,
+      1200
+     ]
+    ],
+    "Tu": [
+     [
+      420,
+      1200
+     ]
+    ],
+    "We": [
+     [
+      420,
+      1200
+     ]
+    ],
+    "Th": [
+     [
+      420,
+      1200
+     ]
+    ],
+    "Fr": [
+     [
+      420,
+      1200
+     ]
+    ],
+    "Sa": [
+     [
+      420,
+      1230
+     ]
+    ],
+    "Su": [
+     [
+      420,
+      1230
+     ]
+    ]
+   },
+   "h_txt": "Mo-Fr 07:00-20:00; Sa-Su 07:00-20:30"
+  },
+  {
+   "nom": "Brioche Dorée Paris - 150 Rue De Rennes",
+   "adresse": "150 Rue de Rennes",
+   "cp": "75006",
+   "ville": "",
+   "lat": 48.84443,
+   "lng": 2.32436,
+   "source": "site officiel",
+   "horaires": "Mo-Fr 07:30-19:30; Sa 07:30-19:00; Su 08:30-18:30",
+   "h": {
+    "Mo": [
+     [
+      450,
+      1170
+     ]
+    ],
+    "Tu": [
+     [
+      450,
+      1170
+     ]
+    ],
+    "We": [
+     [
+      450,
+      1170
+     ]
+    ],
+    "Th": [
+     [
+      450,
+      1170
+     ]
+    ],
+    "Fr": [
+     [
+      450,
+      1170
+     ]
+    ],
+    "Sa": [
+     [
+      450,
+      1140
+     ]
+    ],
+    "Su": [
+     [
+      510,
+      1110
+     ]
+    ]
+   },
+   "h_txt": "Mo-Fr 07:30-19:30; Sa 07:30-19:00; Su 08:30-18:30"
+  },
+  {
+   "nom": "Brioche Dorée Paris - 123 Rue St Lazare",
+   "adresse": "123 rue St Lazare, 14 rue Rome",
+   "cp": "75008",
+   "ville": "",
+   "lat": 48.87529,
+   "lng": 2.32524,
+   "source": "site officiel",
+   "horaires": "Mo-Sa 07:00-20:00; Su 07:00-19:00",
+   "h": {
+    "Mo": [
+     [
+      420,
+      1200
+     ]
+    ],
+    "Tu": [
+     [
+      420,
+      1200
+     ]
+    ],
+    "We": [
+     [
+      420,
+      1200
+     ]
+    ],
+    "Th": [
+     [
+      420,
+      1200
+     ]
+    ],
+    "Fr": [
+     [
+      420,
+      1200
+     ]
+    ],
+    "Sa": [
+     [
+      420,
+      1200
+     ]
+    ],
+    "Su": [
+     [
+      420,
+      1140
+     ]
+    ]
+   },
+   "h_txt": "Mo-Sa 07:00-20:00; Su 07:00-19:00"
+  },
+  {
+   "nom": "Brioche Dorée Paris 8Ème - 78 Avenue Des Champs Elysées",
+   "adresse": "78 Avenue des Champs Elysées",
+   "cp": "75008",
+   "ville": "",
+   "lat": 48.871,
+   "lng": 2.30384,
+   "source": "site officiel",
+   "horaires": "Mo-Su 07:00-21:00",
+   "h": {
+    "Mo": [
+     [
+      420,
+      1260
+     ]
+    ],
+    "Tu": [
+     [
+      420,
+      1260
+     ]
+    ],
+    "We": [
+     [
+      420,
+      1260
+     ]
+    ],
+    "Th": [
+     [
+      420,
+      1260
+     ]
+    ],
+    "Fr": [
+     [
+      420,
+      1260
+     ]
+    ],
+    "Sa": [
+     [
+      420,
+      1260
+     ]
+    ],
+    "Su": [
+     [
+      420,
+      1260
+     ]
+    ]
+   },
+   "h_txt": "Mo-Su 07:00-21:00"
+  },
+  {
+   "nom": "Brioche Dorée Paris - 56, Rue De La Chaussee D'Antin",
+   "adresse": "56 Rue de la Chaussée d'Antin",
+   "cp": "75009",
+   "ville": "",
+   "lat": 48.87446,
+   "lng": 2.33269,
+   "source": "site officiel",
+   "horaires": "Mo-Sa 07:00-20:00; Su 08:00-18:30",
+   "h": {
+    "Mo": [
+     [
+      420,
+      1200
+     ]
+    ],
+    "Tu": [
+     [
+      420,
+      1200
+     ]
+    ],
+    "We": [
+     [
+      420,
+      1200
+     ]
+    ],
+    "Th": [
+     [
+      420,
+      1200
+     ]
+    ],
+    "Fr": [
+     [
+      420,
+      1200
+     ]
+    ],
+    "Sa": [
+     [
+      420,
+      1200
+     ]
+    ],
+    "Su": [
+     [
+      480,
+      1110
+     ]
+    ]
+   },
+   "h_txt": "Mo-Sa 07:00-20:00; Su 08:00-18:30"
+  },
+  {
+   "nom": "Brioche Dorée Paris - Montmartre",
+   "adresse": "Boulevard Montmartre",
+   "cp": "75009",
+   "ville": "",
+   "lat": 48.87169,
+   "lng": 2.34253,
+   "source": "site officiel",
+   "horaires": "Mo-Fr 07:30-20:00; Sa 08:00-20:00; Su 08:30-19:00",
+   "h": {
+    "Mo": [
+     [
+      450,
+      1200
+     ]
+    ],
+    "Tu": [
+     [
+      450,
+      1200
+     ]
+    ],
+    "We": [
+     [
+      450,
+      1200
+     ]
+    ],
+    "Th": [
+     [
+      450,
+      1200
+     ]
+    ],
+    "Fr": [
+     [
+      450,
+      1200
+     ]
+    ],
+    "Sa": [
+     [
+      480,
+      1200
+     ]
+    ],
+    "Su": [
+     [
+      510,
+      1140
+     ]
+    ]
+   },
+   "h_txt": "Mo-Fr 07:30-20:00; Sa 08:00-20:00; Su 08:30-19:00"
+  },
+  {
+   "nom": "Brioche Dorée Paris Gare Du Nord",
+   "adresse": "Gare du Nord - 18 Rue de Dunkerque - Niveau 3 - Quais RER B/D 42 et 44",
+   "cp": "75010",
+   "ville": "",
+   "lat": 48.8804,
+   "lng": 2.35497,
+   "source": "site officiel",
+   "horaires": "Mo-Su 05:30-19:30",
+   "h": {
+    "Mo": [
+     [
+      330,
+      1170
+     ]
+    ],
+    "Tu": [
+     [
+      330,
+      1170
+     ]
+    ],
+    "We": [
+     [
+      330,
+      1170
+     ]
+    ],
+    "Th": [
+     [
+      330,
+      1170
+     ]
+    ],
+    "Fr": [
+     [
+      330,
+      1170
+     ]
+    ],
+    "Sa": [
+     [
+      330,
+      1170
+     ]
+    ],
+    "Su": [
+     [
+      330,
+      1170
+     ]
+    ]
+   },
+   "h_txt": "Mo-Su 05:30-19:30"
+  },
+  {
+   "nom": "Brioche Dorée Gare De Lyon - Niveau -2 - Acces Rer",
+   "adresse": "193 Rue de Bercy",
+   "cp": "75012",
+   "ville": "",
+   "lat": 48.8447,
+   "lng": 2.37396,
+   "source": "site officiel",
+   "horaires": "Mo-Fr 06:30-21:00; Sa-Su 06:30-20:30",
+   "h": {
+    "Mo": [
+     [
+      390,
+      1260
+     ]
+    ],
+    "Tu": [
+     [
+      390,
+      1260
+     ]
+    ],
+    "We": [
+     [
+      390,
+      1260
+     ]
+    ],
+    "Th": [
+     [
+      390,
+      1260
+     ]
+    ],
+    "Fr": [
+     [
+      390,
+      1260
+     ]
+    ],
+    "Sa": [
+     [
+      390,
+      1230
+     ]
+    ],
+    "Su": [
+     [
+      390,
+      1230
+     ]
+    ]
+   },
+   "h_txt": "Mo-Fr 06:30-21:00; Sa-Su 06:30-20:30"
+  },
+  {
+   "nom": "Brioche Dorée Paris Gare De Lyon Diderot",
+   "adresse": "Gare de Lyon - Hall 1 - Galerie Diderot",
+   "cp": "75012",
+   "ville": "",
+   "lat": 48.84459,
+   "lng": 2.37328,
+   "source": "site officiel",
+   "horaires": "Mo-Fr 07:00-19:00; Sa 07:00-14:00; Su 09:30-18:00",
+   "h": {
+    "Mo": [
+     [
+      420,
+      1140
+     ]
+    ],
+    "Tu": [
+     [
+      420,
+      1140
+     ]
+    ],
+    "We": [
+     [
+      420,
+      1140
+     ]
+    ],
+    "Th": [
+     [
+      420,
+      1140
+     ]
+    ],
+    "Fr": [
+     [
+      420,
+      1140
+     ]
+    ],
+    "Sa": [
+     [
+      420,
+      840
+     ]
+    ],
+    "Su": [
+     [
+      570,
+      1080
+     ]
+    ]
+   },
+   "h_txt": "Mo-Fr 07:00-19:00; Sa 07:00-14:00; Su 09:30-18:00"
+  },
+  {
+   "nom": "Brioche Dorée Paris - Gare Montparnasse",
+   "adresse": "44 Avenue du Maine",
+   "cp": "75015",
+   "ville": "",
+   "lat": 48.84014,
+   "lng": 2.32085,
+   "source": "site officiel",
+   "horaires": "Mo-Su 06:00-21:00",
+   "h": {
+    "Mo": [
+     [
+      360,
+      1260
+     ]
+    ],
+    "Tu": [
+     [
+      360,
+      1260
+     ]
+    ],
+    "We": [
+     [
+      360,
+      1260
+     ]
+    ],
+    "Th": [
+     [
+      360,
+      1260
+     ]
+    ],
+    "Fr": [
+     [
+      360,
+      1260
+     ]
+    ],
+    "Sa": [
+     [
+      360,
+      1260
+     ]
+    ],
+    "Su": [
+     [
+      360,
+      1260
+     ]
+    ]
+   },
+   "h_txt": "Mo-Su 06:00-21:00"
+  },
+  {
+   "nom": "Brioche Dorée Paris Pont De Flandres",
+   "adresse": "11 rue de Cambrai",
+   "cp": "75019",
+   "ville": "",
+   "lat": 48.89596,
+   "lng": 2.37969,
+   "source": "site officiel",
+   "horaires": "Mo-Fr 07:30-18:00",
+   "h": {
+    "Mo": [
+     [
+      450,
+      1080
+     ]
+    ],
+    "Tu": [
+     [
+      450,
+      1080
+     ]
+    ],
+    "We": [
+     [
+      450,
+      1080
+     ]
+    ],
+    "Th": [
+     [
+      450,
+      1080
+     ]
+    ],
+    "Fr": [
+     [
+      450,
+      1080
+     ]
+    ]
+   },
+   "h_txt": "Mo-Fr 07:30-18:00"
+  },
+  {
+   "nom": "Brioche Dorée Meaux-C.Cial Les Saisons De Meaux",
+   "adresse": "9 Avenue Roland Moreno",
+   "cp": "77124",
+   "ville": "",
+   "lat": 48.95875,
+   "lng": 2.86105,
+   "source": "site officiel",
+   "horaires": "Mo-Sa 08:45-20:00",
+   "h": {
+    "Mo": [
+     [
+      525,
+      1200
+     ]
+    ],
+    "Tu": [
+     [
+      525,
+      1200
+     ]
+    ],
+    "We": [
+     [
+      525,
+      1200
+     ]
+    ],
+    "Th": [
+     [
+      525,
+      1200
+     ]
+    ],
+    "Fr": [
+     [
+      525,
+      1200
+     ]
+    ],
+    "Sa": [
+     [
+      525,
+      1200
+     ]
+    ]
+   },
+   "h_txt": "Mo-Sa 08:45-20:00"
+  },
+  {
+   "nom": "Brioche Dorée Nemours - Aire De  Darvault A6",
+   "adresse": "Aire de Darvault, Autoroute A6",
+   "cp": "77140",
+   "ville": "",
+   "lat": 48.26653,
+   "lng": 2.71845,
+   "source": "site officiel",
+   "horaires": "Mo-Su 00:00-00:00",
+   "h": {
+    "Mo": [
+     [
+      0,
+      1440
+     ]
+    ],
+    "Tu": [
+     [
+      0,
+      1440
+     ]
+    ],
+    "We": [
+     [
+      0,
+      1440
+     ]
+    ],
+    "Th": [
+     [
+      0,
+      1440
+     ]
+    ],
+    "Fr": [
+     [
+      0,
+      1440
+     ]
+    ],
+    "Sa": [
+     [
+      0,
+      1440
+     ]
+    ],
+    "Su": [
+     [
+      0,
+      1440
+     ]
+    ]
+   },
+   "h_txt": "Mo-Su 00:00-00:00"
+  },
+  {
+   "nom": "Brioche Dorée Villiers - C.Cial Villiers",
+   "adresse": "Centre Commercial Villers",
+   "cp": "77190",
+   "ville": "",
+   "lat": 48.50813,
+   "lng": 2.60632,
+   "source": "site officiel",
+   "horaires": "Mo-We 08:30-20:00; Th 08:30-21:00; Fr-Sa 08:30-20:00",
+   "h": {
+    "Mo": [
+     [
+      510,
+      1200
+     ]
+    ],
+    "Tu": [
+     [
+      510,
+      1200
+     ]
+    ],
+    "We": [
+     [
+      510,
+      1200
+     ]
+    ],
+    "Th": [
+     [
+      510,
+      1260
+     ]
+    ],
+    "Fr": [
+     [
+      510,
+      1200
+     ]
+    ],
+    "Sa": [
+     [
+      510,
+      1200
+     ]
+    ]
+   },
+   "h_txt": "Mo-We 08:30-20:00; Th 08:30-21:00; Fr-Sa 08:30-20:00"
+  },
+  {
+   "nom": "Brioche Dorée Pontault-Combault -C.Cial Carrefour",
+   "adresse": "Rue Monthéty",
+   "cp": "77340",
+   "ville": "",
+   "lat": 48.77641,
+   "lng": 2.6097,
+   "source": "site officiel",
+   "horaires": "Mo-Tu 08:00-20:00; We-Sa 08:30-20:00",
+   "h": {
+    "Mo": [
+     [
+      480,
+      1200
+     ]
+    ],
+    "Tu": [
+     [
+      480,
+      1200
+     ]
+    ],
+    "We": [
+     [
+      510,
+      1200
+     ]
+    ],
+    "Th": [
+     [
+      510,
+      1200
+     ]
+    ],
+    "Fr": [
+     [
+      510,
+      1200
+     ]
+    ],
+    "Sa": [
+     [
+      510,
+      1200
+     ]
+    ]
+   },
+   "h_txt": "Mo-Tu 08:00-20:00; We-Sa 08:30-20:00"
+  },
+  {
+   "nom": "Brioche Dorée Claye-Souilly - C.Cial  Claye Souilly",
+   "adresse": "Route RN 3",
+   "cp": "77410",
+   "ville": "",
+   "lat": 48.94782,
+   "lng": 2.66491,
+   "source": "site officiel",
+   "horaires": "Mo-Sa 08:30-20:00",
+   "h": {
+    "Mo": [
+     [
+      510,
+      1200
+     ]
+    ],
+    "Tu": [
+     [
+      510,
+      1200
+     ]
+    ],
+    "We": [
+     [
+      510,
+      1200
+     ]
+    ],
+    "Th": [
+     [
+      510,
+      1200
+     ]
+    ],
+    "Fr": [
+     [
+      510,
+      1200
+     ]
+    ],
+    "Sa": [
+     [
+      510,
+      1200
+     ]
+    ]
+   },
+   "h_txt": "Mo-Sa 08:30-20:00"
+  },
+  {
+   "nom": "Brioche Dorée Aire De Galande - A5",
+   "adresse": "Aire de Galande La Mare Laroche, Autoroute A5b",
+   "cp": "77550",
+   "ville": "",
+   "lat": 48.61037,
+   "lng": 2.63436,
+   "source": "site officiel",
+   "horaires": "Mo-Su 07:00-20:00",
+   "h": {
+    "Mo": [
+     [
+      420,
+      1200
+     ]
+    ],
+    "Tu": [
+     [
+      420,
+      1200
+     ]
+    ],
+    "We": [
+     [
+      420,
+      1200
+     ]
+    ],
+    "Th": [
+     [
+      420,
+      1200
+     ]
+    ],
+    "Fr": [
+     [
+      420,
+      1200
+     ]
+    ],
+    "Sa": [
+     [
+      420,
+      1200
+     ]
+    ],
+    "Su": [
+     [
+      420,
+      1200
+     ]
+    ]
+   },
+   "h_txt": "Mo-Su 07:00-20:00"
+  },
+  {
+   "nom": "Brioche Dorée Aire De Bussy Saint Georges - A4",
+   "adresse": "Aire de Bussy Saint Georges Autoroute A4",
+   "cp": "77600",
+   "ville": "",
+   "lat": 48.83055,
+   "lng": 2.74579,
+   "source": "site officiel",
+   "horaires": "Mo-Su 07:00-21:00",
+   "h": {
+    "Mo": [
+     [
+      420,
+      1260
+     ]
+    ],
+    "Tu": [
+     [
+      420,
+      1260
+     ]
+    ],
+    "We": [
+     [
+      420,
+      1260
+     ]
+    ],
+    "Th": [
+     [
+      420,
+      1260
+     ]
+    ],
+    "Fr": [
+     [
+      420,
+      1260
+     ]
+    ],
+    "Sa": [
+     [
+      420,
+      1260
+     ]
+    ],
+    "Su": [
+     [
+      420,
+      1260
+     ]
+    ]
+   },
+   "h_txt": "Mo-Su 07:00-21:00"
+  },
+  {
+   "nom": "Brioche Dorée Disney Baloo",
+   "adresse": "BALOO / Compass Group France, Disneyland Paris",
+   "cp": "77700",
+   "ville": "",
+   "lat": 48.87093,
+   "lng": 2.77924,
+   "source": "site officiel",
+   "horaires": "Mo-Fr 07:30-17:00; Sa-Su 00:00-00:00",
+   "h": {
+    "Mo": [
+     [
+      450,
+      1020
+     ]
+    ],
+    "Tu": [
+     [
+      450,
+      1020
+     ]
+    ],
+    "We": [
+     [
+      450,
+      1020
+     ]
+    ],
+    "Th": [
+     [
+      450,
+      1020
+     ]
+    ],
+    "Fr": [
+     [
+      450,
+      1020
+     ]
+    ],
+    "Sa": [
+     [
+      0,
+      1440
+     ]
+    ],
+    "Su": [
+     [
+      0,
+      1440
+     ]
+    ]
+   },
+   "h_txt": "Mo-Fr 07:30-17:00; Sa-Su 00:00-00:00"
+  },
+  {
+   "nom": "Brioche Dorée Marne La Valle Chessy Gare",
+   "adresse": "Place des passagers du vent",
+   "cp": "77700",
+   "ville": "",
+   "lat": 48.87062,
+   "lng": 2.78284,
+   "source": "site officiel",
+   "horaires": "Mo-Su 06:45-21:00",
+   "h": {
+    "Mo": [
+     [
+      405,
+      1260
+     ]
+    ],
+    "Tu": [
+     [
+      405,
+      1260
+     ]
+    ],
+    "We": [
+     [
+      405,
+      1260
+     ]
+    ],
+    "Th": [
+     [
+      405,
+      1260
+     ]
+    ],
+    "Fr": [
+     [
+      405,
+      1260
+     ]
+    ],
+    "Sa": [
+     [
+      405,
+      1260
+     ]
+    ],
+    "Su": [
+     [
+      405,
+      1260
+     ]
+    ]
+   },
+   "h_txt": "Mo-Su 06:45-21:00"
+  },
+  {
+   "nom": "Brioche Dorée Marne-La-Vallée - C.Cial Val D'Europe Porte De La Volga",
+   "adresse": "14 Cours du Danube",
+   "cp": "77711",
+   "ville": "",
+   "lat": 48.85443,
+   "lng": 2.77996,
+   "source": "site officiel",
+   "horaires": "Mo-Fr 08:30-20:30; Sa 08:30-21:00; Su 09:00-20:00",
+   "h": {
+    "Mo": [
+     [
+      510,
+      1230
+     ]
+    ],
+    "Tu": [
+     [
+      510,
+      1230
+     ]
+    ],
+    "We": [
+     [
+      510,
+      1230
+     ]
+    ],
+    "Th": [
+     [
+      510,
+      1230
+     ]
+    ],
+    "Fr": [
+     [
+      510,
+      1230
+     ]
+    ],
+    "Sa": [
+     [
+      510,
+      1260
+     ]
+    ],
+    "Su": [
+     [
+      540,
+      1200
+     ]
+    ]
+   },
+   "h_txt": "Mo-Fr 08:30-20:30; Sa 08:30-21:00; Su 09:00-20:00"
+  },
+  {
+   "nom": "Brioche Dorée Aeroport Roissy Cdg Terminal 3",
+   "adresse": "Terminal 3 - Niveau arrivées",
+   "cp": "77990",
+   "ville": "",
+   "lat": 49.0125,
+   "lng": 2.55893,
+   "source": "site officiel",
+   "horaires": "Mo-Su 06:00-22:00",
+   "h": {
+    "Mo": [
+     [
+      360,
+      1320
+     ]
+    ],
+    "Tu": [
+     [
+      360,
+      1320
+     ]
+    ],
+    "We": [
+     [
+      360,
+      1320
+     ]
+    ],
+    "Th": [
+     [
+      360,
+      1320
+     ]
+    ],
+    "Fr": [
+     [
+      360,
+      1320
+     ]
+    ],
+    "Sa": [
+     [
+      360,
+      1320
+     ]
+    ],
+    "Su": [
+     [
+      360,
+      1320
+     ]
+    ]
+   },
+   "h_txt": "Mo-Su 06:00-22:00"
+  },
+  {
+   "nom": "Brioche Dorée Velizy Villacoublay - C.Cial Vélizy 2",
+   "adresse": "2 Avenue de l'Europe",
+   "cp": "78140",
+   "ville": "",
+   "lat": 48.78136,
+   "lng": 2.22037,
+   "source": "site officiel",
+   "horaires": "Mo-Sa 09:00-20:45; Su 09:30-18:45",
+   "h": {
+    "Mo": [
+     [
+      540,
+      1245
+     ]
+    ],
+    "Tu": [
+     [
+      540,
+      1245
+     ]
+    ],
+    "We": [
+     [
+      540,
+      1245
+     ]
+    ],
+    "Th": [
+     [
+      540,
+      1245
+     ]
+    ],
+    "Fr": [
+     [
+      540,
+      1245
+     ]
+    ],
+    "Sa": [
+     [
+      540,
+      1245
+     ]
+    ],
+    "Su": [
+     [
+      570,
+      1125
+     ]
+    ]
+   },
+   "h_txt": "Mo-Sa 09:00-20:45; Su 09:30-18:45"
+  },
+  {
+   "nom": "Brioche Dorée Le Chesnay - C.Cial Parly 2",
+   "adresse": "Centre Commercial Parly 2, Local Postal 375",
+   "cp": "78158",
+   "ville": "",
+   "lat": 48.82809,
+   "lng": 2.11636,
+   "source": "site officiel",
+   "horaires": "Mo-Sa 08:30-20:30; Su 09:30-19:00",
+   "h": {
+    "Mo": [
+     [
+      510,
+      1230
+     ]
+    ],
+    "Tu": [
+     [
+      510,
+      1230
+     ]
+    ],
+    "We": [
+     [
+      510,
+      1230
+     ]
+    ],
+    "Th": [
+     [
+      510,
+      1230
+     ]
+    ],
+    "Fr": [
+     [
+      510,
+      1230
+     ]
+    ],
+    "Sa": [
+     [
+      510,
+      1230
+     ]
+    ],
+    "Su": [
+     [
+      570,
+      1140
+     ]
+    ]
+   },
+   "h_txt": "Mo-Sa 08:30-20:30; Su 09:30-19:00"
+  },
+  {
+   "nom": "Brioche Dorée Montesson - C.Cial Hyper Montesson",
+   "adresse": "280 Avenue Gabriel Péri",
+   "cp": "78360",
+   "ville": "",
+   "lat": 48.92835,
+   "lng": 2.14527,
+   "source": "site officiel",
+   "horaires": "Mo-Sa 08:30-20:00",
+   "h": {
+    "Mo": [
+     [
+      510,
+      1200
+     ]
+    ],
+    "Tu": [
+     [
+      510,
+      1200
+     ]
+    ],
+    "We": [
+     [
+      510,
+      1200
+     ]
+    ],
+    "Th": [
+     [
+      510,
+      1200
+     ]
+    ],
+    "Fr": [
+     [
+      510,
+      1200
+     ]
+    ],
+    "Sa": [
+     [
+      510,
+      1200
+     ]
+    ]
+   },
+   "h_txt": "Mo-Sa 08:30-20:00"
+  },
+  {
+   "nom": "Brioche Dorée Plaisir - C.Cial Auchan",
+   "adresse": "Avenue de Saint Germain",
+   "cp": "78370",
+   "ville": "",
+   "lat": 48.8295,
+   "lng": 1.96142,
+   "source": "site officiel",
+   "horaires": "Mo-Sa 08:00-20:00",
+   "h": {
+    "Mo": [
+     [
+      480,
+      1200
+     ]
+    ],
+    "Tu": [
+     [
+      480,
+      1200
+     ]
+    ],
+    "We": [
+     [
+      480,
+      1200
+     ]
+    ],
+    "Th": [
+     [
+      480,
+      1200
+     ]
+    ],
+    "Fr": [
+     [
+      480,
+      1200
+     ]
+    ],
+    "Sa": [
+     [
+      480,
+      1200
+     ]
+    ]
+   },
+   "h_txt": "Mo-Sa 08:00-20:00"
+  },
+  {
+   "nom": "Brioche Dorée Flins S/Seine - C.Cial Flins",
+   "adresse": "Centre Commercial Flins, Chemin Départemental 14",
+   "cp": "78410",
+   "ville": "",
+   "lat": 48.96569,
+   "lng": 1.86167,
+   "source": "site officiel",
+   "horaires": "Mo-Sa 08:30-20:00",
+   "h": {
+    "Mo": [
+     [
+      510,
+      1200
+     ]
+    ],
+    "Tu": [
+     [
+      510,
+      1200
+     ]
+    ],
+    "We": [
+     [
+      510,
+      1200
+     ]
+    ],
+    "Th": [
+     [
+      510,
+      1200
+     ]
+    ],
+    "Fr": [
+     [
+      510,
+      1200
+     ]
+    ],
+    "Sa": [
+     [
+      510,
+      1200
+     ]
+    ]
+   },
+   "h_txt": "Mo-Sa 08:30-20:00"
+  },
+  {
+   "nom": "Brioche Dorée Prunay En Yvelines - Rn 10",
+   "adresse": "Hameau de l'abbé (Versailles > chartres), RN 10",
+   "cp": "78660",
+   "ville": "",
+   "lat": 48.57123,
+   "lng": 1.83181,
+   "source": "site officiel",
+   "horaires": "Mo-Su 07:00-20:00",
+   "h": {
+    "Mo": [
+     [
+      420,
+      1200
+     ]
+    ],
+    "Tu": [
+     [
+      420,
+      1200
+     ]
+    ],
+    "We": [
+     [
+      420,
+      1200
+     ]
+    ],
+    "Th": [
+     [
+      420,
+      1200
+     ]
+    ],
+    "Fr": [
+     [
+      420,
+      1200
+     ]
+    ],
+    "Sa": [
+     [
+      420,
+      1200
+     ]
+    ],
+    "Su": [
+     [
+      420,
+      1200
+     ]
+    ]
+   },
+   "h_txt": "Mo-Su 07:00-20:00"
+  },
+  {
+   "nom": "Brioche Dorée Evry - C.Cial Agora Parking P1",
+   "adresse": "Centre Commercial Agora Evry 2, Place de l'Agora",
+   "cp": "91000",
+   "ville": "",
+   "lat": 48.62891,
+   "lng": 2.42716,
+   "source": "site officiel",
+   "horaires": "Mo 09:00-20:30; Tu-Sa 09:00-20:00; Su 11:00-18:30",
+   "h": {
+    "Mo": [
+     [
+      540,
+      1230
+     ]
+    ],
+    "Tu": [
+     [
+      540,
+      1200
+     ]
+    ],
+    "We": [
+     [
+      540,
+      1200
+     ]
+    ],
+    "Th": [
+     [
+      540,
+      1200
+     ]
+    ],
+    "Fr": [
+     [
+      540,
+      1200
+     ]
+    ],
+    "Sa": [
+     [
+      540,
+      1200
+     ]
+    ],
+    "Su": [
+     [
+      660,
+      1110
+     ]
+    ]
+   },
+   "h_txt": "Mo 09:00-20:30; Tu-Sa 09:00-20:00; Su 11:00-18:30"
+  },
+  {
+   "nom": "Brioche Dorée Corbeil-Essonnes - Aire Des Lisses - A6",
+   "adresse": "Aire des LISSES (Paris > Avallon), Autoroute A6",
+   "cp": "91100",
+   "ville": "",
+   "lat": 48.59446,
+   "lng": 2.44228,
+   "source": "site officiel",
+   "horaires": "Mo-Su 07:00-21:00",
+   "h": {
+    "Mo": [
+     [
+      420,
+      1260
+     ]
+    ],
+    "Tu": [
+     [
+      420,
+      1260
+     ]
+    ],
+    "We": [
+     [
+      420,
+      1260
+     ]
+    ],
+    "Th": [
+     [
+      420,
+      1260
+     ]
+    ],
+    "Fr": [
+     [
+      420,
+      1260
+     ]
+    ],
+    "Sa": [
+     [
+      420,
+      1260
+     ]
+    ],
+    "Su": [
+     [
+      420,
+      1260
+     ]
+    ]
+   },
+   "h_txt": "Mo-Su 07:00-21:00"
+  },
+  {
+   "nom": "Brioche Dorée Rosny-Sous-Bois - C.Cial Rosny 2",
+   "adresse": "186 Avenue du Général De Gaulle",
+   "cp": "93117",
+   "ville": "",
+   "lat": 48.88326,
+   "lng": 2.47771,
+   "source": "site officiel",
+   "horaires": "Mo-Sa 08:30-20:30; Su 09:30-20:00",
+   "h": {
+    "Mo": [
+     [
+      510,
+      1230
+     ]
+    ],
+    "Tu": [
+     [
+      510,
+      1230
+     ]
+    ],
+    "We": [
+     [
+      510,
+      1230
+     ]
+    ],
+    "Th": [
+     [
+      510,
+      1230
+     ]
+    ],
+    "Fr": [
+     [
+      510,
+      1230
+     ]
+    ],
+    "Sa": [
+     [
+      510,
+      1230
+     ]
+    ],
+    "Su": [
+     [
+      570,
+      1200
+     ]
+    ]
+   },
+   "h_txt": "Mo-Sa 08:30-20:30; Su 09:30-20:00"
+  },
+  {
+   "nom": "Brioche Dorée Aulnay-Sous-Bois - C.Cial O Parinor",
+   "adresse": "Centre Commercial O PARINORD, Le Haut de Galy",
+   "cp": "93606",
+   "ville": "",
+   "lat": 48.95688,
+   "lng": 2.47527,
+   "source": "site officiel",
+   "horaires": "Mo-Sa 08:30-20:00",
+   "h": {
+    "Mo": [
+     [
+      510,
+      1200
+     ]
+    ],
+    "Tu": [
+     [
+      510,
+      1200
+     ]
+    ],
+    "We": [
+     [
+      510,
+      1200
+     ]
+    ],
+    "Th": [
+     [
+      510,
+      1200
+     ]
+    ],
+    "Fr": [
+     [
+      510,
+      1200
+     ]
+    ],
+    "Sa": [
+     [
+      510,
+      1200
+     ]
+    ]
+   },
+   "h_txt": "Mo-Sa 08:30-20:00"
+  },
+  {
+   "nom": "Brioche Dorée Creteil - Aire De Pompadour - A86",
+   "adresse": "Aire de Pompadour Autoroute A86",
+   "cp": "94000",
+   "ville": "",
+   "lat": 48.77762,
+   "lng": 2.44084,
+   "source": "site officiel",
+   "horaires": "Mo-Su 07:00-20:00",
+   "h": {
+    "Mo": [
+     [
+      420,
+      1200
+     ]
+    ],
+    "Tu": [
+     [
+      420,
+      1200
+     ]
+    ],
+    "We": [
+     [
+      420,
+      1200
+     ]
+    ],
+    "Th": [
+     [
+      420,
+      1200
+     ]
+    ],
+    "Fr": [
+     [
+      420,
+      1200
+     ]
+    ],
+    "Sa": [
+     [
+      420,
+      1200
+     ]
+    ],
+    "Su": [
+     [
+      420,
+      1200
+     ]
+    ]
+   },
+   "h_txt": "Mo-Su 07:00-20:00"
+  },
+  {
+   "nom": "Brioche Dorée Creteil - C.Cial Soleil - Porte 23 Niveau 2",
+   "adresse": "Avenue du Général De Gaulle",
+   "cp": "94016",
+   "ville": "",
+   "lat": 48.7797,
+   "lng": 2.45735,
+   "source": "site officiel",
+   "horaires": "Mo 07:30-20:00; Tu 07:30-20:30; We-Sa 07:30-20:00; Su 10:00-19:00",
+   "h": {
+    "Mo": [
+     [
+      450,
+      1200
+     ]
+    ],
+    "Tu": [
+     [
+      450,
+      1230
+     ]
+    ],
+    "We": [
+     [
+      450,
+      1200
+     ]
+    ],
+    "Th": [
+     [
+      450,
+      1200
+     ]
+    ],
+    "Fr": [
+     [
+      450,
+      1200
+     ]
+    ],
+    "Sa": [
+     [
+      450,
+      1200
+     ]
+    ],
+    "Su": [
+     [
+      600,
+      1140
+     ]
+    ]
+   },
+   "h_txt": "Mo 07:30-20:00; Tu 07:30-20:30; We-Sa 07:30-20:00; Su 10:00-19:00"
+  },
+  {
+   "nom": "Brioche Dorée Orly T3 Zp Arrivees",
+   "adresse": "Aéroport Orly Sud, TERMINAL 3 ZP ARRIVEES",
+   "cp": "94310",
+   "ville": "",
+   "lat": 48.72826,
+   "lng": 2.36974,
+   "source": "site officiel",
+   "horaires": "Mo-Su 05:00-20:00",
+   "h": {
+    "Mo": [
+     [
+      300,
+      1200
+     ]
+    ],
+    "Tu": [
+     [
+      300,
+      1200
+     ]
+    ],
+    "We": [
+     [
+      300,
+      1200
+     ]
+    ],
+    "Th": [
+     [
+      300,
+      1200
+     ]
+    ],
+    "Fr": [
+     [
+      300,
+      1200
+     ]
+    ],
+    "Sa": [
+     [
+      300,
+      1200
+     ]
+    ],
+    "Su": [
+     [
+      300,
+      1200
+     ]
+    ]
+   },
+   "h_txt": "Mo-Su 05:00-20:00"
+  },
+  {
+   "nom": "Brioche Dorée Aeroport Roissy Cdg - Roissy Pole Gare Rer Zp",
+   "adresse": "Gare RER Roissy pôle (A côté terminal 3)",
+   "cp": "95733",
+   "ville": "",
+   "lat": 49.01437,
+   "lng": 2.54178,
+   "source": "site officiel",
+   "horaires": "Mo-Su 06:00-22:00",
+   "h": {
+    "Mo": [
+     [
+      360,
+      1320
+     ]
+    ],
+    "Tu": [
+     [
+      360,
+      1320
+     ]
+    ],
+    "We": [
+     [
+      360,
+      1320
+     ]
+    ],
+    "Th": [
+     [
+      360,
+      1320
+     ]
+    ],
+    "Fr": [
+     [
+      360,
+      1320
+     ]
+    ],
+    "Sa": [
+     [
+      360,
+      1320
+     ]
+    ],
+    "Su": [
+     [
+      360,
+      1320
+     ]
+    ]
+   },
+   "h_txt": "Mo-Su 06:00-22:00"
+  },
+  {
+   "nom": "Brioche Dorée Aeroport Roissy Cdg 2B Arrivee",
+   "adresse": "Aéroport CDG - Terminal 2 - Jonction 2B/2D (sous douane)",
+   "cp": "95733",
+   "ville": "",
+   "lat": 49.00796,
+   "lng": 2.56511,
+   "source": "site officiel",
+   "horaires": "Mo-Su 00:00-00:00",
+   "h": {
+    "Mo": [
+     [
+      0,
+      1440
+     ]
+    ],
+    "Tu": [
+     [
+      0,
+      1440
+     ]
+    ],
+    "We": [
+     [
+      0,
+      1440
+     ]
+    ],
+    "Th": [
+     [
+      0,
+      1440
+     ]
+    ],
+    "Fr": [
+     [
+      0,
+      1440
+     ]
+    ],
+    "Sa": [
+     [
+      0,
+      1440
+     ]
+    ],
+    "Su": [
+     [
+      0,
+      1440
+     ]
+    ]
+   },
+   "h_txt": "Mo-Su 00:00-00:00"
+  }
  ]
 };
 
 export const PRODUITS = [
+ {
+  "id": "brio-fromage-blanc-aux-fruits-et-coulis",
+  "enseigne": "briochedoree",
+  "nom": "Fromage blanc aux fruits et coulis",
+  "categorie": "dessert",
+  "poids_g": 207.0,
+  "kcal": 163.0,
+  "prot": 11.9,
+  "gluc": 27.3,
+  "lip": 0.4
+ },
+ {
+  "id": "brio-fromage-blanc-myrtilles",
+  "enseigne": "briochedoree",
+  "nom": "Fromage blanc myrtilles",
+  "categorie": "dessert",
+  "poids_g": 157.0,
+  "kcal": 149.0,
+  "prot": 9.8,
+  "gluc": 21.2,
+  "lip": 2.0,
+  "allergenes": [
+   "lait"
+  ]
+ },
+ {
+  "id": "brio-fromage-blanc-nature",
+  "enseigne": "briochedoree",
+  "nom": "Fromage blanc nature",
+  "categorie": "dessert",
+  "poids_g": 157.0,
+  "kcal": 150.0,
+  "prot": 9.8,
+  "gluc": 17.9,
+  "lip": 3.0,
+  "allergenes": [
+   "lait"
+  ]
+ },
+ {
+  "id": "brio-plat-pommes-de-terre-raclette-jambon-sec",
+  "enseigne": "briochedoree",
+  "nom": "Plat pommes de terre raclette jambon sec",
+  "categorie": "plat",
+  "poids_g": 425.0,
+  "kcal": 700.0,
+  "prot": 38.7,
+  "gluc": 33.4,
+  "lip": 44.5
+ },
+ {
+  "id": "brio-salade-caesar-crispy",
+  "enseigne": "briochedoree",
+  "nom": "Salade caesar crispy",
+  "categorie": "salade",
+  "poids_g": 340.0,
+  "kcal": 595.0,
+  "prot": 32.1,
+  "gluc": 42.5,
+  "lip": 32.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "poisson"
+  ]
+ },
+ {
+  "id": "brio-authentique-jambon-emmental",
+  "enseigne": "briochedoree",
+  "nom": "Authentique jambon emmental",
+  "categorie": "sandwich",
+  "poids_g": 230.0,
+  "kcal": 561.0,
+  "prot": 27.7,
+  "gluc": 71.5,
+  "lip": 17.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
+ },
+ {
+  "id": "brio-croque-monsieur-brioche",
+  "enseigne": "briochedoree",
+  "nom": "Croque Monsieur brioché",
+  "categorie": "plat",
+  "poids_g": 270.0,
+  "kcal": 723.0,
+  "prot": 35.1,
+  "gluc": 62.1,
+  "lip": 37.8,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "id": "brio-salade-saumon-avocat",
+  "enseigne": "briochedoree",
+  "nom": "Salade saumon avocat",
+  "categorie": "salade",
+  "poids_g": 250.0,
+  "kcal": 225.0,
+  "prot": 10.8,
+  "gluc": 4.4,
+  "lip": 17.7,
+  "allergenes": [
+   "lait",
+   "poisson"
+  ]
+ },
+ {
+  "id": "brio-authentique-poulet-crudites",
+  "enseigne": "briochedoree",
+  "nom": "Authentique poulet crudités",
+  "categorie": "sandwich",
+  "poids_g": 252.0,
+  "kcal": 498.0,
+  "prot": 23.5,
+  "gluc": 73.3,
+  "lip": 10.9,
+  "allergenes": [
+   "gluten",
+   "moutarde",
+   "oeuf"
+  ]
+ },
+ {
+  "id": "brio-bowl-vietnamien",
+  "enseigne": "briochedoree",
+  "nom": "Bowl vietnamien",
+  "categorie": "salade",
+  "poids_g": 255.0,
+  "kcal": 252.0,
+  "prot": 11.8,
+  "gluc": 20.4,
+  "lip": 12.8,
+  "allergenes": [
+   "arachide",
+   "crustaces",
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "moutarde",
+   "sesame",
+   "soja",
+   "sulfites"
+  ]
+ },
+ {
+  "id": "brio-toaste-jambon-raclette",
+  "enseigne": "briochedoree",
+  "nom": "Toasté jambon raclette",
+  "categorie": "sandwich",
+  "poids_g": 250.0,
+  "kcal": 616.0,
+  "prot": 28.7,
+  "gluc": 69.6,
+  "lip": 23.9,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "id": "brio-matcha-latte-petit",
+  "enseigne": "briochedoree",
+  "nom": "Matcha latte (petit)",
+  "categorie": "boisson",
+  "poids_g": 200.0,
+  "kcal": 139.0,
+  "prot": 6.2,
+  "gluc": 13.1,
+  "lip": 6.9,
+  "allergenes": [
+   "lait"
+  ]
+ },
+ {
+  "id": "brio-toaste-poulet-cheddar-spicy",
+  "enseigne": "briochedoree",
+  "nom": "Toasté poulet cheddar spicy",
+  "categorie": "sandwich",
+  "poids_g": 255.0,
+  "kcal": 540.0,
+  "prot": 24.0,
+  "gluc": 80.5,
+  "lip": 12.5,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "sulfites"
+  ]
+ },
+ {
+  "id": "brio-matcha-latte-grand",
+  "enseigne": "briochedoree",
+  "nom": "Matcha latte (grand)",
+  "categorie": "boisson",
+  "poids_g": 400.0,
+  "kcal": 288.0,
+  "prot": 12.8,
+  "gluc": 27.2,
+  "lip": 14.2,
+  "allergenes": [
+   "lait"
+  ]
+ },
+ {
+  "id": "brio-matcha-latte-moyen",
+  "enseigne": "briochedoree",
+  "nom": "Matcha latte (moyen)",
+  "categorie": "boisson",
+  "poids_g": 300.0,
+  "kcal": 230.0,
+  "prot": 10.2,
+  "gluc": 21.7,
+  "lip": 11.3,
+  "allergenes": [
+   "lait"
+  ]
+ },
+ {
+  "id": "brio-authentique-thon-crudites",
+  "enseigne": "briochedoree",
+  "nom": "Authentique thon crudités",
+  "categorie": "sandwich",
+  "poids_g": 252.0,
+  "kcal": 486.0,
+  "prot": 21.4,
+  "gluc": 75.7,
+  "lip": 9.4,
+  "allergenes": [
+   "gluten",
+   "moutarde",
+   "oeuf",
+   "poisson"
+  ]
+ },
+ {
+  "id": "brio-cafe-latte-grand",
+  "enseigne": "briochedoree",
+  "nom": "Café latte (grand)",
+  "categorie": "boisson",
+  "poids_g": 221.0,
+  "kcal": 209.0,
+  "prot": 8.9,
+  "gluc": 19.4,
+  "lip": 10.0,
+  "allergenes": [
+   "lait"
+  ]
+ },
+ {
+  "id": "brio-cafe-latte-noisette-grand",
+  "enseigne": "briochedoree",
+  "nom": "Café latte noisette (grand)",
+  "categorie": "boisson",
+  "poids_g": 221.0,
+  "kcal": 209.0,
+  "prot": 8.9,
+  "gluc": 19.4,
+  "lip": 10.0,
+  "allergenes": [
+   "fruits-a-coque",
+   "lait"
+  ]
+ },
+ {
+  "id": "brio-cafe-latte-macchiato-grand",
+  "enseigne": "briochedoree",
+  "nom": "Café latte macchiato (grand)",
+  "categorie": "boisson",
+  "poids_g": 206.0,
+  "kcal": 199.0,
+  "prot": 8.4,
+  "gluc": 18.7,
+  "lip": 9.5
+ },
+ {
+  "id": "brio-cafe-latte-macchiato-moyen",
+  "enseigne": "briochedoree",
+  "nom": "Café latte macchiato (moyen)",
+  "categorie": "boisson",
+  "poids_g": 174.0,
+  "kcal": 162.0,
+  "prot": 6.8,
+  "gluc": 15.4,
+  "lip": 7.7
+ },
+ {
+  "id": "brio-cafe-latte-moyen",
+  "enseigne": "briochedoree",
+  "nom": "Café latte (moyen)",
+  "categorie": "boisson",
+  "poids_g": 168.0,
+  "kcal": 158.0,
+  "prot": 6.6,
+  "gluc": 15.1,
+  "lip": 7.5,
+  "allergenes": [
+   "lait"
+  ]
+ },
+ {
+  "id": "brio-cafe-latte-noisette-moyen",
+  "enseigne": "briochedoree",
+  "nom": "Café latte noisette (moyen)",
+  "categorie": "boisson",
+  "poids_g": 168.0,
+  "kcal": 158.0,
+  "prot": 6.6,
+  "gluc": 15.1,
+  "lip": 7.5,
+  "allergenes": [
+   "fruits-a-coque",
+   "lait"
+  ]
+ },
+ {
+  "id": "brio-chocolat-chaud-grand",
+  "enseigne": "briochedoree",
+  "nom": "Chocolat chaud (grand)",
+  "categorie": "boisson",
+  "poids_g": 147.0,
+  "kcal": 283.0,
+  "prot": 11.8,
+  "gluc": 43.5,
+  "lip": 6.1,
+  "allergenes": [
+   "lait"
+  ]
+ },
+ {
+  "id": "brio-chocolat-chaud-moyen",
+  "enseigne": "briochedoree",
+  "nom": "Chocolat chaud (moyen)",
+  "categorie": "boisson",
+  "poids_g": 126.0,
+  "kcal": 239.0,
+  "prot": 9.9,
+  "gluc": 36.6,
+  "lip": 5.3,
+  "allergenes": [
+   "lait"
+  ]
+ },
+ {
+  "id": "brio-mini-jambon-emmental",
+  "enseigne": "briochedoree",
+  "nom": "Mini jambon emmental",
+  "categorie": "sandwich",
+  "poids_g": 105.0,
+  "kcal": 285.0,
+  "prot": 11.7,
+  "gluc": 33.4,
+  "lip": 11.2,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
+ },
+ {
+  "id": "brio-quiche-chevre-epinard",
+  "enseigne": "briochedoree",
+  "nom": "Quiche chèvre épinard",
+  "categorie": "plat",
+  "poids_g": 200.0,
+  "kcal": 440.0,
+  "prot": 18.0,
+  "gluc": 28.0,
+  "lip": 28.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "id": "brio-chocolat-chaud-petit",
+  "enseigne": "briochedoree",
+  "nom": "Chocolat chaud (petit)",
+  "categorie": "boisson",
+  "poids_g": 96.0,
+  "kcal": 189.0,
+  "prot": 7.6,
+  "gluc": 29.2,
+  "lip": 4.1,
+  "allergenes": [
+   "lait"
+  ]
+ },
+ {
+  "id": "brio-cafe-latte-macchiato-petit",
+  "enseigne": "briochedoree",
+  "nom": "Café latte macchiato (petit)",
+  "categorie": "boisson",
+  "poids_g": 123.0,
+  "kcal": 122.0,
+  "prot": 4.9,
+  "gluc": 12.3,
+  "lip": 5.6
+ },
+ {
+  "id": "brio-cafe-latte-petit",
+  "enseigne": "briochedoree",
+  "nom": "Café latte (petit)",
+  "categorie": "boisson",
+  "poids_g": 120.0,
+  "kcal": 120.0,
+  "prot": 4.8,
+  "gluc": 12.1,
+  "lip": 5.5,
+  "allergenes": [
+   "lait"
+  ]
+ },
+ {
+  "id": "brio-cafe-latte-noisette-petit",
+  "enseigne": "briochedoree",
+  "nom": "Café latte noisette (petit)",
+  "categorie": "boisson",
+  "poids_g": 120.0,
+  "kcal": 120.0,
+  "prot": 4.8,
+  "gluc": 12.1,
+  "lip": 5.5,
+  "allergenes": [
+   "fruits-a-coque",
+   "lait"
+  ]
+ },
+ {
+  "id": "brio-toaste-smoky-bacon",
+  "enseigne": "briochedoree",
+  "nom": "Toasté smoky bacon",
+  "categorie": "sandwich",
+  "poids_g": 226.0,
+  "kcal": 575.0,
+  "prot": 22.7,
+  "gluc": 72.3,
+  "lip": 21.5,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ]
+ },
+ {
+  "id": "brio-cafe-cappuccino-grand",
+  "enseigne": "briochedoree",
+  "nom": "Café cappuccino (grand)",
+  "categorie": "boisson",
+  "poids_g": 131.0,
+  "kcal": 150.0,
+  "prot": 5.9,
+  "gluc": 15.1,
+  "lip": 6.8
+ },
+ {
+  "id": "brio-viennois-skyr-saumon",
+  "enseigne": "briochedoree",
+  "nom": "Viennois skyr saumon",
+  "categorie": "sandwich",
+  "poids_g": 200.0,
+  "kcal": 499.0,
+  "prot": 19.5,
+  "gluc": 63.6,
+  "lip": 17.7
+ },
+ {
+  "id": "brio-quiche-lorraine",
+  "enseigne": "briochedoree",
+  "nom": "Quiche Lorraine",
+  "categorie": "plat",
+  "poids_g": 200.0,
+  "kcal": 498.0,
+  "prot": 19.4,
+  "gluc": 28.0,
+  "lip": 34.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "id": "brio-cafe-cappuccino-moyen",
+  "enseigne": "briochedoree",
+  "nom": "Café cappuccino (moyen)",
+  "categorie": "boisson",
+  "poids_g": 113.0,
+  "kcal": 126.0,
+  "prot": 4.9,
+  "gluc": 12.8,
+  "lip": 5.6
+ },
+ {
+  "id": "brio-mini-thon",
+  "enseigne": "briochedoree",
+  "nom": "Mini thon",
+  "categorie": "sandwich",
+  "poids_g": 110.0,
+  "kcal": 262.0,
+  "prot": 10.0,
+  "gluc": 34.7,
+  "lip": 8.7,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "poisson"
+  ]
+ },
+ {
+  "id": "brio-wrap-saumon-avocat",
+  "enseigne": "briochedoree",
+  "nom": "Wrap saumon avocat",
+  "categorie": "sandwich",
+  "poids_g": 235.0,
+  "kcal": 435.0,
+  "prot": 16.4,
+  "gluc": 57.4,
+  "lip": 14.3,
+  "allergenes": [
+   "gluten",
+   "poisson",
+   "soja"
+  ]
+ },
+ {
+  "id": "brio-cafe-cappuccino-petit",
+  "enseigne": "briochedoree",
+  "nom": "Café cappuccino (petit)",
+  "categorie": "boisson",
+  "poids_g": 82.0,
+  "kcal": 95.5,
+  "prot": 3.5,
+  "gluc": 10.3,
+  "lip": 4.2
+ },
+ {
+  "id": "brio-roule-jambon",
+  "enseigne": "briochedoree",
+  "nom": "Roulé jambon",
+  "categorie": "plat",
+  "poids_g": 120.0,
+  "kcal": 312.0,
+  "prot": 11.4,
+  "gluc": 32.4,
+  "lip": 14.4,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "id": "brio-authentique-jambon-sec-roquette",
+  "enseigne": "briochedoree",
+  "nom": "Authentique jambon sec roquette",
+  "categorie": "sandwich",
+  "poids_g": 220.0,
+  "kcal": 525.0,
+  "prot": 19.0,
+  "gluc": 67.0,
+  "lip": 18.8,
+  "allergenes": [
+   "gluten"
+  ]
+ },
+ {
+  "id": "brio-club-brioche-pastrami-cheddar",
+  "enseigne": "briochedoree",
+  "nom": "Club brioché pastrami cheddar",
+  "categorie": "sandwich",
+  "poids_g": 230.0,
+  "kcal": 520.0,
+  "prot": 18.4,
+  "gluc": 58.1,
+  "lip": 23.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "id": "brio-baguette-cereales-280-g",
+  "enseigne": "briochedoree",
+  "nom": "Baguette céréales 280 g",
+  "categorie": "boulangerie",
+  "poids_g": 280.0,
+  "kcal": 757.0,
+  "prot": 26.0,
+  "gluc": 129.0,
+  "lip": 12.9
+ },
+ {
+  "id": "brio-bretzel-fromage",
+  "enseigne": "briochedoree",
+  "nom": "Bretzel fromage",
+  "categorie": "boulangerie",
+  "poids_g": 105.0,
+  "kcal": 271.0,
+  "prot": 9.3,
+  "gluc": 41.6,
+  "lip": 7.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "sesame",
+   "soja"
+  ]
+ },
+ {
+  "id": "brio-1-2-baguette-cereales-280-g",
+  "enseigne": "briochedoree",
+  "nom": "1/2 Baguette céréales 280 g",
+  "categorie": "boulangerie",
+  "poids_g": 140.0,
+  "kcal": 379.0,
+  "prot": 13.0,
+  "gluc": 64.4,
+  "lip": 6.4
+ },
+ {
+  "id": "brio-viennois-green-curry-thai",
+  "enseigne": "briochedoree",
+  "nom": "Viennois green curry thaï",
+  "categorie": "sandwich",
+  "poids_g": 207.0,
+  "kcal": 598.0,
+  "prot": 20.4,
+  "gluc": 61.5,
+  "lip": 29.1
+ },
+ {
+  "id": "brio-baguette-blanche",
+  "enseigne": "briochedoree",
+  "nom": "Baguette blanche",
+  "categorie": "boulangerie",
+  "poids_g": 280.0,
+  "kcal": 683.0,
+  "prot": 23.2,
+  "gluc": 140.0,
+  "lip": 1.7,
+  "allergenes": [
+   "gluten"
+  ]
+ },
+ {
+  "id": "brio-ube-latte-moyen",
+  "enseigne": "briochedoree",
+  "nom": "Ube latte (moyen)",
+  "categorie": "boisson",
+  "poids_g": 300.0,
+  "kcal": 165.0,
+  "prot": 5.6,
+  "gluc": 21.2,
+  "lip": 6.3,
+  "allergenes": [
+   "lait"
+  ]
+ },
+ {
+  "id": "brio-1-2-baguette-blanche",
+  "enseigne": "briochedoree",
+  "nom": "1/2 Baguette blanche",
+  "categorie": "boulangerie",
+  "poids_g": 140.0,
+  "kcal": 342.0,
+  "prot": 11.6,
+  "gluc": 70.0,
+  "lip": 0.8
+ },
+ {
+  "id": "brio-chocolat-viennois-moyen",
+  "enseigne": "briochedoree",
+  "nom": "Chocolat viennois (moyen)",
+  "categorie": "boisson",
+  "poids_g": 147.0,
+  "kcal": 310.0,
+  "prot": 10.5,
+  "gluc": 38.9,
+  "lip": 11.9,
+  "allergenes": [
+   "lait"
+  ]
+ },
+ {
+  "id": "brio-chocolat-viennois-grand",
+  "enseigne": "briochedoree",
+  "nom": "Chocolat viennois (grand)",
+  "categorie": "boisson",
+  "poids_g": 173.0,
+  "kcal": 371.0,
+  "prot": 12.5,
+  "gluc": 46.3,
+  "lip": 14.3,
+  "allergenes": [
+   "lait"
+  ]
+ },
+ {
+  "id": "brio-ube-latte-grand",
+  "enseigne": "briochedoree",
+  "nom": "Ube latte (grand)",
+  "categorie": "boisson",
+  "poids_g": 400.0,
+  "kcal": 220.0,
+  "prot": 7.4,
+  "gluc": 28.3,
+  "lip": 8.4,
+  "allergenes": [
+   "lait"
+  ]
+ },
+ {
+  "id": "brio-ube-latte-petit",
+  "enseigne": "briochedoree",
+  "nom": "Ube latte (petit)",
+  "categorie": "boisson",
+  "poids_g": 200.0,
+  "kcal": 110.0,
+  "prot": 3.7,
+  "gluc": 14.2,
+  "lip": 4.2,
+  "allergenes": [
+   "lait"
+  ]
+ },
+ {
+  "id": "brio-chocolat-viennois-petit",
+  "enseigne": "briochedoree",
+  "nom": "Chocolat viennois (petit)",
+  "categorie": "boisson",
+  "poids_g": 112.0,
+  "kcal": 243.0,
+  "prot": 8.1,
+  "gluc": 30.9,
+  "lip": 9.1,
+  "allergenes": [
+   "lait"
+  ]
+ },
+ {
+  "id": "brio-pain-pochon",
+  "enseigne": "briochedoree",
+  "nom": "Pain pochon",
+  "categorie": "boulangerie",
+  "poids_g": 450.0,
+  "kcal": 1105.0,
+  "prot": 36.5,
+  "gluc": 225.0,
+  "lip": 4.1,
+  "allergenes": [
+   "gluten"
+  ]
+ },
+ {
+  "id": "brio-1-2-pain-pochon",
+  "enseigne": "briochedoree",
+  "nom": "1/2 Pain pochon",
+  "categorie": "boulangerie",
+  "poids_g": 225.0,
+  "kcal": 552.0,
+  "prot": 18.2,
+  "gluc": 113.0,
+  "lip": 2.0
+ },
+ {
+  "id": "brio-chai-latte-moyen",
+  "enseigne": "briochedoree",
+  "nom": "Chaï latte (moyen)",
+  "categorie": "boisson",
+  "poids_g": 321.0,
+  "kcal": 298.0,
+  "prot": 9.8,
+  "gluc": 40.6,
+  "lip": 10.7,
+  "allergenes": [
+   "lait"
+  ]
+ },
+ {
+  "id": "brio-club-brioche-chakchouka",
+  "enseigne": "briochedoree",
+  "nom": "Club brioché chakchouka",
+  "categorie": "sandwich",
+  "poids_g": 276.0,
+  "kcal": 607.0,
+  "prot": 19.8,
+  "gluc": 58.5,
+  "lip": 31.9,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "sulfites"
+  ]
+ },
+ {
+  "id": "brio-chai-latte-grand",
+  "enseigne": "briochedoree",
+  "nom": "Chaï latte (grand)",
+  "categorie": "boisson",
+  "poids_g": 407.0,
+  "kcal": 375.0,
+  "prot": 12.2,
+  "gluc": 51.6,
+  "lip": 13.3,
+  "allergenes": [
+   "lait"
+  ]
+ },
+ {
+  "id": "brio-toaste-grilled-cheese-bacon",
+  "enseigne": "briochedoree",
+  "nom": "Toasté grilled cheese bacon",
+  "categorie": "sandwich",
+  "poids_g": 265.0,
+  "kcal": 686.0,
+  "prot": 22.1,
+  "gluc": 80.0,
+  "lip": 29.7,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ]
+ },
+ {
+  "id": "brio-viennois-tokyo-tasty",
+  "enseigne": "briochedoree",
+  "nom": "Viennois Tokyo tasty",
+  "categorie": "sandwich",
+  "poids_g": 216.0,
+  "kcal": 644.0,
+  "prot": 20.7,
+  "gluc": 65.6,
+  "lip": 32.3
+ },
+ {
+  "id": "brio-chocolat-signature-grand",
+  "enseigne": "briochedoree",
+  "nom": "Chocolat signature (grand)",
+  "categorie": "boisson",
+  "poids_g": 208.0,
+  "kcal": 452.0,
+  "prot": 14.4,
+  "gluc": 53.4,
+  "lip": 17.3,
+  "allergenes": [
+   "arachide",
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
+ },
+ {
+  "id": "brio-cafe-viennois-double",
+  "enseigne": "briochedoree",
+  "nom": "Café viennois (double)",
+  "categorie": "boisson",
+  "poids_g": 189.0,
+  "kcal": 229.0,
+  "prot": 7.1,
+  "gluc": 17.4,
+  "lip": 14.1,
+  "allergenes": [
+   "lait"
+  ]
+ },
+ {
+  "id": "brio-chai-latte-petit",
+  "enseigne": "briochedoree",
+  "nom": "Chaï latte (petit)",
+  "categorie": "boisson",
+  "poids_g": 193.0,
+  "kcal": 192.0,
+  "prot": 5.9,
+  "gluc": 27.5,
+  "lip": 6.5,
+  "allergenes": [
+   "lait"
+  ]
+ },
+ {
+  "id": "brio-mini-rosette",
+  "enseigne": "briochedoree",
+  "nom": "Mini rosette",
+  "categorie": "sandwich",
+  "poids_g": 96.0,
+  "kcal": 267.0,
+  "prot": 8.2,
+  "gluc": 33.5,
+  "lip": 10.7,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
+ },
+ {
+  "id": "brio-cafe-creme-double",
+  "enseigne": "briochedoree",
+  "nom": "Café crème (double)",
+  "categorie": "boisson",
+  "poids_g": 45.0,
+  "kcal": 98.1,
+  "prot": 3.0,
+  "gluc": 11.9,
+  "lip": 3.6,
+  "allergenes": [
+   "lait"
+  ]
+ },
+ {
+  "id": "brio-1-2-pain-muesli",
+  "enseigne": "briochedoree",
+  "nom": "1/2 Pain muesli",
+  "categorie": "boulangerie",
+  "poids_g": 140.0,
+  "kcal": 407.0,
+  "prot": 12.2,
+  "gluc": 71.4,
+  "lip": 6.4
+ },
+ {
+  "id": "brio-pain-muesli",
+  "enseigne": "briochedoree",
+  "nom": "Pain muesli",
+  "categorie": "boulangerie",
+  "poids_g": 280.0,
+  "kcal": 814.0,
+  "prot": 24.4,
+  "gluc": 143.0,
+  "lip": 12.9
+ },
+ {
+  "id": "brio-plat-penne-pesto-mozzarella",
+  "enseigne": "briochedoree",
+  "nom": "Plat penne pesto mozzarella",
+  "categorie": "plat",
+  "poids_g": 335.0,
+  "kcal": 585.0,
+  "prot": 17.5,
+  "gluc": 73.0,
+  "lip": 24.4
+ },
+ {
+  "id": "brio-cafe-creme-simple",
+  "enseigne": "briochedoree",
+  "nom": "Café crème (simple)",
+  "categorie": "boisson",
+  "poids_g": 29.0,
+  "kcal": 61.2,
+  "prot": 1.8,
+  "gluc": 7.7,
+  "lip": 2.3,
+  "allergenes": [
+   "lait"
+  ]
+ },
+ {
+  "id": "brio-brioche-longue-sucre",
+  "enseigne": "briochedoree",
+  "nom": "Brioche longue - sucre",
+  "categorie": "boulangerie",
+  "poids_g": 555.0,
+  "kcal": 1659.0,
+  "prot": 48.7,
+  "gluc": 217.0,
+  "lip": 64.0
+ },
+ {
+  "id": "brio-briochette-au-sucre",
+  "enseigne": "briochedoree",
+  "nom": "Briochette au sucre",
+  "categorie": "boulangerie",
+  "poids_g": 96.0,
+  "kcal": 284.0,
+  "prot": 8.3,
+  "gluc": 39.1,
+  "lip": 10.1,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "id": "brio-toaste-grilled-cheese",
+  "enseigne": "briochedoree",
+  "nom": "Toasté grilled cheese",
+  "categorie": "sandwich",
+  "poids_g": 250.0,
+  "kcal": 639.0,
+  "prot": 18.3,
+  "gluc": 79.8,
+  "lip": 26.3,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ]
+ },
+ {
+  "id": "brio-crepe-nature",
+  "enseigne": "briochedoree",
+  "nom": "Crêpe nature",
+  "categorie": "boulangerie",
+  "poids_g": 70.0,
+  "kcal": 186.0,
+  "prot": 5.3,
+  "gluc": 26.4,
+  "lip": 6.4
+ },
+ {
+  "id": "brio-wrap-vietnamien",
+  "enseigne": "briochedoree",
+  "nom": "Wrap vietnamien",
+  "categorie": "sandwich",
+  "poids_g": 230.0,
+  "kcal": 485.0,
+  "prot": 13.8,
+  "gluc": 63.5,
+  "lip": 18.4,
+  "allergenes": [
+   "arachide",
+   "crustaces",
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "moutarde",
+   "sesame",
+   "soja",
+   "sulfites"
+  ]
+ },
+ {
+  "id": "brio-lot-6-crepes",
+  "enseigne": "briochedoree",
+  "nom": "Lot 6 crêpes",
+  "categorie": "dessert",
+  "poids_g": 420.0,
+  "kcal": 1115.0,
+  "prot": 31.5,
+  "gluc": 158.0,
+  "lip": 38.6
+ },
+ {
+  "id": "brio-brioche-longue",
+  "enseigne": "briochedoree",
+  "nom": "Brioche longue",
+  "categorie": "boulangerie",
+  "poids_g": 385.0,
+  "kcal": 1173.0,
+  "prot": 32.6,
+  "gluc": 155.0,
+  "lip": 45.1
+ },
+ {
+  "id": "brio-bretzel",
+  "enseigne": "briochedoree",
+  "nom": "Bretzel",
+  "categorie": "boulangerie",
+  "poids_g": 95.0,
+  "kcal": 235.0,
+  "prot": 6.5,
+  "gluc": 41.5,
+  "lip": 4.2,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "sesame",
+   "soja"
+  ]
+ },
+ {
+  "id": "brio-crepe-sucre",
+  "enseigne": "briochedoree",
+  "nom": "Crêpe sucre",
+  "categorie": "boulangerie",
+  "poids_g": 72.0,
+  "kcal": 194.0,
+  "prot": 5.3,
+  "gluc": 28.4,
+  "lip": 6.4
+ },
+ {
+  "id": "brio-roule-pesto",
+  "enseigne": "briochedoree",
+  "nom": "Roulé pesto",
+  "categorie": "plat",
+  "poids_g": 100.0,
+  "kcal": 309.0,
+  "prot": 8.4,
+  "gluc": 32.0,
+  "lip": 16.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "id": "brio-roule-tomate",
+  "enseigne": "briochedoree",
+  "nom": "Roulé tomate",
+  "categorie": "plat",
+  "poids_g": 100.0,
+  "kcal": 336.0,
+  "prot": 8.9,
+  "gluc": 38.0,
+  "lip": 17.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "id": "brio-allonge-simple",
+  "enseigne": "briochedoree",
+  "nom": "Allongé (simple)",
+  "categorie": "boisson",
+  "poids_g": 164.0,
+  "kcal": 58.1,
+  "prot": 1.5,
+  "gluc": 7.7,
+  "lip": 2.0
+ },
+ {
+  "id": "brio-latte-macchiato-caramel-petit",
+  "enseigne": "briochedoree",
+  "nom": "Latte macchiato caramel (petit)",
+  "categorie": "boisson",
+  "poids_g": 153.0,
+  "kcal": 239.0,
+  "prot": 5.9,
+  "gluc": 36.6,
+  "lip": 7.4,
+  "allergenes": [
+   "lait"
+  ]
+ },
+ {
+  "id": "brio-latte-macchiato-caramel-grand",
+  "enseigne": "briochedoree",
+  "nom": "Latte macchiato caramel (grand)",
+  "categorie": "boisson",
+  "poids_g": 266.0,
+  "kcal": 433.0,
+  "prot": 10.4,
+  "gluc": 67.4,
+  "lip": 12.9,
+  "allergenes": [
+   "lait"
+  ]
+ },
+ {
+  "id": "brio-salade-libanaise",
+  "enseigne": "briochedoree",
+  "nom": "Salade libanaise",
+  "categorie": "salade",
+  "poids_g": 390.0,
+  "kcal": 397.0,
+  "prot": 9.2,
+  "gluc": 40.8,
+  "lip": 20.1,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "sulfites"
+  ]
+ },
+ {
+  "id": "brio-crepe-confiture",
+  "enseigne": "briochedoree",
+  "nom": "Crêpe confiture",
+  "categorie": "dessert",
+  "poids_g": 90.0,
+  "kcal": 234.0,
+  "prot": 5.3,
+  "gluc": 38.1,
+  "lip": 6.5
+ },
+ {
+  "id": "brio-croissant",
+  "enseigne": "briochedoree",
+  "nom": "Croissant",
+  "categorie": "boulangerie",
+  "poids_g": 67.0,
+  "kcal": 239.0,
+  "prot": 5.4,
+  "gluc": 25.4,
+  "lip": 12.6,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "id": "brio-lot-10-minis",
+  "enseigne": "briochedoree",
+  "nom": "Lot 10 minis",
+  "categorie": "boulangerie",
+  "poids_g": 280.0,
+  "kcal": 892.0,
+  "prot": 19.9,
+  "gluc": 107.0,
+  "lip": 41.5
+ },
+ {
+  "id": "brio-croissant-aop",
+  "enseigne": "briochedoree",
+  "nom": "Croissant AOP",
+  "categorie": "boulangerie",
+  "poids_g": 72.0,
+  "kcal": 263.0,
+  "prot": 5.8,
+  "gluc": 27.3,
+  "lip": 14.2
+ },
+ {
+  "id": "brio-mousse-au-chocolat",
+  "enseigne": "briochedoree",
+  "nom": "Mousse au chocolat",
+  "categorie": "dessert",
+  "poids_g": 100.0,
+  "kcal": 323.0,
+  "prot": 7.0,
+  "gluc": 25.0,
+  "lip": 21.0,
+  "allergenes": [
+   "lait",
+   "oeuf",
+   "soja"
+  ]
+ },
+ {
+  "id": "brio-maxi-pain-au-chocolat",
+  "enseigne": "briochedoree",
+  "nom": "Maxi pain au chocolat",
+  "categorie": "boulangerie",
+  "poids_g": 150.0,
+  "kcal": 551.0,
+  "prot": 11.9,
+  "gluc": 63.0,
+  "lip": 27.0
+ },
+ {
+  "id": "brio-flan-nature-part",
+  "enseigne": "briochedoree",
+  "nom": "Flan nature part",
+  "categorie": "dessert",
+  "poids_g": 225.0,
+  "kcal": 372.0,
+  "prot": 7.9,
+  "gluc": 58.5,
+  "lip": 11.7,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "id": "brio-pain-au-chocolat",
+  "enseigne": "briochedoree",
+  "nom": "Pain au chocolat",
+  "categorie": "boulangerie",
+  "poids_g": 72.0,
+  "kcal": 266.0,
+  "prot": 5.6,
+  "gluc": 28.0,
+  "lip": 14.2,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
+ },
+ {
+  "id": "brio-cafe-cappuccino-caramel-grand",
+  "enseigne": "briochedoree",
+  "nom": "Café cappuccino caramel (grand)",
+  "categorie": "boisson",
+  "poids_g": 186.0,
+  "kcal": 352.0,
+  "prot": 7.4,
+  "gluc": 42.2,
+  "lip": 16.5
+ },
+ {
+  "id": "brio-cafe-cappuccino-caramel-petit",
+  "enseigne": "briochedoree",
+  "nom": "Café cappuccino caramel (petit)",
+  "categorie": "boisson",
+  "poids_g": 112.0,
+  "kcal": 205.0,
+  "prot": 4.3,
+  "gluc": 24.1,
+  "lip": 9.8
+ },
+ {
+  "id": "brio-crepe-beurre-sucre",
+  "enseigne": "briochedoree",
+  "nom": "Crêpe beurre sucre",
+  "categorie": "dessert",
+  "poids_g": 80.0,
+  "kcal": 253.0,
+  "prot": 5.3,
+  "gluc": 28.5,
+  "lip": 13.0
+ },
+ {
+  "id": "brio-crepe-nutella",
+  "enseigne": "briochedoree",
+  "nom": "Crepe Nutella®",
+  "categorie": "dessert",
+  "poids_g": 100.0,
+  "kcal": 346.0,
+  "prot": 7.1,
+  "gluc": 43.6,
+  "lip": 15.7
+ },
+ {
+  "id": "brio-tartine-beurre-confiture",
+  "enseigne": "briochedoree",
+  "nom": "Tartine beurre confiture",
+  "categorie": "boulangerie",
+  "poids_g": 166.0,
+  "kcal": 540.0,
+  "prot": 11.0,
+  "gluc": 80.8,
+  "lip": 18.4,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
+ },
+ {
+  "id": "brio-cafe-cappuccino-caramel-moyen",
+  "enseigne": "briochedoree",
+  "nom": "Café cappuccino caramel (moyen)",
+  "categorie": "boisson",
+  "poids_g": 163.0,
+  "kcal": 310.0,
+  "prot": 6.3,
+  "gluc": 39.4,
+  "lip": 13.7
+ },
+ {
+  "id": "brio-pain-chocolat-arty",
+  "enseigne": "briochedoree",
+  "nom": "Pain chocolat arty",
+  "categorie": "boulangerie",
+  "poids_g": 87.0,
+  "kcal": 325.0,
+  "prot": 6.5,
+  "gluc": 34.9,
+  "lip": 17.2
+ },
+ {
+  "id": "brio-pain-aux-raisins",
+  "enseigne": "briochedoree",
+  "nom": "Pain aux raisins",
+  "categorie": "boulangerie",
+  "poids_g": 115.0,
+  "kcal": 328.0,
+  "prot": 6.5,
+  "gluc": 48.0,
+  "lip": 11.7,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "id": "brio-lot-10-chouquettes",
+  "enseigne": "briochedoree",
+  "nom": "Lot 10 chouquettes",
+  "categorie": "boulangerie",
+  "poids_g": 140.0,
+  "kcal": 494.0,
+  "prot": 9.7,
+  "gluc": 63.0,
+  "lip": 22.4
+ },
+ {
+  "id": "brio-lot-30-chouquettes",
+  "enseigne": "briochedoree",
+  "nom": "Lot 30 chouquettes",
+  "categorie": "boulangerie",
+  "poids_g": 420.0,
+  "kcal": 1481.0,
+  "prot": 29.0,
+  "gluc": 189.0,
+  "lip": 67.2
+ },
+ {
+  "id": "brio-lot-20-chouquettes",
+  "enseigne": "briochedoree",
+  "nom": "Lot 20 chouquettes",
+  "categorie": "boulangerie",
+  "poids_g": 280.0,
+  "kcal": 987.0,
+  "prot": 19.3,
+  "gluc": 126.0,
+  "lip": 44.8
+ },
+ {
+  "id": "brio-flan-coco-part",
+  "enseigne": "briochedoree",
+  "nom": "Flan coco part",
+  "categorie": "dessert",
+  "poids_g": 228.0,
+  "kcal": 440.0,
+  "prot": 8.5,
+  "gluc": 58.7,
+  "lip": 18.4,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "id": "brio-ultra-cookie-beurre-de-cacahuetes",
+  "enseigne": "briochedoree",
+  "nom": "Ultra cookie beurre de cacahuètes",
+  "categorie": "boulangerie",
+  "poids_g": 90.0,
+  "kcal": 462.0,
+  "prot": 8.8,
+  "gluc": 51.0,
+  "lip": 24.3,
+  "allergenes": [
+   "arachide",
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
+ },
+ {
+  "id": "brio-fleur-de-croissant-nutella",
+  "enseigne": "briochedoree",
+  "nom": "Fleur de croissant nutella®",
+  "categorie": "boulangerie",
+  "poids_g": 84.0,
+  "kcal": 354.0,
+  "prot": 6.6,
+  "gluc": 34.7,
+  "lip": 20.6,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
+ },
+ {
+  "id": "brio-croissant-choco-noisette",
+  "enseigne": "briochedoree",
+  "nom": "Croissant choco noisette",
+  "categorie": "boulangerie",
+  "poids_g": 91.0,
+  "kcal": 364.0,
+  "prot": 6.6,
+  "gluc": 38.7,
+  "lip": 19.8
+ },
+ {
+  "id": "brio-cannele",
+  "enseigne": "briochedoree",
+  "nom": "Cannelé",
+  "categorie": "dessert",
+  "poids_g": 60.0,
+  "kcal": 171.0,
+  "prot": 3.1,
+  "gluc": 36.0,
+  "lip": 1.6
+ },
+ {
+  "id": "brio-fleur-de-croissant-pistache",
+  "enseigne": "briochedoree",
+  "nom": "Fleur de croissant pistache",
+  "categorie": "boulangerie",
+  "poids_g": 82.0,
+  "kcal": 342.0,
+  "prot": 6.2,
+  "gluc": 36.2,
+  "lip": 19.1,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
+ },
+ {
+  "id": "brio-latte-macchiato-signature-bueno",
+  "enseigne": "briochedoree",
+  "nom": "Latte macchiato signature Bueno",
+  "categorie": "boisson",
+  "poids_g": 206.0,
+  "kcal": 398.0,
+  "prot": 7.1,
+  "gluc": 42.4,
+  "lip": 21.9
+ },
+ {
+  "id": "brio-graine-de-chia-coco-passion",
+  "enseigne": "briochedoree",
+  "nom": "Graine de chia coco passion",
+  "categorie": "dessert",
+  "poids_g": 166.0,
+  "kcal": 395.0,
+  "prot": 7.0,
+  "gluc": 34.7,
+  "lip": 24.3,
+  "allergenes": [
+   "fruits-a-coque",
+   "lait"
+  ]
+ },
+ {
+  "id": "brio-torsade-chocolat",
+  "enseigne": "briochedoree",
+  "nom": "Torsade chocolat",
+  "categorie": "boulangerie",
+  "poids_g": 96.0,
+  "kcal": 285.0,
+  "prot": 5.0,
+  "gluc": 38.8,
+  "lip": 11.7,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
+ },
+ {
+  "id": "brio-gaufre-confiture",
+  "enseigne": "briochedoree",
+  "nom": "Gaufre confiture",
+  "categorie": "dessert",
+  "poids_g": 85.0,
+  "kcal": 268.0,
+  "prot": 4.7,
+  "gluc": 28.1,
+  "lip": 14.8
+ },
+ {
+  "id": "brio-gaufre-sucre",
+  "enseigne": "briochedoree",
+  "nom": "Gaufre sucre",
+  "categorie": "dessert",
+  "poids_g": 85.0,
+  "kcal": 275.0,
+  "prot": 4.8,
+  "gluc": 29.7,
+  "lip": 14.9
+ },
+ {
+  "id": "brio-gaufre-caramel",
+  "enseigne": "briochedoree",
+  "nom": "Gaufre caramel",
+  "categorie": "dessert",
+  "poids_g": 90.0,
+  "kcal": 295.0,
+  "prot": 5.1,
+  "gluc": 33.3,
+  "lip": 15.4
+ },
+ {
+  "id": "brio-beignet-choco-noisettes",
+  "enseigne": "briochedoree",
+  "nom": "Beignet choco noisettes",
+  "categorie": "boulangerie",
+  "poids_g": 117.0,
+  "kcal": 477.0,
+  "prot": 8.1,
+  "gluc": 59.9,
+  "lip": 22.3
+ },
+ {
+  "id": "brio-beignet-framboises",
+  "enseigne": "briochedoree",
+  "nom": "Beignet framboises",
+  "categorie": "boulangerie",
+  "poids_g": 118.0,
+  "kcal": 364.0,
+  "prot": 6.1,
+  "gluc": 58.3,
+  "lip": 11.4,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "id": "brio-tartelette-chocolat-banane",
+  "enseigne": "briochedoree",
+  "nom": "Tartelette chocolat banane",
+  "categorie": "dessert",
+  "poids_g": 102.0,
+  "kcal": 276.0,
+  "prot": 4.6,
+  "gluc": 37.7,
+  "lip": 11.4,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
+ },
+ {
+  "id": "brio-beignet-pistache",
+  "enseigne": "briochedoree",
+  "nom": "Beignet pistache",
+  "categorie": "boulangerie",
+  "poids_g": 114.0,
+  "kcal": 465.0,
+  "prot": 7.7,
+  "gluc": 59.5,
+  "lip": 21.3,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
+ },
+ {
+  "id": "brio-moelleux-chocolat-part",
+  "enseigne": "briochedoree",
+  "nom": "Moelleux chocolat part",
+  "categorie": "dessert",
+  "poids_g": 85.0,
+  "kcal": 371.0,
+  "prot": 6.0,
+  "gluc": 35.7,
+  "lip": 22.1,
+  "allergenes": [
+   "gluten",
+   "oeuf",
+   "soja"
+  ]
+ },
+ {
+  "id": "brio-matcha-latte-framboise-signature",
+  "enseigne": "briochedoree",
+  "nom": "Matcha latte framboise signature",
+  "categorie": "boisson",
+  "poids_g": 370.0,
+  "kcal": 610.0,
+  "prot": 9.7,
+  "gluc": 39.9,
+  "lip": 39.2
+ },
+ {
+  "id": "brio-mascotte-choco-noisettes",
+  "enseigne": "briochedoree",
+  "nom": "Mascotte choco noisettes",
+  "categorie": "boulangerie",
+  "poids_g": 131.0,
+  "kcal": 522.0,
+  "prot": 7.8,
+  "gluc": 65.9,
+  "lip": 24.7,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "id": "brio-gaufre-nutella",
+  "enseigne": "briochedoree",
+  "nom": "Gaufre Nutella®",
+  "categorie": "dessert",
+  "poids_g": 140.0,
+  "kcal": 576.0,
+  "prot": 8.5,
+  "gluc": 59.7,
+  "lip": 33.3
+ },
+ {
+  "id": "brio-cafe-viennois-simple",
+  "enseigne": "briochedoree",
+  "nom": "Café viennois (simple)",
+  "categorie": "boisson",
+  "poids_g": 153.0,
+  "kcal": 122.0,
+  "prot": 1.8,
+  "gluc": 9.2,
+  "lip": 8.3,
+  "allergenes": [
+   "lait"
+  ]
+ },
+ {
+  "id": "brio-cake-chocolat-part",
+  "enseigne": "briochedoree",
+  "nom": "Cake chocolat - part",
+  "categorie": "dessert",
+  "poids_g": 96.0,
+  "kcal": 404.0,
+  "prot": 5.9,
+  "gluc": 42.2,
+  "lip": 23.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
+ },
+ {
+  "id": "brio-cake-citron-pavot-part",
+  "enseigne": "briochedoree",
+  "nom": "Cake citron pavot - part",
+  "categorie": "dessert",
+  "poids_g": 96.0,
+  "kcal": 427.0,
+  "prot": 6.2,
+  "gluc": 44.1,
+  "lip": 24.9,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "id": "brio-capuccino-signature-grand",
+  "enseigne": "briochedoree",
+  "nom": "Capuccino signature (grand)",
+  "categorie": "boisson",
+  "poids_g": 208.0,
+  "kcal": 473.0,
+  "prot": 6.8,
+  "gluc": 47.6,
+  "lip": 23.5
+ },
+ {
+  "id": "brio-ultra-cookie-choco-bueno",
+  "enseigne": "briochedoree",
+  "nom": "Ultra cookie choco bueno",
+  "categorie": "boulangerie",
+  "poids_g": 90.0,
+  "kcal": 449.0,
+  "prot": 6.1,
+  "gluc": 57.6,
+  "lip": 21.3,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
+ },
+ {
+  "id": "brio-cookie-nutella",
+  "enseigne": "briochedoree",
+  "nom": "Cookie Nutella®",
+  "categorie": "boulangerie",
+  "poids_g": 85.0,
+  "kcal": 403.0,
+  "prot": 5.3,
+  "gluc": 48.1,
+  "lip": 20.7,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
+ },
+ {
+  "id": "brio-cookie-chocolat-pistache",
+  "enseigne": "briochedoree",
+  "nom": "Cookie chocolat pistache",
+  "categorie": "boulangerie",
+  "poids_g": 85.0,
+  "kcal": 398.0,
+  "prot": 5.2,
+  "gluc": 50.1,
+  "lip": 19.3,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
+ },
+ {
+  "id": "brio-tartelette-framboises",
+  "enseigne": "briochedoree",
+  "nom": "Tartelette framboises",
+  "categorie": "dessert",
+  "poids_g": 117.0,
+  "kcal": 235.0,
+  "prot": 3.0,
+  "gluc": 36.0,
+  "lip": 8.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "id": "brio-cookie-eclats-de-chocolat",
+  "enseigne": "briochedoree",
+  "nom": "Cookie éclats de chocolat",
+  "categorie": "boulangerie",
+  "poids_g": 78.0,
+  "kcal": 351.0,
+  "prot": 4.3,
+  "gluc": 45.6,
+  "lip": 16.4,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
+ },
+ {
+  "id": "brio-tarte-aux-pommes-part",
+  "enseigne": "briochedoree",
+  "nom": "Tarte aux pommes part",
+  "categorie": "dessert",
+  "poids_g": 130.0,
+  "kcal": 368.0,
+  "prot": 4.4,
+  "gluc": 57.2,
+  "lip": 13.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "id": "brio-chausson-aux-pommes",
+  "enseigne": "briochedoree",
+  "nom": "Chausson aux pommes",
+  "categorie": "boulangerie",
+  "poids_g": 110.0,
+  "kcal": 320.0,
+  "prot": 3.7,
+  "gluc": 35.3,
+  "lip": 17.9,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "id": "brio-wrap-libanais",
+  "enseigne": "briochedoree",
+  "nom": "Wrap libanais",
+  "categorie": "sandwich",
+  "poids_g": 300.0,
+  "kcal": 544.0,
+  "prot": 6.0,
+  "gluc": 20.9,
+  "lip": 47.1,
+  "allergenes": [
+   "gluten",
+   "oeuf",
+   "sulfites"
+  ]
+ },
+ {
+  "id": "brio-decafeine-allonge",
+  "enseigne": "briochedoree",
+  "nom": "Décafeiné allongé",
+  "categorie": "boisson",
+  "poids_g": 162.0,
+  "kcal": 22.4,
+  "prot": 0.2,
+  "gluc": 4.1,
+  "lip": 0.6
+ },
+ {
+  "id": "brio-tropicana-bouteille-25-cl",
+  "enseigne": "briochedoree",
+  "nom": "Tropicana bouteille 25 cl",
+  "categorie": "boisson",
+  "poids_g": 250.0,
+  "kcal": 239.0,
+  "prot": 2.1,
+  "gluc": 57.6,
+  "lip": 0.0
+ },
+ {
+  "id": "brio-jus-de-pomme-25-cl",
+  "enseigne": "briochedoree",
+  "nom": "Jus de pomme 25 cl",
+  "categorie": "boisson",
+  "poids_g": 250.0,
+  "kcal": 151.0,
+  "prot": 1.3,
+  "gluc": 32.0,
+  "lip": 1.3
+ },
+ {
+  "id": "brio-supplement-chantilly",
+  "enseigne": "briochedoree",
+  "nom": "Supplément chantilly",
+  "categorie": "boisson",
+  "poids_g": 30.0,
+  "kcal": 102.0,
+  "prot": 0.6,
+  "gluc": 3.3,
+  "lip": 9.6,
+  "composant": true
+ },
+ {
+  "id": "brio-salade-verte",
+  "enseigne": "briochedoree",
+  "nom": "Salade verte",
+  "categorie": "salade",
+  "poids_g": 79.0,
+  "kcal": 141.0,
+  "prot": 0.8,
+  "gluc": 1.7,
+  "lip": 14.3,
+  "allergenes": [
+   "sulfites"
+  ]
+ },
+ {
+  "id": "brio-tropicana-pomme-bio-25-cl",
+  "enseigne": "briochedoree",
+  "nom": "Tropicana pomme bio 25 cl",
+  "categorie": "boisson",
+  "poids_g": 250.0,
+  "kcal": 319.0,
+  "prot": 1.3,
+  "gluc": 78.5,
+  "lip": 0.0
+ },
+ {
+  "id": "brio-ice-tea-50-cl-pet",
+  "enseigne": "briochedoree",
+  "nom": "Ice tea 50 cl pet",
+  "categorie": "boisson",
+  "poids_g": 500.0,
+  "kcal": 130.0,
+  "prot": 0.5,
+  "gluc": 30.8,
+  "lip": 0.5
+ },
+ {
+  "id": "brio-oasis-pet-25-cl-bd",
+  "enseigne": "briochedoree",
+  "nom": "Oasis pet 25 cl - bd",
+  "categorie": "boisson",
+  "poids_g": 250.0,
+  "kcal": 83.2,
+  "prot": 0.3,
+  "gluc": 20.5,
+  "lip": 0.0
+ },
+ {
+  "id": "brio-ice-tea-33-cl",
+  "enseigne": "briochedoree",
+  "nom": "Ice tea 33 cl",
+  "categorie": "boisson",
+  "poids_g": 330.0,
+  "kcal": 85.0,
+  "prot": 0.3,
+  "gluc": 20.2,
+  "lip": 0.3
+ },
+ {
+  "id": "brio-limonade-signature-framboise-ou-passion",
+  "enseigne": "briochedoree",
+  "nom": "Limonade signature framboise ou passion",
+  "categorie": "boisson",
+  "poids_g": 375.0,
+  "kcal": 350.0,
+  "prot": 1.2,
+  "gluc": 41.9,
+  "lip": 16.0
+ },
+ {
+  "id": "brio-oasis-tropical-50-cl",
+  "enseigne": "briochedoree",
+  "nom": "Oasis tropical 50 cl",
+  "categorie": "boisson",
+  "poids_g": 500.0,
+  "kcal": 165.0,
+  "prot": 0.5,
+  "gluc": 40.8,
+  "lip": 0.0
+ },
+ {
+  "id": "brio-oasis-tropical-33-cl",
+  "enseigne": "briochedoree",
+  "nom": "Oasis tropical 33 cl",
+  "categorie": "boisson",
+  "poids_g": 330.0,
+  "kcal": 33.1,
+  "prot": 0.1,
+  "gluc": 8.2,
+  "lip": 0.0
+ },
+ {
+  "id": "brio-confiture-stick",
+  "enseigne": "briochedoree",
+  "nom": "Confiture stick",
+  "categorie": "boulangerie",
+  "poids_g": 20.0,
+  "kcal": 48.1,
+  "prot": 0.1,
+  "gluc": 11.7,
+  "lip": 0.0
+ },
+ {
+  "id": "brio-soda-pet-50-cl",
+  "enseigne": "briochedoree",
+  "nom": "Soda pet 50 cl",
+  "categorie": "boisson",
+  "poids_g": 500.0,
+  "kcal": 146.0,
+  "prot": 0.2,
+  "gluc": 36.3,
+  "lip": 0.0
+ },
+ {
+  "id": "brio-boite-soda-33cl",
+  "enseigne": "briochedoree",
+  "nom": "Boite soda 33cl",
+  "categorie": "boisson",
+  "poids_g": 330.0,
+  "kcal": 96.4,
+  "prot": 0.1,
+  "gluc": 24.0,
+  "lip": 0.0
+ },
+ {
+  "id": "brio-tartelette-citron-meringuee",
+  "enseigne": "briochedoree",
+  "nom": "Tartelette citron meringuée",
+  "categorie": "dessert",
+  "poids_g": 90.0,
+  "kcal": 217.0,
+  "prot": 0.1,
+  "gluc": 31.0,
+  "lip": 8.9,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
+ },
+ {
+  "id": "brio-sirop-vanille",
+  "enseigne": "briochedoree",
+  "nom": "Sirop vanille",
+  "categorie": "boisson",
+  "poids_g": 20.0,
+  "kcal": 68.0,
+  "prot": 0.0,
+  "gluc": 16.9,
+  "lip": 0.0
+ },
+ {
+  "id": "brio-oasis-pom-cassis-50-pet",
+  "enseigne": "briochedoree",
+  "nom": "Oasis pom cassis 50 pet",
+  "categorie": "boisson",
+  "poids_g": 500.0,
+  "kcal": 195.0,
+  "prot": 0.0,
+  "gluc": 48.8,
+  "lip": 0.0
+ },
+ {
+  "id": "brio-pulco-citron-50-cl",
+  "enseigne": "briochedoree",
+  "nom": "Pulco citron 50 cl",
+  "categorie": "boisson",
+  "poids_g": 500.0,
+  "kcal": 100.0,
+  "prot": 0.0,
+  "gluc": 25.0,
+  "lip": 0.0
+ },
+ {
+  "id": "brio-schweppes-agrum-regular-50-cl",
+  "enseigne": "briochedoree",
+  "nom": "Schweppes agrum regular 50 cl",
+  "categorie": "boisson",
+  "poids_g": 500.0,
+  "kcal": 102.0,
+  "prot": 0.0,
+  "gluc": 25.6,
+  "lip": 0.0
+ },
  {
   "id": "burg-petite-salade",
   "enseigne": "burgerking",

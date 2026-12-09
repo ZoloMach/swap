@@ -1,4 +1,5 @@
 {
+ "briochedoree": "briochedoree.ico",
  "burgerking": "burgerking.ico",
  "classcroute": "classcroute.ico",
  "cojean": "cojean.ico",
@@ -6,14 +7,14 @@
  "exki": "exki.ico",
  "fiveguys": "fiveguys.svg",
  "kfc": "kfc.ico",
+ "liife": "liife.png",
  "mcdonalds": "mcdonalds.png",
- "paul": "paul.png",
+ "miecaline": "miecaline.png",
+ "paul": "paul.ico",
  "pokawa": "pokawa.webp",
  "pommedepain": "pommedepain.svg",
  "pret": "pret.svg",
  "quick": "quick.webp",
  "starbucks": "starbucks.svg",
- "subway": "subway.png",
- "miecaline": "miecaline.png",
- "liife": "liife.png"
+ "subway": "subway.png"
 }

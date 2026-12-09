@@ -11787,5 +11787,407 @@
    "lng": 2.373162,
    "horaires": "Mo-Sa 06:30-20:30; Su 07:30-20:00"
   }
+ ],
+ "briochedoree": [
+  {
+   "nom": "Brioche Dorée Paris - Carrousel Du Louvre",
+   "adresse": "Carrousel du Louvre - 99 Rue de Rivoli",
+   "cp": "75001",
+   "ville": "",
+   "lat": 48.86226,
+   "lng": 2.33423,
+   "source": "site officiel",
+   "horaires": "Mo 09:30-19:00; We-Su 09:30-19:00"
+  },
+  {
+   "nom": "Brioche Dorée Paris - Station Rer/Metro Chatelet",
+   "adresse": "11 Rue de Turbigo",
+   "cp": "75001",
+   "ville": "",
+   "lat": 48.86186,
+   "lng": 2.34685,
+   "source": "site officiel",
+   "horaires": "Mo-Fr 06:00-20:00; Sa 06:00-19:30; Su 09:00-17:00"
+  },
+  {
+   "nom": "Brioche Dorée Paris 1Er - Forum Des Halles, 1 Rue Basse",
+   "adresse": "1 Rue Basse",
+   "cp": "75001",
+   "ville": "",
+   "lat": 48.86176,
+   "lng": 2.34637,
+   "source": "site officiel",
+   "horaires": "Mo-Sa 08:00-20:00; Su 09:00-19:30"
+  },
+  {
+   "nom": "Brioche Dorée Paris - 4 Place De L'Opéra",
+   "adresse": "4 Place de l'Opéra",
+   "cp": "75002",
+   "ville": "",
+   "lat": 48.87038,
+   "lng": 2.33279,
+   "source": "site officiel",
+   "horaires": "Mo-Fr 07:00-20:00; Sa-Su 07:00-20:30"
+  },
+  {
+   "nom": "Brioche Dorée Paris - 150 Rue De Rennes",
+   "adresse": "150 Rue de Rennes",
+   "cp": "75006",
+   "ville": "",
+   "lat": 48.84443,
+   "lng": 2.32436,
+   "source": "site officiel",
+   "horaires": "Mo-Fr 07:30-19:30; Sa 07:30-19:00; Su 08:30-18:30"
+  },
+  {
+   "nom": "Brioche Dorée Paris - 123 Rue St Lazare",
+   "adresse": "123 rue St Lazare, 14 rue Rome",
+   "cp": "75008",
+   "ville": "",
+   "lat": 48.87529,
+   "lng": 2.32524,
+   "source": "site officiel",
+   "horaires": "Mo-Sa 07:00-20:00; Su 07:00-19:00"
+  },
+  {
+   "nom": "Brioche Dorée Paris 8Ème - 78 Avenue Des Champs Elysées",
+   "adresse": "78 Avenue des Champs Elysées",
+   "cp": "75008",
+   "ville": "",
+   "lat": 48.871,
+   "lng": 2.30384,
+   "source": "site officiel",
+   "horaires": "Mo-Su 07:00-21:00"
+  },
+  {
+   "nom": "Brioche Dorée Paris - 56, Rue De La Chaussee D'Antin",
+   "adresse": "56 Rue de la Chaussée d'Antin",
+   "cp": "75009",
+   "ville": "",
+   "lat": 48.87446,
+   "lng": 2.33269,
+   "source": "site officiel",
+   "horaires": "Mo-Sa 07:00-20:00; Su 08:00-18:30"
+  },
+  {
+   "nom": "Brioche Dorée Paris - Montmartre",
+   "adresse": "Boulevard Montmartre",
+   "cp": "75009",
+   "ville": "",
+   "lat": 48.87169,
+   "lng": 2.34253,
+   "source": "site officiel",
+   "horaires": "Mo-Fr 07:30-20:00; Sa 08:00-20:00; Su 08:30-19:00"
+  },
+  {
+   "nom": "Brioche Dorée Paris Gare Du Nord",
+   "adresse": "Gare du Nord - 18 Rue de Dunkerque - Niveau 3 - Quais RER B/D 42 et 44",
+   "cp": "75010",
+   "ville": "",
+   "lat": 48.8804,
+   "lng": 2.35497,
+   "source": "site officiel",
+   "horaires": "Mo-Su 05:30-19:30"
+  },
+  {
+   "nom": "Brioche Dorée Gare De Lyon - Niveau -2 - Acces Rer",
+   "adresse": "193 Rue de Bercy",
+   "cp": "75012",
+   "ville": "",
+   "lat": 48.8447,
+   "lng": 2.37396,
+   "source": "site officiel",
+   "horaires": "Mo-Fr 06:30-21:00; Sa-Su 06:30-20:30"
+  },
+  {
+   "nom": "Brioche Dorée Paris Gare De Lyon Diderot",
+   "adresse": "Gare de Lyon - Hall 1 - Galerie Diderot",
+   "cp": "75012",
+   "ville": "",
+   "lat": 48.84459,
+   "lng": 2.37328,
+   "source": "site officiel",
+   "horaires": "Mo-Fr 07:00-19:00; Sa 07:00-14:00; Su 09:30-18:00"
+  },
+  {
+   "nom": "Brioche Dorée Paris - Gare Montparnasse",
+   "adresse": "44 Avenue du Maine",
+   "cp": "75015",
+   "ville": "",
+   "lat": 48.84014,
+   "lng": 2.32085,
+   "source": "site officiel",
+   "horaires": "Mo-Su 06:00-21:00"
+  },
+  {
+   "nom": "Brioche Dorée Paris Pont De Flandres",
+   "adresse": "11 rue de Cambrai",
+   "cp": "75019",
+   "ville": "",
+   "lat": 48.89596,
+   "lng": 2.37969,
+   "source": "site officiel",
+   "horaires": "Mo-Fr 07:30-18:00"
+  },
+  {
+   "nom": "Brioche Dorée Meaux-C.Cial Les Saisons De Meaux",
+   "adresse": "9 Avenue Roland Moreno",
+   "cp": "77124",
+   "ville": "",
+   "lat": 48.95875,
+   "lng": 2.86105,
+   "source": "site officiel",
+   "horaires": "Mo-Sa 08:45-20:00"
+  },
+  {
+   "nom": "Brioche Dorée Nemours - Aire De  Darvault A6",
+   "adresse": "Aire de Darvault, Autoroute A6",
+   "cp": "77140",
+   "ville": "",
+   "lat": 48.26653,
+   "lng": 2.71845,
+   "source": "site officiel",
+   "horaires": "Mo-Su 00:00-00:00"
+  },
+  {
+   "nom": "Brioche Dorée Villiers - C.Cial Villiers",
+   "adresse": "Centre Commercial Villers",
+   "cp": "77190",
+   "ville": "",
+   "lat": 48.50813,
+   "lng": 2.60632,
+   "source": "site officiel",
+   "horaires": "Mo-We 08:30-20:00; Th 08:30-21:00; Fr-Sa 08:30-20:00"
+  },
+  {
+   "nom": "Brioche Dorée Pontault-Combault -C.Cial Carrefour",
+   "adresse": "Rue Monthéty",
+   "cp": "77340",
+   "ville": "",
+   "lat": 48.77641,
+   "lng": 2.6097,
+   "source": "site officiel",
+   "horaires": "Mo-Tu 08:00-20:00; We-Sa 08:30-20:00"
+  },
+  {
+   "nom": "Brioche Dorée Claye-Souilly - C.Cial  Claye Souilly",
+   "adresse": "Route RN 3",
+   "cp": "77410",
+   "ville": "",
+   "lat": 48.94782,
+   "lng": 2.66491,
+   "source": "site officiel",
+   "horaires": "Mo-Sa 08:30-20:00"
+  },
+  {
+   "nom": "Brioche Dorée Aire De Galande - A5",
+   "adresse": "Aire de Galande La Mare Laroche, Autoroute A5b",
+   "cp": "77550",
+   "ville": "",
+   "lat": 48.61037,
+   "lng": 2.63436,
+   "source": "site officiel",
+   "horaires": "Mo-Su 07:00-20:00"
+  },
+  {
+   "nom": "Brioche Dorée Aire De Bussy Saint Georges - A4",
+   "adresse": "Aire de Bussy Saint Georges Autoroute A4",
+   "cp": "77600",
+   "ville": "",
+   "lat": 48.83055,
+   "lng": 2.74579,
+   "source": "site officiel",
+   "horaires": "Mo-Su 07:00-21:00"
+  },
+  {
+   "nom": "Brioche Dorée Disney Baloo",
+   "adresse": "BALOO / Compass Group France, Disneyland Paris",
+   "cp": "77700",
+   "ville": "",
+   "lat": 48.87093,
+   "lng": 2.77924,
+   "source": "site officiel",
+   "horaires": "Mo-Fr 07:30-17:00; Sa-Su 00:00-00:00"
+  },
+  {
+   "nom": "Brioche Dorée Marne La Valle Chessy Gare",
+   "adresse": "Place des passagers du vent",
+   "cp": "77700",
+   "ville": "",
+   "lat": 48.87062,
+   "lng": 2.78284,
+   "source": "site officiel",
+   "horaires": "Mo-Su 06:45-21:00"
+  },
+  {
+   "nom": "Brioche Dorée Marne-La-Vallée - C.Cial Val D'Europe Porte De La Volga",
+   "adresse": "14 Cours du Danube",
+   "cp": "77711",
+   "ville": "",
+   "lat": 48.85443,
+   "lng": 2.77996,
+   "source": "site officiel",
+   "horaires": "Mo-Fr 08:30-20:30; Sa 08:30-21:00; Su 09:00-20:00"
+  },
+  {
+   "nom": "Brioche Dorée Aeroport Roissy Cdg Terminal 3",
+   "adresse": "Terminal 3 - Niveau arrivées",
+   "cp": "77990",
+   "ville": "",
+   "lat": 49.0125,
+   "lng": 2.55893,
+   "source": "site officiel",
+   "horaires": "Mo-Su 06:00-22:00"
+  },
+  {
+   "nom": "Brioche Dorée Velizy Villacoublay - C.Cial Vélizy 2",
+   "adresse": "2 Avenue de l'Europe",
+   "cp": "78140",
+   "ville": "",
+   "lat": 48.78136,
+   "lng": 2.22037,
+   "source": "site officiel",
+   "horaires": "Mo-Sa 09:00-20:45; Su 09:30-18:45"
+  },
+  {
+   "nom": "Brioche Dorée Le Chesnay - C.Cial Parly 2",
+   "adresse": "Centre Commercial Parly 2, Local Postal 375",
+   "cp": "78158",
+   "ville": "",
+   "lat": 48.82809,
+   "lng": 2.11636,
+   "source": "site officiel",
+   "horaires": "Mo-Sa 08:30-20:30; Su 09:30-19:00"
+  },
+  {
+   "nom": "Brioche Dorée Montesson - C.Cial Hyper Montesson",
+   "adresse": "280 Avenue Gabriel Péri",
+   "cp": "78360",
+   "ville": "",
+   "lat": 48.92835,
+   "lng": 2.14527,
+   "source": "site officiel",
+   "horaires": "Mo-Sa 08:30-20:00"
+  },
+  {
+   "nom": "Brioche Dorée Plaisir - C.Cial Auchan",
+   "adresse": "Avenue de Saint Germain",
+   "cp": "78370",
+   "ville": "",
+   "lat": 48.8295,
+   "lng": 1.96142,
+   "source": "site officiel",
+   "horaires": "Mo-Sa 08:00-20:00"
+  },
+  {
+   "nom": "Brioche Dorée Flins S/Seine - C.Cial Flins",
+   "adresse": "Centre Commercial Flins, Chemin Départemental 14",
+   "cp": "78410",
+   "ville": "",
+   "lat": 48.96569,
+   "lng": 1.86167,
+   "source": "site officiel",
+   "horaires": "Mo-Sa 08:30-20:00"
+  },
+  {
+   "nom": "Brioche Dorée Prunay En Yvelines - Rn 10",
+   "adresse": "Hameau de l'abbé (Versailles > chartres), RN 10",
+   "cp": "78660",
+   "ville": "",
+   "lat": 48.57123,
+   "lng": 1.83181,
+   "source": "site officiel",
+   "horaires": "Mo-Su 07:00-20:00"
+  },
+  {
+   "nom": "Brioche Dorée Evry - C.Cial Agora Parking P1",
+   "adresse": "Centre Commercial Agora Evry 2, Place de l'Agora",
+   "cp": "91000",
+   "ville": "",
+   "lat": 48.62891,
+   "lng": 2.42716,
+   "source": "site officiel",
+   "horaires": "Mo 09:00-20:30; Tu-Sa 09:00-20:00; Su 11:00-18:30"
+  },
+  {
+   "nom": "Brioche Dorée Corbeil-Essonnes - Aire Des Lisses - A6",
+   "adresse": "Aire des LISSES (Paris > Avallon), Autoroute A6",
+   "cp": "91100",
+   "ville": "",
+   "lat": 48.59446,
+   "lng": 2.44228,
+   "source": "site officiel",
+   "horaires": "Mo-Su 07:00-21:00"
+  },
+  {
+   "nom": "Brioche Dorée Rosny-Sous-Bois - C.Cial Rosny 2",
+   "adresse": "186 Avenue du Général De Gaulle",
+   "cp": "93117",
+   "ville": "",
+   "lat": 48.88326,
+   "lng": 2.47771,
+   "source": "site officiel",
+   "horaires": "Mo-Sa 08:30-20:30; Su 09:30-20:00"
+  },
+  {
+   "nom": "Brioche Dorée Aulnay-Sous-Bois - C.Cial O Parinor",
+   "adresse": "Centre Commercial O PARINORD, Le Haut de Galy",
+   "cp": "93606",
+   "ville": "",
+   "lat": 48.95688,
+   "lng": 2.47527,
+   "source": "site officiel",
+   "horaires": "Mo-Sa 08:30-20:00"
+  },
+  {
+   "nom": "Brioche Dorée Creteil - Aire De Pompadour - A86",
+   "adresse": "Aire de Pompadour Autoroute A86",
+   "cp": "94000",
+   "ville": "",
+   "lat": 48.77762,
+   "lng": 2.44084,
+   "source": "site officiel",
+   "horaires": "Mo-Su 07:00-20:00"
+  },
+  {
+   "nom": "Brioche Dorée Creteil - C.Cial Soleil - Porte 23 Niveau 2",
+   "adresse": "Avenue du Général De Gaulle",
+   "cp": "94016",
+   "ville": "",
+   "lat": 48.7797,
+   "lng": 2.45735,
+   "source": "site officiel",
+   "horaires": "Mo 07:30-20:00; Tu 07:30-20:30; We-Sa 07:30-20:00; Su 10:00-19:00"
+  },
+  {
+   "nom": "Brioche Dorée Orly T3 Zp Arrivees",
+   "adresse": "Aéroport Orly Sud, TERMINAL 3 ZP ARRIVEES",
+   "cp": "94310",
+   "ville": "",
+   "lat": 48.72826,
+   "lng": 2.36974,
+   "source": "site officiel",
+   "horaires": "Mo-Su 05:00-20:00"
+  },
+  {
+   "nom": "Brioche Dorée Aeroport Roissy Cdg - Roissy Pole Gare Rer Zp",
+   "adresse": "Gare RER Roissy pôle (A côté terminal 3)",
+   "cp": "95733",
+   "ville": "",
+   "lat": 49.01437,
+   "lng": 2.54178,
+   "source": "site officiel",
+   "horaires": "Mo-Su 06:00-22:00"
+  },
+  {
+   "nom": "Brioche Dorée Aeroport Roissy Cdg 2B Arrivee",
+   "adresse": "Aéroport CDG - Terminal 2 - Jonction 2B/2D (sous douane)",
+   "cp": "95733",
+   "ville": "",
+   "lat": 49.00796,
+   "lng": 2.56511,
+   "source": "site officiel",
+   "horaires": "Mo-Su 00:00-00:00"
+  }
  ]
 }

@@ -1,0 +1,1424 @@
+[
+ {
+  "nom": "Authentique jambon emmental",
+  "cat": "sandwich",
+  "poids": 230.0,
+  "kcal": 561.0,
+  "prot": 27.7,
+  "gluc": 71.5,
+  "lip": 17.0
+ },
+ {
+  "nom": "Authentique poulet crudités",
+  "cat": "sandwich",
+  "poids": 252.0,
+  "kcal": 498.0,
+  "prot": 23.5,
+  "gluc": 73.3,
+  "lip": 10.9
+ },
+ {
+  "nom": "Authentique thon crudités",
+  "cat": "sandwich",
+  "poids": 252.0,
+  "kcal": 486.0,
+  "prot": 21.4,
+  "gluc": 75.7,
+  "lip": 9.4
+ },
+ {
+  "nom": "Authentique jambon sec roquette",
+  "cat": "sandwich",
+  "poids": 220.0,
+  "kcal": 525.0,
+  "prot": 19.0,
+  "gluc": 67.0,
+  "lip": 18.8
+ },
+ {
+  "nom": "Club brioché pastrami cheddar",
+  "cat": "sandwich",
+  "poids": 230.0,
+  "kcal": 520.0,
+  "prot": 18.4,
+  "gluc": 58.1,
+  "lip": 23.0
+ },
+ {
+  "nom": "Club brioché chakchouka",
+  "cat": "sandwich",
+  "poids": 276.0,
+  "kcal": 607.0,
+  "prot": 19.8,
+  "gluc": 58.5,
+  "lip": 31.9
+ },
+ {
+  "nom": "Mini rosette",
+  "cat": "sandwich",
+  "poids": 96.0,
+  "kcal": 267.0,
+  "prot": 8.2,
+  "gluc": 33.5,
+  "lip": 10.7
+ },
+ {
+  "nom": "Mini thon",
+  "cat": "sandwich",
+  "poids": 110.0,
+  "kcal": 262.0,
+  "prot": 10.0,
+  "gluc": 34.7,
+  "lip": 8.7
+ },
+ {
+  "nom": "Mini jambon emmental",
+  "cat": "sandwich",
+  "poids": 105.0,
+  "kcal": 285.0,
+  "prot": 11.7,
+  "gluc": 33.4,
+  "lip": 11.2
+ },
+ {
+  "nom": "Toasté jambon raclette",
+  "cat": "sandwich",
+  "poids": 250.0,
+  "kcal": 616.0,
+  "prot": 28.7,
+  "gluc": 69.6,
+  "lip": 23.9
+ },
+ {
+  "nom": "Toasté poulet cheddar spicy",
+  "cat": "sandwich",
+  "poids": 255.0,
+  "kcal": 540.0,
+  "prot": 24.0,
+  "gluc": 80.5,
+  "lip": 12.5
+ },
+ {
+  "nom": "Toasté grilled cheese",
+  "cat": "sandwich",
+  "poids": 250.0,
+  "kcal": 639.0,
+  "prot": 18.3,
+  "gluc": 79.8,
+  "lip": 26.3
+ },
+ {
+  "nom": "Toasté grilled cheese bacon",
+  "cat": "sandwich",
+  "poids": 265.0,
+  "kcal": 686.0,
+  "prot": 22.1,
+  "gluc": 80.0,
+  "lip": 29.7
+ },
+ {
+  "nom": "Toasté smoky bacon",
+  "cat": "sandwich",
+  "poids": 226.0,
+  "kcal": 575.0,
+  "prot": 22.7,
+  "gluc": 72.3,
+  "lip": 21.5
+ },
+ {
+  "nom": "Viennois green curry thaï",
+  "cat": "sandwich",
+  "poids": 207.0,
+  "kcal": 598.0,
+  "prot": 20.4,
+  "gluc": 61.5,
+  "lip": 29.1
+ },
+ {
+  "nom": "Viennois skyr saumon",
+  "cat": "sandwich",
+  "poids": 200.0,
+  "kcal": 499.0,
+  "prot": 19.5,
+  "gluc": 63.6,
+  "lip": 17.7
+ },
+ {
+  "nom": "Viennois Tokyo tasty",
+  "cat": "sandwich",
+  "poids": 216.0,
+  "kcal": 644.0,
+  "prot": 20.7,
+  "gluc": 65.6,
+  "lip": 32.3
+ },
+ {
+  "nom": "Wrap libanais",
+  "cat": "sandwich",
+  "poids": 300.0,
+  "kcal": 544.0,
+  "prot": 6.0,
+  "gluc": 20.9,
+  "lip": 47.1
+ },
+ {
+  "nom": "Wrap vietnamien",
+  "cat": "sandwich",
+  "poids": 230.0,
+  "kcal": 485.0,
+  "prot": 13.8,
+  "gluc": 63.5,
+  "lip": 18.4
+ },
+ {
+  "nom": "Wrap saumon avocat",
+  "cat": "sandwich",
+  "poids": 235.0,
+  "kcal": 435.0,
+  "prot": 16.4,
+  "gluc": 57.4,
+  "lip": 14.3
+ },
+ {
+  "nom": "Croque Monsieur brioché",
+  "cat": "plat",
+  "poids": 270.0,
+  "kcal": 723.0,
+  "prot": 35.1,
+  "gluc": 62.1,
+  "lip": 37.8
+ },
+ {
+  "nom": "Quiche chèvre épinard",
+  "cat": "plat",
+  "poids": 200.0,
+  "kcal": 440.0,
+  "prot": 18.0,
+  "gluc": 28.0,
+  "lip": 28.0
+ },
+ {
+  "nom": "Quiche Lorraine",
+  "cat": "plat",
+  "poids": 200.0,
+  "kcal": 498.0,
+  "prot": 19.4,
+  "gluc": 28.0,
+  "lip": 34.0
+ },
+ {
+  "nom": "Plat pommes de terre raclette jambon sec",
+  "cat": "plat",
+  "poids": 425.0,
+  "kcal": 700.0,
+  "prot": 38.7,
+  "gluc": 33.4,
+  "lip": 44.5
+ },
+ {
+  "nom": "Plat penne pesto mozzarella",
+  "cat": "plat",
+  "poids": 335.0,
+  "kcal": 585.0,
+  "prot": 17.5,
+  "gluc": 73.0,
+  "lip": 24.4
+ },
+ {
+  "nom": "Roulé pesto",
+  "cat": "plat",
+  "poids": 100.0,
+  "kcal": 309.0,
+  "prot": 8.4,
+  "gluc": 32.0,
+  "lip": 16.0
+ },
+ {
+  "nom": "Roulé jambon",
+  "cat": "plat",
+  "poids": 120.0,
+  "kcal": 312.0,
+  "prot": 11.4,
+  "gluc": 32.4,
+  "lip": 14.4
+ },
+ {
+  "nom": "Roulé tomate",
+  "cat": "plat",
+  "poids": 100.0,
+  "kcal": 336.0,
+  "prot": 8.9,
+  "gluc": 38.0,
+  "lip": 17.0
+ },
+ {
+  "nom": "Bowl vietnamien",
+  "cat": "salade",
+  "poids": 255.0,
+  "kcal": 252.0,
+  "prot": 11.8,
+  "gluc": 20.4,
+  "lip": 12.8
+ },
+ {
+  "nom": "Salade caesar crispy",
+  "cat": "salade",
+  "poids": 340.0,
+  "kcal": 595.0,
+  "prot": 32.1,
+  "gluc": 42.5,
+  "lip": 32.0
+ },
+ {
+  "nom": "Salade libanaise",
+  "cat": "salade",
+  "poids": 390.0,
+  "kcal": 397.0,
+  "prot": 9.2,
+  "gluc": 40.8,
+  "lip": 20.1
+ },
+ {
+  "nom": "Salade saumon avocat",
+  "cat": "salade",
+  "poids": 250.0,
+  "kcal": 225.0,
+  "prot": 10.8,
+  "gluc": 4.4,
+  "lip": 17.7
+ },
+ {
+  "nom": "Salade verte",
+  "cat": "salade",
+  "poids": 79.0,
+  "kcal": 141.0,
+  "prot": 0.8,
+  "gluc": 1.7,
+  "lip": 14.3
+ },
+ {
+  "nom": "1/2 Baguette blanche",
+  "cat": "boulangerie",
+  "poids": 140.0,
+  "kcal": 342.0,
+  "prot": 11.6,
+  "gluc": 70.0,
+  "lip": 0.8
+ },
+ {
+  "nom": "1/2 Baguette céréales 280 g",
+  "cat": "boulangerie",
+  "poids": 140.0,
+  "kcal": 379.0,
+  "prot": 13.0,
+  "gluc": 64.4,
+  "lip": 6.4
+ },
+ {
+  "nom": "1/2 Pain muesli",
+  "cat": "boulangerie",
+  "poids": 140.0,
+  "kcal": 407.0,
+  "prot": 12.2,
+  "gluc": 71.4,
+  "lip": 6.4
+ },
+ {
+  "nom": "1/2 Pain pochon",
+  "cat": "boulangerie",
+  "poids": 225.0,
+  "kcal": 552.0,
+  "prot": 18.2,
+  "gluc": 113.0,
+  "lip": 2.0
+ },
+ {
+  "nom": "Baguette blanche",
+  "cat": "boulangerie",
+  "poids": 280.0,
+  "kcal": 683.0,
+  "prot": 23.2,
+  "gluc": 140.0,
+  "lip": 1.7
+ },
+ {
+  "nom": "Baguette céréales 280 g",
+  "cat": "boulangerie",
+  "poids": 280.0,
+  "kcal": 757.0,
+  "prot": 26.0,
+  "gluc": 129.0,
+  "lip": 12.9
+ },
+ {
+  "nom": "Pain muesli",
+  "cat": "boulangerie",
+  "poids": 280.0,
+  "kcal": 814.0,
+  "prot": 24.4,
+  "gluc": 143.0,
+  "lip": 12.9
+ },
+ {
+  "nom": "Pain pochon",
+  "cat": "boulangerie",
+  "poids": 450.0,
+  "kcal": 1105.0,
+  "prot": 36.5,
+  "gluc": 225.0,
+  "lip": 4.1
+ },
+ {
+  "nom": "Cake chocolat - part",
+  "cat": "dessert",
+  "poids": 96.0,
+  "kcal": 404.0,
+  "prot": 5.9,
+  "gluc": 42.2,
+  "lip": 23.0
+ },
+ {
+  "nom": "Cake citron pavot - part",
+  "cat": "dessert",
+  "poids": 96.0,
+  "kcal": 427.0,
+  "prot": 6.2,
+  "gluc": 44.1,
+  "lip": 24.9
+ },
+ {
+  "nom": "Cannelé",
+  "cat": "dessert",
+  "poids": 60.0,
+  "kcal": 171.0,
+  "prot": 3.1,
+  "gluc": 36.0,
+  "lip": 1.6
+ },
+ {
+  "nom": "Crêpe beurre sucre",
+  "cat": "dessert",
+  "poids": 80.0,
+  "kcal": 253.0,
+  "prot": 5.3,
+  "gluc": 28.5,
+  "lip": 13.0
+ },
+ {
+  "nom": "Crêpe confiture",
+  "cat": "dessert",
+  "poids": 90.0,
+  "kcal": 234.0,
+  "prot": 5.3,
+  "gluc": 38.1,
+  "lip": 6.5
+ },
+ {
+  "nom": "Crepe Nutella®",
+  "cat": "dessert",
+  "poids": 100.0,
+  "kcal": 346.0,
+  "prot": 7.1,
+  "gluc": 43.6,
+  "lip": 15.7
+ },
+ {
+  "nom": "Flan coco part",
+  "cat": "dessert",
+  "poids": 228.0,
+  "kcal": 440.0,
+  "prot": 8.5,
+  "gluc": 58.7,
+  "lip": 18.4
+ },
+ {
+  "nom": "Flan nature part",
+  "cat": "dessert",
+  "poids": 225.0,
+  "kcal": 372.0,
+  "prot": 7.9,
+  "gluc": 58.5,
+  "lip": 11.7
+ },
+ {
+  "nom": "Fromage blanc aux fruits et coulis",
+  "cat": "dessert",
+  "poids": 207.0,
+  "kcal": 163.0,
+  "prot": 11.9,
+  "gluc": 27.3,
+  "lip": 0.4
+ },
+ {
+  "nom": "Fromage blanc myrtilles",
+  "cat": "dessert",
+  "poids": 157.0,
+  "kcal": 149.0,
+  "prot": 9.8,
+  "gluc": 21.2,
+  "lip": 2.0
+ },
+ {
+  "nom": "Fromage blanc nature",
+  "cat": "dessert",
+  "poids": 157.0,
+  "kcal": 150.0,
+  "prot": 9.8,
+  "gluc": 17.9,
+  "lip": 3.0
+ },
+ {
+  "nom": "Graine de chia coco passion",
+  "cat": "dessert",
+  "poids": 166.0,
+  "kcal": 395.0,
+  "prot": 7.0,
+  "gluc": 34.7,
+  "lip": 24.3
+ },
+ {
+  "nom": "Gaufre caramel",
+  "cat": "dessert",
+  "poids": 90.0,
+  "kcal": 295.0,
+  "prot": 5.1,
+  "gluc": 33.3,
+  "lip": 15.4
+ },
+ {
+  "nom": "Gaufre confiture",
+  "cat": "dessert",
+  "poids": 85.0,
+  "kcal": 268.0,
+  "prot": 4.7,
+  "gluc": 28.1,
+  "lip": 14.8
+ },
+ {
+  "nom": "Gaufre Nutella®",
+  "cat": "dessert",
+  "poids": 140.0,
+  "kcal": 576.0,
+  "prot": 8.5,
+  "gluc": 59.7,
+  "lip": 33.3
+ },
+ {
+  "nom": "Gaufre sucre",
+  "cat": "dessert",
+  "poids": 85.0,
+  "kcal": 275.0,
+  "prot": 4.8,
+  "gluc": 29.7,
+  "lip": 14.9
+ },
+ {
+  "nom": "Lot 6 crêpes",
+  "cat": "dessert",
+  "poids": 420.0,
+  "kcal": 1115.0,
+  "prot": 31.5,
+  "gluc": 158.0,
+  "lip": 38.6
+ },
+ {
+  "nom": "Moelleux chocolat part",
+  "cat": "dessert",
+  "poids": 85.0,
+  "kcal": 371.0,
+  "prot": 6.0,
+  "gluc": 35.7,
+  "lip": 22.1
+ },
+ {
+  "nom": "Mousse au chocolat",
+  "cat": "dessert",
+  "poids": 100.0,
+  "kcal": 323.0,
+  "prot": 7.0,
+  "gluc": 25.0,
+  "lip": 21.0
+ },
+ {
+  "nom": "Tarte aux pommes part",
+  "cat": "dessert",
+  "poids": 130.0,
+  "kcal": 368.0,
+  "prot": 4.4,
+  "gluc": 57.2,
+  "lip": 13.0
+ },
+ {
+  "nom": "Tartelette chocolat banane",
+  "cat": "dessert",
+  "poids": 102.0,
+  "kcal": 276.0,
+  "prot": 4.6,
+  "gluc": 37.7,
+  "lip": 11.4
+ },
+ {
+  "nom": "Tartelette framboises",
+  "cat": "dessert",
+  "poids": 117.0,
+  "kcal": 235.0,
+  "prot": 3.0,
+  "gluc": 36.0,
+  "lip": 8.0
+ },
+ {
+  "nom": "Tartelette citron meringuée",
+  "cat": "dessert",
+  "poids": 90.0,
+  "kcal": 217.0,
+  "prot": 0.1,
+  "gluc": 31.0,
+  "lip": 8.9
+ },
+ {
+  "nom": "Beignet choco noisettes",
+  "cat": "boulangerie",
+  "poids": 117.0,
+  "kcal": 477.0,
+  "prot": 8.1,
+  "gluc": 59.9,
+  "lip": 22.3
+ },
+ {
+  "nom": "Beignet framboises",
+  "cat": "boulangerie",
+  "poids": 118.0,
+  "kcal": 364.0,
+  "prot": 6.1,
+  "gluc": 58.3,
+  "lip": 11.4
+ },
+ {
+  "nom": "Beignet pistache",
+  "cat": "boulangerie",
+  "poids": 114.0,
+  "kcal": 465.0,
+  "prot": 7.7,
+  "gluc": 59.5,
+  "lip": 21.3
+ },
+ {
+  "nom": "Bretzel",
+  "cat": "boulangerie",
+  "poids": 95.0,
+  "kcal": 235.0,
+  "prot": 6.5,
+  "gluc": 41.5,
+  "lip": 4.2
+ },
+ {
+  "nom": "Bretzel fromage",
+  "cat": "boulangerie",
+  "poids": 105.0,
+  "kcal": 271.0,
+  "prot": 9.3,
+  "gluc": 41.6,
+  "lip": 7.0
+ },
+ {
+  "nom": "Brioche longue",
+  "cat": "boulangerie",
+  "poids": 385.0,
+  "kcal": 1173.0,
+  "prot": 32.6,
+  "gluc": 155.0,
+  "lip": 45.1
+ },
+ {
+  "nom": "Brioche longue - sucre",
+  "cat": "boulangerie",
+  "poids": 555.0,
+  "kcal": 1659.0,
+  "prot": 48.7,
+  "gluc": 217.0,
+  "lip": 64.0
+ },
+ {
+  "nom": "Briochette au sucre",
+  "cat": "boulangerie",
+  "poids": 96.0,
+  "kcal": 284.0,
+  "prot": 8.3,
+  "gluc": 39.1,
+  "lip": 10.1
+ },
+ {
+  "nom": "Chausson aux pommes",
+  "cat": "boulangerie",
+  "poids": 110.0,
+  "kcal": 320.0,
+  "prot": 3.7,
+  "gluc": 35.3,
+  "lip": 17.9
+ },
+ {
+  "nom": "Confiture stick",
+  "cat": "boulangerie",
+  "poids": 20.0,
+  "kcal": 48.1,
+  "prot": 0.1,
+  "gluc": 11.7,
+  "lip": 0.0
+ },
+ {
+  "nom": "Cookie éclats de chocolat",
+  "cat": "boulangerie",
+  "poids": 78.0,
+  "kcal": 351.0,
+  "prot": 4.3,
+  "gluc": 45.6,
+  "lip": 16.4
+ },
+ {
+  "nom": "Cookie chocolat pistache",
+  "cat": "boulangerie",
+  "poids": 85.0,
+  "kcal": 398.0,
+  "prot": 5.2,
+  "gluc": 50.1,
+  "lip": 19.3
+ },
+ {
+  "nom": "Cookie Nutella®",
+  "cat": "boulangerie",
+  "poids": 85.0,
+  "kcal": 403.0,
+  "prot": 5.3,
+  "gluc": 48.1,
+  "lip": 20.7
+ },
+ {
+  "nom": "Crêpe nature",
+  "cat": "boulangerie",
+  "poids": 70.0,
+  "kcal": 186.0,
+  "prot": 5.3,
+  "gluc": 26.4,
+  "lip": 6.4
+ },
+ {
+  "nom": "Crêpe sucre",
+  "cat": "boulangerie",
+  "poids": 72.0,
+  "kcal": 194.0,
+  "prot": 5.3,
+  "gluc": 28.4,
+  "lip": 6.4
+ },
+ {
+  "nom": "Croissant",
+  "cat": "boulangerie",
+  "poids": 67.0,
+  "kcal": 239.0,
+  "prot": 5.4,
+  "gluc": 25.4,
+  "lip": 12.6
+ },
+ {
+  "nom": "Croissant choco noisette",
+  "cat": "boulangerie",
+  "poids": 91.0,
+  "kcal": 364.0,
+  "prot": 6.6,
+  "gluc": 38.7,
+  "lip": 19.8
+ },
+ {
+  "nom": "Croissant AOP",
+  "cat": "boulangerie",
+  "poids": 72.0,
+  "kcal": 263.0,
+  "prot": 5.8,
+  "gluc": 27.3,
+  "lip": 14.2
+ },
+ {
+  "nom": "Fleur de croissant nutella®",
+  "cat": "boulangerie",
+  "poids": 84.0,
+  "kcal": 354.0,
+  "prot": 6.6,
+  "gluc": 34.7,
+  "lip": 20.6
+ },
+ {
+  "nom": "Fleur de croissant pistache",
+  "cat": "boulangerie",
+  "poids": 82.0,
+  "kcal": 342.0,
+  "prot": 6.2,
+  "gluc": 36.2,
+  "lip": 19.1
+ },
+ {
+  "nom": "Lot 10 chouquettes",
+  "cat": "boulangerie",
+  "poids": 140.0,
+  "kcal": 494.0,
+  "prot": 9.7,
+  "gluc": 63.0,
+  "lip": 22.4
+ },
+ {
+  "nom": "Lot 20 chouquettes",
+  "cat": "boulangerie",
+  "poids": 280.0,
+  "kcal": 987.0,
+  "prot": 19.3,
+  "gluc": 126.0,
+  "lip": 44.8
+ },
+ {
+  "nom": "Lot 30 chouquettes",
+  "cat": "boulangerie",
+  "poids": 420.0,
+  "kcal": 1481.0,
+  "prot": 29.0,
+  "gluc": 189.0,
+  "lip": 67.2
+ },
+ {
+  "nom": "Lot 10 minis",
+  "cat": "boulangerie",
+  "poids": 280.0,
+  "kcal": 892.0,
+  "prot": 19.9,
+  "gluc": 107.0,
+  "lip": 41.5
+ },
+ {
+  "nom": "Mascotte choco noisettes",
+  "cat": "boulangerie",
+  "poids": 131.0,
+  "kcal": 522.0,
+  "prot": 7.8,
+  "gluc": 65.9,
+  "lip": 24.7
+ },
+ {
+  "nom": "Maxi pain au chocolat",
+  "cat": "boulangerie",
+  "poids": 150.0,
+  "kcal": 551.0,
+  "prot": 11.9,
+  "gluc": 63.0,
+  "lip": 27.0
+ },
+ {
+  "nom": "Pain au chocolat",
+  "cat": "boulangerie",
+  "poids": 72.0,
+  "kcal": 266.0,
+  "prot": 5.6,
+  "gluc": 28.0,
+  "lip": 14.2
+ },
+ {
+  "nom": "Pain aux raisins",
+  "cat": "boulangerie",
+  "poids": 115.0,
+  "kcal": 328.0,
+  "prot": 6.5,
+  "gluc": 48.0,
+  "lip": 11.7
+ },
+ {
+  "nom": "Pain chocolat arty",
+  "cat": "boulangerie",
+  "poids": 87.0,
+  "kcal": 325.0,
+  "prot": 6.5,
+  "gluc": 34.9,
+  "lip": 17.2
+ },
+ {
+  "nom": "Tartine beurre confiture",
+  "cat": "boulangerie",
+  "poids": 166.0,
+  "kcal": 540.0,
+  "prot": 11.0,
+  "gluc": 80.8,
+  "lip": 18.4
+ },
+ {
+  "nom": "Torsade chocolat",
+  "cat": "boulangerie",
+  "poids": 96.0,
+  "kcal": 285.0,
+  "prot": 5.0,
+  "gluc": 38.8,
+  "lip": 11.7
+ },
+ {
+  "nom": "Ultra cookie choco bueno",
+  "cat": "boulangerie",
+  "poids": 90.0,
+  "kcal": 449.0,
+  "prot": 6.1,
+  "gluc": 57.6,
+  "lip": 21.3
+ },
+ {
+  "nom": "Ultra cookie beurre de cacahuètes",
+  "cat": "boulangerie",
+  "poids": 90.0,
+  "kcal": 462.0,
+  "prot": 8.8,
+  "gluc": 51.0,
+  "lip": 24.3
+ },
+ {
+  "nom": "Allongé (simple)",
+  "cat": "boisson",
+  "poids": 164.0,
+  "kcal": 58.1,
+  "prot": 1.5,
+  "gluc": 7.7,
+  "lip": 2.0
+ },
+ {
+  "nom": "Café cappuccino (petit)",
+  "cat": "boisson",
+  "poids": 82.0,
+  "kcal": 95.5,
+  "prot": 3.5,
+  "gluc": 10.3,
+  "lip": 4.2
+ },
+ {
+  "nom": "Café cappuccino (moyen)",
+  "cat": "boisson",
+  "poids": 113.0,
+  "kcal": 126.0,
+  "prot": 4.9,
+  "gluc": 12.8,
+  "lip": 5.6
+ },
+ {
+  "nom": "Café cappuccino (grand)",
+  "cat": "boisson",
+  "poids": 131.0,
+  "kcal": 150.0,
+  "prot": 5.9,
+  "gluc": 15.1,
+  "lip": 6.8
+ },
+ {
+  "nom": "Café cappuccino caramel (petit)",
+  "cat": "boisson",
+  "poids": 112.0,
+  "kcal": 205.0,
+  "prot": 4.3,
+  "gluc": 24.1,
+  "lip": 9.8
+ },
+ {
+  "nom": "Café cappuccino caramel (moyen)",
+  "cat": "boisson",
+  "poids": 163.0,
+  "kcal": 310.0,
+  "prot": 6.3,
+  "gluc": 39.4,
+  "lip": 13.7
+ },
+ {
+  "nom": "Café cappuccino caramel (grand)",
+  "cat": "boisson",
+  "poids": 186.0,
+  "kcal": 352.0,
+  "prot": 7.4,
+  "gluc": 42.2,
+  "lip": 16.5
+ },
+ {
+  "nom": "Café crème (double)",
+  "cat": "boisson",
+  "poids": 45.0,
+  "kcal": 98.1,
+  "prot": 3.0,
+  "gluc": 11.9,
+  "lip": 3.6
+ },
+ {
+  "nom": "Café crème (simple)",
+  "cat": "boisson",
+  "poids": 29.0,
+  "kcal": 61.2,
+  "prot": 1.8,
+  "gluc": 7.7,
+  "lip": 2.3
+ },
+ {
+  "nom": "Café latte (grand)",
+  "cat": "boisson",
+  "poids": 221.0,
+  "kcal": 209.0,
+  "prot": 8.9,
+  "gluc": 19.4,
+  "lip": 10.0
+ },
+ {
+  "nom": "Café latte (moyen)",
+  "cat": "boisson",
+  "poids": 168.0,
+  "kcal": 158.0,
+  "prot": 6.6,
+  "gluc": 15.1,
+  "lip": 7.5
+ },
+ {
+  "nom": "Café latte (petit)",
+  "cat": "boisson",
+  "poids": 120.0,
+  "kcal": 120.0,
+  "prot": 4.8,
+  "gluc": 12.1,
+  "lip": 5.5
+ },
+ {
+  "nom": "Café latte macchiato (grand)",
+  "cat": "boisson",
+  "poids": 206.0,
+  "kcal": 199.0,
+  "prot": 8.4,
+  "gluc": 18.7,
+  "lip": 9.5
+ },
+ {
+  "nom": "Café latte macchiato (moyen)",
+  "cat": "boisson",
+  "poids": 174.0,
+  "kcal": 162.0,
+  "prot": 6.8,
+  "gluc": 15.4,
+  "lip": 7.7
+ },
+ {
+  "nom": "Café latte macchiato (petit)",
+  "cat": "boisson",
+  "poids": 123.0,
+  "kcal": 122.0,
+  "prot": 4.9,
+  "gluc": 12.3,
+  "lip": 5.6
+ },
+ {
+  "nom": "Café latte noisette (grand)",
+  "cat": "boisson",
+  "poids": 221.0,
+  "kcal": 209.0,
+  "prot": 8.9,
+  "gluc": 19.4,
+  "lip": 10.0
+ },
+ {
+  "nom": "Café latte noisette (moyen)",
+  "cat": "boisson",
+  "poids": 168.0,
+  "kcal": 158.0,
+  "prot": 6.6,
+  "gluc": 15.1,
+  "lip": 7.5
+ },
+ {
+  "nom": "Café latte noisette (petit)",
+  "cat": "boisson",
+  "poids": 120.0,
+  "kcal": 120.0,
+  "prot": 4.8,
+  "gluc": 12.1,
+  "lip": 5.5
+ },
+ {
+  "nom": "Café viennois (simple)",
+  "cat": "boisson",
+  "poids": 153.0,
+  "kcal": 122.0,
+  "prot": 1.8,
+  "gluc": 9.2,
+  "lip": 8.3
+ },
+ {
+  "nom": "Café viennois (double)",
+  "cat": "boisson",
+  "poids": 189.0,
+  "kcal": 229.0,
+  "prot": 7.1,
+  "gluc": 17.4,
+  "lip": 14.1
+ },
+ {
+  "nom": "Capuccino signature (grand)",
+  "cat": "boisson",
+  "poids": 208.0,
+  "kcal": 473.0,
+  "prot": 6.8,
+  "gluc": 47.6,
+  "lip": 23.5
+ },
+ {
+  "nom": "Chocolat signature (grand)",
+  "cat": "boisson",
+  "poids": 208.0,
+  "kcal": 452.0,
+  "prot": 14.4,
+  "gluc": 53.4,
+  "lip": 17.3
+ },
+ {
+  "nom": "Chaï latte (grand)",
+  "cat": "boisson",
+  "poids": 407.0,
+  "kcal": 375.0,
+  "prot": 12.2,
+  "gluc": 51.6,
+  "lip": 13.3
+ },
+ {
+  "nom": "Chaï latte (moyen)",
+  "cat": "boisson",
+  "poids": 321.0,
+  "kcal": 298.0,
+  "prot": 9.8,
+  "gluc": 40.6,
+  "lip": 10.7
+ },
+ {
+  "nom": "Chaï latte (petit)",
+  "cat": "boisson",
+  "poids": 193.0,
+  "kcal": 192.0,
+  "prot": 5.9,
+  "gluc": 27.5,
+  "lip": 6.5
+ },
+ {
+  "nom": "Chocolat chaud (petit)",
+  "cat": "boisson",
+  "poids": 96.0,
+  "kcal": 189.0,
+  "prot": 7.6,
+  "gluc": 29.2,
+  "lip": 4.1
+ },
+ {
+  "nom": "Chocolat chaud (moyen)",
+  "cat": "boisson",
+  "poids": 126.0,
+  "kcal": 239.0,
+  "prot": 9.9,
+  "gluc": 36.6,
+  "lip": 5.3
+ },
+ {
+  "nom": "Chocolat chaud (grand)",
+  "cat": "boisson",
+  "poids": 147.0,
+  "kcal": 283.0,
+  "prot": 11.8,
+  "gluc": 43.5,
+  "lip": 6.1
+ },
+ {
+  "nom": "Chocolat viennois (petit)",
+  "cat": "boisson",
+  "poids": 112.0,
+  "kcal": 243.0,
+  "prot": 8.1,
+  "gluc": 30.9,
+  "lip": 9.1
+ },
+ {
+  "nom": "Chocolat viennois (moyen)",
+  "cat": "boisson",
+  "poids": 147.0,
+  "kcal": 310.0,
+  "prot": 10.5,
+  "gluc": 38.9,
+  "lip": 11.9
+ },
+ {
+  "nom": "Chocolat viennois (grand)",
+  "cat": "boisson",
+  "poids": 173.0,
+  "kcal": 371.0,
+  "prot": 12.5,
+  "gluc": 46.3,
+  "lip": 14.3
+ },
+ {
+  "nom": "Décafeiné allongé",
+  "cat": "boisson",
+  "poids": 162.0,
+  "kcal": 22.4,
+  "prot": 0.2,
+  "gluc": 4.1,
+  "lip": 0.6
+ },
+ {
+  "nom": "Latte macchiato signature Bueno",
+  "cat": "boisson",
+  "poids": 206.0,
+  "kcal": 398.0,
+  "prot": 7.1,
+  "gluc": 42.4,
+  "lip": 21.9
+ },
+ {
+  "nom": "Latte macchiato caramel (grand)",
+  "cat": "boisson",
+  "poids": 266.0,
+  "kcal": 433.0,
+  "prot": 10.4,
+  "gluc": 67.4,
+  "lip": 12.9
+ },
+ {
+  "nom": "Latte macchiato caramel (petit)",
+  "cat": "boisson",
+  "poids": 153.0,
+  "kcal": 239.0,
+  "prot": 5.9,
+  "gluc": 36.6,
+  "lip": 7.4
+ },
+ {
+  "nom": "Matcha latte (grand)",
+  "cat": "boisson",
+  "poids": 400.0,
+  "kcal": 288.0,
+  "prot": 12.8,
+  "gluc": 27.2,
+  "lip": 14.2
+ },
+ {
+  "nom": "Matcha latte (moyen)",
+  "cat": "boisson",
+  "poids": 300.0,
+  "kcal": 230.0,
+  "prot": 10.2,
+  "gluc": 21.7,
+  "lip": 11.3
+ },
+ {
+  "nom": "Matcha latte (petit)",
+  "cat": "boisson",
+  "poids": 200.0,
+  "kcal": 139.0,
+  "prot": 6.2,
+  "gluc": 13.1,
+  "lip": 6.9
+ },
+ {
+  "nom": "Ube latte (grand)",
+  "cat": "boisson",
+  "poids": 400.0,
+  "kcal": 220.0,
+  "prot": 7.4,
+  "gluc": 28.3,
+  "lip": 8.4
+ },
+ {
+  "nom": "Ube latte (moyen)",
+  "cat": "boisson",
+  "poids": 300.0,
+  "kcal": 165.0,
+  "prot": 5.6,
+  "gluc": 21.2,
+  "lip": 6.3
+ },
+ {
+  "nom": "Ube latte (petit)",
+  "cat": "boisson",
+  "poids": 200.0,
+  "kcal": 110.0,
+  "prot": 3.7,
+  "gluc": 14.2,
+  "lip": 4.2
+ },
+ {
+  "nom": "Supplément chantilly",
+  "cat": "boisson",
+  "poids": 30.0,
+  "kcal": 102.0,
+  "prot": 0.6,
+  "gluc": 3.3,
+  "lip": 9.6
+ },
+ {
+  "nom": "Sirop vanille",
+  "cat": "boisson",
+  "poids": 20.0,
+  "kcal": 68.0,
+  "prot": 0.0,
+  "gluc": 16.9,
+  "lip": 0.0
+ },
+ {
+  "nom": "Boite soda 33cl",
+  "cat": "boisson",
+  "poids": 330.0,
+  "kcal": 96.4,
+  "prot": 0.1,
+  "gluc": 24.0,
+  "lip": 0.0
+ },
+ {
+  "nom": "Ice tea 33 cl",
+  "cat": "boisson",
+  "poids": 330.0,
+  "kcal": 85.0,
+  "prot": 0.3,
+  "gluc": 20.2,
+  "lip": 0.3
+ },
+ {
+  "nom": "Ice tea 50 cl pet",
+  "cat": "boisson",
+  "poids": 500.0,
+  "kcal": 130.0,
+  "prot": 0.5,
+  "gluc": 30.8,
+  "lip": 0.5
+ },
+ {
+  "nom": "Jus de pomme 25 cl",
+  "cat": "boisson",
+  "poids": 250.0,
+  "kcal": 151.0,
+  "prot": 1.3,
+  "gluc": 32.0,
+  "lip": 1.3
+ },
+ {
+  "nom": "Limonade signature framboise ou passion",
+  "cat": "boisson",
+  "poids": 375.0,
+  "kcal": 350.0,
+  "prot": 1.2,
+  "gluc": 41.9,
+  "lip": 16.0
+ },
+ {
+  "nom": "Matcha latte framboise signature",
+  "cat": "boisson",
+  "poids": 370.0,
+  "kcal": 610.0,
+  "prot": 9.7,
+  "gluc": 39.9,
+  "lip": 39.2
+ },
+ {
+  "nom": "Oasis pet 25 cl - bd",
+  "cat": "boisson",
+  "poids": 250.0,
+  "kcal": 83.2,
+  "prot": 0.3,
+  "gluc": 20.5,
+  "lip": 0.0
+ },
+ {
+  "nom": "Oasis pom cassis 50 pet",
+  "cat": "boisson",
+  "poids": 500.0,
+  "kcal": 195.0,
+  "prot": 0.0,
+  "gluc": 48.8,
+  "lip": 0.0
+ },
+ {
+  "nom": "Oasis tropical 33 cl",
+  "cat": "boisson",
+  "poids": 330.0,
+  "kcal": 33.1,
+  "prot": 0.1,
+  "gluc": 8.2,
+  "lip": 0.0
+ },
+ {
+  "nom": "Oasis tropical 50 cl",
+  "cat": "boisson",
+  "poids": 500.0,
+  "kcal": 165.0,
+  "prot": 0.5,
+  "gluc": 40.8,
+  "lip": 0.0
+ },
+ {
+  "nom": "Pulco citron 50 cl",
+  "cat": "boisson",
+  "poids": 500.0,
+  "kcal": 100.0,
+  "prot": 0.0,
+  "gluc": 25.0,
+  "lip": 0.0
+ },
+ {
+  "nom": "San pellegrino 50 cl",
+  "cat": "boisson",
+  "poids": 500.0,
+  "kcal": 0.0,
+  "prot": 0.0,
+  "gluc": 0.0,
+  "lip": 0.0
+ },
+ {
+  "nom": "Schweppes agrum regular 50 cl",
+  "cat": "boisson",
+  "poids": 500.0,
+  "kcal": 102.0,
+  "prot": 0.0,
+  "gluc": 25.6,
+  "lip": 0.0
+ },
+ {
+  "nom": "Seven up 50 cl",
+  "cat": "boisson",
+  "poids": 500.0,
+  "kcal": 0.0,
+  "prot": 0.0,
+  "gluc": 0.0,
+  "lip": 0.0
+ },
+ {
+  "nom": "Soda pet 50 cl",
+  "cat": "boisson",
+  "poids": 500.0,
+  "kcal": 146.0,
+  "prot": 0.2,
+  "gluc": 36.3,
+  "lip": 0.0
+ },
+ {
+  "nom": "Tropicana bouteille 25 cl",
+  "cat": "boisson",
+  "poids": 250.0,
+  "kcal": 239.0,
+  "prot": 2.1,
+  "gluc": 57.6,
+  "lip": 0.0
+ },
+ {
+  "nom": "Tropicana pomme bio 25 cl",
+  "cat": "boisson",
+  "poids": 250.0,
+  "kcal": 319.0,
+  "prot": 1.3,
+  "gluc": 78.5,
+  "lip": 0.0
+ },
+ {
+  "nom": "Vittel 50 cl",
+  "cat": "boisson",
+  "poids": 500.0,
+  "kcal": 0.0,
+  "prot": 0.0,
+  "gluc": 0.0,
+  "lip": 0.0
+ }
+]

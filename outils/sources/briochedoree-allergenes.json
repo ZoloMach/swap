@@ -1,0 +1,705 @@
+{
+ "produits": {
+  "Beignet pistache": {
+   "nom": "Beignet pistache",
+   "allergenes": [
+    "gluten",
+    "oeuf",
+    "lait",
+    "soja",
+    "fruits-a-coque"
+   ]
+  },
+  "Beignet framboises": {
+   "nom": "Beignet framboises",
+   "allergenes": [
+    "gluten",
+    "oeuf",
+    "lait"
+   ]
+  },
+  "Bretzel": {
+   "nom": "Bretzel",
+   "allergenes": [
+    "gluten",
+    "oeuf",
+    "soja",
+    "lait",
+    "sesame"
+   ]
+  },
+  "Bretzel fromage": {
+   "nom": "Bretzel fromage",
+   "allergenes": [
+    "gluten",
+    "oeuf",
+    "soja",
+    "lait",
+    "sesame"
+   ]
+  },
+  "Briochette au sucre": {
+   "nom": "Briochette au sucre",
+   "allergenes": [
+    "gluten",
+    "oeuf",
+    "lait"
+   ]
+  },
+  "Chausson aux pommes": {
+   "nom": "Chausson aux pommes",
+   "allergenes": [
+    "gluten",
+    "oeuf",
+    "lait"
+   ]
+  },
+  "Cookie éclats de chocolat": {
+   "nom": "Cookie éclats de chocolat",
+   "allergenes": [
+    "gluten",
+    "oeuf",
+    "soja",
+    "lait"
+   ]
+  },
+  "Cookie Nutella®": {
+   "nom": "Cookie Nutella®",
+   "allergenes": [
+    "gluten",
+    "oeuf",
+    "soja",
+    "lait",
+    "fruits-a-coque"
+   ]
+  },
+  "Cookie chocolat pistache": {
+   "nom": "Cookie chocolat pistache",
+   "allergenes": [
+    "gluten",
+    "oeuf",
+    "soja",
+    "lait",
+    "fruits-a-coque"
+   ]
+  },
+  "Croissant": {
+   "nom": "Croissant",
+   "allergenes": [
+    "gluten",
+    "oeuf",
+    "lait"
+   ]
+  },
+  "Fleur de croissant nutella®": {
+   "nom": "Fleur de croissant nutella®",
+   "allergenes": [
+    "gluten",
+    "oeuf",
+    "soja",
+    "lait",
+    "fruits-a-coque"
+   ]
+  },
+  "Fleur de croissant pistache": {
+   "nom": "Fleur de croissant pistache",
+   "allergenes": [
+    "gluten",
+    "oeuf",
+    "lait",
+    "fruits-a-coque",
+    "soja"
+   ]
+  },
+  "Mascotte choco noisettes": {
+   "nom": "Mascotte choco noisettes",
+   "allergenes": [
+    "gluten",
+    "oeuf",
+    "lait",
+    "fruits-a-coque"
+   ]
+  },
+  "Pain au chocolat": {
+   "nom": "Pain au chocolat",
+   "allergenes": [
+    "gluten",
+    "oeuf",
+    "soja",
+    "lait"
+   ]
+  },
+  "Pain aux raisins": {
+   "nom": "Pain aux raisins",
+   "allergenes": [
+    "gluten",
+    "oeuf",
+    "lait"
+   ]
+  },
+  "Tartine beurre confiture": {
+   "nom": "Tartine beurre confiture",
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Torsade chocolat": {
+   "nom": "Torsade chocolat",
+   "allergenes": [
+    "gluten",
+    "oeuf",
+    "soja",
+    "lait"
+   ]
+  },
+  "Ultra cookie choco bueno": {
+   "nom": "Ultra cookie choco bueno",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf",
+    "soja",
+    "fruits-a-coque"
+   ]
+  },
+  "Ultra cookie beurre de cacahuètes": {
+   "nom": "Ultra cookie beurre de cacahuètes",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf",
+    "arachide",
+    "soja"
+   ]
+  },
+  "Baguette blanche": {
+   "nom": "Baguette blanche",
+   "allergenes": [
+    "gluten"
+   ]
+  },
+  "Pain pochon": {
+   "nom": "Pain pochon",
+   "allergenes": [
+    "gluten"
+   ]
+  },
+  "Quiche chèvre épinard": {
+   "nom": "Quiche chèvre épinard",
+   "allergenes": [
+    "gluten",
+    "oeuf",
+    "lait"
+   ]
+  },
+  "Quiche Lorraine": {
+   "nom": "Quiche Lorraine",
+   "allergenes": [
+    "gluten",
+    "oeuf",
+    "lait"
+   ]
+  },
+  "Croque Monsieur brioché": {
+   "nom": "Croque Monsieur brioché",
+   "allergenes": [
+    "gluten",
+    "oeuf",
+    "lait"
+   ]
+  },
+  "Roulé jambon": {
+   "nom": "Roulé jambon",
+   "allergenes": [
+    "gluten",
+    "oeuf",
+    "lait"
+   ]
+  },
+  "Roulé pesto": {
+   "nom": "Roulé pesto",
+   "allergenes": [
+    "gluten",
+    "oeuf",
+    "lait"
+   ]
+  },
+  "Roulé tomate": {
+   "nom": "Roulé tomate",
+   "allergenes": [
+    "gluten",
+    "oeuf",
+    "lait"
+   ]
+  },
+  "Authentique jambon sec roquette": {
+   "nom": "Authentique jambon sec roquette",
+   "allergenes": [
+    "gluten"
+   ]
+  },
+  "Authentique jambon emmental": {
+   "nom": "Authentique jambon emmental",
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Authentique poulet crudités": {
+   "nom": "Authentique poulet crudités",
+   "allergenes": [
+    "gluten",
+    "oeuf",
+    "moutarde"
+   ]
+  },
+  "Authentique thon crudités": {
+   "nom": "Authentique thon crudités",
+   "allergenes": [
+    "gluten",
+    "oeuf",
+    "poisson",
+    "moutarde"
+   ]
+  },
+  "Club brioché chakchouka": {
+   "nom": "Club brioché chakchouka",
+   "allergenes": [
+    "gluten",
+    "oeuf",
+    "lait",
+    "moutarde",
+    "sulfites"
+   ]
+  },
+  "Club brioché pastrami cheddar": {
+   "nom": "Club brioché pastrami cheddar",
+   "allergenes": [
+    "gluten",
+    "oeuf",
+    "lait"
+   ]
+  },
+  "Mini rosette": {
+   "nom": "Mini rosette",
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Mini thon": {
+   "nom": "Mini thon",
+   "allergenes": [
+    "gluten",
+    "poisson",
+    "lait",
+    "oeuf",
+    "moutarde"
+   ]
+  },
+  "Mini jambon emmental": {
+   "nom": "Mini jambon emmental",
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Toasté jambon raclette": {
+   "nom": "Toasté jambon raclette",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf"
+   ]
+  },
+  "Toasté grilled cheese": {
+   "nom": "Toasté grilled cheese",
+   "allergenes": [
+    "gluten",
+    "oeuf",
+    "lait",
+    "moutarde"
+   ]
+  },
+  "Toasté grilled cheese bacon": {
+   "nom": "Toasté grilled cheese bacon",
+   "allergenes": [
+    "gluten",
+    "oeuf",
+    "lait",
+    "moutarde"
+   ]
+  },
+  "Toasté poulet cheddar spicy": {
+   "nom": "Toasté poulet cheddar spicy",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "sulfites"
+   ]
+  },
+  "Toasté smoky bacon": {
+   "nom": "Toasté smoky bacon",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf",
+    "moutarde"
+   ]
+  },
+  "Wrap libanais": {
+   "nom": "Wrap libanais",
+   "allergenes": [
+    "gluten",
+    "oeuf",
+    "sulfites"
+   ]
+  },
+  "Wrap vietnamien": {
+   "nom": "Wrap vietnamien",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "moutarde",
+    "crustaces",
+    "arachide",
+    "soja",
+    "fruits-a-coque",
+    "sesame",
+    "sulfites"
+   ]
+  },
+  "Wrap saumon avocat": {
+   "nom": "Wrap saumon avocat",
+   "allergenes": [
+    "gluten",
+    "poisson",
+    "soja"
+   ]
+  },
+  "Cake citron pavot - part": {
+   "nom": "Cake citron pavot - part",
+   "allergenes": [
+    "gluten",
+    "oeuf",
+    "lait"
+   ]
+  },
+  "Cake chocolat - part": {
+   "nom": "Cake chocolat - part",
+   "allergenes": [
+    "gluten",
+    "oeuf",
+    "soja",
+    "lait"
+   ]
+  },
+  "Flan coco part": {
+   "nom": "Flan coco part",
+   "allergenes": [
+    "gluten",
+    "oeuf",
+    "lait"
+   ]
+  },
+  "Flan nature part": {
+   "nom": "Flan nature part",
+   "allergenes": [
+    "gluten",
+    "oeuf",
+    "lait"
+   ]
+  },
+  "Fromage blanc myrtilles": {
+   "nom": "Fromage blanc myrtilles",
+   "allergenes": [
+    "lait"
+   ]
+  },
+  "Fromage blanc nature": {
+   "nom": "Fromage blanc nature",
+   "allergenes": [
+    "lait"
+   ]
+  },
+  "Graine de chia coco passion": {
+   "nom": "Graine de chia coco passion",
+   "allergenes": [
+    "lait",
+    "fruits-a-coque"
+   ]
+  },
+  "Mousse au chocolat": {
+   "nom": "Mousse au chocolat",
+   "allergenes": [
+    "oeuf",
+    "soja",
+    "lait"
+   ]
+  },
+  "Tarte aux pommes part": {
+   "nom": "Tarte aux pommes part",
+   "allergenes": [
+    "gluten",
+    "oeuf",
+    "lait"
+   ]
+  },
+  "Tartelette chocolat banane": {
+   "nom": "Tartelette chocolat banane",
+   "allergenes": [
+    "gluten",
+    "oeuf",
+    "soja",
+    "lait"
+   ]
+  },
+  "Tartelette framboises": {
+   "nom": "Tartelette framboises",
+   "allergenes": [
+    "gluten",
+    "oeuf",
+    "lait"
+   ]
+  },
+  "Tartelette citron meringuée": {
+   "nom": "Tartelette citron meringuée",
+   "allergenes": [
+    "gluten",
+    "oeuf",
+    "lait",
+    "fruits-a-coque"
+   ]
+  },
+  "Moelleux chocolat part": {
+   "nom": "Moelleux chocolat part",
+   "allergenes": [
+    "gluten",
+    "oeuf",
+    "soja"
+   ]
+  },
+  "Bowl vietnamien": {
+   "nom": "Bowl vietnamien",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "moutarde",
+    "crustaces",
+    "arachide",
+    "soja",
+    "fruits-a-coque",
+    "sesame",
+    "sulfites"
+   ]
+  },
+  "Salade caesar crispy": {
+   "nom": "Salade caesar crispy",
+   "allergenes": [
+    "gluten",
+    "oeuf",
+    "lait",
+    "moutarde",
+    "poisson"
+   ]
+  },
+  "Salade libanaise": {
+   "nom": "Salade libanaise",
+   "allergenes": [
+    "gluten",
+    "oeuf",
+    "lait",
+    "sulfites"
+   ]
+  },
+  "Salade saumon avocat": {
+   "nom": "Salade saumon avocat",
+   "allergenes": [
+    "lait",
+    "poisson"
+   ]
+  },
+  "Salade verte": {
+   "nom": "Salade verte",
+   "allergenes": [
+    "sulfites"
+   ]
+  },
+  "Café crème (simple)": {
+   "nom": "Café crème (simple)",
+   "allergenes": [
+    "lait"
+   ]
+  },
+  "Café crème (double)": {
+   "nom": "Café crème (double)",
+   "allergenes": [
+    "lait"
+   ]
+  },
+  "Café latte (petit)": {
+   "nom": "Café latte (petit)",
+   "allergenes": [
+    "lait"
+   ]
+  },
+  "Café latte (moyen)": {
+   "nom": "Café latte (moyen)",
+   "allergenes": [
+    "lait"
+   ]
+  },
+  "Café latte (grand)": {
+   "nom": "Café latte (grand)",
+   "allergenes": [
+    "lait"
+   ]
+  },
+  "Café latte noisette (petit)": {
+   "nom": "Café latte noisette (petit)",
+   "allergenes": [
+    "lait",
+    "fruits-a-coque"
+   ]
+  },
+  "Café latte noisette (moyen)": {
+   "nom": "Café latte noisette (moyen)",
+   "allergenes": [
+    "lait",
+    "fruits-a-coque"
+   ]
+  },
+  "Café latte noisette (grand)": {
+   "nom": "Café latte noisette (grand)",
+   "allergenes": [
+    "lait",
+    "fruits-a-coque"
+   ]
+  },
+  "Café viennois (simple)": {
+   "nom": "Café viennois (simple)",
+   "allergenes": [
+    "lait"
+   ]
+  },
+  "Café viennois (double)": {
+   "nom": "Café viennois (double)",
+   "allergenes": [
+    "lait"
+   ]
+  },
+  "Chaï latte (petit)": {
+   "nom": "Chaï latte (petit)",
+   "allergenes": [
+    "lait"
+   ]
+  },
+  "Chaï latte (moyen)": {
+   "nom": "Chaï latte (moyen)",
+   "allergenes": [
+    "lait"
+   ]
+  },
+  "Chaï latte (grand)": {
+   "nom": "Chaï latte (grand)",
+   "allergenes": [
+    "lait"
+   ]
+  },
+  "Chocolat chaud (petit)": {
+   "nom": "Chocolat chaud (petit)",
+   "allergenes": [
+    "lait"
+   ]
+  },
+  "Chocolat chaud (moyen)": {
+   "nom": "Chocolat chaud (moyen)",
+   "allergenes": [
+    "lait"
+   ]
+  },
+  "Chocolat chaud (grand)": {
+   "nom": "Chocolat chaud (grand)",
+   "allergenes": [
+    "lait"
+   ]
+  },
+  "Chocolat viennois (petit)": {
+   "nom": "Chocolat viennois (petit)",
+   "allergenes": [
+    "lait"
+   ]
+  },
+  "Chocolat viennois (moyen)": {
+   "nom": "Chocolat viennois (moyen)",
+   "allergenes": [
+    "lait"
+   ]
+  },
+  "Chocolat viennois (grand)": {
+   "nom": "Chocolat viennois (grand)",
+   "allergenes": [
+    "lait"
+   ]
+  },
+  "Matcha latte (petit)": {
+   "nom": "Matcha latte (petit)",
+   "allergenes": [
+    "lait"
+   ]
+  },
+  "Matcha latte (moyen)": {
+   "nom": "Matcha latte (moyen)",
+   "allergenes": [
+    "lait"
+   ]
+  },
+  "Matcha latte (grand)": {
+   "nom": "Matcha latte (grand)",
+   "allergenes": [
+    "lait"
+   ]
+  },
+  "Latte macchiato caramel (petit)": {
+   "nom": "Latte macchiato caramel (petit)",
+   "allergenes": [
+    "lait"
+   ]
+  },
+  "Latte macchiato caramel (grand)": {
+   "nom": "Latte macchiato caramel (grand)",
+   "allergenes": [
+    "lait"
+   ]
+  },
+  "Ube latte (petit)": {
+   "nom": "Ube latte (petit)",
+   "allergenes": [
+    "lait"
+   ]
+  },
+  "Ube latte (moyen)": {
+   "nom": "Ube latte (moyen)",
+   "allergenes": [
+    "lait"
+   ]
+  },
+  "Ube latte (grand)": {
+   "nom": "Ube latte (grand)",
+   "allergenes": [
+    "lait"
+   ]
+  },
+  "Chocolat signature (grand)": {
+   "nom": "Chocolat signature (grand)",
+   "allergenes": [
+    "gluten",
+    "oeuf",
+    "soja",
+    "lait",
+    "arachide"
+   ]
+  }
+ }
+}
