@@ -1,0 +1,110 @@
+{
+ "source": "PDF « Informations nutritionnelles et allergies », restaurants de France, fiveguys.fr",
+ "lecture": "grille à quatorze colonnes. Seule la pastille « contient un allergène » est publiée ; les marques 1 et 2, qui parlent des méthodes de fabrication et de cuisson, ne le sont pas. Five Guys monte ses burgers à la commande et laisse leurs lignes vides : rien n'est recomposé à partir des composants.",
+ "produits": {
+  "Hot Dog (la saucisse)": {
+   "allergenes": [
+    "soja"
+   ],
+   "ligne": "Hot Dog"
+  },
+  "Pain a hamburger": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf",
+    "sesame",
+    "soja"
+   ],
+   "ligne": "Pain à hamburger"
+  },
+  "Frites Mini": {
+   "allergenes": [
+    "arachide"
+   ],
+   "ligne": "Frites"
+  },
+  "Frites Grande": {
+   "allergenes": [
+    "arachide"
+   ],
+   "ligne": "Frites"
+  },
+  "Loaded Fries": {
+   "allergenes": [
+    "arachide",
+    "celeri",
+    "lait",
+    "moutarde",
+    "oeuf"
+   ],
+   "ligne": "Loaded fries"
+  },
+  "Loaded Cajun Fries": {
+   "allergenes": [
+    "arachide",
+    "celeri",
+    "lait",
+    "moutarde",
+    "oeuf"
+   ],
+   "ligne": "Loaded fries Assaisonnement cajun"
+  },
+  "Base du Milkshake": {
+   "allergenes": [
+    "lait"
+   ],
+   "ligne": "Base du Milkshake Five Guys"
+  },
+  "Base du Milkshake, Little": {
+   "allergenes": [
+    "lait"
+   ],
+   "ligne": "Base du Milkshake Five Guys"
+  },
+  "Arachides en vrac": {
+   "allergenes": [
+    "arachide"
+   ],
+   "ligne": "Cacahuètes en vrac"
+  },
+  "Grilled Cheese": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "moutarde",
+    "oeuf",
+    "sesame",
+    "soja"
+   ],
+   "ligne": "Grilled Cheese"
+  },
+  "BLT": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "moutarde",
+    "oeuf",
+    "sesame",
+    "soja"
+   ],
+   "ligne": "BLT"
+  }
+ },
+ "sans_ligne_dans_le_document": [
+  "All Beef Hot Dog",
+  "Bacon (1 tranche)",
+  "Bacon Burger",
+  "Bacon Cheese Dog",
+  "Bacon Cheeseburger",
+  "Bacon Dog",
+  "Cheese Dog",
+  "Cheeseburger",
+  "Hamburger",
+  "Little Bacon Burger",
+  "Little Bacon Cheeseburger",
+  "Little Cheeseburger",
+  "Little Hamburger",
+  "Steak de boeuf (1 galette)"
+ ]
+}

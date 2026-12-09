@@ -48,10 +48,10 @@ export const SOURCES = {
  "fiveguys": {
   "enseigne": "Five Guys",
   "niveau": "officiel",
-  "document": "Guide nutritionnel Five Guys France (PDF du site), edition 2026-09-22",
+  "document": "Guide nutritionnel Five Guys France (PDF du site), edition 2026-09-22 ; allergenes tires de la grille du meme document",
   "url": "https://www.fiveguys.fr/informations-nutritionnelles-et-allergies/",
   "verifie_le": "2026-12-01",
-  "controle": "rapport kJ/kcal a 4,184 et recoupement energie/macros (4-4-9)"
+  "controle": "rapport kJ/kcal a 4,184 et recoupement energie/macros (4-4-9). Cote allergenes, la grille distingue trois marques : seule << contient un allergene >> est publiee, pas celles qui parlent des methodes de fabrication et de cuisson. Five Guys monte ses burgers a la commande et laisse leurs lignes vides : rien n'est recompose a partir des composants"
  },
  "subway": {
   "enseigne": "Subway",
@@ -57093,6 +57093,9 @@ export const PRODUITS = [
   "prot": 11.0,
   "gluc": 4.0,
   "lip": 15.0,
+  "allergenes": [
+   "soja"
+  ],
   "composant": true
  },
  {
@@ -57159,7 +57162,10 @@ export const PRODUITS = [
   "kcal": 594.0,
   "prot": 25.0,
   "gluc": 25.0,
-  "lip": 43.0
+  "lip": 43.0,
+  "allergenes": [
+   "arachide"
+  ]
  },
  {
   "id": "five-bacon-dog",
@@ -57203,7 +57209,15 @@ export const PRODUITS = [
   "kcal": 652.0,
   "prot": 22.0,
   "gluc": 45.0,
-  "lip": 41.0
+  "lip": 41.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "sesame",
+   "soja"
+  ]
  },
  {
   "id": "five-loaded-cajun-fries",
@@ -57214,7 +57228,14 @@ export const PRODUITS = [
   "kcal": 771.0,
   "prot": 15.0,
   "gluc": 79.0,
-  "lip": 42.0
+  "lip": 42.0,
+  "allergenes": [
+   "arachide",
+   "celeri",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ]
  },
  {
   "id": "five-loaded-fries",
@@ -57225,7 +57246,14 @@ export const PRODUITS = [
   "kcal": 751.0,
   "prot": 14.0,
   "gluc": 77.0,
-  "lip": 41.0
+  "lip": 41.0,
+  "allergenes": [
+   "arachide",
+   "celeri",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ]
  },
  {
   "id": "five-base-du-milkshake",
@@ -57237,6 +57265,9 @@ export const PRODUITS = [
   "prot": 7.8,
   "gluc": 75.0,
   "lip": 33.0,
+  "allergenes": [
+   "lait"
+  ],
   "composant": true
  },
  {
@@ -57249,6 +57280,9 @@ export const PRODUITS = [
   "prot": 3.9,
   "gluc": 37.0,
   "lip": 17.0,
+  "allergenes": [
+   "lait"
+  ],
   "composant": true
  },
  {
@@ -57260,7 +57294,10 @@ export const PRODUITS = [
   "kcal": 350.0,
   "prot": 4.0,
   "gluc": 37.0,
-  "lip": 21.0
+  "lip": 21.0,
+  "allergenes": [
+   "arachide"
+  ]
  },
  {
   "id": "five-frites-grande",
@@ -57271,7 +57308,10 @@ export const PRODUITS = [
   "kcal": 1509.0,
   "prot": 14.0,
   "gluc": 162.0,
-  "lip": 89.0
+  "lip": 89.0,
+  "allergenes": [
+   "arachide"
+  ]
  },
  {
   "id": "five-grilled-cheese",
@@ -57282,7 +57322,15 @@ export const PRODUITS = [
   "kcal": 434.0,
   "prot": 2.0,
   "gluc": 42.0,
-  "lip": 24.0
+  "lip": 24.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "sesame",
+   "soja"
+  ]
  },
  {
   "id": "five-pain-a-hamburger",
@@ -57294,6 +57342,13 @@ export const PRODUITS = [
   "prot": 1.0,
   "gluc": 38.0,
   "lip": 7.5,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "sesame",
+   "soja"
+  ],
   "composant": true
  },
  {

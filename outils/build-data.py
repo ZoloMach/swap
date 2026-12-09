@@ -59,9 +59,15 @@ SOURCES = {
         controle="colonne total recoupee avec colonne 100 g x poids net"),
     'fiveguys': dict(
         enseigne='Five Guys', niveau='officiel',
-        document='Guide nutritionnel Five Guys France (PDF du site), edition 2026-09-22',
+        document='Guide nutritionnel Five Guys France (PDF du site), edition'
+                 ' 2026-09-22 ; allergenes tires de la grille du meme document',
         url='https://www.fiveguys.fr/informations-nutritionnelles-et-allergies/', verifie_le=AUJ,
-        controle='rapport kJ/kcal a 4,184 et recoupement energie/macros (4-4-9)'),
+        controle="rapport kJ/kcal a 4,184 et recoupement energie/macros (4-4-9)."
+                 " Cote allergenes, la grille distingue trois marques : seule"
+                 " << contient un allergene >> est publiee, pas celles qui"
+                 " parlent des methodes de fabrication et de cuisson. Five Guys"
+                 " monte ses burgers a la commande et laisse leurs lignes vides :"
+                 " rien n'est recompose a partir des composants"),
     'subway': dict(
         enseigne='Subway', niveau='partiel',
         document='Affiche "Informations nutritionnelles et allergenes" Subway France'
@@ -432,8 +438,14 @@ for r in jload('exki.json'):
     ajoute('exki', r['nom'], r['kcal'], r['prot'], r['gluc'], r['lip'], r['poids'], r.get('categorie'))
 
 # ── Five Guys ──────────────────────────────────────────────────
+# Les allergenes viennent de la grille au dos du meme document, lue par
+# parse_fiveguys_allergenes.py. Five Guys monte ses burgers a la commande :
+# il declare ses composants, pas les burgers, dont les lignes sont vides.
+ALLERG_FG = jload('fiveguys-allergenes.json')['produits']
 for r in jload('fiveguys.json'):
-    ajoute('fiveguys', r['nom'], r['kcal'], r['prot'], r['gluc'], r['lip'])
+    a = ALLERG_FG.get(r['nom'])
+    ajoute('fiveguys', r['nom'], r['kcal'], r['prot'], r['gluc'], r['lip'],
+           allergenes=(a or {}).get('allergenes'))
 
 # ── Subway (calories seules : niveau partiel) ─────────────────────────────
 for r in jload('subway.json'):
