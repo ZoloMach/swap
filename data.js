@@ -72,10 +72,10 @@ export const SOURCES = {
  "starbucks": {
   "enseigne": "Starbucks",
   "niveau": "officiel",
-  "document": "Brochure \"Food Nutritional Information\" Starbucks France (Holiday 2026) pour la nourriture, carte starbucks.fr pour les boissons",
+  "document": "Brochure « Food Nutritional Information » Starbucks France (Holiday 2026) pour la nourriture, carte starbucks.fr pour les boissons, et le document « Informations allergènes food » pour les allergènes",
   "url": "https://www.starbucks.fr/menu",
   "verifie_le": "2026-12-01",
-  "controle": "nourriture : valeurs /100 g x poids de portion publie, rapport kJ/kcal a 4,184 et recoupement energie/macros (4-4-9). Boissons : leur tableau est lu de deux facons, directe et decalee d un cran, et une seule doit tenir ; dans une famille, un grand gobelet ne peut pas faire moins de calories qu un petit"
+  "controle": "nourriture : valeurs /100 g x poids de portion publié, rapport kJ/kcal à 4,184 et recoupement énergie/macros (4-4-9). Boissons : leur tableau est lu de deux façons, directe et décalée d’un cran, et une seule doit tenir ; dans une famille, un grand gobelet ne peut pas faire moins de calories qu’un petit. Les allergènes ne sont pas écrits en toutes lettres : leur document est une grille dessinée, lue case par case, où une coche dit que l’allergène est dans la recette. Les traces éventuelles ne sont pas reprises. Les boissons préparées au comptoir ont leur propre grille, dont les en-têtes sortent illisibles : elles restent sans allergènes plutôt qu’avec une colonne devinée"
  },
  "pokawa": {
   "enseigne": "Pokawa",
@@ -74371,7 +74371,10 @@ export const PRODUITS = [
   "kcal": 138.0,
   "prot": 13.6,
   "gluc": 18.7,
-  "lip": 1.7
+  "lip": 1.7,
+  "allergenes": [
+   "lait"
+  ]
  },
  {
   "id": "star-mini-sandwich-thon",
@@ -74426,7 +74429,12 @@ export const PRODUITS = [
   "kcal": 187.0,
   "prot": 13.6,
   "gluc": 23.8,
-  "lip": 3.4
+  "lip": 3.4,
+  "allergenes": [
+   "fruits-a-coque",
+   "lait",
+   "soja"
+  ]
  },
  {
   "id": "star-cappuccino-grande",
@@ -74591,7 +74599,13 @@ export const PRODUITS = [
   "kcal": 456.0,
   "prot": 30.0,
   "gluc": 38.0,
-  "lip": 19.6
+  "lip": 19.6,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "sesame",
+   "soja"
+  ]
  },
  {
   "id": "star-mini-sandwich-dinde",
@@ -74602,7 +74616,13 @@ export const PRODUITS = [
   "kcal": 156.0,
   "prot": 10.2,
   "gluc": 13.9,
-  "lip": 6.3
+  "lip": 6.3,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
  },
  {
   "id": "star-toastie-jambon-fromage",
@@ -74613,7 +74633,12 @@ export const PRODUITS = [
   "kcal": 401.0,
   "prot": 23.7,
   "gluc": 25.9,
-  "lip": 16.6
+  "lip": 16.6,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde"
+  ]
  },
  {
   "id": "star-toastie-poulet-cajun",
@@ -74624,7 +74649,14 @@ export const PRODUITS = [
   "kcal": 363.0,
   "prot": 19.8,
   "gluc": 39.6,
-  "lip": 12.5
+  "lip": 12.5,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "sesame",
+   "soja"
+  ]
  },
  {
   "id": "star-caramel-macchiato-grande",
@@ -74657,7 +74689,13 @@ export const PRODUITS = [
   "kcal": 411.0,
   "prot": 19.8,
   "gluc": 31.5,
-  "lip": 22.8
+  "lip": 22.8,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
  },
  {
   "id": "star-muffin-oeuf-bacon",
@@ -74668,7 +74706,13 @@ export const PRODUITS = [
   "kcal": 351.0,
   "prot": 16.9,
   "gluc": 26.0,
-  "lip": 19.5
+  "lip": 19.5,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
  },
  {
   "id": "star-mini-sandwich-saumon",
@@ -74679,7 +74723,13 @@ export const PRODUITS = [
   "kcal": 138.0,
   "prot": 6.6,
   "gluc": 13.0,
-  "lip": 6.7
+  "lip": 6.7,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "poisson"
+  ]
  },
  {
   "id": "star-iced-caramel-macchiato-grande",
@@ -74723,7 +74773,13 @@ export const PRODUITS = [
   "kcal": 464.0,
   "prot": 22.0,
   "gluc": 50.7,
-  "lip": 17.6
+  "lip": 17.6,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ]
  },
  {
   "id": "star-toastie-cinq-fromages",
@@ -74734,7 +74790,11 @@ export const PRODUITS = [
   "kcal": 375.0,
   "prot": 17.7,
   "gluc": 24.8,
-  "lip": 15.5
+  "lip": 15.5,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "star-iced-toffee-nut-latte-tall",
@@ -74943,7 +75003,14 @@ export const PRODUITS = [
   "kcal": 292.0,
   "prot": 12.4,
   "gluc": 27.1,
-  "lip": 15.0
+  "lip": 15.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja",
+   "sulfites"
+  ]
  },
  {
   "id": "star-mocha-grande",
@@ -75042,7 +75109,11 @@ export const PRODUITS = [
   "kcal": 504.0,
   "prot": 20.2,
   "gluc": 57.6,
-  "lip": 21.6
+  "lip": 21.6,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "star-toffee-nut-latte-grande",
@@ -75064,7 +75135,11 @@ export const PRODUITS = [
   "kcal": 510.0,
   "prot": 20.3,
   "gluc": 24.6,
-  "lip": 36.2
+  "lip": 36.2,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "star-teavana-chai-tea-latte-tall",
@@ -75097,7 +75172,11 @@ export const PRODUITS = [
   "kcal": 349.0,
   "prot": 13.6,
   "gluc": 50.3,
-  "lip": 10.1
+  "lip": 10.1,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "star-gingerbread-latte-grande",
@@ -75163,7 +75242,11 @@ export const PRODUITS = [
   "kcal": 532.0,
   "prot": 18.7,
   "gluc": 3.2,
-  "lip": 49.3
+  "lip": 49.3,
+  "allergenes": [
+   "lait",
+   "oeuf"
+  ]
  },
  {
   "id": "star-chocolat-viennois-classique-glace-tall",
@@ -75196,7 +75279,11 @@ export const PRODUITS = [
   "kcal": 510.0,
   "prot": 17.0,
   "gluc": 3.2,
-  "lip": 47.6
+  "lip": 47.6,
+  "allergenes": [
+   "lait",
+   "oeuf"
+  ]
  },
  {
   "id": "star-mocha-blanc-venti",
@@ -75251,7 +75338,12 @@ export const PRODUITS = [
   "kcal": 238.0,
   "prot": 7.7,
   "gluc": 39.2,
-  "lip": 4.9
+  "lip": 4.9,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
  },
  {
   "id": "star-focaccia-veggie",
@@ -75262,7 +75354,12 @@ export const PRODUITS = [
   "kcal": 325.0,
   "prot": 10.4,
   "gluc": 37.8,
-  "lip": 14.8
+  "lip": 14.8,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
  },
  {
   "id": "star-iced-mocha-tall",
@@ -75361,7 +75458,10 @@ export const PRODUITS = [
   "kcal": 216.0,
   "prot": 5.5,
   "gluc": 17.4,
-  "lip": 12.4
+  "lip": 12.4,
+  "allergenes": [
+   "fruits-a-coque"
+  ]
  },
  {
   "id": "star-iced-mocha-blanc-venti",
@@ -75394,7 +75494,12 @@ export const PRODUITS = [
   "kcal": 358.0,
   "prot": 8.0,
   "gluc": 43.2,
-  "lip": 16.8
+  "lip": 16.8,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
  },
  {
   "id": "star-cinnamon-roll",
@@ -75405,7 +75510,12 @@ export const PRODUITS = [
   "kcal": 382.0,
   "prot": 8.1,
   "gluc": 58.3,
-  "lip": 12.1
+  "lip": 12.1,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
  },
  {
   "id": "star-pain-au-chocolat",
@@ -75416,7 +75526,13 @@ export const PRODUITS = [
   "kcal": 364.0,
   "prot": 7.5,
   "gluc": 38.7,
-  "lip": 19.8
+  "lip": 19.8,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
  },
  {
   "id": "star-frappuccino-creme-chocolat-venti",
@@ -75460,7 +75576,13 @@ export const PRODUITS = [
   "kcal": 343.0,
   "prot": 6.9,
   "gluc": 36.9,
-  "lip": 18.0
+  "lip": 18.0,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
  },
  {
   "id": "star-croissant",
@@ -75471,7 +75593,12 @@ export const PRODUITS = [
   "kcal": 279.0,
   "prot": 5.6,
   "gluc": 28.0,
-  "lip": 15.4
+  "lip": 15.4,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
  },
  {
   "id": "star-tiramisu",
@@ -75482,7 +75609,12 @@ export const PRODUITS = [
   "kcal": 228.0,
   "prot": 4.5,
   "gluc": 18.0,
-  "lip": 15.3
+  "lip": 15.3,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
  },
  {
   "id": "star-cake-banane",
@@ -75493,7 +75625,13 @@ export const PRODUITS = [
   "kcal": 347.0,
   "prot": 6.4,
   "gluc": 36.0,
-  "lip": 19.8
+  "lip": 19.8,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
  },
  {
   "id": "star-donut-bearista",
@@ -75504,7 +75642,12 @@ export const PRODUITS = [
   "kcal": 228.0,
   "prot": 4.2,
   "gluc": 19.1,
-  "lip": 14.8
+  "lip": 14.8,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "soja"
+  ]
  },
  {
   "id": "star-pyramide-pistache",
@@ -75515,7 +75658,13 @@ export const PRODUITS = [
   "kcal": 353.0,
   "prot": 6.5,
   "gluc": 33.1,
-  "lip": 21.2
+  "lip": 21.2,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "soja"
+  ]
  },
  {
   "id": "star-frappuccino-cookie-cream-grande",
@@ -75559,7 +75708,13 @@ export const PRODUITS = [
   "kcal": 434.0,
   "prot": 7.8,
   "gluc": 58.5,
-  "lip": 18.2
+  "lip": 18.2,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
  },
  {
   "id": "star-frappuccino-mocha-tall",
@@ -75614,7 +75769,13 @@ export const PRODUITS = [
   "kcal": 394.0,
   "prot": 6.9,
   "gluc": 52.9,
-  "lip": 17.2
+  "lip": 17.2,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
  },
  {
   "id": "star-barre-noisette",
@@ -75625,7 +75786,10 @@ export const PRODUITS = [
   "kcal": 232.0,
   "prot": 4.0,
   "gluc": 15.2,
-  "lip": 16.8
+  "lip": 16.8,
+  "allergenes": [
+   "fruits-a-coque"
+  ]
  },
  {
   "id": "star-frappuccino-mocha-venti",
@@ -75669,7 +75833,13 @@ export const PRODUITS = [
   "kcal": 490.0,
   "prot": 7.9,
   "gluc": 63.7,
-  "lip": 22.1
+  "lip": 22.1,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
  },
  {
   "id": "star-frappuccino-cafe-grande",
@@ -75724,7 +75894,12 @@ export const PRODUITS = [
   "kcal": 90.0,
   "prot": 1.4,
   "gluc": 15.2,
-  "lip": 2.6
+  "lip": 2.6,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
  },
  {
   "id": "star-frappuccino-creme-caramel-venti",
@@ -75757,7 +75932,13 @@ export const PRODUITS = [
   "kcal": 337.0,
   "prot": 5.1,
   "gluc": 38.2,
-  "lip": 17.9
+  "lip": 17.9,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "soja"
+  ]
  },
  {
   "id": "star-smoothie-fruits-rouges-33-cl",
@@ -75790,7 +75971,13 @@ export const PRODUITS = [
   "kcal": 322.0,
   "prot": 4.8,
   "gluc": 31.4,
-  "lip": 19.0
+  "lip": 19.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
  },
  {
   "id": "star-cake-caramel-vanille",
@@ -75801,7 +75988,14 @@ export const PRODUITS = [
   "kcal": 411.0,
   "prot": 6.1,
   "gluc": 44.0,
-  "lip": 23.0
+  "lip": 23.0,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
  },
  {
   "id": "star-cookie-tout-chocolat",
@@ -75823,7 +76017,13 @@ export const PRODUITS = [
   "kcal": 366.0,
   "prot": 5.2,
   "gluc": 43.9,
-  "lip": 18.1
+  "lip": 18.1,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
  },
  {
   "id": "star-cheesecake-banane-caramelisee",
@@ -75834,7 +76034,13 @@ export const PRODUITS = [
   "kcal": 338.0,
   "prot": 4.8,
   "gluc": 35.1,
-  "lip": 19.0
+  "lip": 19.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
  },
  {
   "id": "star-cheesecake-framboise",
@@ -75845,7 +76051,13 @@ export const PRODUITS = [
   "kcal": 346.0,
   "prot": 4.8,
   "gluc": 37.0,
-  "lip": 19.0
+  "lip": 19.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
  },
  {
   "id": "star-cookie-pepites-de-chocolat",
@@ -75867,7 +76079,12 @@ export const PRODUITS = [
   "kcal": 292.0,
   "prot": 4.0,
   "gluc": 29.2,
-  "lip": 16.9
+  "lip": 16.9,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "soja"
+  ]
  },
  {
   "id": "star-frappuccino-cafe-caramel-grande",
@@ -75900,7 +76117,14 @@ export const PRODUITS = [
   "kcal": 604.0,
   "prot": 7.9,
   "gluc": 74.4,
-  "lip": 30.3
+  "lip": 30.3,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
  },
  {
   "id": "star-cake-carotte",
@@ -75911,7 +76135,13 @@ export const PRODUITS = [
   "kcal": 409.0,
   "prot": 5.3,
   "gluc": 50.0,
-  "lip": 21.0
+  "lip": 21.0,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
  },
  {
   "id": "star-frappuccino-cafe-caramel-venti",
@@ -75933,7 +76163,13 @@ export const PRODUITS = [
   "kcal": 502.0,
   "prot": 6.1,
   "gluc": 58.5,
-  "lip": 27.3
+  "lip": 27.3,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
  },
  {
   "id": "star-fruit-crush",
@@ -75944,7 +76180,11 @@ export const PRODUITS = [
   "kcal": 476.0,
   "prot": 5.7,
   "gluc": 48.1,
-  "lip": 27.3
+  "lip": 27.3,
+  "allergenes": [
+   "lait",
+   "soja"
+  ]
  },
  {
   "id": "star-piece-chocolat-gold-coin",
@@ -75955,7 +76195,10 @@ export const PRODUITS = [
   "kcal": 120.0,
   "prot": 1.4,
   "gluc": 13.8,
-  "lip": 6.4
+  "lip": 6.4,
+  "allergenes": [
+   "lait"
+  ]
  },
  {
   "id": "star-muffin-chocolat-chaud",
@@ -75966,7 +76209,13 @@ export const PRODUITS = [
   "kcal": 608.0,
   "prot": 7.0,
   "gluc": 68.3,
-  "lip": 33.1
+  "lip": 33.1,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
  },
  {
   "id": "star-donut-blanc",
@@ -75977,7 +76226,12 @@ export const PRODUITS = [
   "kcal": 340.0,
   "prot": 3.8,
   "gluc": 33.8,
-  "lip": 21.0
+  "lip": 21.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "soja"
+  ]
  },
  {
   "id": "star-madeleine",
@@ -76010,7 +76264,13 @@ export const PRODUITS = [
   "kcal": 495.0,
   "prot": 5.3,
   "gluc": 65.0,
-  "lip": 23.4
+  "lip": 23.4,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
  },
  {
   "id": "star-cakepop-anniversaire",
@@ -76021,7 +76281,13 @@ export const PRODUITS = [
   "kcal": 170.0,
   "prot": 1.7,
   "gluc": 18.7,
-  "lip": 9.9
+  "lip": 9.9,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
  },
  {
   "id": "star-cakepop-cookies-et-creme",
@@ -76032,7 +76298,13 @@ export const PRODUITS = [
   "kcal": 167.0,
   "prot": 1.5,
   "gluc": 18.7,
-  "lip": 9.5
+  "lip": 9.5,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
  },
  {
   "id": "star-cakepop-ours",
@@ -76043,7 +76315,13 @@ export const PRODUITS = [
   "kcal": 173.0,
   "prot": 1.4,
   "gluc": 20.3,
-  "lip": 9.1
+  "lip": 9.1,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
  },
  {
   "id": "star-refresha-very-berry-tall",
@@ -76065,7 +76343,12 @@ export const PRODUITS = [
   "kcal": 353.0,
   "prot": 2.3,
   "gluc": 48.4,
-  "lip": 16.4
+  "lip": 16.4,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "soja"
+  ]
  },
  {
   "id": "star-refresha-very-berry-grande",
@@ -76241,7 +76524,10 @@ export const PRODUITS = [
   "kcal": 356.0,
   "prot": 0.0,
   "gluc": 89.0,
-  "lip": 0.5
+  "lip": 0.5,
+  "allergenes": [
+   "gluten"
+  ]
  },
  {
   "id": "star-bonbons-mermaid",
@@ -76252,7 +76538,10 @@ export const PRODUITS = [
   "kcal": 13.0,
   "prot": 0.0,
   "gluc": 3.3,
-  "lip": 0.0
+  "lip": 0.0,
+  "allergenes": [
+   "gluten"
+  ]
  },
  {
   "id": "star-the-glace-peche-blanche",

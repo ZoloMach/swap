@@ -83,14 +83,21 @@ SOURCES = {
                  " ecartee, et une Large doit peser plus qu'une Medium"),
     'starbucks': dict(
         enseigne='Starbucks', niveau='officiel',
-        document='Brochure "Food Nutritional Information" Starbucks France (Holiday 2026)'
-                 ' pour la nourriture, carte starbucks.fr pour les boissons',
+        document=u'Brochure « Food Nutritional Information » Starbucks France'
+                 u' (Holiday 2026) pour la nourriture, carte starbucks.fr pour les'
+                 u' boissons, et le document « Informations allergènes food » pour les'
+                 u' allergènes',
         url='https://www.starbucks.fr/menu', verifie_le=AUJ,
-        controle='nourriture : valeurs /100 g x poids de portion publie, rapport kJ/kcal'
-                 ' a 4,184 et recoupement energie/macros (4-4-9). Boissons : leur tableau'
-                 ' est lu de deux facons, directe et decalee d un cran, et une seule doit'
-                 ' tenir ; dans une famille, un grand gobelet ne peut pas faire moins de'
-                 ' calories qu un petit'),
+        controle=u'nourriture : valeurs /100 g x poids de portion publié, rapport kJ/kcal'
+                 u' à 4,184 et recoupement énergie/macros (4-4-9). Boissons : leur tableau'
+                 u' est lu de deux façons, directe et décalée d’un cran, et une seule doit'
+                 u' tenir ; dans une famille, un grand gobelet ne peut pas faire moins de'
+                 u' calories qu’un petit. Les allergènes ne sont pas écrits en toutes'
+                 u' lettres : leur document est une grille dessinée, lue case par case,'
+                 u' où une coche dit que l’allergène est dans la recette. Les traces'
+                 u' éventuelles ne sont pas reprises. Les boissons préparées au comptoir'
+                 u' ont leur propre grille, dont les en-têtes sortent illisibles : elles'
+                 u' restent sans allergènes plutôt qu’avec une colonne devinée'),
     'pokawa': dict(
         enseigne='Pokawa', niveau='officiel',
         document=u'Carte pokawa.com, calories et macros par recette'
@@ -420,9 +427,14 @@ for r in jload('dominos.json'):
            None, r['cat'])
 
 # ── Starbucks (categorie donnee par les rayons de leur propre brochure) ───
+# Les allergenes viennent d'un autre document que la brochure nutritionnelle :
+# une grille dessinee, lue par parse_starbucks_allergenes.py, dont les noms
+# anglais ont ete relies aux notres un par un.
+ALLERG_SB = jload('starbucks-allergenes.json')['produits']
 for r in jload('starbucks.json'):
+    a = ALLERG_SB.get(r['nom'])
     ajoute('starbucks', r['nom'], r['kcal'], r['prot'], r['gluc'], r['lip'],
-           r['poids'], r['cat'])
+           r['poids'], r['cat'], allergenes=(a or {}).get('allergenes'))
 
 # ── Starbucks, les boissons (par portion, depuis leur carte ; pas de poids) ─
 for r in jload('starbucks-boissons.json'):
