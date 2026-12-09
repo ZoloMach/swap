@@ -181,9 +181,14 @@ SOURCES = {
                  u" l'a recopiée. Chaque produit dit lequel des deux. Mêmes"
                  u" garde-fous qu'ailleurs : 4-4-9, macros qui tiennent dans le"
                  u" paquet, densité énergétique et teneur en protéines"
-                 u" vraisemblables, poids publié. Swap sait qu'un supermarché a"
-                 u" un rayon à emporter ; il ne sait pas si celui d'à côté a ce"
-                 u" produit-là aujourd'hui"),
+                 u" vraisemblables, poids publié. Les allergènes sont lus dans la"
+                 u" liste d'ingrédients du paquet, recopiée elle aussi, et ne sont"
+                 u" publiés que là où deux lectures de cette liste disent la même"
+                 u" chose : les allergènes enregistrés par la base, et ceux qu'on"
+                 u" retrouve dans le texte. Les traces éventuelles ne sont pas"
+                 u" reprises. La liste imprimée sur le paquet reste la référence."
+                 u" Swap sait qu'un supermarché a un rayon à emporter ; il ne sait"
+                 u" pas si celui d'à côté a ce produit-là aujourd'hui"),
 }
 
 ENSEIGNES = {
@@ -580,6 +585,11 @@ def nom_propre(n):
 
 
 supermarche_refuses = 0
+# Les allergenes de ces produits viennent de la liste d'ingredients du paquet,
+# recopiee dans Open Food Facts. On ne les publie que la ou deux lectures de
+# cette liste disent la meme chose (voir parse_supermarche_allergenes.py) : la
+# fiche de l'app rappelle que c'est le paquet qui fait foi.
+ALLERG_SUP = jload('supermarche-allergenes.json')['produits']
 for r in jload('supermarche.json'):
     marque = marque_propre(r.get('marque'))
     if MARQUES_ENSEIGNES.search(marque):
@@ -588,9 +598,11 @@ for r in jload('supermarche.json'):
     nom = nom_propre(r['nom'])
     if marque and marque.lower() not in nom.lower():
         nom = '%s — %s' % (nom, marque)
+    a = ALLERG_SUP.get(r.get('code'))
     ajoute('supermarche', nom, r['kcal'], r['prot'], r['gluc'], r['lip'],
            r.get('poids'), r.get('categorie'),
-           extra={'niveau': r.get('niveau'), 'marque': marque, 'code': r.get('code')})
+           extra={'niveau': r.get('niveau'), 'marque': marque, 'code': r.get('code')},
+           allergenes=(a or {}).get('allergenes'))
 
 # ── garde-fou physique : la matiere doit tenir dans la portion ────────────
 # Le 4-4-9 ne voit pas tout : quand une enseigne imprime ses kilojoules dans

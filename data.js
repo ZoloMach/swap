@@ -147,7 +147,7 @@ export const SOURCES = {
   "document": "Open Food Facts : étiquettes des paquets vendus en France, rayon à emporter (sandwichs, wraps, salades en barquette)",
   "url": "https://fr.openfoodfacts.org/",
   "verifie_le": "2026-12-01",
-  "controle": "base ouverte, pas un document d'enseigne : le chiffre d'origine est l'étiquette que le fabricant doit imprimer, mais quelqu'un l'a recopiée. Chaque produit dit lequel des deux. Mêmes garde-fous qu'ailleurs : 4-4-9, macros qui tiennent dans le paquet, densité énergétique et teneur en protéines vraisemblables, poids publié. Swap sait qu'un supermarché a un rayon à emporter ; il ne sait pas si celui d'à côté a ce produit-là aujourd'hui"
+  "controle": "base ouverte, pas un document d'enseigne : le chiffre d'origine est l'étiquette que le fabricant doit imprimer, mais quelqu'un l'a recopiée. Chaque produit dit lequel des deux. Mêmes garde-fous qu'ailleurs : 4-4-9, macros qui tiennent dans le paquet, densité énergétique et teneur en protéines vraisemblables, poids publié. Les allergènes sont lus dans la liste d'ingrédients du paquet, recopiée elle aussi, et ne sont publiés que là où deux lectures de cette liste disent la même chose : les allergènes enregistrés par la base, et ceux qu'on retrouve dans le texte. Les traces éventuelles ne sont pas reprises. La liste imprimée sur le paquet reste la référence. Swap sait qu'un supermarché a un rayon à emporter ; il ne sait pas si celui d'à côté a ce produit-là aujourd'hui"
  }
 };
 
@@ -77124,6 +77124,9 @@ export const PRODUITS = [
   "prot": 19.2,
   "gluc": 8.8,
   "lip": 6.2,
+  "allergenes": [
+   "poisson"
+  ],
   "niveau": "fabricant",
   "marque": "U",
   "code": "3256222240473"
@@ -77138,6 +77141,10 @@ export const PRODUITS = [
   "prot": 24.0,
   "gluc": 19.5,
   "lip": 13.0,
+  "allergenes": [
+   "poisson",
+   "sulfites"
+  ],
   "niveau": "fabricant",
   "marque": "Auchan, L'oiseau",
   "code": "3596710024100"
@@ -77152,6 +77159,10 @@ export const PRODUITS = [
   "prot": 23.1,
   "gluc": 25.2,
   "lip": 9.9,
+  "allergenes": [
+   "gluten",
+   "poisson"
+  ],
   "niveau": "fabricant",
   "marque": "Carrefour",
   "code": "3560071008208"
@@ -77166,6 +77177,9 @@ export const PRODUITS = [
   "prot": 14.6,
   "gluc": 13.0,
   "lip": 8.3,
+  "allergenes": [
+   "poisson"
+  ],
   "niveau": "fabricant",
   "marque": "Simple",
   "code": "3560070704026"
@@ -77180,6 +77194,13 @@ export const PRODUITS = [
   "prot": 24.2,
   "gluc": 8.2,
   "lip": 20.1,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "poisson"
+  ],
   "niveau": "fabricant",
   "marque": "Monoprix",
   "code": "3350033477650"
@@ -77194,6 +77215,10 @@ export const PRODUITS = [
   "prot": 21.8,
   "gluc": 21.6,
   "lip": 12.8,
+  "allergenes": [
+   "gluten",
+   "poisson"
+  ],
   "niveau": "etiquette",
   "marque": "Nixe",
   "code": "20183165"
@@ -77222,6 +77247,13 @@ export const PRODUITS = [
   "prot": 21.5,
   "gluc": 19.2,
   "lip": 15.0,
+  "allergenes": [
+   "gluten",
+   "moutarde",
+   "oeuf",
+   "poisson",
+   "sulfites"
+  ],
   "niveau": "fabricant",
   "marque": "Auchan",
   "code": "3596710089482"
@@ -77250,6 +77282,10 @@ export const PRODUITS = [
   "prot": 22.8,
   "gluc": 25.0,
   "lip": 13.5,
+  "allergenes": [
+   "poisson",
+   "sulfites"
+  ],
   "niveau": "etiquette",
   "marque": "Leader-Price",
   "code": "3263851284365"
@@ -77264,6 +77300,14 @@ export const PRODUITS = [
   "prot": 44.2,
   "gluc": 28.6,
   "lip": 39.0,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "soja"
+  ],
   "niveau": "fabricant",
   "marque": "Carrefour",
   "code": "5400101252455"
@@ -77278,6 +77322,14 @@ export const PRODUITS = [
   "prot": 44.2,
   "gluc": 6.2,
   "lip": 49.4,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "soja"
+  ],
   "niveau": "fabricant",
   "marque": "Carrefour",
   "code": "5400101039643"
@@ -77334,6 +77386,9 @@ export const PRODUITS = [
   "prot": 57.6,
   "gluc": 118.4,
   "lip": 22.4,
+  "allergenes": [
+   "gluten"
+  ],
   "niveau": "etiquette",
   "marque": "Lidl",
   "code": "4056489983507"
@@ -77348,6 +77403,9 @@ export const PRODUITS = [
   "prot": 15.8,
   "gluc": 12.8,
   "lip": 15.4,
+  "allergenes": [
+   "poisson"
+  ],
   "niveau": "etiquette",
   "marque": "Saupiquet",
   "code": "3165950217254"
@@ -77362,6 +77420,13 @@ export const PRODUITS = [
   "prot": 20.4,
   "gluc": 34.0,
   "lip": 12.4,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "poisson"
+  ],
   "niveau": "etiquette",
   "marque": "Monop'Daily, Monoprix",
   "code": "3350033093157"
@@ -77376,6 +77441,10 @@ export const PRODUITS = [
   "prot": 13.2,
   "gluc": 17.0,
   "lip": 12.0,
+  "allergenes": [
+   "poisson",
+   "sulfites"
+  ],
   "niveau": "fabricant",
   "marque": "La belle-iloise",
   "code": "3660088162600"
@@ -77390,6 +77459,13 @@ export const PRODUITS = [
   "prot": 23.4,
   "gluc": 40.6,
   "lip": 14.7,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "sesame"
+  ],
   "niveau": "etiquette",
   "marque": "Le Gaulois",
   "code": "3283040625793"
@@ -77404,6 +77480,9 @@ export const PRODUITS = [
   "prot": 57.6,
   "gluc": 121.6,
   "lip": 25.0,
+  "allergenes": [
+   "gluten"
+  ],
   "niveau": "etiquette",
   "marque": "Fit & protein",
   "code": "3175681305861"
@@ -77418,6 +77497,10 @@ export const PRODUITS = [
   "prot": 19.5,
   "gluc": 40.3,
   "lip": 11.3,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ],
   "niveau": "etiquette",
   "marque": "Corte del Gusto",
   "code": "3700656402322"
@@ -77446,6 +77529,10 @@ export const PRODUITS = [
   "prot": 20.8,
   "gluc": 27.5,
   "lip": 17.2,
+  "allergenes": [
+   "gluten",
+   "poisson"
+  ],
   "niveau": "fabricant",
   "marque": "Auchan",
   "code": "3596710066070"
@@ -77460,6 +77547,9 @@ export const PRODUITS = [
   "prot": 58.9,
   "gluc": 123.2,
   "lip": 28.2,
+  "allergenes": [
+   "gluten"
+  ],
   "niveau": "etiquette",
   "marque": "Ww, Weight Watchers",
   "code": "3175681287242"
@@ -77474,6 +77564,12 @@ export const PRODUITS = [
   "prot": 22.0,
   "gluc": 41.2,
   "lip": 12.7,
+  "allergenes": [
+   "gluten",
+   "moutarde",
+   "oeuf",
+   "poisson"
+  ],
   "niveau": "etiquette",
   "marque": "Lidl, Select & Go",
   "code": "20296711"
@@ -77502,6 +77598,12 @@ export const PRODUITS = [
   "prot": 31.5,
   "gluc": 39.9,
   "lip": 31.5,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "sesame"
+  ],
   "niveau": "etiquette",
   "marque": "Paso traiteur",
   "code": "3760298510595"
@@ -77530,6 +77632,12 @@ export const PRODUITS = [
   "prot": 22.5,
   "gluc": 42.0,
   "lip": 17.7,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "sulfites"
+  ],
   "niveau": "fabricant",
   "marque": "U",
   "code": "3256226386801"
@@ -77544,6 +77652,13 @@ export const PRODUITS = [
   "prot": 20.6,
   "gluc": 39.0,
   "lip": 12.9,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "sulfites"
+  ],
   "niveau": "etiquette",
   "marque": "Crous Languedoc Roussillon",
   "code": "00012317"
@@ -77572,6 +77687,11 @@ export const PRODUITS = [
   "prot": 13.0,
   "gluc": 26.4,
   "lip": 5.9,
+  "allergenes": [
+   "gluten",
+   "moutarde",
+   "soja"
+  ],
   "niveau": "etiquette",
   "marque": "Soy",
   "code": "3259011178919"
@@ -77586,6 +77706,13 @@ export const PRODUITS = [
   "prot": 36.0,
   "gluc": 48.0,
   "lip": 36.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "sesame",
+   "soja"
+  ],
   "niveau": "etiquette",
   "marque": "Mix Buffet",
   "code": "3700009273593"
@@ -77614,6 +77741,9 @@ export const PRODUITS = [
   "prot": 17.6,
   "gluc": 16.0,
   "lip": 20.8,
+  "allergenes": [
+   "poisson"
+  ],
   "niveau": "etiquette",
   "marque": "Saupiquet",
   "code": "3165950222272"
@@ -77642,6 +77772,11 @@ export const PRODUITS = [
   "prot": 20.9,
   "gluc": 28.5,
   "lip": 20.9,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde"
+  ],
   "niveau": "etiquette",
   "marque": "Picard",
   "code": "3270160891054"
@@ -77670,6 +77805,13 @@ export const PRODUITS = [
   "prot": 24.2,
   "gluc": 30.8,
   "lip": 26.4,
+  "allergenes": [
+   "fruits-a-coque",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "soja"
+  ],
   "niveau": "etiquette",
   "marque": "Delhaize, Delhaize Bio",
   "code": "5400112269503"
@@ -77684,6 +77826,12 @@ export const PRODUITS = [
   "prot": 17.4,
   "gluc": 31.9,
   "lip": 14.5,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
   "niveau": "fabricant",
   "marque": "Monoprix",
   "code": "3350030177447"
@@ -77712,6 +77860,10 @@ export const PRODUITS = [
   "prot": 23.1,
   "gluc": 58.0,
   "lip": 12.2,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ],
   "niveau": "etiquette",
   "marque": "Marks & Spencer",
   "code": "00099332"
@@ -77726,6 +77878,13 @@ export const PRODUITS = [
   "prot": 16.1,
   "gluc": 34.0,
   "lip": 11.5,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "poisson"
+  ],
   "niveau": "etiquette",
   "marque": "Dia",
   "code": "8480017130204"
@@ -77740,6 +77899,12 @@ export const PRODUITS = [
   "prot": 24.2,
   "gluc": 61.6,
   "lip": 13.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
   "niveau": "fabricant",
   "marque": "Marque-Repere, Côté Snack",
   "code": "3564700994092"
@@ -77768,6 +77933,12 @@ export const PRODUITS = [
   "prot": 29.4,
   "gluc": 74.6,
   "lip": 17.6,
+  "allergenes": [
+   "gluten",
+   "moutarde",
+   "oeuf",
+   "poisson"
+  ],
   "niveau": "etiquette",
   "marque": "Daunat",
   "code": "3367651003697"
@@ -77782,6 +77953,14 @@ export const PRODUITS = [
   "prot": 25.8,
   "gluc": 42.6,
   "lip": 25.1,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "sesame",
+   "soja"
+  ],
   "niveau": "etiquette",
   "marque": "Rustlers",
   "code": "5099556007538"
@@ -77796,6 +77975,12 @@ export const PRODUITS = [
   "prot": 30.0,
   "gluc": 60.0,
   "lip": 25.0,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
   "niveau": "etiquette",
   "marque": "Herta, Tendre Croc'",
   "code": "7613035495937"
@@ -77810,6 +77995,11 @@ export const PRODUITS = [
   "prot": 15.7,
   "gluc": 33.1,
   "lip": 12.0,
+  "allergenes": [
+   "gluten",
+   "moutarde",
+   "oeuf"
+  ],
   "niveau": "fabricant",
   "marque": "Marque-Repere, Côté Snack",
   "code": "3564700511541"
@@ -77824,6 +78014,12 @@ export const PRODUITS = [
   "prot": 17.6,
   "gluc": 35.2,
   "lip": 14.7,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
   "niveau": "fabricant",
   "marque": "Le Gaulois, Le gaulois boucherie",
   "code": "3283040057525"
@@ -77852,6 +78048,12 @@ export const PRODUITS = [
   "prot": 13.3,
   "gluc": 31.9,
   "lip": 8.6,
+  "allergenes": [
+   "gluten",
+   "moutarde",
+   "oeuf",
+   "poisson"
+  ],
   "niveau": "fabricant",
   "marque": "Bon app', Carrefour",
   "code": "3560070953325"
@@ -77866,6 +78068,10 @@ export const PRODUITS = [
   "prot": 30.8,
   "gluc": 70.0,
   "lip": 22.7,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ],
   "niveau": "etiquette",
   "marque": "Roland Monterrat",
   "code": "3323790132568"
@@ -77894,6 +78100,13 @@ export const PRODUITS = [
   "prot": 22.1,
   "gluc": 33.6,
   "lip": 23.7,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "sulfites"
+  ],
   "niveau": "etiquette",
   "marque": "Leader-Price, Leader Snack",
   "code": "3263853238519"
@@ -77922,6 +78135,12 @@ export const PRODUITS = [
   "prot": 22.8,
   "gluc": 39.9,
   "lip": 22.8,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
   "niveau": "etiquette",
   "marque": "Monop'daily",
   "code": "3350033247819"
@@ -77936,6 +78155,13 @@ export const PRODUITS = [
   "prot": 20.0,
   "gluc": 48.0,
   "lip": 13.2,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "sulfites"
+  ],
   "niveau": "fabricant",
   "marque": "Marque-Repere, Côté Snack",
   "code": "3564700347737"
@@ -77950,6 +78176,12 @@ export const PRODUITS = [
   "prot": 16.6,
   "gluc": 40.2,
   "lip": 11.7,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
   "niveau": "etiquette",
   "marque": "Daunat",
   "code": "3367651004236"
@@ -77964,6 +78196,15 @@ export const PRODUITS = [
   "prot": 16.1,
   "gluc": 33.1,
   "lip": 13.9,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "sesame",
+   "soja",
+   "sulfites"
+  ],
   "niveau": "etiquette",
   "marque": "Oriental viandes",
   "code": "3436590082015"
@@ -77978,6 +78219,10 @@ export const PRODUITS = [
   "prot": 19.8,
   "gluc": 37.8,
   "lip": 18.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ],
   "niveau": "etiquette",
   "marque": "Monop'Daily, Monoprix",
   "code": "3350033199552"
@@ -77992,6 +78237,10 @@ export const PRODUITS = [
   "prot": 20.8,
   "gluc": 40.3,
   "lip": 22.1,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ],
   "niveau": "etiquette",
   "marque": "Corte Gusto",
   "code": "3700656402346"
@@ -78020,6 +78269,14 @@ export const PRODUITS = [
   "prot": 22.2,
   "gluc": 38.9,
   "lip": 24.1,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "soja",
+   "sulfites"
+  ],
   "niveau": "etiquette",
   "marque": "Monop'Daily, Monoprix",
   "code": "3350033162433"
@@ -78034,6 +78291,11 @@ export const PRODUITS = [
   "prot": 14.8,
   "gluc": 34.7,
   "lip": 11.2,
+  "allergenes": [
+   "gluten",
+   "moutarde",
+   "oeuf"
+  ],
   "niveau": "fabricant",
   "marque": "Monique ranou",
   "code": "3250392764715"
@@ -78048,6 +78310,13 @@ export const PRODUITS = [
   "prot": 16.7,
   "gluc": 43.2,
   "lip": 11.2,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "sulfites"
+  ],
   "niveau": "etiquette",
   "marque": "Monoprix",
   "code": "3350033181977"
@@ -78062,6 +78331,12 @@ export const PRODUITS = [
   "prot": 25.2,
   "gluc": 52.5,
   "lip": 23.1,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
   "niveau": "etiquette",
   "marque": "Herta, Tendre Croc",
   "code": "7613035513037"
@@ -78076,6 +78351,13 @@ export const PRODUITS = [
   "prot": 35.2,
   "gluc": 73.6,
   "lip": 32.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "poisson"
+  ],
   "niveau": "fabricant",
   "marque": "Monop Daily, Monoprix",
   "code": "3350033129894"
@@ -78090,6 +78372,12 @@ export const PRODUITS = [
   "prot": 17.6,
   "gluc": 44.8,
   "lip": 12.6,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
   "niveau": "etiquette",
   "marque": "Monop'Daily",
   "code": "3350030148249"
@@ -78104,6 +78392,12 @@ export const PRODUITS = [
   "prot": 20.9,
   "gluc": 39.9,
   "lip": 20.9,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
   "niveau": "etiquette",
   "marque": "Mix",
   "code": "3700009260418"
@@ -78118,6 +78412,11 @@ export const PRODUITS = [
   "prot": 26.0,
   "gluc": 56.0,
   "lip": 24.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
   "niveau": "etiquette",
   "marque": "Herta",
   "code": "3154230800545"
@@ -78132,6 +78431,12 @@ export const PRODUITS = [
   "prot": 15.9,
   "gluc": 34.8,
   "lip": 13.8,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
   "niveau": "fabricant",
   "marque": "Monique ranou",
   "code": "3250392764777"
@@ -78146,6 +78451,12 @@ export const PRODUITS = [
   "prot": 15.9,
   "gluc": 34.8,
   "lip": 13.8,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
   "niveau": "fabricant",
   "marque": "Netto",
   "code": "3250392765644"
@@ -78160,6 +78471,15 @@ export const PRODUITS = [
   "prot": 16.1,
   "gluc": 31.7,
   "lip": 16.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "sesame",
+   "soja",
+   "sulfites"
+  ],
   "niveau": "etiquette",
   "marque": "Oriental Viandes",
   "code": "3436590082145"
@@ -78174,6 +78494,13 @@ export const PRODUITS = [
   "prot": 16.0,
   "gluc": 39.9,
   "lip": 12.2,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "poisson"
+  ],
   "niveau": "etiquette",
   "marque": "Monop' Daily, Monoprix",
   "code": "3350033093188"
@@ -78188,6 +78515,12 @@ export const PRODUITS = [
   "prot": 20.9,
   "gluc": 45.6,
   "lip": 19.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
   "niveau": "etiquette",
   "marque": "Daunat",
   "code": "3367651004205"
@@ -78202,6 +78535,12 @@ export const PRODUITS = [
   "prot": 15.6,
   "gluc": 37.7,
   "lip": 13.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
   "niveau": "etiquette",
   "marque": "Daunat",
   "code": "3367651001891"
@@ -78230,6 +78569,10 @@ export const PRODUITS = [
   "prot": 15.0,
   "gluc": 38.8,
   "lip": 11.4,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ],
   "niveau": "etiquette",
   "marque": "Monop'Daily, Monoprix",
   "code": "3350033021143"
@@ -78244,6 +78587,12 @@ export const PRODUITS = [
   "prot": 25.2,
   "gluc": 56.7,
   "lip": 23.1,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
   "niveau": "etiquette",
   "marque": "Herta",
   "code": "7613035512894"
@@ -78272,6 +78621,11 @@ export const PRODUITS = [
   "prot": 14.0,
   "gluc": 30.0,
   "lip": 14.0,
+  "allergenes": [
+   "gluten",
+   "moutarde",
+   "oeuf"
+  ],
   "niveau": "etiquette",
   "marque": "Monoprix",
   "code": "3350030194857"
@@ -78286,6 +78640,12 @@ export const PRODUITS = [
   "prot": 15.6,
   "gluc": 37.7,
   "lip": 14.3,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
   "niveau": "etiquette",
   "marque": "Daunat",
   "code": "3367651001884"
@@ -78300,6 +78660,10 @@ export const PRODUITS = [
   "prot": 22.5,
   "gluc": 57.2,
   "lip": 18.5,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ],
   "niveau": "etiquette",
   "marque": "Le kiosque à sandwiches",
   "code": "3700365097000"
@@ -78314,6 +78678,10 @@ export const PRODUITS = [
   "prot": 29.4,
   "gluc": 80.0,
   "lip": 22.4,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ],
   "niveau": "fabricant",
   "marque": "Auchan",
   "code": "3596710421350"
@@ -78328,6 +78696,12 @@ export const PRODUITS = [
   "prot": 25.2,
   "gluc": 58.8,
   "lip": 24.4,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
   "niveau": "etiquette",
   "marque": "Herta, Tendre Croc'",
   "code": "7613035512979"
@@ -78342,6 +78716,13 @@ export const PRODUITS = [
   "prot": 10.9,
   "gluc": 20.7,
   "lip": 13.8,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "poisson"
+  ],
   "niveau": "etiquette",
   "marque": "Tipiak Traiteur Pâtissier",
   "code": "3450350032324"
@@ -78356,6 +78737,12 @@ export const PRODUITS = [
   "prot": 21.6,
   "gluc": 46.8,
   "lip": 23.4,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
   "niveau": "etiquette",
   "marque": "Daunat",
   "code": "3367651006599"
@@ -78370,6 +78757,12 @@ export const PRODUITS = [
   "prot": 19.8,
   "gluc": 55.0,
   "lip": 14.2,
+  "allergenes": [
+   "gluten",
+   "moutarde",
+   "oeuf",
+   "sesame"
+  ],
   "niveau": "etiquette",
   "marque": "Monoprix",
   "code": "3350033093126"
@@ -78384,6 +78777,10 @@ export const PRODUITS = [
   "prot": 15.2,
   "gluc": 16.0,
   "lip": 24.0,
+  "allergenes": [
+   "gluten",
+   "poisson"
+  ],
   "niveau": "etiquette",
   "marque": "Saupiquet",
   "code": "3165950216349"
@@ -78398,6 +78795,12 @@ export const PRODUITS = [
   "prot": 19.2,
   "gluc": 46.9,
   "lip": 17.7,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
   "niveau": "etiquette",
   "marque": "Lidl, Select & Go",
   "code": "20296827"
@@ -78440,6 +78843,10 @@ export const PRODUITS = [
   "prot": 22.7,
   "gluc": 48.8,
   "lip": 25.4,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ],
   "niveau": "etiquette",
   "marque": "Daunat",
   "code": "3367651004144"
@@ -78454,6 +78861,12 @@ export const PRODUITS = [
   "prot": 18.1,
   "gluc": 44.1,
   "lip": 18.1,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "poisson"
+  ],
   "niveau": "etiquette",
   "marque": "Monoprix",
   "code": "3350033130289"
@@ -78482,6 +78895,11 @@ export const PRODUITS = [
   "prot": 26.9,
   "gluc": 80.6,
   "lip": 20.7,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
   "niveau": "etiquette",
   "marque": "Cobral Traiteur, Sans marque",
   "code": "3330131400255"
@@ -78496,6 +78914,12 @@ export const PRODUITS = [
   "prot": 15.3,
   "gluc": 34.2,
   "lip": 16.6,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
   "niveau": "fabricant",
   "marque": "Mix buffet",
   "code": "3700009280492"
@@ -78510,6 +78934,12 @@ export const PRODUITS = [
   "prot": 16.5,
   "gluc": 47.5,
   "lip": 14.2,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
   "niveau": "fabricant",
   "marque": "Intermarché, Monique ranou",
   "code": "3250391885244"
@@ -78524,6 +78954,12 @@ export const PRODUITS = [
   "prot": 22.8,
   "gluc": 57.2,
   "lip": 23.4,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
   "niveau": "etiquette",
   "marque": "Herta, Tendre Croque",
   "code": "7613035353237"
@@ -78538,6 +78974,12 @@ export const PRODUITS = [
   "prot": 19.3,
   "gluc": 39.2,
   "lip": 23.8,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
   "niveau": "fabricant",
   "marque": "Fleury Michon",
   "code": "3302749665029"
@@ -78552,6 +78994,9 @@ export const PRODUITS = [
   "prot": 12.8,
   "gluc": 37.5,
   "lip": 10.2,
+  "allergenes": [
+   "gluten"
+  ],
   "niveau": "etiquette",
   "marque": "La Cuisine d’Oceane",
   "code": "3414120001194"
@@ -78566,6 +79011,12 @@ export const PRODUITS = [
   "prot": 18.3,
   "gluc": 44.1,
   "lip": 19.7,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "poisson"
+  ],
   "niveau": "fabricant",
   "marque": "Carrefour, Lunch Time",
   "code": "5400101034976"
@@ -78580,6 +79031,12 @@ export const PRODUITS = [
   "prot": 19.8,
   "gluc": 37.8,
   "lip": 25.2,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "moutarde"
+  ],
   "niveau": "etiquette",
   "marque": "Monoprix",
   "code": "3350033312241"
@@ -78594,6 +79051,12 @@ export const PRODUITS = [
   "prot": 19.1,
   "gluc": 58.5,
   "lip": 15.1,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
   "niveau": "etiquette",
   "marque": "Monop'daily, Monoprix",
   "code": "3350033093133"
@@ -78608,6 +79071,12 @@ export const PRODUITS = [
   "prot": 13.5,
   "gluc": 41.2,
   "lip": 11.4,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
   "niveau": "etiquette",
   "marque": "Monoprix, Monop'Daily",
   "code": "3350033093195"
@@ -78650,6 +79119,11 @@ export const PRODUITS = [
   "prot": 18.0,
   "gluc": 37.5,
   "lip": 22.5,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
   "niveau": "fabricant",
   "marque": "Carrefour Bon App",
   "code": "3560070556496"
@@ -78664,6 +79138,12 @@ export const PRODUITS = [
   "prot": 17.9,
   "gluc": 45.6,
   "lip": 19.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
   "niveau": "fabricant",
   "marque": "Marque-Repere, Côté Snack",
   "code": "3564706530102"
@@ -78678,6 +79158,11 @@ export const PRODUITS = [
   "prot": 11.6,
   "gluc": 34.1,
   "lip": 9.6,
+  "allergenes": [
+   "gluten",
+   "moutarde",
+   "oeuf"
+  ],
   "niveau": "etiquette",
   "marque": "Select & Go",
   "code": "4056489040484"
@@ -78720,6 +79205,13 @@ export const PRODUITS = [
   "prot": 17.7,
   "gluc": 55.1,
   "lip": 14.8,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "sulfites"
+  ],
   "niveau": "etiquette",
   "marque": "Daunat",
   "code": "3367651002959"
@@ -78734,6 +79226,12 @@ export const PRODUITS = [
   "prot": 17.7,
   "gluc": 55.1,
   "lip": 14.8,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
   "niveau": "etiquette",
   "marque": "Lidl",
   "code": "20637842"
@@ -78762,6 +79260,12 @@ export const PRODUITS = [
   "prot": 20.0,
   "gluc": 67.0,
   "lip": 15.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
   "niveau": "etiquette",
   "marque": "Daunat",
   "code": "3367651003550"
@@ -78776,6 +79280,12 @@ export const PRODUITS = [
   "prot": 17.3,
   "gluc": 45.8,
   "lip": 18.6,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
   "niveau": "etiquette",
   "marque": "Daunat",
   "code": "3367651006322"
@@ -78818,6 +79328,11 @@ export const PRODUITS = [
   "prot": 25.5,
   "gluc": 81.0,
   "lip": 21.3,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait"
+  ],
   "niveau": "etiquette",
   "marque": "Findus",
   "code": "3599740009765"
@@ -78832,6 +79347,10 @@ export const PRODUITS = [
   "prot": 17.6,
   "gluc": 50.4,
   "lip": 17.6,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ],
   "niveau": "fabricant",
   "marque": "Monoprix",
   "code": "3350033181991"
@@ -78846,6 +79365,11 @@ export const PRODUITS = [
   "prot": 12.3,
   "gluc": 21.9,
   "lip": 17.7,
+  "allergenes": [
+   "moutarde",
+   "oeuf",
+   "sulfites"
+  ],
   "niveau": "fabricant",
   "marque": "Carrefour",
   "code": "3270190207474"
@@ -78874,6 +79398,13 @@ export const PRODUITS = [
   "prot": 17.9,
   "gluc": 53.2,
   "lip": 17.1,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "poisson"
+  ],
   "niveau": "etiquette",
   "marque": "Chef-Select, Toque du Chef",
   "code": "20534004"
@@ -78888,6 +79419,10 @@ export const PRODUITS = [
   "prot": 12.4,
   "gluc": 32.5,
   "lip": 13.8,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ],
   "niveau": "fabricant",
   "marque": "Auchan",
   "code": "3596710452538"
@@ -78902,6 +79437,12 @@ export const PRODUITS = [
   "prot": 14.9,
   "gluc": 41.4,
   "lip": 14.9,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
   "niveau": "fabricant",
   "marque": "Mix buffet",
   "code": "3700009282274"
@@ -78916,6 +79457,10 @@ export const PRODUITS = [
   "prot": 15.8,
   "gluc": 46.2,
   "lip": 14.7,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ],
   "niveau": "fabricant",
   "marque": "U, U Bon & Végétarien",
   "code": "3256227755484"
@@ -78930,6 +79475,12 @@ export const PRODUITS = [
   "prot": 13.9,
   "gluc": 45.0,
   "lip": 12.2,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
   "niveau": "etiquette",
   "marque": "Monoprix",
   "code": "3350033181953"
@@ -78944,6 +79495,10 @@ export const PRODUITS = [
   "prot": 21.0,
   "gluc": 60.0,
   "lip": 22.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ],
   "niveau": "etiquette",
   "marque": "Daunat",
   "code": "3367651001846"
@@ -78958,6 +79513,11 @@ export const PRODUITS = [
   "prot": 19.3,
   "gluc": 56.2,
   "lip": 20.5,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "soja"
+  ],
   "niveau": "etiquette",
   "marque": "Isla délice",
   "code": "3512690003171"
@@ -78972,6 +79532,10 @@ export const PRODUITS = [
   "prot": 14.9,
   "gluc": 43.2,
   "lip": 16.2,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ],
   "niveau": "fabricant",
   "marque": "Monique ranou",
   "code": "3250392764623"
@@ -78986,6 +79550,11 @@ export const PRODUITS = [
   "prot": 14.0,
   "gluc": 33.6,
   "lip": 18.2,
+  "allergenes": [
+   "gluten",
+   "moutarde",
+   "oeuf"
+  ],
   "niveau": "fabricant",
   "marque": "Auchan",
   "code": "3596710413720"
@@ -79000,6 +79569,10 @@ export const PRODUITS = [
   "prot": 22.0,
   "gluc": 60.0,
   "lip": 26.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ],
   "niveau": "fabricant",
   "marque": "Netto",
   "code": "3250392653910"
@@ -79028,6 +79601,10 @@ export const PRODUITS = [
   "prot": 33.0,
   "gluc": 78.0,
   "lip": 45.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ],
   "niveau": "fabricant",
   "marque": "Marque-Repere, Côté Croc",
   "code": "3564700707906"
@@ -79042,6 +79619,10 @@ export const PRODUITS = [
   "prot": 16.2,
   "gluc": 51.3,
   "lip": 17.6,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ],
   "niveau": "etiquette",
   "marque": "Le Croquet",
   "code": "3505340020109"
@@ -79070,6 +79651,12 @@ export const PRODUITS = [
   "prot": 21.6,
   "gluc": 41.4,
   "lip": 34.2,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
   "niveau": "fabricant",
   "marque": "Marie",
   "code": "3248830885177"
@@ -79084,6 +79671,11 @@ export const PRODUITS = [
   "prot": 24.8,
   "gluc": 6.1,
   "lip": 59.2,
+  "allergenes": [
+   "moutarde",
+   "oeuf",
+   "poisson"
+  ],
   "niveau": "etiquette",
   "marque": "Delhaize",
   "code": "5400112216309"
@@ -79112,6 +79704,12 @@ export const PRODUITS = [
   "prot": 17.1,
   "gluc": 41.8,
   "lip": 23.8,
+  "allergenes": [
+   "gluten",
+   "moutarde",
+   "oeuf",
+   "sulfites"
+  ],
   "niveau": "etiquette",
   "marque": "Daunat",
   "code": "3367651006339"
@@ -79126,6 +79724,10 @@ export const PRODUITS = [
   "prot": 15.7,
   "gluc": 34.5,
   "lip": 23.7,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ],
   "niveau": "etiquette",
   "marque": "Dia",
   "code": "8480017020352"
@@ -79140,6 +79742,12 @@ export const PRODUITS = [
   "prot": 12.2,
   "gluc": 46.4,
   "lip": 9.7,
+  "allergenes": [
+   "gluten",
+   "moutarde",
+   "oeuf",
+   "poisson"
+  ],
   "niveau": "etiquette",
   "marque": "Daunat",
   "code": "3367651004007"
@@ -79154,6 +79762,12 @@ export const PRODUITS = [
   "prot": 16.9,
   "gluc": 53.2,
   "lip": 17.5,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
   "niveau": "etiquette",
   "marque": "Sodebo",
   "code": "3242273012053"
@@ -79182,6 +79796,10 @@ export const PRODUITS = [
   "prot": 11.5,
   "gluc": 33.2,
   "lip": 13.8,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ],
   "niveau": "etiquette",
   "marque": "Dia",
   "code": "8480017055255"
@@ -79196,6 +79814,12 @@ export const PRODUITS = [
   "prot": 25.8,
   "gluc": 67.2,
   "lip": 33.6,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
   "niveau": "etiquette",
   "marque": "Monoprix",
   "code": "3350033020894"
@@ -79210,6 +79834,12 @@ export const PRODUITS = [
   "prot": 16.0,
   "gluc": 53.0,
   "lip": 16.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
   "niveau": "etiquette",
   "marque": "Daunat",
   "code": "3367651002973"
@@ -79224,6 +79854,13 @@ export const PRODUITS = [
   "prot": 17.5,
   "gluc": 40.2,
   "lip": 26.2,
+  "allergenes": [
+   "gluten",
+   "moutarde",
+   "oeuf",
+   "poisson",
+   "soja"
+  ],
   "niveau": "etiquette",
   "marque": "M-Classic",
   "code": "7613269251095"
@@ -79238,6 +79875,11 @@ export const PRODUITS = [
   "prot": 12.6,
   "gluc": 40.0,
   "lip": 14.1,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
   "niveau": "etiquette",
   "marque": "Bien Fait",
   "code": "3367651008494"
@@ -79252,6 +79894,11 @@ export const PRODUITS = [
   "prot": 15.2,
   "gluc": 51.3,
   "lip": 15.4,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde"
+  ],
   "niveau": "etiquette",
   "marque": "Bistro vite",
   "code": "2006050041145"
@@ -79266,6 +79913,12 @@ export const PRODUITS = [
   "prot": 14.5,
   "gluc": 30.4,
   "lip": 23.2,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
   "niveau": "fabricant",
   "marque": "U, U Bio",
   "code": "3256227106040"
@@ -79280,6 +79933,12 @@ export const PRODUITS = [
   "prot": 18.0,
   "gluc": 37.8,
   "lip": 28.8,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
   "niveau": "fabricant",
   "marque": "U, U Bio",
   "code": "3256227106064"
@@ -79294,6 +79953,13 @@ export const PRODUITS = [
   "prot": 16.3,
   "gluc": 55.1,
   "lip": 17.9,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "sulfites"
+  ],
   "niveau": "etiquette",
   "marque": "Lidl, Select & Go",
   "code": "20637835"
@@ -79322,6 +79988,12 @@ export const PRODUITS = [
   "prot": 7.8,
   "gluc": 27.2,
   "lip": 8.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
   "niveau": "etiquette",
   "marque": "Daunat",
   "code": "3367651009842"
@@ -79350,6 +80022,11 @@ export const PRODUITS = [
   "prot": 16.4,
   "gluc": 54.0,
   "lip": 19.8,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
   "niveau": "fabricant",
   "marque": "Bon appétit!, Carrefour",
   "code": "3560070711901"
@@ -79364,6 +80041,14 @@ export const PRODUITS = [
   "prot": 22.8,
   "gluc": 63.5,
   "lip": 32.9,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "poisson",
+   "sesame"
+  ],
   "niveau": "etiquette",
   "marque": "Monop'daily, Monoprix",
   "code": "3350033093119"
@@ -79378,6 +80063,14 @@ export const PRODUITS = [
   "prot": 14.0,
   "gluc": 28.2,
   "lip": 23.6,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "soja"
+  ],
   "niveau": "fabricant",
   "marque": "U",
   "code": "3256227549656"
@@ -79392,6 +80085,10 @@ export const PRODUITS = [
   "prot": 20.3,
   "gluc": 57.6,
   "lip": 32.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ],
   "niveau": "etiquette",
   "marque": "Corte del Gusto",
   "code": "8032484861770"
@@ -79406,6 +80103,11 @@ export const PRODUITS = [
   "prot": 14.4,
   "gluc": 54.9,
   "lip": 15.2,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
   "niveau": "etiquette",
   "marque": "Marks & Spencer",
   "code": "00896023"
@@ -79420,6 +80122,12 @@ export const PRODUITS = [
   "prot": 22.1,
   "gluc": 66.7,
   "lip": 32.2,
+  "allergenes": [
+   "gluten",
+   "moutarde",
+   "oeuf",
+   "sulfites"
+  ],
   "niveau": "etiquette",
   "marque": "Daunat",
   "code": "3367651008036"
@@ -79434,6 +80142,11 @@ export const PRODUITS = [
   "prot": 23.8,
   "gluc": 3.2,
   "lip": 64.8,
+  "allergenes": [
+   "moutarde",
+   "oeuf",
+   "poisson"
+  ],
   "niveau": "fabricant",
   "marque": "Carrefour",
   "code": "3560070325979"
@@ -79448,6 +80161,12 @@ export const PRODUITS = [
   "prot": 17.4,
   "gluc": 46.2,
   "lip": 27.3,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
   "niveau": "fabricant",
   "marque": "Monoprix",
   "code": "3350033515581"
@@ -79476,6 +80195,13 @@ export const PRODUITS = [
   "prot": 12.8,
   "gluc": 37.8,
   "lip": 18.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "poisson"
+  ],
   "niveau": "fabricant",
   "marque": "Mix, Mix buffet",
   "code": "3700009282281"
@@ -79490,6 +80216,11 @@ export const PRODUITS = [
   "prot": 18.9,
   "gluc": 64.8,
   "lip": 24.3,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
   "niveau": "etiquette",
   "marque": "Coop, Betty Bossi",
   "code": "7610848981374"
@@ -79504,6 +80235,12 @@ export const PRODUITS = [
   "prot": 15.7,
   "gluc": 36.4,
   "lip": 28.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
   "niveau": "etiquette",
   "marque": "Dessaint",
   "code": "3505700002011"
@@ -79518,6 +80255,11 @@ export const PRODUITS = [
   "prot": 19.1,
   "gluc": 66.7,
   "lip": 23.0,
+  "allergenes": [
+   "gluten",
+   "moutarde",
+   "oeuf"
+  ],
   "niveau": "etiquette",
   "marque": "Daunat",
   "code": "3367651002874"
@@ -79560,6 +80302,10 @@ export const PRODUITS = [
   "prot": 14.0,
   "gluc": 54.0,
   "lip": 15.7,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ],
   "niveau": "fabricant",
   "marque": "Mix buffet",
   "code": "3700009280508"
@@ -79574,6 +80320,13 @@ export const PRODUITS = [
   "prot": 15.0,
   "gluc": 56.0,
   "lip": 18.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "poisson"
+  ],
   "niveau": "etiquette",
   "marque": "Daunat",
   "code": "3367651004014"
@@ -79588,6 +80341,10 @@ export const PRODUITS = [
   "prot": 19.7,
   "gluc": 43.7,
   "lip": 30.2,
+  "allergenes": [
+   "gluten",
+   "oeuf"
+  ],
   "niveau": "etiquette",
   "marque": "Quorn, Waitrose",
   "code": "5019503016604"
@@ -79602,6 +80359,12 @@ export const PRODUITS = [
   "prot": 13.6,
   "gluc": 34.5,
   "lip": 24.0,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "moutarde",
+   "oeuf"
+  ],
   "niveau": "fabricant",
   "marque": "Carrefour",
   "code": "5400101055773"
@@ -79616,6 +80379,11 @@ export const PRODUITS = [
   "prot": 25.3,
   "gluc": 52.9,
   "lip": 50.6,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "sulfites"
+  ],
   "niveau": "etiquette",
   "marque": "Daunat",
   "code": "3367651002942"
@@ -79630,6 +80398,11 @@ export const PRODUITS = [
   "prot": 14.8,
   "gluc": 54.0,
   "lip": 19.8,
+  "allergenes": [
+   "gluten",
+   "moutarde",
+   "oeuf"
+  ],
   "niveau": "fabricant",
   "marque": "Carrefour",
   "code": "3560070711871"
@@ -79644,6 +80417,9 @@ export const PRODUITS = [
   "prot": 36.6,
   "gluc": 192.4,
   "lip": 24.1,
+  "allergenes": [
+   "gluten"
+  ],
   "niveau": "etiquette",
   "marque": "Trader-Joe-S",
   "code": "26031330"
@@ -79658,6 +80434,10 @@ export const PRODUITS = [
   "prot": 14.0,
   "gluc": 56.5,
   "lip": 16.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ],
   "niveau": "etiquette",
   "marque": "Bergams, On Vous veut du Bien",
   "code": "3700365095709"
@@ -79672,6 +80452,12 @@ export const PRODUITS = [
   "prot": 11.5,
   "gluc": 40.0,
   "lip": 16.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
   "niveau": "etiquette",
   "marque": "Bienfait",
   "code": "3367651008524"
@@ -79686,6 +80472,11 @@ export const PRODUITS = [
   "prot": 27.0,
   "gluc": 159.0,
   "lip": 12.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "sesame"
+  ],
   "niveau": "etiquette",
   "marque": "Mad'Or",
   "code": "3770008962002"
@@ -79700,6 +80491,12 @@ export const PRODUITS = [
   "prot": 16.7,
   "gluc": 52.6,
   "lip": 27.7,
+  "allergenes": [
+   "gluten",
+   "moutarde",
+   "oeuf",
+   "poisson"
+  ],
   "niveau": "etiquette",
   "marque": "Daunat",
   "code": "3367651007008"
@@ -79714,6 +80511,11 @@ export const PRODUITS = [
   "prot": 13.0,
   "gluc": 45.0,
   "lip": 19.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
   "niveau": "etiquette",
   "marque": "Daunat",
   "code": "3367651007282"
@@ -79728,6 +80530,12 @@ export const PRODUITS = [
   "prot": 12.9,
   "gluc": 45.6,
   "lip": 19.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
   "niveau": "etiquette",
   "marque": "Daunat",
   "code": "13676513"
@@ -79756,6 +80564,9 @@ export const PRODUITS = [
   "prot": 21.0,
   "gluc": 123.5,
   "lip": 11.7,
+  "allergenes": [
+   "gluten"
+  ],
   "niveau": "etiquette",
   "marque": "General-mills, Old El Paso",
   "code": "8410076475268"
@@ -79770,6 +80581,10 @@ export const PRODUITS = [
   "prot": 14.3,
   "gluc": 46.2,
   "lip": 25.2,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ],
   "niveau": "fabricant",
   "marque": "Casino",
   "code": "3222477295490"
@@ -79798,6 +80613,9 @@ export const PRODUITS = [
   "prot": 19.2,
   "gluc": 122.4,
   "lip": 7.2,
+  "allergenes": [
+   "gluten"
+  ],
   "niveau": "fabricant",
   "marque": "Auchan",
   "code": "3596710425518"
@@ -79812,6 +80630,9 @@ export const PRODUITS = [
   "prot": 34.8,
   "gluc": 203.5,
   "lip": 27.0,
+  "allergenes": [
+   "gluten"
+  ],
   "niveau": "fabricant",
   "marque": "U",
   "code": "3256220666510"
@@ -79826,6 +80647,9 @@ export const PRODUITS = [
   "prot": 34.8,
   "gluc": 202.0,
   "lip": 27.0,
+  "allergenes": [
+   "gluten"
+  ],
   "niveau": "etiquette",
   "marque": "Grafschafter, Lidl",
   "code": "20119676"
@@ -79840,6 +80664,9 @@ export const PRODUITS = [
   "prot": 24.0,
   "gluc": 120.5,
   "lip": 25.0,
+  "allergenes": [
+   "gluten"
+  ],
   "niveau": "etiquette",
   "marque": "Terra Sana",
   "code": "8713576000610"
@@ -79854,6 +80681,12 @@ export const PRODUITS = [
   "prot": 16.6,
   "gluc": 90.0,
   "lip": 16.2,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ],
   "niveau": "etiquette",
   "marque": "Delhaize Bio",
   "code": "5400112727034"
@@ -79868,6 +80701,14 @@ export const PRODUITS = [
   "prot": 9.8,
   "gluc": 35.0,
   "lip": 17.5,
+  "allergenes": [
+   "crustaces",
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "poisson"
+  ],
   "niveau": "etiquette",
   "marque": "Lidl, Select & Go",
   "code": "4056489195214"
@@ -79882,6 +80723,9 @@ export const PRODUITS = [
   "prot": 32.2,
   "gluc": 192.4,
   "lip": 25.9,
+  "allergenes": [
+   "gluten"
+  ],
   "niveau": "fabricant",
   "marque": "U",
   "code": "3256229991002"
@@ -79896,6 +80740,14 @@ export const PRODUITS = [
   "prot": 9.1,
   "gluc": 41.6,
   "lip": 14.3,
+  "allergenes": [
+   "crustaces",
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "poisson"
+  ],
   "niveau": "etiquette",
   "marque": "Daunat",
   "code": "3367651008128"
@@ -79910,6 +80762,15 @@ export const PRODUITS = [
   "prot": 18.2,
   "gluc": 64.0,
   "lip": 35.2,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "poisson",
+   "soja"
+  ],
   "niveau": "fabricant",
   "marque": "Mix buffet",
   "code": "3700009271872"
@@ -79924,6 +80785,10 @@ export const PRODUITS = [
   "prot": 12.0,
   "gluc": 37.5,
   "lip": 25.0,
+  "allergenes": [
+   "fruits-a-coque",
+   "moutarde"
+  ],
   "niveau": "etiquette",
   "marque": "Mix buffet",
   "code": "3700009274941"
@@ -79938,6 +80803,10 @@ export const PRODUITS = [
   "prot": 11.8,
   "gluc": 37.5,
   "lip": 25.0,
+  "allergenes": [
+   "gluten",
+   "moutarde"
+  ],
   "niveau": "fabricant",
   "marque": "Carrefour, Carrefour Veggie",
   "code": "3560071092429"
@@ -79952,6 +80821,10 @@ export const PRODUITS = [
   "prot": 11.8,
   "gluc": 37.0,
   "lip": 25.0,
+  "allergenes": [
+   "gluten",
+   "moutarde"
+  ],
   "niveau": "etiquette",
   "marque": "Chef-Select",
   "code": "40882857"
@@ -79966,6 +80839,9 @@ export const PRODUITS = [
   "prot": 30.8,
   "gluc": 205.2,
   "lip": 24.3,
+  "allergenes": [
+   "gluten"
+  ],
   "niveau": "etiquette",
   "marque": "Poco loco",
   "code": "5412514934040"
@@ -79980,6 +80856,11 @@ export const PRODUITS = [
   "prot": 13.7,
   "gluc": 55.1,
   "lip": 24.7,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde"
+  ],
   "niveau": "etiquette",
   "marque": "Sodebo",
   "code": "3242273012251"
@@ -79994,6 +80875,10 @@ export const PRODUITS = [
   "prot": 11.2,
   "gluc": 39.2,
   "lip": 23.8,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ],
   "niveau": "fabricant",
   "marque": "Fleury Michon",
   "code": "3302749671020"
@@ -80008,6 +80893,9 @@ export const PRODUITS = [
   "prot": 3.6,
   "gluc": 20.1,
   "lip": 3.3,
+  "allergenes": [
+   "moutarde"
+  ],
   "niveau": "etiquette",
   "marque": "Mix Buffet",
   "code": "3700009260739"
@@ -80064,6 +80952,9 @@ export const PRODUITS = [
   "prot": 29.6,
   "gluc": 199.8,
   "lip": 25.9,
+  "allergenes": [
+   "gluten"
+  ],
   "niveau": "etiquette",
   "marque": "Gruma Netherlands B.V.",
   "code": "8710637105352"
@@ -80078,6 +80969,9 @@ export const PRODUITS = [
   "prot": 19.2,
   "gluc": 129.6,
   "lip": 16.8,
+  "allergenes": [
+   "gluten"
+  ],
   "niveau": "etiquette",
   "marque": "Mission",
   "code": "8437000906742"
@@ -80092,6 +80986,12 @@ export const PRODUITS = [
   "prot": 20.1,
   "gluc": 2.1,
   "lip": 78.0,
+  "allergenes": [
+   "lait",
+   "moutarde",
+   "oeuf",
+   "soja"
+  ],
   "niveau": "etiquette",
   "marque": "Pierre-Martinet",
   "code": "3281780063202"
@@ -80106,6 +81006,12 @@ export const PRODUITS = [
   "prot": 15.2,
   "gluc": 64.6,
   "lip": 30.4,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
   "niveau": "etiquette",
   "marque": "Select&Go",
   "code": "4335619017160"
@@ -80120,6 +81026,9 @@ export const PRODUITS = [
   "prot": 27.6,
   "gluc": 180.0,
   "lip": 27.6,
+  "allergenes": [
+   "gluten"
+  ],
   "niveau": "etiquette",
   "marque": "Deli Sun",
   "code": "8437011503077"
@@ -80134,6 +81043,12 @@ export const PRODUITS = [
   "prot": 13.7,
   "gluc": 66.6,
   "lip": 25.2,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
   "niveau": "etiquette",
   "marque": "Daunat",
   "code": "3367651009835"
@@ -80148,6 +81063,13 @@ export const PRODUITS = [
   "prot": 11.0,
   "gluc": 51.5,
   "lip": 21.2,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "poisson"
+  ],
   "niveau": "etiquette",
   "marque": "Marque-Repere, Côté Snack",
   "code": "3564700656020"
@@ -80190,6 +81112,11 @@ export const PRODUITS = [
   "prot": 9.4,
   "gluc": 52.8,
   "lip": 15.6,
+  "allergenes": [
+   "gluten",
+   "moutarde",
+   "sesame"
+  ],
   "niveau": "fabricant",
   "marque": "Monoprix",
   "code": "3350033720787"
@@ -80218,6 +81145,13 @@ export const PRODUITS = [
   "prot": 12.6,
   "gluc": 51.0,
   "lip": 36.0,
+  "allergenes": [
+   "crustaces",
+   "gluten",
+   "moutarde",
+   "oeuf",
+   "poisson"
+  ],
   "niveau": "fabricant",
   "marque": "Auchan",
   "code": "3596710447145"
@@ -80232,6 +81166,10 @@ export const PRODUITS = [
   "prot": 8.8,
   "gluc": 49.5,
   "lip": 21.4,
+  "allergenes": [
+   "fruits-a-coque",
+   "moutarde"
+  ],
   "niveau": "fabricant",
   "marque": "Monoprix",
   "code": "3350033477698"
@@ -80274,6 +81212,9 @@ export const PRODUITS = [
   "prot": 5.0,
   "gluc": 32.0,
   "lip": 11.6,
+  "allergenes": [
+   "moutarde"
+  ],
   "niveau": "etiquette",
   "marque": "Mix buffet",
   "code": "3700009271032"
@@ -80288,6 +81229,10 @@ export const PRODUITS = [
   "prot": 6.0,
   "gluc": 22.5,
   "lip": 24.0,
+  "allergenes": [
+   "moutarde",
+   "oeuf"
+  ],
   "niveau": "etiquette",
   "marque": "Monoprix",
   "code": "3350030181123"
@@ -80330,6 +81275,11 @@ export const PRODUITS = [
   "prot": 3.6,
   "gluc": 5.1,
   "lip": 25.2,
+  "allergenes": [
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
   "niveau": "etiquette",
   "marque": "Belle France",
   "code": "3258561470023"
@@ -80344,6 +81294,11 @@ export const PRODUITS = [
   "prot": 2.4,
   "gluc": 9.0,
   "lip": 15.0,
+  "allergenes": [
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
   "niveau": "fabricant",
   "marque": "Auchan",
   "code": "3596710484232"
@@ -80372,6 +81327,11 @@ export const PRODUITS = [
   "prot": 2.8,
   "gluc": 11.0,
   "lip": 21.0,
+  "allergenes": [
+   "celeri",
+   "moutarde",
+   "oeuf"
+  ],
   "niveau": "etiquette",
   "marque": "Pierre-Martinet",
   "code": "3281780096040"
@@ -80386,6 +81346,10 @@ export const PRODUITS = [
   "prot": 2.4,
   "gluc": 16.5,
   "lip": 25.5,
+  "allergenes": [
+   "moutarde",
+   "oeuf"
+  ],
   "niveau": "fabricant",
   "marque": "Marque-Repere, Menu Fraîcheur",
   "code": "3564700429167"
@@ -80400,6 +81364,9 @@ export const PRODUITS = [
   "prot": 1.4,
   "gluc": 11.2,
   "lip": 17.6,
+  "allergenes": [
+   "moutarde"
+  ],
   "niveau": "etiquette",
   "marque": "Carte nature",
   "code": "3760018883077"

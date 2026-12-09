@@ -1,0 +1,1544 @@
+{
+ "source": "Open Food Facts, liste d'ingrédients du paquet recopiée par la base",
+ "lecture": "publié seulement quand les allergènes enregistrés par la base et ceux qu'on retrouve dans le texte de la liste d'ingrédients disent la même chose. Les traces éventuelles ne sont pas reprises. La liste imprimée sur le paquet reste la référence.",
+ "produits": {
+  "3367651001884": {
+   "nom": "Sandwich Les Minis jambon emmental",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "moutarde",
+    "oeuf"
+   ]
+  },
+  "3367651001891": {
+   "nom": "Les minis maxi moelleux poulet emmental",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "moutarde",
+    "oeuf"
+   ]
+  },
+  "8437011503077": {
+   "nom": "6 Wraps de farine de blé entier",
+   "allergenes": [
+    "gluten"
+   ]
+  },
+  "13676513": {
+   "nom": "Sandwich jambon cheddar",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "moutarde",
+    "oeuf"
+   ]
+  },
+  "3367651008524": {
+   "nom": "Chèvre tartare de legume",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "moutarde",
+    "oeuf"
+   ]
+  },
+  "3560070953325": {
+   "nom": "CLASSIC' Thon Crudités",
+   "allergenes": [
+    "gluten",
+    "moutarde",
+    "oeuf",
+    "poisson"
+   ]
+  },
+  "3250392764715": {
+   "nom": "Sandwich club Duo - Poulet rôti Mayonnaise légère x2 - Pain complet - 145g",
+   "allergenes": [
+    "gluten",
+    "moutarde",
+    "oeuf"
+   ]
+  },
+  "3350033130289": {
+   "nom": "Wrap Saumon Fumé Concombre",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "moutarde",
+    "poisson"
+   ]
+  },
+  "4056489040484": {
+   "nom": "Club sandwich poulet crudités",
+   "allergenes": [
+    "gluten",
+    "moutarde",
+    "oeuf"
+   ]
+  },
+  "20296827": {
+   "nom": "Sandwich maxi jambon emmental salade x2",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "moutarde",
+    "oeuf"
+   ]
+  },
+  "3367651002959": {
+   "nom": "Be wrappy poulet rôti, tomates marinées, sauce pesto",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "moutarde",
+    "oeuf",
+    "sulfites"
+   ]
+  },
+  "3367651001846": {
+   "nom": "XXL Jambon Beurre salade",
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "3250392764777": {
+   "nom": "Le classique Jambon Emmental",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "moutarde",
+    "oeuf"
+   ]
+  },
+  "3350033093188": {
+   "nom": "Thon crudités pain de mie au blé maltais",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "moutarde",
+    "oeuf",
+    "poisson"
+   ]
+  },
+  "3367651008494": {
+   "nom": "Sandwich au poulet rôti",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf"
+   ]
+  },
+  "7613035512979": {
+   "nom": "Tendre Croc' Campagne",
+   "allergenes": [
+    "celeri",
+    "gluten",
+    "lait",
+    "oeuf"
+   ]
+  },
+  "3367651002874": {
+   "nom": "Sandwich Le Moelleux Jambon Oeuf Crudités mayonnaise",
+   "allergenes": [
+    "gluten",
+    "moutarde",
+    "oeuf"
+   ]
+  },
+  "3350033181977": {
+   "nom": "Wrap Poulet Caesar",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "moutarde",
+    "oeuf",
+    "sulfites"
+   ]
+  },
+  "20296711": {
+   "nom": "Sandwich maxi thon œuf salade x2",
+   "allergenes": [
+    "gluten",
+    "moutarde",
+    "oeuf",
+    "poisson"
+   ]
+  },
+  "3596710425518": {
+   "nom": "Panini à garnir",
+   "allergenes": [
+    "gluten"
+   ]
+  },
+  "5400112727034": {
+   "nom": "Sandwiches bio delhaize",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf",
+    "soja"
+   ]
+  },
+  "3367651006599": {
+   "nom": "BURGER Le Bacon Boeuf cheddar",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "moutarde",
+    "oeuf"
+   ]
+  },
+  "3700009260418": {
+   "nom": "Wrap Jambon Speck,",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "moutarde",
+    "oeuf"
+   ]
+  },
+  "3256227755484": {
+   "nom": "Sandwich maxi veggie légumes grillés mozzarella 210g",
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "3367651004205": {
+   "nom": "Sandwich Jambon fumé Cantal AOP",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "moutarde",
+    "oeuf"
+   ]
+  },
+  "3350033312241": {
+   "nom": "Le Club - Bœuf Séché Cheddar Pousses d'Epinards",
+   "allergenes": [
+    "celeri",
+    "gluten",
+    "lait",
+    "moutarde"
+   ]
+  },
+  "3323790132568": {
+   "nom": "Le Petit Zinc Jambon Emmental Gratiné",
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "3270160891054": {
+   "nom": "20 mini-croque poulet, tomate, moutarde à l'ancienne",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "moutarde"
+   ]
+  },
+  "3350030177447": {
+   "nom": "Jambon emmental sur pain de mie complet",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "moutarde",
+    "oeuf"
+   ]
+  },
+  "8480017055255": {
+   "nom": "Club Jambon Beurre",
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "3350033093119": {
+   "nom": "Le Sandwich Baguette Thon Basilic",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "moutarde",
+    "oeuf",
+    "poisson",
+    "sesame"
+   ]
+  },
+  "3350033093133": {
+   "nom": "La Baguette Jambon Cruditéo",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "moutarde",
+    "oeuf"
+   ]
+  },
+  "3367651003697": {
+   "nom": "XXL 3 thon crudités + 1 gratuit",
+   "allergenes": [
+    "gluten",
+    "moutarde",
+    "oeuf",
+    "poisson"
+   ]
+  },
+  "3564700994092": {
+   "nom": "Sandwich baguette de campagne poulet tomate salade",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "moutarde",
+    "oeuf"
+   ]
+  },
+  "3250392764623": {
+   "nom": "Sandwich Pain Suédois - Jambon Cheddar - 135g",
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "3367651008128": {
+   "nom": "Maxi moelleux surimi",
+   "allergenes": [
+    "crustaces",
+    "gluten",
+    "lait",
+    "moutarde",
+    "oeuf",
+    "poisson"
+   ]
+  },
+  "3367651007282": {
+   "nom": "Be wrappy chèvre tomates marinées",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf"
+   ]
+  },
+  "3770008962002": {
+   "nom": "GEANT BURGER",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "sesame"
+   ]
+  },
+  "5400112269503": {
+   "nom": "Butternut Burger Extra à l'emmental et fourré au persil",
+   "allergenes": [
+    "fruits-a-coque",
+    "lait",
+    "moutarde",
+    "oeuf",
+    "soja"
+   ]
+  },
+  "3564700511541": {
+   "nom": "Pain Polaire Poulet à l'indienne",
+   "allergenes": [
+    "gluten",
+    "moutarde",
+    "oeuf"
+   ]
+  },
+  "3367651006339": {
+   "nom": "Pain bagnat poulet oeuf",
+   "allergenes": [
+    "gluten",
+    "moutarde",
+    "oeuf",
+    "sulfites"
+   ]
+  },
+  "3350033021143": {
+   "nom": "Sandwich au jambon cuit supérieur et au beurre",
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "3350030148249": {
+   "nom": "Sandwich poulet roti crudité et bacon - pain polaire",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "moutarde",
+    "oeuf"
+   ]
+  },
+  "3350033199552": {
+   "nom": "Jambon cheddar et roquette",
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "8032484861770": {
+   "nom": "Piada - Jambon Cuit & Fromages",
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "3367651006322": {
+   "nom": "Le 360 Jambon Cheddar Sauce Burger",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "moutarde",
+    "oeuf"
+   ]
+  },
+  "3596710413720": {
+   "nom": "Pain de mie completPoulet rôtiMayonnaise",
+   "allergenes": [
+    "gluten",
+    "moutarde",
+    "oeuf"
+   ]
+  },
+  "3367651003550": {
+   "nom": "XXL poulet emmental",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "moutarde",
+    "oeuf"
+   ]
+  },
+  "3256227106040": {
+   "nom": "Sandwich jambon crudité paim mie complet",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "moutarde",
+    "oeuf"
+   ]
+  },
+  "7613035495937": {
+   "nom": "Tendre Croc' Bistrot à la béchamel Jambon Fromage à gratiner",
+   "allergenes": [
+    "celeri",
+    "gluten",
+    "lait",
+    "oeuf"
+   ]
+  },
+  "3350033020894": {
+   "nom": "Giga jambon emmental crudités sur pain de mie complet",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "moutarde",
+    "oeuf"
+   ]
+  },
+  "3700009273593": {
+   "nom": "Mini Cheeseburgers",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf",
+    "sesame",
+    "soja"
+   ]
+  },
+  "3256227106064": {
+   "nom": "Cheese burger pur boeuf et emmental",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "moutarde",
+    "oeuf"
+   ]
+  },
+  "00012317": {
+   "nom": "Club Turkey Bacon",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "moutarde",
+    "oeuf",
+    "sulfites"
+   ]
+  },
+  "3367651002942": {
+   "nom": "XXL Rosette de Lyon beurre cornichons",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "sulfites"
+   ]
+  },
+  "3564700656020": {
+   "nom": "Chèvre légumes du soleil",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "moutarde",
+    "oeuf",
+    "poisson"
+   ]
+  },
+  "3248830885177": {
+   "nom": "Burger Savoyard - Bœuf charolais Raclette",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "moutarde",
+    "oeuf"
+   ]
+  },
+  "5400101252455": {
+   "nom": "Carrefour The Market Porc Cordon Bleu Haché",
+   "allergenes": [
+    "celeri",
+    "gluten",
+    "lait",
+    "moutarde",
+    "oeuf",
+    "soja"
+   ]
+  },
+  "3350033129894": {
+   "nom": "Trio de wraps",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "moutarde",
+    "oeuf",
+    "poisson"
+   ]
+  },
+  "3350033093195": {
+   "nom": "Poulet Crudités",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "moutarde",
+    "oeuf"
+   ]
+  },
+  "5400101055773": {
+   "nom": "Sandwich Poulet Curry & Poivrons",
+   "allergenes": [
+    "celeri",
+    "gluten",
+    "moutarde",
+    "oeuf"
+   ]
+  },
+  "3564700707906": {
+   "nom": "Croque monsieur maxi",
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "3596710452538": {
+   "nom": "Jambon beurre",
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "3700656402346": {
+   "nom": "Panciotti Speck et Fromage",
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "3700656402322": {
+   "nom": "Panciotti jambon cuit et fromage",
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "3450350032324": {
+   "nom": "16 canapés traiteur",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "moutarde",
+    "oeuf",
+    "poisson"
+   ]
+  },
+  "8480017020352": {
+   "nom": "Club rosette cornichons",
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "5099556007538": {
+   "nom": "Quarter Pounder",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "moutarde",
+    "oeuf",
+    "sesame",
+    "soja"
+   ]
+  },
+  "8480017130204": {
+   "nom": "Sandwich au pain polaire duo de saumon",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "moutarde",
+    "oeuf",
+    "poisson"
+   ]
+  },
+  "7613035513037": {
+   "nom": "Tendre Croc' L'Original Jambon Fromage",
+   "allergenes": [
+    "celeri",
+    "gluten",
+    "lait",
+    "oeuf"
+   ]
+  },
+  "3350033181991": {
+   "nom": "Giga jambon cheddar sur pain polaire",
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "3350033162433": {
+   "nom": "Le Poulet Chorizo",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "moutarde",
+    "oeuf",
+    "soja",
+    "sulfites"
+   ]
+  },
+  "3283040625793": {
+   "nom": "Chicken Bagel",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "moutarde",
+    "oeuf",
+    "sesame"
+   ]
+  },
+  "3330131400255": {
+   "nom": "Toast chèvre Lardons",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf"
+   ]
+  },
+  "3350033093126": {
+   "nom": "Sandwich Baguette Poulet Crudités",
+   "allergenes": [
+    "gluten",
+    "moutarde",
+    "oeuf",
+    "sesame"
+   ]
+  },
+  "7613035353237": {
+   "nom": "Tendre Croque 3 Fromages",
+   "allergenes": [
+    "celeri",
+    "gluten",
+    "lait",
+    "oeuf"
+   ]
+  },
+  "7613035512894": {
+   "nom": "tendre croc",
+   "allergenes": [
+    "celeri",
+    "gluten",
+    "lait",
+    "oeuf"
+   ]
+  },
+  "3367651004144": {
+   "nom": "Pavé Le Montagnard - Jambon, Raclette, Pain aux Graines",
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "3436590082145": {
+   "nom": "Samouraï Burger",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "moutarde",
+    "oeuf",
+    "sesame",
+    "soja",
+    "sulfites"
+   ]
+  },
+  "3436590082015": {
+   "nom": "Cheese Burger Halal",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "moutarde",
+    "oeuf",
+    "sesame",
+    "soja",
+    "sulfites"
+   ]
+  },
+  "00099332": {
+   "nom": "Wrap Poulet à la Jamaïcaine",
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "3560070556496": {
+   "nom": "Croque Monsieur Jambon Fomage",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf"
+   ]
+  },
+  "3596710421350": {
+   "nom": "CROQUE BISTROT BÉCHAMEL GRATINÉ À L'EMMENTAL et JAMBON SUPÉRIEUR",
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "3700365097000": {
+   "nom": "CIABATTA JAMBON EMMENTAL BEURRE DOUX",
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "3154230800545": {
+   "nom": "Original Grilled Cheese And Ham Sandwich",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf"
+   ]
+  },
+  "3505340020109": {
+   "nom": "Sandwich Pavé Gourmand - rosette cornichons",
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "3350033093157": {
+   "nom": "Poulet Caesar - Pain de mie au blé malté",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "moutarde",
+    "oeuf",
+    "poisson"
+   ]
+  },
+  "3367651004007": {
+   "nom": "Le Moelleux Thon Crudités",
+   "allergenes": [
+    "gluten",
+    "moutarde",
+    "oeuf",
+    "poisson"
+   ]
+  },
+  "3367651007008": {
+   "nom": "Sandwich au pain spécial garni de mayonnaise, de thon listao au naturel, et d’œuf",
+   "allergenes": [
+    "gluten",
+    "moutarde",
+    "oeuf",
+    "poisson"
+   ]
+  },
+  "3367651004236": {
+   "nom": "Les Petits Gourmands Jambon Comté A.O.P.",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "moutarde",
+    "oeuf"
+   ]
+  },
+  "3564700347737": {
+   "nom": "Sandwich maxi poulet rôti crudités",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "moutarde",
+    "oeuf",
+    "sulfites"
+   ]
+  },
+  "3512690003171": {
+   "nom": "Croq'mie - Délice de dinde & fromage",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "soja"
+   ]
+  },
+  "3599740009765": {
+   "nom": "Wrap Poulet Bacon",
+   "allergenes": [
+    "celeri",
+    "gluten",
+    "lait"
+   ]
+  },
+  "3250392765644": {
+   "nom": "Sandwich club Duo - Jambon Emmental Mayo x2 - Pain complet - 145g",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "moutarde",
+    "oeuf"
+   ]
+  },
+  "3350030194857": {
+   "nom": "Jambon fumé oeuf salade",
+   "allergenes": [
+    "gluten",
+    "moutarde",
+    "oeuf"
+   ]
+  },
+  "3222477295490": {
+   "nom": "Wrap graines de lin, crudités, sauce au basilic et fromage de chèvre",
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "3760298510595": {
+   "nom": "Mini Bacon Burger x6",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf",
+    "sesame"
+   ]
+  },
+  "3700365095709": {
+   "nom": "Salut mon loup",
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "3283040057525": {
+   "nom": "Wrap Chicken Rösti Lardons",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "moutarde",
+    "oeuf"
+   ]
+  },
+  "3350033181953": {
+   "nom": "Wrap jambon tzatziki",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "moutarde",
+    "oeuf"
+   ]
+  },
+  "3350033247819": {
+   "nom": "Sandwich au filet de poulet crudités et parmesan",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "moutarde",
+    "oeuf"
+   ]
+  },
+  "3350033515581": {
+   "nom": "Le Wrap - Chèvre Noix",
+   "allergenes": [
+    "fruits-a-coque",
+    "gluten",
+    "lait",
+    "oeuf"
+   ]
+  },
+  "3700365092791": {
+   "nom": "Croque monsieur",
+   "allergenes": [
+    "celeri",
+    "gluten",
+    "lait",
+    "moutarde",
+    "sesame",
+    "soja"
+   ]
+  },
+  "3250392653910": {
+   "nom": "CROQUE MONSIEUR JAMBON FROMAGE passage 200g",
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "7613269251095": {
+   "nom": "Thon Triangel Sandwich",
+   "allergenes": [
+    "gluten",
+    "moutarde",
+    "oeuf",
+    "poisson",
+    "soja"
+   ]
+  },
+  "3564706530102": {
+   "nom": "Sandwich Club Gourmet jambon cheddar",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "moutarde",
+    "oeuf"
+   ]
+  },
+  "5400101039643": {
+   "nom": "Carrefour The Market Porc Steak Hache Ardennais",
+   "allergenes": [
+    "celeri",
+    "gluten",
+    "lait",
+    "moutarde",
+    "oeuf",
+    "soja"
+   ]
+  },
+  "3367651008036": {
+   "nom": "Le moelleux bacon oeuf mayonnaise",
+   "allergenes": [
+    "gluten",
+    "moutarde",
+    "oeuf",
+    "sulfites"
+   ]
+  },
+  "5400101034976": {
+   "nom": "CAR Wraps saumon fumé 2PC",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "moutarde",
+    "poisson"
+   ]
+  },
+  "3281780887891": {
+   "nom": "Salade de lentilles et son Emincé d'Oignons",
+   "allergenes": []
+  },
+  "3270190207474": {
+   "nom": "Piémontaise au jambon",
+   "allergenes": [
+    "moutarde",
+    "oeuf",
+    "sulfites"
+   ]
+  },
+  "20183165": {
+   "nom": "Salade Catalane au thon",
+   "allergenes": [
+    "gluten",
+    "poisson"
+   ]
+  },
+  "3564700429167": {
+   "nom": "Coleslaw",
+   "allergenes": [
+    "moutarde",
+    "oeuf"
+   ]
+  },
+  "3596710024100": {
+   "nom": "Salade de thon Mexicaine",
+   "allergenes": [
+    "poisson",
+    "sulfites"
+   ]
+  },
+  "3596710484232": {
+   "nom": "Concombre",
+   "allergenes": [
+    "lait",
+    "moutarde",
+    "oeuf"
+   ]
+  },
+  "3281780096040": {
+   "nom": "Salade",
+   "allergenes": [
+    "celeri",
+    "moutarde",
+    "oeuf"
+   ]
+  },
+  "3256222240473": {
+   "nom": "Salade Nicoise au thon et pommes de terre",
+   "allergenes": [
+    "poisson"
+   ]
+  },
+  "3165950222272": {
+   "nom": "Salade legumes et thon",
+   "allergenes": [
+    "poisson"
+   ]
+  },
+  "3560071092429": {
+   "nom": "BOULGOUR Légumes, lentilles",
+   "allergenes": [
+    "gluten",
+    "moutarde"
+   ]
+  },
+  "40882857": {
+   "nom": "Salade veggie",
+   "allergenes": [
+    "gluten",
+    "moutarde"
+   ]
+  },
+  "3560070704026": {
+   "nom": "Salade NIÇOISE DE THON",
+   "allergenes": [
+    "poisson"
+   ]
+  },
+  "4056489195214": {
+   "nom": "Salade pates surimi",
+   "allergenes": [
+    "crustaces",
+    "gluten",
+    "lait",
+    "moutarde",
+    "oeuf",
+    "poisson"
+   ]
+  },
+  "3414120001194": {
+   "nom": "Salade Végetarienne",
+   "allergenes": [
+    "gluten"
+   ]
+  },
+  "3560071008208": {
+   "nom": "Salade de thon",
+   "allergenes": [
+    "gluten",
+    "poisson"
+   ]
+  },
+  "3256227549656": {
+   "nom": "Salade bowl chèvre - 310gr cuit de fromage de chèvre de fruits sec etd'une coupelle de sauce au miel 310g",
+   "allergenes": [
+    "fruits-a-coque",
+    "gluten",
+    "lait",
+    "moutarde",
+    "oeuf",
+    "soja"
+   ]
+  },
+  "3350033477650": {
+   "nom": "Salade Caesar",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "moutarde",
+    "oeuf",
+    "poisson"
+   ]
+  },
+  "3263853238519": {
+   "nom": "Leader snack",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "moutarde",
+    "oeuf",
+    "sulfites"
+   ]
+  },
+  "3350030181123": {
+   "nom": "Coleslaw Chou Carotte",
+   "allergenes": [
+    "moutarde",
+    "oeuf"
+   ]
+  },
+  "3700009260739": {
+   "nom": "Betteraves rouges",
+   "allergenes": [
+    "moutarde"
+   ]
+  },
+  "7610848981374": {
+   "nom": "Salade de pâtes au poulet et au pesto",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf"
+   ]
+  },
+  "3259011178919": {
+   "nom": "Salade de lentilles, épeautre & tofu fumé",
+   "allergenes": [
+    "gluten",
+    "moutarde",
+    "soja"
+   ]
+  },
+  "3660088162600": {
+   "nom": "DÉLICES D'ORIENT",
+   "allergenes": [
+    "poisson",
+    "sulfites"
+   ]
+  },
+  "3596710066070": {
+   "nom": "Salade de thon au blé",
+   "allergenes": [
+    "gluten",
+    "poisson"
+   ]
+  },
+  "5019503016604": {
+   "nom": "Quorn Mini Savoury Eggs",
+   "allergenes": [
+    "gluten",
+    "oeuf"
+   ]
+  },
+  "00896023": {
+   "nom": "Pâtes épinards et pignons de pin",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf"
+   ]
+  },
+  "3700009274941": {
+   "nom": "Salade de pois chiche",
+   "allergenes": [
+    "fruits-a-coque",
+    "moutarde"
+   ]
+  },
+  "3596710089482": {
+   "nom": "Salade de thon catalane",
+   "allergenes": [
+    "gluten",
+    "moutarde",
+    "oeuf",
+    "poisson",
+    "sulfites"
+   ]
+  },
+  "3165950217254": {
+   "nom": "Saladière Niçoise",
+   "allergenes": [
+    "poisson"
+   ]
+  },
+  "3760018883077": {
+   "nom": "Chou carotte aux raisins secs",
+   "allergenes": [
+    "moutarde"
+   ]
+  },
+  "3256226386801": {
+   "nom": "Salade radiatori aux 3 fromages",
+   "allergenes": [
+    "fruits-a-coque",
+    "gluten",
+    "lait",
+    "sulfites"
+   ]
+  },
+  "3281780895148": {
+   "nom": "Salade de betteraves aux oignons émincés",
+   "allergenes": []
+  },
+  "3302749671020": {
+   "nom": "SALAD JAR - La Californienne - Boulgour quinoa, graines de courge, pois chiches, légumes, sauce blanche",
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "3281780063202": {
+   "nom": "Mon cervelas façon rémoulade",
+   "allergenes": [
+    "lait",
+    "moutarde",
+    "oeuf",
+    "soja"
+   ]
+  },
+  "3560070325979": {
+   "nom": "Thon sauce façon mayo",
+   "allergenes": [
+    "moutarde",
+    "oeuf",
+    "poisson"
+   ]
+  },
+  "3263851284365": {
+   "nom": "Salade mexicaine aux légumes et au Thon",
+   "allergenes": [
+    "poisson",
+    "sulfites"
+   ]
+  },
+  "3350033477698": {
+   "nom": "La salade bio Quinoa Fruits secs",
+   "allergenes": [
+    "fruits-a-coque",
+    "moutarde"
+   ]
+  },
+  "3596710447145": {
+   "nom": "Marco polo",
+   "allergenes": [
+    "crustaces",
+    "gluten",
+    "moutarde",
+    "oeuf",
+    "poisson"
+   ]
+  },
+  "3258561470023": {
+   "nom": "Concombres sauce fromage blanc",
+   "allergenes": [
+    "lait",
+    "moutarde",
+    "oeuf"
+   ]
+  },
+  "3700009271872": {
+   "nom": "Coffret Thon Avocat",
+   "allergenes": [
+    "fruits-a-coque",
+    "gluten",
+    "lait",
+    "moutarde",
+    "oeuf",
+    "poisson",
+    "soja"
+   ]
+  },
+  "3302749665029": {
+   "nom": "SALAD JAR - La Parisienne - Jambon, farfalles, emmental, oeufs, carottes râpées, sauce vinaigrette",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "moutarde",
+    "oeuf"
+   ]
+  },
+  "2000000116580": {
+   "nom": "SALADE CAESAR PARMIGIANO VEGGIE",
+   "allergenes": [
+    "lait"
+   ]
+  },
+  "3700009271032": {
+   "nom": "Quinoa rouge, tomates, poivrons, cranberries",
+   "allergenes": [
+    "moutarde"
+   ]
+  },
+  "5400112216309": {
+   "nom": "Salade De Thon",
+   "allergenes": [
+    "moutarde",
+    "oeuf",
+    "poisson"
+   ]
+  },
+  "3165950216349": {
+   "nom": "Les Saladières - Salade au thon, céréales et légumes",
+   "allergenes": [
+    "gluten",
+    "poisson"
+   ]
+  },
+  "3505700002011": {
+   "nom": "1-2-3 Salade Chèvre Lardons sauce Bulgare",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "moutarde",
+    "oeuf"
+   ]
+  },
+  "4056489983507": {
+   "nom": "High Protein Wraps",
+   "allergenes": [
+    "gluten"
+   ]
+  },
+  "8710637105352": {
+   "nom": "Wraps",
+   "allergenes": [
+    "gluten"
+   ]
+  },
+  "3256220666510": {
+   "nom": "Wraps de blé souples x6 370g",
+   "allergenes": [
+    "gluten"
+   ]
+  },
+  "3256229991002": {
+   "nom": "Wraps multigrains - X6 370g",
+   "allergenes": [
+    "gluten"
+   ]
+  },
+  "3367651009835": {
+   "nom": "Chessy chèvre pané oignons frits",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "moutarde",
+    "oeuf"
+   ]
+  },
+  "3242273012053": {
+   "nom": "Wraper's poulet bacon fumé cheddar",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "moutarde",
+    "oeuf"
+   ]
+  },
+  "8410076475268": {
+   "nom": "Wrap blé nature",
+   "allergenes": [
+    "gluten"
+   ]
+  },
+  "20119676": {
+   "nom": "Tortillas à base de farine de blé",
+   "allergenes": [
+    "gluten"
+   ]
+  },
+  "3175681305861": {
+   "nom": "Wrap protéiné",
+   "allergenes": [
+    "gluten"
+   ]
+  },
+  "3560070711871": {
+   "nom": "WRAP Poulet rôti Crudités",
+   "allergenes": [
+    "gluten",
+    "moutarde",
+    "oeuf"
+   ]
+  },
+  "8713576000610": {
+   "nom": "Whole Wheat & Oat Flour Wraps",
+   "allergenes": [
+    "gluten"
+   ]
+  },
+  "5412514934040": {
+   "nom": "Poco Loco Wraps Original",
+   "allergenes": [
+    "gluten"
+   ]
+  },
+  "26031330": {
+   "nom": "Wrap nature",
+   "allergenes": [
+    "gluten"
+   ]
+  },
+  "3242273012251": {
+   "nom": "Wraper's poulet pané cheddar oignons",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "moutarde"
+   ]
+  },
+  "20637842": {
+   "nom": "Wrap poulet rôti",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "moutarde",
+    "oeuf"
+   ]
+  },
+  "3700009282274": {
+   "nom": "Wrap Trip Poulet Avocat",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "moutarde",
+    "oeuf"
+   ]
+  },
+  "3175681287242": {
+   "nom": "Wraps proteinés",
+   "allergenes": [
+    "gluten"
+   ]
+  },
+  "4335619017160": {
+   "nom": "Wraps fromage de chèvre pané carottes et tomates",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "moutarde",
+    "oeuf"
+   ]
+  },
+  "20534004": {
+   "nom": "Wrap poulet rôti sauce Caesar",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "moutarde",
+    "oeuf",
+    "poisson"
+   ]
+  },
+  "3700009280508": {
+   "nom": "Wrap Trip Poulet Pané",
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "2006050041145": {
+   "nom": "Wrap chèvre figue",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "moutarde"
+   ]
+  },
+  "3350033720787": {
+   "nom": "Wrap houmous à la patate douce",
+   "allergenes": [
+    "gluten",
+    "moutarde",
+    "sesame"
+   ]
+  },
+  "3367651002973": {
+   "nom": "Wrappy bacon grillé œufs tomates marinées sauce yaourt",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "moutarde",
+    "oeuf"
+   ]
+  },
+  "8437000906742": {
+   "nom": "Tortilla Wraps Original",
+   "allergenes": [
+    "gluten"
+   ]
+  },
+  "3560070711901": {
+   "nom": "Wrap Jambon Chèvre",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf"
+   ]
+  },
+  "3700009282281": {
+   "nom": "Wrap trip saumon fumé",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "moutarde",
+    "oeuf",
+    "poisson"
+   ]
+  },
+  "3250391885244": {
+   "nom": "Wrap Poulet Caesar - 190g",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "moutarde",
+    "oeuf"
+   ]
+  },
+  "3367651004014": {
+   "nom": "Duo de saumon, sauce fromage blanc",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "moutarde",
+    "oeuf",
+    "poisson"
+   ]
+  },
+  "3700009280492": {
+   "nom": "Wrap Trip Kebab",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "moutarde",
+    "oeuf"
+   ]
+  },
+  "20637835": {
+   "nom": "Wraps jambon cheddar",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "moutarde",
+    "oeuf",
+    "sulfites"
+   ]
+  },
+  "3367651009842": {
+   "nom": "Le Façon kebab poulet pané",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "moutarde",
+    "oeuf"
+   ]
+  }
+ }
+}

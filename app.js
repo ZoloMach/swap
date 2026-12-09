@@ -1183,13 +1183,17 @@ function ouvrirFiche(p) {
 
     <h3>Allergènes</h3>
     ${al && al.length
-      ? `<div class="allerg-liste">${al.map((a) => `<span class="badge ${gouts.allerg.includes(a) ? 'badge-alerte' : ''}">${NOM_ALLERG[a] || a}</span>`).join('')}</div>`
+      ? `<div class="allerg-liste">${al.map((a) => `<span class="badge ${gouts.allerg.includes(a) ? 'badge-alerte' : ''}">${NOM_ALLERG[a] || a}</span>`).join('')}</div>
+          ${EN_RAYON(p) ? `<p class="note">Lus dans la liste d’ingrédients du paquet, recopiée
+            par une base ouverte. Deux lectures de cette liste ont dû dire la même chose pour
+            que Swap l’affiche. C’est quand même le paquet qui fait foi : retourne la barquette.</p>` : ''}`
       : al
         ? '<p class="note">Aucun des quatorze allergènes à déclaration obligatoire, d’après l’enseigne.</p>'
         : EN_RAYON(p)
         ? `<p class="note">Ils sont écrits sur le paquet, en gras dans la liste d’ingrédients :
-            c’est la loi. Swap ne les recopie pas d’une base ouverte, parce qu’un allergène
-            oublié à la saisie ferait dire à l’app « il n’y en a pas ». Retourne la barquette.</p>`
+            c’est la loi. Pour ce produit-là, la liste recopiée dans la base ouverte manque ou
+            ne concorde pas avec les allergènes qu’elle y a enregistrés, alors Swap n’affiche rien
+            plutôt qu’une liste à trous. Retourne la barquette.</p>`
         : `<p class="note">${echappe(e.nom || p.enseigne)} ne publie pas les allergènes de ce produit.
             Swap préfère te le dire que de te laisser croire qu’il n’y en a pas.</p>`}
 
