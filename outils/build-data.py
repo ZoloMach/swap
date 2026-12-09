@@ -127,11 +127,18 @@ SOURCES = {
                  u" portion. Une seule boutique à Paris, dans la gare de Lyon"),
     'pret': dict(
         enseigne='Pret A Manger', niveau='officiel',
-        document='Fiches produit pretamanger.fr, par portion et pour 100 g',
+        document='Fiches produit pretamanger.fr, par portion et pour 100 g ;'
+                 ' allergenes tires du << Guide des allergenes >> France du'
+                 ' 18 novembre 2026, publie sur le meme site',
         url='https://www.pretamanger.fr/fr-FR/', verifie_le=AUJ,
         controle="les deux colonnes de Pret (portion et 100 g) doivent donner le meme"
                  " poids par les calories, les proteines, les glucides et les lipides ;"
-                 " quand leurs kJ et leurs kcal se contredisent, les macros tranchent"),
+                 " quand leurs kJ et leurs kcal se contredisent, les macros tranchent."
+                 " Cote allergenes, le guide met une croix dans la case quand le"
+                 " produit contient l'allergene, et c'est tout ce qu'on publie ;"
+                 " chaque croix doit tomber dans une colonne de l'en-tete et dans"
+                 " une ligne du tableau, deux croix dans la meme case font ecarter"
+                 " le produit"),
     'quick': dict(
         enseigne='Quick', niveau='officiel',
         document='Declaration nutritionnelle des produits Quick (PDF du site),'
@@ -453,9 +460,16 @@ for r in jload('starbucks-boissons.json'):
            None, r['cat'])
 
 # ── Pret A Manger (rayon donne par la fiche, poids calcule donc non publie) ─
+# Les allergenes viennent du guide des allergenes, un PDF a part : une grille
+# de croix lue par parse_pret_allergenes.py. Les boissons chaudes n'y sont
+# publiees que par type de lait (demi-ecreme, soja, avoine...), alors que
+# notre carte n'a qu'un latte : on ne choisit pas a la place de Pret, ces
+# boissons restent sans allergenes.
+ALLERG_PRET = jload('pret-allergenes.json')['produits']
 for r in jload('pret.json'):
+    a = ALLERG_PRET.get(r['nom'])
     ajoute('pret', r['nom'], r['kcal'], r['prot'], r['gluc'], r['lip'],
-           None, r['cat'])
+           None, r['cat'], allergenes=(a or {}).get('allergenes'))
 
 # ── Quick (rayon donne par les intertitres de leur PDF) ───────────────────
 # Les allergenes viennent d'un second PDF, une grille de pastilles pleines

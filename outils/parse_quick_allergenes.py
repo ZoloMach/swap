@@ -57,13 +57,18 @@ def glyphes(reader, page):
     for ops, op in cs.operations:
         o = op.decode() if isinstance(op, bytes) else str(op)
         if o == 'BT':
-            tm = tlm = [1, 0, 0, 1, 0, 0]
+            # tm et tlm doivent rester deux listes distinctes : la fin
+            # d'un Tj avance tm, et si les deux noms designaient la meme
+            # liste, toute la ligne suivante partirait de travers.
+            tlm = [1, 0, 0, 1, 0, 0]
+            tm = list(tlm)
         elif o == 'Tf':
             police, taille = str(ops[0]), float(ops[1])
         elif o == 'TL':
             tl = float(ops[0])
         elif o == 'Tm':
-            tm = tlm = [float(x) for x in ops]
+            tlm = [float(x) for x in ops]
+            tm = list(tlm)
         elif o in ('Td', 'TD'):
             if o == 'TD':
                 tl = -float(ops[1])

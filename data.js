@@ -104,10 +104,10 @@ export const SOURCES = {
  "pret": {
   "enseigne": "Pret A Manger",
   "niveau": "officiel",
-  "document": "Fiches produit pretamanger.fr, par portion et pour 100 g",
+  "document": "Fiches produit pretamanger.fr, par portion et pour 100 g ; allergenes tires du << Guide des allergenes >> France du 18 novembre 2026, publie sur le meme site",
   "url": "https://www.pretamanger.fr/fr-FR/",
   "verifie_le": "2026-12-01",
-  "controle": "les deux colonnes de Pret (portion et 100 g) doivent donner le meme poids par les calories, les proteines, les glucides et les lipides ; quand leurs kJ et leurs kcal se contredisent, les macros tranchent"
+  "controle": "les deux colonnes de Pret (portion et 100 g) doivent donner le meme poids par les calories, les proteines, les glucides et les lipides ; quand leurs kJ et leurs kcal se contredisent, les macros tranchent. Cote allergenes, le guide met une croix dans la case quand le produit contient l'allergene, et c'est tout ce qu'on publie ; chaque croix doit tomber dans une colonne de l'en-tete et dans une ligne du tableau, deux croix dans la meme case font ecarter le produit"
  },
  "quick": {
   "enseigne": "Quick",
@@ -70705,7 +70705,11 @@ export const PRODUITS = [
   "kcal": 391.0,
   "prot": 31.8,
   "gluc": 7.9,
-  "lip": 25.5
+  "lip": 25.5,
+  "allergenes": [
+   "lait",
+   "oeuf"
+  ]
  },
  {
   "id": "pret-super-bowl-poulet-green-red",
@@ -70727,7 +70731,11 @@ export const PRODUITS = [
   "kcal": 441.0,
   "prot": 34.0,
   "gluc": 47.0,
-  "lip": 13.0
+  "lip": 13.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "pret-omelette-frittata-champignons-rotis-tomates-sech",
@@ -70738,7 +70746,11 @@ export const PRODUITS = [
   "kcal": 354.0,
   "prot": 27.1,
   "gluc": 8.0,
-  "lip": 23.5
+  "lip": 23.5,
+  "allergenes": [
+   "lait",
+   "oeuf"
+  ]
  },
  {
   "id": "pret-pad-thai-poulet",
@@ -70749,7 +70761,15 @@ export const PRODUITS = [
   "kcal": 291.0,
   "prot": 22.0,
   "gluc": 34.5,
-  "lip": 7.4
+  "lip": 7.4,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "poisson",
+   "soja",
+   "sulfites"
+  ]
  },
  {
   "id": "pret-petit-pot-lentilles-saumon-fume",
@@ -70760,7 +70780,13 @@ export const PRODUITS = [
   "kcal": 239.0,
   "prot": 18.0,
   "gluc": 8.5,
-  "lip": 14.0
+  "lip": 14.0,
+  "allergenes": [
+   "moutarde",
+   "oeuf",
+   "poisson",
+   "sulfites"
+  ]
  },
  {
   "id": "pret-latte-glace",
@@ -70782,7 +70808,11 @@ export const PRODUITS = [
   "kcal": 496.0,
   "prot": 34.5,
   "gluc": 44.9,
-  "lip": 18.8
+  "lip": 18.8,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "pret-sandwich-super-club",
@@ -70793,7 +70823,11 @@ export const PRODUITS = [
   "kcal": 420.0,
   "prot": 28.8,
   "gluc": 43.0,
-  "lip": 14.6
+  "lip": 14.6,
+  "allergenes": [
+   "gluten",
+   "oeuf"
+  ]
  },
  {
   "id": "pret-cappuccino",
@@ -70837,7 +70871,10 @@ export const PRODUITS = [
   "kcal": 398.0,
   "prot": 26.0,
   "gluc": 36.0,
-  "lip": 16.0
+  "lip": 16.0,
+  "allergenes": [
+   "celeri"
+  ]
  },
  {
   "id": "pret-poulet-tikka-masala-riz-basmati-sauvage",
@@ -70848,7 +70885,10 @@ export const PRODUITS = [
   "kcal": 575.0,
   "prot": 37.2,
   "gluc": 81.1,
-  "lip": 11.3
+  "lip": 11.3,
+  "allergenes": [
+   "lait"
+  ]
  },
  {
   "id": "pret-the-english-breakfast",
@@ -70881,7 +70921,13 @@ export const PRODUITS = [
   "kcal": 552.0,
   "prot": 35.0,
   "gluc": 40.0,
-  "lip": 27.0
+  "lip": 27.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ]
  },
  {
   "id": "pret-hot-wrap-poulet-piment-chipotle",
@@ -70892,7 +70938,11 @@ export const PRODUITS = [
   "kcal": 457.0,
   "prot": 28.4,
   "gluc": 48.4,
-  "lip": 15.9
+  "lip": 15.9,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "pret-petit-pot-fromage-blanc-0-creme-de-marron",
@@ -70903,7 +70953,10 @@ export const PRODUITS = [
   "kcal": 167.0,
   "prot": 10.2,
   "gluc": 30.3,
-  "lip": 0.3
+  "lip": 0.3,
+  "allergenes": [
+   "lait"
+  ]
  },
  {
   "id": "pret-bowl-filet-de-saumon-riz-noir-sauce-soja-et-ging",
@@ -70914,7 +70967,12 @@ export const PRODUITS = [
   "kcal": 480.0,
   "prot": 29.0,
   "gluc": 56.0,
-  "lip": 14.0
+  "lip": 14.0,
+  "allergenes": [
+   "gluten",
+   "poisson",
+   "soja"
+  ]
  },
  {
   "id": "pret-macchiato",
@@ -70936,7 +70994,13 @@ export const PRODUITS = [
   "kcal": 421.0,
   "prot": 25.0,
   "gluc": 40.0,
-  "lip": 17.0
+  "lip": 17.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "poisson"
+  ]
  },
  {
   "id": "pret-poulet-curry-coco-riz-basmati",
@@ -70947,7 +71011,10 @@ export const PRODUITS = [
   "kcal": 599.0,
   "prot": 35.3,
   "gluc": 54.8,
-  "lip": 26.5
+  "lip": 26.5,
+  "allergenes": [
+   "soja"
+  ]
  },
  {
   "id": "pret-sandwich-spicy-tuna",
@@ -70958,7 +71025,12 @@ export const PRODUITS = [
   "kcal": 399.0,
   "prot": 23.3,
   "gluc": 52.0,
-  "lip": 11.0
+  "lip": 11.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "poisson"
+  ]
  },
  {
   "id": "pret-petit-pot-lentilles-ufs-poches",
@@ -70969,7 +71041,13 @@ export const PRODUITS = [
   "kcal": 293.0,
   "prot": 17.0,
   "gluc": 16.0,
-  "lip": 15.0
+  "lip": 15.0,
+  "allergenes": [
+   "celeri",
+   "moutarde",
+   "oeuf",
+   "sulfites"
+  ]
  },
  {
   "id": "pret-sandwich-saumon-fume",
@@ -70980,7 +71058,12 @@ export const PRODUITS = [
   "kcal": 384.0,
   "prot": 22.2,
   "gluc": 42.2,
-  "lip": 15.1
+  "lip": 15.1,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "poisson"
+  ]
  },
  {
   "id": "pret-super-club-slim-pret",
@@ -71002,7 +71085,11 @@ export const PRODUITS = [
   "kcal": 232.0,
   "prot": 12.9,
   "gluc": 35.4,
-  "lip": 3.7
+  "lip": 3.7,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "pret-hot-baguette-caesar-poulet-bacon",
@@ -71013,7 +71100,13 @@ export const PRODUITS = [
   "kcal": 778.0,
   "prot": 42.9,
   "gluc": 69.3,
-  "lip": 35.0
+  "lip": 35.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "poisson"
+  ]
  },
  {
   "id": "pret-breakfast-pain-brioche-omelette-bacon",
@@ -71024,7 +71117,12 @@ export const PRODUITS = [
   "kcal": 401.0,
   "prot": 22.0,
   "gluc": 39.0,
-  "lip": 17.0
+  "lip": 17.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
  },
  {
   "id": "pret-baguette-poulet-bacon",
@@ -71035,7 +71133,13 @@ export const PRODUITS = [
   "kcal": 624.0,
   "prot": 34.0,
   "gluc": 72.0,
-  "lip": 21.0
+  "lip": 21.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "poisson"
+  ]
  },
  {
   "id": "pret-pinsa-prosciutto-crudo-mozza-poivrons",
@@ -71046,7 +71150,12 @@ export const PRODUITS = [
   "kcal": 598.0,
   "prot": 32.0,
   "gluc": 63.0,
-  "lip": 24.0
+  "lip": 24.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "soja"
+  ]
  },
  {
   "id": "pret-protein-bowl-au-saumon-fume",
@@ -71079,7 +71188,12 @@ export const PRODUITS = [
   "kcal": 651.0,
   "prot": 34.3,
   "gluc": 55.9,
-  "lip": 31.4
+  "lip": 31.4,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "soja"
+  ]
  },
  {
   "id": "pret-baguette-saumon-fume-fromage-nature-aneth",
@@ -71090,7 +71204,12 @@ export const PRODUITS = [
   "kcal": 558.0,
   "prot": 29.0,
   "gluc": 72.4,
-  "lip": 15.9
+  "lip": 15.9,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "poisson"
+  ]
  },
  {
   "id": "pret-poulet-korma-duo-de-riz",
@@ -71112,7 +71231,13 @@ export const PRODUITS = [
   "kcal": 604.0,
   "prot": 31.0,
   "gluc": 63.0,
-  "lip": 24.0
+  "lip": 24.0,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "sulfites"
+  ]
  },
  {
   "id": "pret-pumpkin-spice-latte",
@@ -71156,7 +71281,13 @@ export const PRODUITS = [
   "kcal": 414.0,
   "prot": 20.5,
   "gluc": 40.6,
-  "lip": 18.2
+  "lip": 18.2,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "sulfites"
+  ]
  },
  {
   "id": "pret-mocha",
@@ -71189,7 +71320,14 @@ export const PRODUITS = [
   "kcal": 218.0,
   "prot": 10.4,
   "gluc": 15.9,
-  "lip": 12.4
+  "lip": 12.4,
+  "allergenes": [
+   "gluten",
+   "moutarde",
+   "oeuf",
+   "sesame",
+   "soja"
+  ]
  },
  {
   "id": "pret-baguette-new-yorker",
@@ -71200,7 +71338,12 @@ export const PRODUITS = [
   "kcal": 550.0,
   "prot": 26.0,
   "gluc": 76.0,
-  "lip": 14.0
+  "lip": 14.0,
+  "allergenes": [
+   "gluten",
+   "moutarde",
+   "oeuf"
+  ]
  },
  {
   "id": "pret-baguette-de-noel-brie-prosciutto-crudo-cranberry",
@@ -71211,7 +71354,11 @@ export const PRODUITS = [
   "kcal": 805.0,
   "prot": 37.7,
   "gluc": 82.3,
-  "lip": 34.3
+  "lip": 34.3,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "pret-speculoos-latte-glace",
@@ -71233,7 +71380,11 @@ export const PRODUITS = [
   "kcal": 692.0,
   "prot": 32.0,
   "gluc": 71.0,
-  "lip": 30.0
+  "lip": 30.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "pret-baguette-jambon-beurre",
@@ -71244,7 +71395,13 @@ export const PRODUITS = [
   "kcal": 574.0,
   "prot": 26.1,
   "gluc": 75.1,
-  "lip": 19.3
+  "lip": 19.3,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "sulfites"
+  ]
  },
  {
   "id": "pret-breakfast-pain-brioche-omelette-fromage",
@@ -71255,7 +71412,12 @@ export const PRODUITS = [
   "kcal": 401.0,
   "prot": 18.0,
   "gluc": 35.0,
-  "lip": 21.0
+  "lip": 21.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
  },
  {
   "id": "pret-hot-baguette-italian-cheesy",
@@ -71266,7 +71428,11 @@ export const PRODUITS = [
   "kcal": 658.0,
   "prot": 29.3,
   "gluc": 68.9,
-  "lip": 27.5
+  "lip": 27.5,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "pret-pain-brioche-toastie-pastrami-cheddar",
@@ -71277,7 +71443,13 @@ export const PRODUITS = [
   "kcal": 472.0,
   "prot": 21.0,
   "gluc": 35.0,
-  "lip": 28.0
+  "lip": 28.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ]
  },
  {
   "id": "pret-cafe-frappe",
@@ -71299,7 +71471,11 @@ export const PRODUITS = [
   "kcal": 241.0,
   "prot": 10.4,
   "gluc": 38.6,
-  "lip": 4.4
+  "lip": 4.4,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "pret-losange-de-noel-magret-de-canard-pomme-chevre-pi",
@@ -71310,7 +71486,11 @@ export const PRODUITS = [
   "kcal": 340.0,
   "prot": 14.6,
   "gluc": 48.2,
-  "lip": 9.8
+  "lip": 9.8,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "pret-soupe-vegan-petit-pois-menthe",
@@ -71332,7 +71512,12 @@ export const PRODUITS = [
   "kcal": 610.0,
   "prot": 26.0,
   "gluc": 64.0,
-  "lip": 28.0
+  "lip": 28.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "soja"
+  ]
  },
  {
   "id": "pret-lait-chocolate-bio",
@@ -71354,7 +71539,10 @@ export const PRODUITS = [
   "kcal": 277.0,
   "prot": 11.3,
   "gluc": 37.9,
-  "lip": 11.3
+  "lip": 11.3,
+  "allergenes": [
+   "gluten"
+  ]
  },
  {
   "id": "pret-soupe-facon-bouillon-japonais-au-poulet",
@@ -71365,7 +71553,12 @@ export const PRODUITS = [
   "kcal": 297.0,
   "prot": 12.0,
   "gluc": 20.0,
-  "lip": 18.0
+  "lip": 18.0,
+  "allergenes": [
+   "gluten",
+   "poisson",
+   "soja"
+  ]
  },
  {
   "id": "pret-sandwich-pret-cheddar-chutney",
@@ -71376,7 +71569,12 @@ export const PRODUITS = [
   "kcal": 474.0,
   "prot": 19.0,
   "gluc": 50.0,
-  "lip": 21.0
+  "lip": 21.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
  },
  {
   "id": "pret-porridge-pret",
@@ -71387,7 +71585,11 @@ export const PRODUITS = [
   "kcal": 225.0,
   "prot": 9.0,
   "gluc": 29.0,
-  "lip": 7.8
+  "lip": 7.8,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "pret-chai-latte-bio",
@@ -71431,7 +71633,10 @@ export const PRODUITS = [
   "kcal": 597.0,
   "prot": 23.1,
   "gluc": 33.5,
-  "lip": 41.0
+  "lip": 41.0,
+  "allergenes": [
+   "lait"
+  ]
  },
  {
   "id": "pret-petit-bowl-avocat-ecrevisses",
@@ -71442,7 +71647,11 @@ export const PRODUITS = [
   "kcal": 363.0,
   "prot": 14.0,
   "gluc": 4.2,
-  "lip": 32.0
+  "lip": 32.0,
+  "allergenes": [
+   "crustaces",
+   "sulfites"
+  ]
  },
  {
   "id": "pret-croissant-jambon-fromage-tomates-lardons-fumes",
@@ -71453,7 +71662,12 @@ export const PRODUITS = [
   "kcal": 338.0,
   "prot": 12.9,
   "gluc": 21.2,
-  "lip": 22.1
+  "lip": 22.1,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
  },
  {
   "id": "pret-sandwich-de-noel-brie-cranberry",
@@ -71464,7 +71678,11 @@ export const PRODUITS = [
   "kcal": 496.0,
   "prot": 18.9,
   "gluc": 51.6,
-  "lip": 22.9
+  "lip": 22.9,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "pret-lait-chocolate-speculoos-glace",
@@ -71519,7 +71737,12 @@ export const PRODUITS = [
   "kcal": 356.0,
   "prot": 13.0,
   "gluc": 43.0,
-  "lip": 14.0
+  "lip": 14.0,
+  "allergenes": [
+   "gluten",
+   "moutarde",
+   "oeuf"
+  ]
  },
  {
   "id": "pret-quiche-lorraine",
@@ -71530,7 +71753,12 @@ export const PRODUITS = [
   "kcal": 560.0,
   "prot": 20.0,
   "gluc": 38.0,
-  "lip": 36.0
+  "lip": 36.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
  },
  {
   "id": "pret-croissant-mozzarella-tomate",
@@ -71541,7 +71769,12 @@ export const PRODUITS = [
   "kcal": 322.0,
   "prot": 11.4,
   "gluc": 20.5,
-  "lip": 21.2
+  "lip": 21.2,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
  },
  {
   "id": "pret-tarte-chevre-epinards",
@@ -71552,7 +71785,12 @@ export const PRODUITS = [
   "kcal": 526.0,
   "prot": 17.6,
   "gluc": 36.0,
-  "lip": 34.0
+  "lip": 34.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
  },
  {
   "id": "pret-soupe-facon-mexicaine-poulet-tomate",
@@ -71563,7 +71801,10 @@ export const PRODUITS = [
   "kcal": 426.0,
   "prot": 14.0,
   "gluc": 20.0,
-  "lip": 32.0
+  "lip": 32.0,
+  "allergenes": [
+   "lait"
+  ]
  },
  {
   "id": "pret-chocolat-chaud-onctueux",
@@ -71596,7 +71837,13 @@ export const PRODUITS = [
   "kcal": 560.0,
   "prot": 17.2,
   "gluc": 42.0,
-  "lip": 36.0
+  "lip": 36.0,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
  },
  {
   "id": "pret-hot-wrap-falafels-cheddar-poivrons",
@@ -71607,7 +71854,11 @@ export const PRODUITS = [
   "kcal": 644.0,
   "prot": 19.5,
   "gluc": 58.3,
-  "lip": 35.2
+  "lip": 35.2,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "pret-fromage-blanc-0-pomme-cannelle-crumble",
@@ -71618,7 +71869,11 @@ export const PRODUITS = [
   "kcal": 341.0,
   "prot": 10.3,
   "gluc": 44.5,
-  "lip": 12.9
+  "lip": 12.9,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "pret-fruits-secs-noix-chocolat",
@@ -71640,7 +71895,10 @@ export const PRODUITS = [
   "kcal": 615.0,
   "prot": 18.0,
   "gluc": 74.0,
-  "lip": 27.0
+  "lip": 27.0,
+  "allergenes": [
+   "gluten"
+  ]
  },
  {
   "id": "pret-bowl-poulet-pesto-aux-noix-de-cajou",
@@ -71651,7 +71909,12 @@ export const PRODUITS = [
   "kcal": 636.0,
   "prot": 17.8,
   "gluc": 8.6,
-  "lip": 58.0
+  "lip": 58.0,
+  "allergenes": [
+   "fruits-a-coque",
+   "lait",
+   "sulfites"
+  ]
  },
  {
   "id": "pret-soupe-veloutee-champignons-de-paris",
@@ -71662,7 +71925,10 @@ export const PRODUITS = [
   "kcal": 168.0,
   "prot": 4.7,
   "gluc": 11.0,
-  "lip": 11.0
+  "lip": 11.0,
+  "allergenes": [
+   "lait"
+  ]
  },
  {
   "id": "pret-pain-losange-beurre",
@@ -71695,7 +71961,12 @@ export const PRODUITS = [
   "kcal": 472.0,
   "prot": 12.3,
   "gluc": 38.8,
-  "lip": 28.4
+  "lip": 28.4,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
  },
  {
   "id": "pret-gingerbread-latte",
@@ -71772,7 +72043,12 @@ export const PRODUITS = [
   "kcal": 529.0,
   "prot": 13.0,
   "gluc": 58.0,
-  "lip": 26.0
+  "lip": 26.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
  },
  {
   "id": "pret-pain-brioche-toastie-champignons-sweet-spicy",
@@ -71783,7 +72059,15 @@ export const PRODUITS = [
   "kcal": 543.0,
   "prot": 13.3,
   "gluc": 37.0,
-  "lip": 37.6
+  "lip": 37.6,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "sesame",
+   "soja"
+  ]
  },
  {
   "id": "pret-petit-pot-avocat-riz-noir-ecrevisses",
@@ -71794,7 +72078,10 @@ export const PRODUITS = [
   "kcal": 341.0,
   "prot": 8.2,
   "gluc": 25.4,
-  "lip": 21.4
+  "lip": 21.4,
+  "allergenes": [
+   "crustaces"
+  ]
  },
  {
   "id": "pret-petit-pain-au-ble-orge-maltee-seigle-beurre",
@@ -71805,7 +72092,11 @@ export const PRODUITS = [
   "kcal": 311.0,
   "prot": 7.3,
   "gluc": 48.9,
-  "lip": 8.9
+  "lip": 8.9,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "pret-bowl-falafel-mezze-quinoa",
@@ -71816,7 +72107,12 @@ export const PRODUITS = [
   "kcal": 495.0,
   "prot": 10.7,
   "gluc": 39.0,
-  "lip": 31.7
+  "lip": 31.7,
+  "allergenes": [
+   "celeri",
+   "sesame",
+   "sulfites"
+  ]
  },
  {
   "id": "pret-croissant-aux-amandes",
@@ -71827,7 +72123,13 @@ export const PRODUITS = [
   "kcal": 366.0,
   "prot": 7.8,
   "gluc": 39.4,
-  "lip": 19.4
+  "lip": 19.4,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
  },
  {
   "id": "pret-amandes-chocolatees",
@@ -71838,7 +72140,11 @@ export const PRODUITS = [
   "kcal": 235.0,
   "prot": 5.0,
   "gluc": 15.1,
-  "lip": 17.0
+  "lip": 17.0,
+  "allergenes": [
+   "fruits-a-coque",
+   "soja"
+  ]
  },
  {
   "id": "pret-bowl-avocat-mozza-poivrons-pignons-de-pin",
@@ -71849,7 +72155,11 @@ export const PRODUITS = [
   "kcal": 668.0,
   "prot": 14.0,
   "gluc": 9.8,
-  "lip": 62.7
+  "lip": 62.7,
+  "allergenes": [
+   "lait",
+   "sulfites"
+  ]
  },
  {
   "id": "pret-fusilloni-sauce-a-la-truffe-aromatisee",
@@ -71860,7 +72170,12 @@ export const PRODUITS = [
   "kcal": 602.0,
   "prot": 12.5,
   "gluc": 67.7,
-  "lip": 30.6
+  "lip": 30.6,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde"
+  ]
  },
  {
   "id": "pret-croissant-au-beurre",
@@ -71871,7 +72186,12 @@ export const PRODUITS = [
   "kcal": 304.0,
   "prot": 6.3,
   "gluc": 29.9,
-  "lip": 17.3
+  "lip": 17.3,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
  },
  {
   "id": "pret-pain-aux-raisins",
@@ -71882,7 +72202,12 @@ export const PRODUITS = [
   "kcal": 356.0,
   "prot": 7.0,
   "gluc": 44.4,
-  "lip": 16.2
+  "lip": 16.2,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
  },
  {
   "id": "pret-pastel-de-nata",
@@ -71893,7 +72218,12 @@ export const PRODUITS = [
   "kcal": 175.0,
   "prot": 3.3,
   "gluc": 21.1,
-  "lip": 7.9
+  "lip": 7.9,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
  },
  {
   "id": "pret-boite-de-pastel-de-nata",
@@ -71915,7 +72245,11 @@ export const PRODUITS = [
   "kcal": 287.0,
   "prot": 5.3,
   "gluc": 34.7,
-  "lip": 14.1
+  "lip": 14.1,
+  "allergenes": [
+   "lait",
+   "oeuf"
+  ]
  },
  {
   "id": "pret-brioche-perdue-pomme-creme-de-marron",
@@ -71926,7 +72260,12 @@ export const PRODUITS = [
   "kcal": 359.0,
   "prot": 6.4,
   "gluc": 55.7,
-  "lip": 11.7
+  "lip": 11.7,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
  },
  {
   "id": "pret-pain-au-chocolat",
@@ -71937,7 +72276,13 @@ export const PRODUITS = [
   "kcal": 284.0,
   "prot": 5.0,
   "gluc": 28.8,
-  "lip": 16.2
+  "lip": 16.2,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
  },
  {
   "id": "pret-panettone-chocolat-caramel",
@@ -71948,7 +72293,13 @@ export const PRODUITS = [
   "kcal": 290.0,
   "prot": 5.0,
   "gluc": 40.3,
-  "lip": 11.6
+  "lip": 11.6,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
  },
  {
   "id": "pret-chips-saveur-onion-cream-bio",
@@ -71959,7 +72310,10 @@ export const PRODUITS = [
   "kcal": 180.0,
   "prot": 3.1,
   "gluc": 26.0,
-  "lip": 7.2
+  "lip": 7.2,
+  "allergenes": [
+   "lait"
+  ]
  },
  {
   "id": "pret-petit-pot-coco-chia-passion",
@@ -72003,7 +72357,10 @@ export const PRODUITS = [
   "kcal": 180.0,
   "prot": 3.0,
   "gluc": 27.0,
-  "lip": 7.6
+  "lip": 7.6,
+  "allergenes": [
+   "lait"
+  ]
  },
  {
   "id": "pret-chips-au-sel-de-mer-bio",
@@ -72014,7 +72371,10 @@ export const PRODUITS = [
   "kcal": 184.0,
   "prot": 2.9,
   "gluc": 27.0,
-  "lip": 7.6
+  "lip": 7.6,
+  "allergenes": [
+   "lait"
+  ]
  },
  {
   "id": "pret-coco-myrtille-bowl",
@@ -72036,7 +72396,13 @@ export const PRODUITS = [
   "kcal": 329.0,
   "prot": 5.1,
   "gluc": 37.4,
-  "lip": 17.1
+  "lip": 17.1,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "soja"
+  ]
  },
  {
   "id": "pret-chocolat-noir-70-valrhona",
@@ -72058,7 +72424,10 @@ export const PRODUITS = [
   "kcal": 176.0,
   "prot": 2.7,
   "gluc": 26.0,
-  "lip": 7.2
+  "lip": 7.2,
+  "allergenes": [
+   "lait"
+  ]
  },
  {
   "id": "pret-part-de-cake-citron-pavot",
@@ -72069,7 +72438,13 @@ export const PRODUITS = [
   "kcal": 344.0,
   "prot": 5.2,
   "gluc": 36.0,
-  "lip": 20.0
+  "lip": 20.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
  },
  {
   "id": "pret-tiramisu",
@@ -72080,7 +72455,12 @@ export const PRODUITS = [
   "kcal": 293.0,
   "prot": 4.4,
   "gluc": 30.0,
-  "lip": 17.0
+  "lip": 17.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
  },
  {
   "id": "pret-morning-box-viennoiseries-4-recettes",
@@ -72102,7 +72482,11 @@ export const PRODUITS = [
   "kcal": 279.0,
   "prot": 4.1,
   "gluc": 34.5,
-  "lip": 11.5
+  "lip": 11.5,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "pret-shot-gingembre-pomme",
@@ -72124,7 +72508,13 @@ export const PRODUITS = [
   "kcal": 436.0,
   "prot": 6.3,
   "gluc": 40.6,
-  "lip": 27.6
+  "lip": 27.6,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
  },
  {
   "id": "pret-cookie-aux-morceaux-de-chocolat",
@@ -72146,7 +72536,11 @@ export const PRODUITS = [
   "kcal": 147.0,
   "prot": 2.1,
   "gluc": 11.0,
-  "lip": 10.0
+  "lip": 10.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "pret-biscuit-c-ur-fondant-choco-noisettes",
@@ -72190,7 +72584,10 @@ export const PRODUITS = [
   "kcal": 143.0,
   "prot": 2.0,
   "gluc": 12.0,
-  "lip": 9.5
+  "lip": 9.5,
+  "allergenes": [
+   "lait"
+  ]
  },
  {
   "id": "pret-roule-a-la-cannelle",
@@ -72201,7 +72598,12 @@ export const PRODUITS = [
   "kcal": 489.0,
   "prot": 6.8,
   "gluc": 51.8,
-  "lip": 27.7
+  "lip": 27.7,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
  },
  {
   "id": "pret-jus-orange-fraise",
@@ -72223,7 +72625,12 @@ export const PRODUITS = [
   "kcal": 169.0,
   "prot": 2.3,
   "gluc": 37.0,
-  "lip": 1.3
+  "lip": 1.3,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
  },
  {
   "id": "pret-cookie-double-choco",
@@ -72234,7 +72641,13 @@ export const PRODUITS = [
   "kcal": 397.0,
   "prot": 5.4,
   "gluc": 52.0,
-  "lip": 19.0
+  "lip": 19.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
  },
  {
   "id": "pret-cookie-caramel-beurre-sale-pecan",
@@ -72245,7 +72658,13 @@ export const PRODUITS = [
   "kcal": 439.0,
   "prot": 5.9,
   "gluc": 52.2,
-  "lip": 22.5
+  "lip": 22.5,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
  },
  {
   "id": "pret-galettes-de-mais-au-chocolat-noir",
@@ -72256,7 +72675,10 @@ export const PRODUITS = [
   "kcal": 239.0,
   "prot": 3.2,
   "gluc": 32.3,
-  "lip": 10.2
+  "lip": 10.2,
+  "allergenes": [
+   "soja"
+  ]
  },
  {
   "id": "pret-muffin-c-ur-fondant-choco-noisette",
@@ -72267,7 +72689,13 @@ export const PRODUITS = [
   "kcal": 518.0,
   "prot": 6.8,
   "gluc": 57.7,
-  "lip": 28.3
+  "lip": 28.3,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
  },
  {
   "id": "pret-cookie-eclats-chocolat-noir-et-pointe-de-sel",
@@ -72289,7 +72717,13 @@ export const PRODUITS = [
   "kcal": 300.0,
   "prot": 3.8,
   "gluc": 29.5,
-  "lip": 19.0
+  "lip": 19.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
  },
  {
   "id": "pret-box-mix-cookie",
@@ -72322,7 +72756,12 @@ export const PRODUITS = [
   "kcal": 507.0,
   "prot": 6.2,
   "gluc": 56.7,
-  "lip": 28.0
+  "lip": 28.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
  },
  {
   "id": "pret-banane",
@@ -72344,7 +72783,12 @@ export const PRODUITS = [
   "kcal": 373.0,
   "prot": 4.4,
   "gluc": 46.3,
-  "lip": 18.8
+  "lip": 18.8,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
  },
  {
   "id": "pret-mangue-citron-vert",
@@ -72366,7 +72810,11 @@ export const PRODUITS = [
   "kcal": 285.0,
   "prot": 3.0,
   "gluc": 28.0,
-  "lip": 17.6
+  "lip": 17.6,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "pret-carrot-cake",
@@ -72377,7 +72825,13 @@ export const PRODUITS = [
   "kcal": 604.0,
   "prot": 6.1,
   "gluc": 75.0,
-  "lip": 30.4
+  "lip": 30.4,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
  },
  {
   "id": "pret-barre-pop-corn",
@@ -72388,7 +72842,11 @@ export const PRODUITS = [
   "kcal": 176.0,
   "prot": 1.7,
   "gluc": 22.0,
-  "lip": 9.0
+  "lip": 9.0,
+  "allergenes": [
+   "lait",
+   "soja"
+  ]
  },
  {
   "id": "pret-choc-bar",
@@ -72399,7 +72857,12 @@ export const PRODUITS = [
   "kcal": 380.0,
   "prot": 3.5,
   "gluc": 39.6,
-  "lip": 20.1
+  "lip": 20.1,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "soja"
+  ]
  },
  {
   "id": "pret-golden-latte",

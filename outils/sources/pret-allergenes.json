@@ -1,0 +1,1269 @@
+{
+ "source": "PDF « Guide des allergènes », France, 18 novembre 2026, pretamanger.fr",
+ "lecture": "grille de croix lue par la géométrie : une croix dans la case veut dire que le produit contient l'allergène, comme l'explique l'introduction du guide. Les colonnes fines de Pret (noix de cajou, orge…) sont ramenées aux quatorze clés ; les colonnes de régime sont ignorées.",
+ "produits": {
+  "Baguette Avocat, Concassé d'olives noires de Kalamata & Pignons de pin": {
+   "allergenes": [
+    "gluten"
+   ],
+   "ligne": "Baguette Avocat, Concassé d'olives noires de Kalamata & Pignons de pin / Avocado, Kalamata Olive Spread & Pine Nuts Baguette"
+  },
+  "Baguette de Noël Brie, Prosciutto Crudo, Cranberry & Pignons de pin": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ],
+   "ligne": "Baguette de Noël Brie, Prosciutto Crudo, Cranberry & Pignons de pin / Brie, Prosciutto Crudo, Cranberry & Pine Nuts Christmas Baguette"
+  },
+  "Baguette Jambon-Beurre": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "moutarde",
+    "sulfites"
+   ],
+   "ligne": "Baguette Jambon-Beurre / Ham & Butter Baguette"
+  },
+  "Baguette New-Yorker": {
+   "allergenes": [
+    "gluten",
+    "moutarde",
+    "oeuf"
+   ],
+   "ligne": "Baguette New-Yorker / New-Yorker Baguette"
+  },
+  "Baguette Poulet Bacon": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf",
+    "poisson"
+   ],
+   "ligne": "Baguette Poulet Bacon / Chicken & Bacon Baguette"
+  },
+  "Baguette Prosciutto Crudo": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ],
+   "ligne": "Baguette Prosciutto Crudo / Prosciutto Crudo Baguette"
+  },
+  "Baguette Saumon fumé, Fromage nature & Aneth": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "poisson"
+   ],
+   "ligne": "Baguette Saumon fumé, Fromage nature & Aneth / Smoked Salmon, Cream Cheese & Dill Baguette"
+  },
+  "Losange Breakfast Œuf & Avocat": {
+   "allergenes": [
+    "gluten",
+    "moutarde",
+    "oeuf"
+   ],
+   "ligne": "Losange Breakfast Œuf & Avocat / Egg & Avocado Breakfast Losange"
+  },
+  "Losange de Noël Magret de Canard, Pomme, Chèvre & Pignons de pin": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ],
+   "ligne": "Losange de Noël Magret de Canard, Pomme, Chèvre & Pignons de pin / Smoked Duck, Apple, Goat Cheese &"
+  },
+  "Losange Jambon & Fromage": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "moutarde",
+    "sulfites"
+   ],
+   "ligne": "Losange Jambon & Fromage / Ham & Cheese Losange"
+  },
+  "Sandwich de Noël Brie & Cranberry": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ],
+   "ligne": "Sandwich de Noël Brie & Cranberry / Brie & Cranberry Christmas Sandwich"
+  },
+  "Sandwich PRET Cheddar Chutney": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf"
+   ],
+   "ligne": "Sandwich Pret Cheddar Chutney / Pret Cheddar & Chutney Sandwich"
+  },
+  "Sandwich Super Club": {
+   "allergenes": [
+    "gluten",
+    "oeuf"
+   ],
+   "ligne": "Sandwich Pret Super Club / Pret Super Club Sandwich"
+  },
+  "Sandwich Saumon fumé": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "poisson"
+   ],
+   "ligne": "Sandwich Saumon fumé / Smoked Salmon Sandwich"
+  },
+  "Sandwich Spicy Tuna": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "poisson"
+   ],
+   "ligne": "Sandwish Spicy Tuna / Spicy Tuna Sandwich"
+  },
+  "Wrap Avocat & Pignons Toastés": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf"
+   ],
+   "ligne": "Wrap Avocat & Pignons de pin / Avocado & Pine Nut Wrap"
+  },
+  "Wrap Poulet Caesar": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf",
+    "poisson"
+   ],
+   "ligne": "Wrap Poulet Caesar / Chicken Caesar Wrap"
+  },
+  "Pinsa Mortadelle, Mozza & Basilic": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "soja"
+   ],
+   "ligne": "Pinsa Mortadelle, Mozza & Basilic/ Mortadella, Mozzarella & Basil Pinsa"
+  },
+  "Pinsa Mozza, Courgette & Poivron": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "soja"
+   ],
+   "ligne": "Pinsa Mozza, Courgette & Poivron / Mozzarella, Courgette & Pepper Pinsa"
+  },
+  "Pinsa Prosciutto Crudo, Mozza & Poivrons": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "soja"
+   ],
+   "ligne": "Pinsa Prosciutto Crudo, Mozza & Poivrons / Prosciutto Crudo, Mozza & Pepper Pinsa"
+  },
+  "Pain Pita Avocat & Falafels": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf"
+   ],
+   "ligne": "Pain Pita Avocat & Falafel / Avocado & Falafel Flat Bread"
+  },
+  "Pain Pita Poulet Façon Grecque": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ],
+   "ligne": "Pain Pita Poulet Façon Grecque / Greek Style Chicken Flat Bread"
+  },
+  "Pain brioché Toastie Champignons Sweet & Spicy": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "moutarde",
+    "oeuf",
+    "sesame",
+    "soja"
+   ],
+   "ligne": "Pain Brioché Toastie Champignon Sweet & Spicy / Sweet & Spicy Mushroom Toastie Roll"
+  },
+  "Pain Brioché Toastie Pastrami & Cheddar": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "moutarde",
+    "oeuf"
+   ],
+   "ligne": "Pain Brioché Toastie Pastrami & Cheddar / Pastrami & Cheddar Toastie Roll"
+  },
+  "Toastie Jambon, Fromage & Moutarde": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "moutarde",
+    "oeuf"
+   ],
+   "ligne": "Sandwich Toastie Jambon, Fromage & Moutarde / Ham, Cheese & Mustard Toastie Sandwich"
+  },
+  "Sandwich Toastie Poulet & Chutney d'oignons": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ],
+   "ligne": "Sandwich Toastie Poulet & Chutney d'oignons / Chicken Chutney Toastie sandwich"
+  },
+  "Duo d'Agrumes": {
+   "allergenes": [],
+   "ligne": "Duo d'Agrumes / Orange & Grapefruit"
+  },
+  "Mangue & Citron Vert": {
+   "allergenes": [],
+   "ligne": "Mangue & Citron vert / Mango & Lime"
+  },
+  "Banane": {
+   "allergenes": [],
+   "ligne": "Banane / Banana"
+  },
+  "Dessert façon Tarte au Citron Meringuée": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf"
+   ],
+   "ligne": "Dessert façon Tarte au Citron Meringuée* / Lemon Tart style dessert*"
+  },
+  "Fromage Blanc 0 %, Fruits Rouges & Granola": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ],
+   "ligne": "Fromage Blanc 0 %, Fruits Rouges & Granola / Fat Free Yoghurt, Red Berries & Granola Bowl"
+  },
+  "Fromage Blanc 0 % Miel & Granola": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ],
+   "ligne": "Fromage Blanc 0 % Miel & Granola / Fat-free Yogurt, Honey & Granola small Pot"
+  },
+  "Fromage blanc 0%, Pomme-Cannelle & Crumble": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ],
+   "ligne": "Fromage blanc 0%, Pomme-Cannelle & Crumble/ Apple-Cinnamon Yogurt Bowl with Crumble"
+  },
+  "Petit Pot façon Banoffee": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ],
+   "ligne": "Petit pot façon Banoffee / Banoffee Style Small Pot"
+  },
+  "Petit Pot Fromage Blanc 0% & Crème de Marron": {
+   "allergenes": [
+    "lait"
+   ],
+   "ligne": "Petit Pot Fromage Blanc 0% & Crème de Marron/ Fat-free yogurt & Chestnut purée Small Pot"
+  },
+  "Petit pot Coco Chia Passion": {
+   "allergenes": [],
+   "ligne": "Petit Pot Coco Chia Passion/ Chia Coconut Passion"
+  },
+  "Riz au Lait": {
+   "allergenes": [
+    "lait",
+    "oeuf"
+   ],
+   "ligne": "Riz au lait / Rice Pudding"
+  },
+  "Sunshine Bowl": {
+   "allergenes": [
+    "gluten"
+   ],
+   "ligne": "Sunshine Bowl / Sunshine Bowl"
+  },
+  "Tiramisu": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf"
+   ],
+   "ligne": "Tiramisu / Tiramisu"
+  },
+  "Hot Baguette Italian Cheesy": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ],
+   "ligne": "Hot Baguette Italian Cheesy / Italian Cheesy Hot Baguette"
+  },
+  "Hot Baguette Caesar Poulet Bacon": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf",
+    "poisson"
+   ],
+   "ligne": "Hot Baguette Caesar Poulet Bacon / Caesar Chicken Bacon Hot Baguette"
+  },
+  "Brioche Perdue Pomme & Crème de Marron": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf"
+   ],
+   "ligne": "Brioche Perdue Pomme & Crème de Marron / Apple & Chestnut French Toast Brioche"
+  },
+  "Breakfast Pain brioché Omelette & Bacon": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf"
+   ],
+   "ligne": "Breakfast Pain brioché Omelette & Bacon / Omelette & Bacon Breakfast Brioche roll"
+  },
+  "Breakfast Pain Brioché Omelette & Fromage": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf"
+   ],
+   "ligne": "Breakfast Pain Brioché Omelette & Fromage / Omelette & Cheese Breakfast Brioche roll"
+  },
+  "Omelette Frittata Champignons rôtis, Tomates séchées & Feta": {
+   "allergenes": [
+    "lait",
+    "oeuf"
+   ],
+   "ligne": "Omelette Frittata Champignos rôtis, Tomates séchées & Feta/ Roasted Mushroom, Sundried Tomato & Feta Frittata Omelet"
+  },
+  "Omelette Frittata Tomates séchées, Feta & Bacon": {
+   "allergenes": [
+    "lait",
+    "oeuf"
+   ],
+   "ligne": "Omelette Fritattata Tomats séchées, Feta & Bacon / Sundried Tomato, Feta & Bacon Frittata Omelet"
+  },
+  "Croissant Jambon, Fromage, Tomates & Lardons fumés": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf"
+   ],
+   "ligne": "Croissant Jambon, Fromage, Tomates & Lardons fumés / Ham Tomato, Cheese & Bacon Croissant"
+  },
+  "Croissant Mozzarella & Tomate": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf"
+   ],
+   "ligne": "Croissant Mozzarella & Tomate / Tomato & Mozzarella Croissant"
+  },
+  "Hot Wrap Poulet & Piment Chipotle": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ],
+   "ligne": "Hot Wrap Poulet & Piment Chipotle / Chicken & Chipotle Hot Wrap"
+  },
+  "Hot Wrap Falafels, Cheddar & Poivrons": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ],
+   "ligne": "Hot Wrap Falafels, Cheddar & Poivrons rouges / Falafel, Cheddar & Red Peppers Hot Wrap"
+  },
+  "Porridge Pret": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ],
+   "ligne": "Porridge Pret / Pret Porridge"
+  },
+  "Quiche lorraine": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf"
+   ],
+   "ligne": "Quiche lorraine / Quiche lorraine"
+  },
+  "Tarte Patate douce, Comté, Butternut & Noisettes": {
+   "allergenes": [
+    "fruits-a-coque",
+    "gluten",
+    "lait",
+    "oeuf"
+   ],
+   "ligne": "Tarte Patate douce, Comté, Butternut & Noisettes/ Sweet Potato, Comté, Butternut & Hazelnuts Tart"
+  },
+  "Tarti'Pret": {
+   "allergenes": [
+    "lait"
+   ],
+   "ligne": "Tarti'Prêt/ Tarti'Pret"
+  },
+  "Tarte Chèvre Épinards": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf"
+   ],
+   "ligne": "Tarte Chèvre Épinards / Goat Cheese & Spinach Tart"
+  },
+  "Soupe façon Bouillon Japonais au Poulet": {
+   "allergenes": [
+    "gluten",
+    "poisson",
+    "soja"
+   ],
+   "ligne": "Soupe façon Bouillon Japonais au Poulet / Japanese-style Chicken Broth Soup"
+  },
+  "Soupe façon Mexicaine Poulet & Tomate": {
+   "allergenes": [
+    "lait"
+   ],
+   "ligne": "Soupe façon Mexicaine Poulet & Tomate / Mexican Style Chicken & Tomato Soup"
+  },
+  "Soupe vegan Carotte & Coriandre": {
+   "allergenes": [],
+   "ligne": "Soupe vegan Carotte & Coriandr e/ Vegan Carrot & Coriander Soup"
+  },
+  "Soupe vegan à la Tomate": {
+   "allergenes": [],
+   "ligne": "Soupe vegan à la Tomate / Vegan Tomato Soup"
+  },
+  "Soupe veloutée Champignons de Paris": {
+   "allergenes": [
+    "lait"
+   ],
+   "ligne": "Soupe veloutée Champignons de Paris / Cream Mushroom Soup"
+  },
+  "Soupe vegan Petit Pois & Menthe": {
+   "allergenes": [],
+   "ligne": "Soupe vegan Petit Pois & Menthe / Vegan Pea & Mint Soup"
+  },
+  "Petit pain au blé, orge maltée, seigle & beurre": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ],
+   "ligne": "Petit pain rond au blé, orge maltée, seigle & beurre / Wheat, Barley & Rye Rounded Bread Roll"
+  },
+  "Dahl de Lentilles Veggie": {
+   "allergenes": [],
+   "ligne": "Dahl de Lentilles Veggie / Veggie Lentils Dahl"
+  },
+  "Fusilloni Sauce Bolognaise": {
+   "allergenes": [
+    "celeri",
+    "gluten",
+    "lait",
+    "sulfites"
+   ],
+   "ligne": "Fusilloni Sauce Bolognaise / Fusilloni with Bolognese Sauce"
+  },
+  "Fusilloni & sauce à la truffe aromatisée": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "moutarde"
+   ],
+   "ligne": "Fusilloni & sauce à la truffe aromatisée / Fusilloni with Truffle- Flavoured Sauce"
+  },
+  "Pad Thaï Poulet": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf",
+    "poisson",
+    "soja",
+    "sulfites"
+   ],
+   "ligne": "Pad Thaï Poulet / Chicken Pad Thai"
+  },
+  "Poulet Curry Coco & Riz Basmati": {
+   "allergenes": [
+    "soja"
+   ],
+   "ligne": "Poulet Curry Coco & Riz basmati / Coconut Chicken Curry & Basmati Rice"
+  },
+  "Poulet, Poelée de Légumes à la Coriandre & Quinoa": {
+   "allergenes": [
+    "celeri"
+   ],
+   "ligne": "Poulet, Poêlée de Légumes à la Coriandre & Quinoa / Chicken, pan-fried Vegetables with Coriander & Quinoa"
+  },
+  "Poulet Tikka Masala, Riz Basmati & Sauvage": {
+   "allergenes": [
+    "lait"
+   ],
+   "ligne": "Poulet Tikka Masala, Riz basmati & sauvage / Chicken Tikka Masala, Basmati & Wild Rice"
+  },
+  "Bowl Avocat, Mozza, Poivrons & Pignons de pin": {
+   "allergenes": [
+    "lait",
+    "sulfites"
+   ],
+   "ligne": "Bowl Avocat, Mozza, Poivrons & Pignons de pin/ Avocado, Mozzarella,Peppers & Pine Nuts Bowl"
+  },
+  "Bowl Falafel Mezze & Quinoa": {
+   "allergenes": [
+    "celeri",
+    "sesame",
+    "sulfites"
+   ],
+   "ligne": "Bowl Falafel Mezze & Quinoa/ Falafel Mezze & Quinoa Bowl"
+  },
+  "Bowl filet de Saumon, Riz Noir & Sauce Soja et Gingembre": {
+   "allergenes": [
+    "gluten",
+    "poisson",
+    "soja"
+   ],
+   "ligne": "Bowl filet de Saumon, Riz Noir & Sauce Soja et Gingembre/ Salmon filet, Black Rice & Soya and Ginger sauce Bowl"
+  },
+  "Bowl Poulet Pesto aux noix de cajou": {
+   "allergenes": [
+    "fruits-a-coque",
+    "lait",
+    "sulfites"
+   ],
+   "ligne": "Bowl Poulet Pesto aux noix de cajou / Salad Bowl Chicken & cashew nuts pesto"
+  },
+  "Petit Bowl Avocat & Ecrevisses": {
+   "allergenes": [
+    "crustaces",
+    "sulfites"
+   ],
+   "ligne": "Petit Bowl Avocat & Ecrevisses/ Avocado & Crayfish Small Bowl"
+  },
+  "Petit Pot Avocat, Riz noir & Écrevisses": {
+   "allergenes": [
+    "crustaces"
+   ],
+   "ligne": "Petit Pot Avocat, Riz noir & Écrevisses / Avocado, Black Rice & Crayfish Pot"
+  },
+  "Petit Pot Lentilles & Œufs pochés": {
+   "allergenes": [
+    "celeri",
+    "moutarde",
+    "oeuf",
+    "sulfites"
+   ],
+   "ligne": "Petit Pot Lentilles & Œufs pochés / Lentil & Poached Eggs Pot"
+  },
+  "Petit Pot Lentilles & Saumon fumé": {
+   "allergenes": [
+    "moutarde",
+    "oeuf",
+    "poisson",
+    "sulfites"
+   ],
+   "ligne": "Petit Pot Lentilles & Saumon fumé/ Lentils & Smoked Salmon Pot"
+  },
+  "Petit Pot Poulet Sweet & Spicy": {
+   "allergenes": [
+    "gluten",
+    "moutarde",
+    "oeuf",
+    "sesame",
+    "soja"
+   ],
+   "ligne": "Petit Pot Poulet Sweet & Spicy / Sweet & Spicy Chicken Pot"
+  },
+  "Amandes chocolatées": {
+   "allergenes": [
+    "fruits-a-coque",
+    "soja"
+   ],
+   "ligne": "Amandes chocolatées / Dark Chocolate Almonds"
+  },
+  "Choc Bar*": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "soja"
+   ],
+   "ligne": "Barre au Chocolat / Choc Bar"
+  },
+  "Pret Bar*": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ],
+   "ligne": "Barre Fruitée Pret / Pret Bar"
+  },
+  "Love Bar*": {
+   "allergenes": [
+    "fruits-a-coque",
+    "gluten",
+    "lait",
+    "soja"
+   ],
+   "ligne": "Barre Muesli \"Love\" / Love Bar"
+  },
+  "Barre Pop-Corn*": {
+   "allergenes": [
+    "lait",
+    "soja"
+   ],
+   "ligne": "Barre Pop-Corn / Popcorn Bar"
+  },
+  "Brownie au chocolat*": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf",
+    "soja"
+   ],
+   "ligne": "Brownie au chocolat / Chocolate Brownie"
+  },
+  "Chips saveur Onion & Cream bio": {
+   "allergenes": [
+    "lait"
+   ],
+   "ligne": "Chips saveur onion & cream bio / Organic onion & cream crisps"
+  },
+  "Chips au paprika bio": {
+   "allergenes": [
+    "lait"
+   ],
+   "ligne": "Chips au paprika bio / Organic paprika crisps"
+  },
+  "Chips au sel de mer bio": {
+   "allergenes": [
+    "lait"
+   ],
+   "ligne": "Chips au sel de mer bio/ Organic sea salted crisps"
+  },
+  "Chips au vinaigre bio": {
+   "allergenes": [
+    "lait"
+   ],
+   "ligne": "Chips au vinaigre bio / Organic vinegar crisps"
+  },
+  "Chocolat au lait 36% & Caramel Valrhona": {
+   "allergenes": [
+    "lait"
+   ],
+   "ligne": "Chocolat au lait 36% cacao et caramel Valrhona / Valrhona Caramel Milk Chocolate 36% cocoa"
+  },
+  "Chocolat au lait 40% Valrhona": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ],
+   "ligne": "Chocolat au lait 40% cacao Valrhona / Valrhona Milk Chocolate 40% cocoa"
+  },
+  "Chocolat noir 70% Valrhona": {
+   "allergenes": [],
+   "ligne": "Chocolat noir 70% cacao Valrhona/ Valrhona Dark Chocolate 70% cocoa"
+  },
+  "Galettes de maïs au chocolat noir": {
+   "allergenes": [
+    "soja"
+   ],
+   "ligne": "Galettes de Maïs au Chocolat noir / Dark Chocolate Corn Cake"
+  },
+  "Canelé de Bordeaux*": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf"
+   ],
+   "ligne": "Canelé de Bordeaux / Rum-Flavoured Canelé"
+  },
+  "Carrot Cake": {
+   "allergenes": [
+    "fruits-a-coque",
+    "gluten",
+    "lait",
+    "oeuf"
+   ],
+   "ligne": "Carrot Cake / Carrot Cake"
+  },
+  "Cookie Caramel beurre salé & Pécan": {
+   "allergenes": [
+    "fruits-a-coque",
+    "gluten",
+    "lait",
+    "oeuf"
+   ],
+   "ligne": "Cookie Caramel beurre salé & Noix de Pécan / Salted Caramel & Pecans nuts Cookie"
+  },
+  "Cookie Double Choco": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf",
+    "soja"
+   ],
+   "ligne": "Cookie Double Choco / Double Chocolate Cookie"
+  },
+  "Croissant aux Amandes": {
+   "allergenes": [
+    "fruits-a-coque",
+    "gluten",
+    "lait",
+    "oeuf"
+   ],
+   "ligne": "Croissant aux Amandes / Almond Croissant"
+  },
+  "Croissant au beurre": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf"
+   ],
+   "ligne": "Croissant au beurre / French Butter Croissant"
+  },
+  "Muffin aux Myrtilles": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf"
+   ],
+   "ligne": "Muffin aux Myrtilles /Blueberry Muffin"
+  },
+  "Muffin cœur fondant choco-noisette": {
+   "allergenes": [
+    "fruits-a-coque",
+    "gluten",
+    "lait",
+    "oeuf"
+   ],
+   "ligne": "Muffin cœur fondant Choco-Noisette / Chocolate Praline Muffin"
+  },
+  "Pain au chocolat": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf",
+    "soja"
+   ],
+   "ligne": "Pain au Chocolat / Pain au Chocolat"
+  },
+  "Pain aux raisins": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf"
+   ],
+   "ligne": "Pain aux Raisins / Pain aux Raisins"
+  },
+  "Panettone Chocolat & Caramel": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf",
+    "soja"
+   ],
+   "ligne": "Panettone Chocolat & Caramel / Chocolate & Caramel Panettone"
+  },
+  "Part de Cake Citron-Pavot": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf",
+    "soja"
+   ],
+   "ligne": "Part de Cake Citron-Pavot / Slice of Lemon-Poppy seeds Cake"
+  },
+  "Part de Cake Triple Chocolat Crunchy": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf",
+    "soja"
+   ],
+   "ligne": "Part de Cake Triple Chocolat Crunchy / Triple Choc Crunch Cake"
+  },
+  "Pastel de Nata": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf"
+   ],
+   "ligne": "Pastel de Nata / Pastel de Nata"
+  },
+  "Roulé à la cannelle": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf"
+   ],
+   "ligne": "Roulé à la Cannelle/ Cinnamon Danish"
+  },
+  "Boisson pétillante Pomme": {
+   "allergenes": [],
+   "ligne": "Boisson pétillante Pomme / Apple Sparkling Drink"
+  },
+  "Eau gazeuse arômatisée Concombre & Menthe": {
+   "allergenes": [],
+   "ligne": "Eau gazeuse aromatisée Concombre & Menthe / Cucumber & Mint Seltzer"
+  },
+  "Eau aromatisée Citron & Gingembre": {
+   "allergenes": [],
+   "ligne": "Eau aromatisée Citron & Gingembre / Lemon & Ginger Flavoured drink"
+  },
+  "Eau aromatisée Mangue & Fruit de la Passion": {
+   "allergenes": [],
+   "ligne": "Eau aromatisée Mangue & Passion / Mango & Passionfruit Flavoured drink"
+  },
+  "Eau aromatisée Thé Vert & Pêche": {
+   "allergenes": [],
+   "ligne": "Eau aromatisée Pêche & Thé Vert / Peach & Green Tea Flavoured drink"
+  },
+  "Jus d'orange": {
+   "allergenes": [],
+   "ligne": "Jus d'Orange / Orange Juice"
+  },
+  "Jus Orange & Fraise": {
+   "allergenes": [],
+   "ligne": "Jus Orange & Fraise / Orange & Strawberry Juice"
+  },
+  "Smoothie Ananas Coco": {
+   "allergenes": [],
+   "ligne": "Smoothie Ananas Coco / Pineapple Coconut Smoothie"
+  },
+  "Smoothie Fruits Exotiques": {
+   "allergenes": [],
+   "ligne": "Smoothie Fruits Exotiques / Exotic Fruits Smoothie"
+  },
+  "Smoothie Fruits Rouges": {
+   "allergenes": [],
+   "ligne": "Smoothie Fruits Rouges / Red Berry Smoothie"
+  },
+  "Shot Gingembre & Pomme": {
+   "allergenes": [],
+   "ligne": "Shot Gingembre & Pomme / Apple & Ginger Shot"
+  },
+  "Americano glacé": {
+   "allergenes": [],
+   "ligne": "Americano glacé / Iced Americano"
+  },
+  "Thé English Breakfast": {
+   "allergenes": [],
+   "ligne": "Thé English Breakfast / Ceylon Breakfast (add milk or milk alternative if White)"
+  }
+ },
+ "lignes_sans_produit_chez_nous": [
+  "Amandes, Fruits secs & Chocolat au lait / Almonds, Dry Fruits & Milk Chocolate",
+  "Americano",
+  "Americano Avoine / Americano Oat (instead of milk)",
+  "Americano Avoine glacé / Americano Oat (instead of milk)",
+  "Americano Lait Demi-écrémé / Americano Semi Skimmed milk",
+  "Americano Lait Demi-écrémé glacé / Iced Americano Semi Skimmed milk",
+  "Americano Lait écrémé / Americano Skimmed milk",
+  "Americano Lait écrémé glacé / Iced Americano Skimmed milk",
+  "Americano Noix de coco / Americano Coconut (instead of milk)",
+  "Americano Noix de coco glacé / Iced Americano Coconut (instead of milk)",
+  "Americano Soja / Americano Soya (instead of milk)",
+  "Americano Soja glacé / Iced Americano Soya (instead of milk)",
+  "Autres boissons chaudes / Other Hot Drinks",
+  "Avoine / Oat (instead of milk)",
+  "Babyccino",
+  "Baguette Chaude Mozza & Poivrons / Mozzarella & Pepper Hot Baguette",
+  "Baguette Chaude Poulet & Mozza / Chicken & Mozzarella Hot Baguette",
+  "Baguette Cheddar & Chutney / Cheddar & Chutney Baguette",
+  "Baguette Poulet Satay / Satay Chicken Baguette",
+  "Baguette Thon Concombre / Tuna & Cucumber Baguette",
+  "Baguettes / Baguettes",
+  "Baguettes chaudes / Hot Baguette",
+  "Boisson frappées / Frappés",
+  "Boisson pétillante Gingembre / Ginger Beer",
+  "Boisson pétillante aromatisée Citron & Rhubarbe / Rhubarb Lemonade",
+  "Boissons de saison / Seasonnals Drinks",
+  "Boissons glacées / Iced Drinks",
+  "Bowl Fusilloni & Pesto aux noix de cajou / Fusilloni & Cashew nuts Pesto Bowl",
+  "Bowl Fusilloni, Mozza & Pesto aux noix de cajou / Mozzarella & Cashew Nuts Pesto Fusilloni Bowl",
+  "Bowl Patate Douce & Riz Noir / Sweet Potato & Black Rice Bowl",
+  "Bowl Saumon Fumé & Riz Noir / Smoked Salmon & Black rice Bowl",
+  "Brioches chaudes / Hot Brioches",
+  "Brioches toastées / Toastied Brioches",
+  "Brownie Noix de pécan & Crème Mascarpone Vanille / Pecan Nuts Brownie & Vanilla Mascarpone Cream",
+  "Café / Coffee",
+  "Café frappé Lait Demi-écrémé / Classic Frappé Semi Skimmed milk",
+  "Café frappé Lait écrémé / Classic Frappé Skimmed milk",
+  "Cappuccino Avoine / Capuccino Oat (instead of milk)",
+  "Cappuccino Lait Demi-écrémé / Capuccino Semi Skimmed milk",
+  "Cappuccino Lait écrémé / Capuccino Skimmed milk",
+  "Cappuccino Noix de coco / Capuccino Coconut (instead of milk)",
+  "Cappuccino Soja / Capuccino Soya (instead of milk)",
+  "Caramel / Caramel",
+  "Chai Latte Avoine / Chai Latte Oat (instead of milk)",
+  "Chai Latte Lait Demi-écrémé / Chai Latte Semi Skimmed milk",
+  "Chai Latte Lait écrémé / Chai Latte Skimmed milk",
+  "Chai Latte Noix de coco / Chai Latte Coconut (instead of milk)",
+  "Chai Latte Soja / Chai Latte Soya (instead of milk)",
+  "Chai Latte glacé Avoine / Iced Chai Latte Oat (instead of milk)",
+  "Chai Latte glacé Lait Demi-écrémé / Iced Chai Latte Semi Skimmed milk",
+  "Chai Latte glacé Lait écrémé / Iced Chai Latte Skimmed milk",
+  "Chai Latte glacé Noix de coco / Iced Chai Latte Coconut (instead of milk)",
+  "Chai Latte glacé Soja / Iced Chai Latte Soya (instead of milk)",
+  "Chili Con Carne & Riz basmati / Chili Con Carne & Basmati Rice",
+  "Chocolat Viennois / Viennese Hot Chocolate",
+  "Chocolat chaud / Hot chocolate Celaya",
+  "Chocolate chauds & Laits cacaotés / Hot Chocolate",
+  "Ciabatta / Ciabatta",
+  "Ciabatta Mortadelle & Mozzarella / Mortadella & Mozzarella Ciabatta",
+  "Ciabatta Mozza, Tomates & Pesto aux noix de cajou / Mozza, Tomato & Cashew nuts Pesto Ciabatta",
+  "Ciabatta Prosciutto & Tomates/ Prosciutto & Tomato Ciabatta",
+  "Citronnade Matcha Passion",
+  "Citronnade framboise",
+  "Citronnade menthe",
+  "Citrouille & epices / Pumpkin spice",
+  "Clémentine / Clementine",
+  "Coco & Myrtilles Bowl / Coconut & Blueberry Bowl",
+  "Cookie Vegan éclats chocolat noir et pointe de sel / Vegan dark chocolate chip cookie with a hint of salt",
+  "Cookie aux fruits secs / Dried Fruits Cookie",
+  "Cookie aux pépites de Chocolat noir / Dark chocolate chunk cookie",
+  "Cookie chocolat / Chocolate Cookie",
+  "Cookie cœur Choco-Noisette / Choco- Hazelnut filled Cookie",
+  "Couscous végétarien aux Légumes / Vegetarian Couscous",
+  "Croissant fourré au chocolat / Chocolate stuffed croissant",
+  "Crème chantilly / Cream",
+  "Curry vert de Légumes & Riz basmati / Veggie Green Curry & Basmati Rice",
+  "Dessert Coco, Fraises & Myrtilles / Coco Yogurt, Strawberry Compote & Blueberries",
+  "Dessert au Mascarpone Vanille, Fraises & Myrtilles / Vanilla Mascarpone dessert, Strawberry & Blueberry",
+  "Dirty Chai Latte Avoine /Dirty Chai Latte Oat (instead of milk)",
+  "Dirty Chai Latte Lait Demi-écrémé / Dirty Chai Latte Semi Skimmed milk",
+  "Dirty Chai Latte Lait écrémé / Dirty Chai Latte Skimmed milk",
+  "Dirty Chai Latte Noix de coco / Dirty Chai Latte Coconut (instead of milk)",
+  "Dirty Chai Latte Soja / Dirty Chai Latte Soya (instead of milk)",
+  "Dirty Chai Latte glacé Avoine /Iced Dirty Chai Latte Oat (instead of milk)",
+  "Dirty Chai Latte glacé Lait Demi-écrémé / Iced Dirty Chai Latte Semi Skimmed milk",
+  "Dirty Chai Latte glacé Lait écrémé / Iced Dirty Chai Latte Skimmed",
+  "Dirty Chai Latte glacé Noix de coco / Iced Dirty Chai Latte Coconut (instead of milk)",
+  "Dirty Chai Latte glacé Soja / Iced Dirty Chai Latte Soya (instead of milk)",
+  "Dubai Style Lait d'avoine Choclaté Glacé/ Iced Hot Chocolate Dubai Style with oats milk",
+  "Dubai Style Lait de noix de coco chocolaté glacé/ Iced Hot Chocolate Dubai Style with coconut milk",
+  "Dubai Style Lait demi-écrémé Chocolaté / Hot Chocolate Dubai Style with semi skimmed milk",
+  "Dubai Style Lait demi-écrémé Chocolaté Glacé/ Iced Hot Chocolate Dubai Style with semi-skimmed milk",
+  "Dubai Style Lait soja chocolaté glacé / Iced Hot Chocolate Dubai Style with soya milk",
+  "Dubai Style Lait écrémé Chocolaté / Hot Chocolate Dubai Style with skimmed milk",
+  "Dubai Style Latte Choco Avoine/ Dubai Style Chococlate Latte oats",
+  "Dubai Style Latte Choco Glacé Avoine/ Iced Dubai Style Chocolate Latte oats",
+  "Dubai Style Latte Choco Glacé Noix de Coco/ Iced Dubai Style Chocolate Latte coconut",
+  "Dubai Style Latte Choco Glacé lait Soja/ Iced Dubai Style Chocolate Latte soya milk",
+  "Dubai Style Latte Choco Noix de Coco/ Dubai Style Chocolate Latte coconut",
+  "Dubai Style Latte Chocol Glacé lait demi-écrémé/ Iced Dubai Style Chocolate Latte semi-skimmed milk",
+  "Dubai Style Latte Chocol Glacé lait écrémé/ Iced Dubai Style Chocolate Latte skimmed milk",
+  "Dubai Style Latte Soja Choco / Dubai Style Chocolate latte soya",
+  "Dubai Style Latte lait demi-écrémé Choco/ Dubai Style Chocolate Latte with semi-skimmed milk",
+  "Dubai Style Latte lait écrémé Choco / Dubai Style Chocolate Latte with skimmed milk",
+  "Dubai Style lait d'avoine chocolaté/ Hot Chocolate Dubai Style with oats milk",
+  "Dubai Style lait de soja chocolaté/ Hot Chocolate Dubai Style with soya milk",
+  "Dubai Style lait noix de coco chocolaté / Hot Chocolate Dubai Style with coconut milk",
+  "Dubai Style lait écrémé chocolaté glacé/ Iced Hot Chocolate Dubai Style with skimmed milk",
+  "Earl Grey (add milk or milk alternative if White)",
+  "Eau / Water",
+  "Eau aromatisée Framboise & Canneberge / Raspberry & Cranberry Flavoured drink",
+  "Eau de source plate Pret / Still Spring Water",
+  "Eau gazeuse aromatisée Citron vert & Framboise / Lime & Raspberry Seltzer",
+  "Eau minérale naturelle gazeuse Pret / Pret sparkling water",
+  "Espresso/Espresso Decaf",
+  "Filet Saumon,Quinoa & sauce crémeuse au Citron/ Salmon Filet, Quinoa &Creamy Lemon Sauce",
+  "Flat white Avoine / Flat white Oat (instead of milk)",
+  "Flat white Lait Demi-écrémé / Flat white Semi Skimmed milk",
+  "Flat white Lait écrémé / Flat white Skimmed milk",
+  "Flat white Noix de coco / Flat white Coconut (instead of milk)",
+  "Flat white Soja / Flat white Soya (instead of milk)",
+  "Frappé Matcha Lait Demi-écrémé / Matcha Frappé Semi Smimmed milk",
+  "Frappé Matcha Lait écrémé / Matcha Frappé skimmed milk",
+  "Fromage Blanc 0 %, Compotée de Fraise & Granola / Fat-Free Yoghurt, Strawberry Compote & Granola Bowl",
+  "Fromage blanc 0% Fraise, Granola & Coco / Fat Free Yogurt with Strawberry, Granola & Coconut Chips",
+  "Fromage blanc 0%, Caramel & Crumble Chocolat / Fat free Yogurt, Caramel & Chocolate Crumble",
+  "Fromage blanc 0%, compotée Abricot & Granola / Fat-free yogurt, Apricot compote & Granola",
+  "Fromage blanc Pomme-Cannelle & Granola / Apple-Cinnamon Yogurt Bowl with Granola",
+  "Fruits / Fruit",
+  "Gingembre / Gingerbread",
+  "Gingerbread Latte glacé avoine/ Iced Gingerbread Latte oat",
+  "Gingerbread Latte glacé lait demi-écrémé/ Iced Gingerbread Latte semi skimmed milk",
+  "Gingerbread Latte glacé lait écrémé/ Iced Gingerbread Latte skimmed milk",
+  "Gingerbread Latte glacé noix de coco/ IcedGingerbread Latte coconut milk",
+  "Gingerbread Latte glacé soja/ Iced Gingerbread Latte soya",
+  "Gingerbread Latte lait avoine/ Gingerbread Latte oa t",
+  "Gingerbread Latte lait demi-écrémé/ Gingerbread Latte semi-skimmed",
+  "Gingerbread Latte lait noix de coco/ Gingerbread Latte coconut",
+  "Gingerbread Latte lait soja/ Gingerbread Latte soya",
+  "Golden Latte Avoine /Golden Latte Oat (instead of milk)",
+  "Golden Latte Lait Demi-écrémé / Golden Latte Semi Skimmed milk",
+  "Golden Latte Lait écrémé / Golden Latte Skimmed milk",
+  "Golden Latte Noix de coco / Golden Latte Coconut (instead of milk)",
+  "Golden Latte Soja / Golden Latte Soya (instead of milk)",
+  "Golden Latte glacé Avoine /Iced Golden Latte Oat (instead of milk)",
+  "Golden Latte glacé Lait Demi-écrémé / Iced Golden Latte Semi Skimmed milk",
+  "Golden Latte glacé Lait écrémé / Iced Golden Latte Skimmed milk",
+  "Golden Latte glacé Noix de coco / Iced Golden Latte Coconut (instead of milk)",
+  "Golden Latte glacé Soja / Iced Golden Latte Soya (instead of milk)",
+  "Hot Shot Pomme, Orange & Curcuma / Apple Orange, Turmeric Hot Shot",
+  "Infusion hibiscus et fruits rouges / hibiscus & Red Fruits Infusion (add milk or milk alternative if White)",
+  "Infusion à le menthe / Peppermint (add milk or milk alternative if White)",
+  "Jus Carotte, Orange & Gingembre / Carrot, Orange & Ginger Juice",
+  "Jus Orange Frais/ Fresh Orange Juice",
+  "Lait Cacaoté Avoine / Chocolate MilkOat (instead of milk)",
+  "Lait Cacaoté Glacé Avoine / Iced Chocolate Milk Oat (instead of milk)",
+  "Lait Cacaoté Glacé Lait Demi-écrémé / Iced Chocolate Milk Semi Skimmed milk",
+  "Lait Cacaoté Glacé Lait écrémé /Iced Chocolate Milk Skimmed",
+  "Lait Cacaoté Glacé Noix de coco / Iced Chocolate Milk Coconut (instead of milk)",
+  "Lait Cacaoté Glacé Soja / Iced Chocolate Milk Soya (instead of milk)",
+  "Lait Cacaoté Lait Demi-écrémé / Chocolate Milk Semi Skimmed milk",
+  "Lait Cacaoté Lait écrémé /Chocolate Milk Skimmed",
+  "Lait Cacaoté Noix de coco / Chocolate Milk Coconut (instead of milk)",
+  "Lait Cacaoté Soja / Chocolate Milk Soya (instead of milk)",
+  "Lait Chocolaté Spéculoos Glacé Avoine/ Iced Speculoos Chocolate Milk oat",
+  "Lait Chocolaté Spéculoos Glacé Lait demi-écrémé/ Iced Speculoos Chocolate Milk semi-skimmed",
+  "Lait Chocolaté Spéculoos Glacé Lait écrémé/ Iced Speculoos Chocolate Milk skimmed",
+  "Lait Chocolaté Spéculoos Glacé noix de coco/ Iced Speculoos Chocolate Milk coconut",
+  "Lait Chocolaté Spéculoos Glacé soja/ Iced Speculoos Chocolate Milk soya",
+  "Lait Chocolaté Spéculoos avoine/ Speculoos Chocolate Milk Oat",
+  "Lait Chocolaté Spéculoos lait demi-écrémé/ Speculoos Chocolate Milk semi- skimmed",
+  "Lait Chocolaté Spéculoos lait écrémé/ Speculoos Chocolate Milk skimmed",
+  "Lait Chocolaté Spéculoos noix de coco/ Speculoos Chocolate Milk coconut milk",
+  "Lait Chocolaté Spéculoos soja/ Speculoos Chocolate Milk soya",
+  "Lait Chocolaté Toasted Marshmallow Glacé Avoine/ Iced Toasted Marshmallow Chocolate Milk oat",
+  "Lait Chocolaté Toasted Marshmallow Glacé Lait demi-écrémé/ Iced Toasted Marshmallow Chocolate Milk semi-skimmed",
+  "Lait Chocolaté Toasted Marshmallow Glacé Lait écrémé/ Iced Toasted Marshmallow Chocolate Milk skimmed",
+  "Lait Chocolaté Toasted Marshmallow Glacé noix de coco/ Iced Toasted Marshmallow Chocolate Milk coconut",
+  "Lait Chocolaté Toasted Marshmallow Glacé soja/ Iced Toasted Marshmallow Chocolate Milk soya",
+  "Lait Chocolaté Toasted Marshmallow avoine/ Toasted Marshmallow Chocolate Milk Oat",
+  "Lait Chocolaté Toasted Marshmallow lait demi-écrémé/ Speculoos Chocolate Milk semi-skimmed",
+  "Lait Chocolaté Toasted Marshmallow lait écrémé/ Toasted Marshmallow Chocolate Milk skimmed",
+  "Lait Chocolaté Toasted Marshmallow noix de coco/ Toasted Marshmallow Chocolate Milk coconut milk",
+  "Lait Chocolaté Toasted Marshmallow soja/ Toasted Marshmallow Chocolate Milk soya",
+  "Lait cacaoté frappé Lait Demi-écrémé / Chocolate Frappé Semi Skimmed milk",
+  "Lait cacaoté frappé Lait écrémé / Chocolate Frappé Skimmed milk",
+  "Lait demi-écrémé / Semi Skimmed milk",
+  "Lait écrémé / Skimmed milk",
+  "Laits & Boissons végétales / Milk shot",
+  "Latte Avoine / Latte Oat (instead of milk)",
+  "Latte Lait Demi-écrémé / Latte Semi Skimmed milk",
+  "Latte Lait écrémé / Latte Skimmed milk",
+  "Latte Noix de coco / Latte Coconut (instead of milk)",
+  "Latte Pistachio Avoine/ Pistachio Latte oats",
+  "Latte Pistachio Glacé Avoine/ Iced Pistachio Latte oats",
+  "Latte Pistachio Glacé Noix de Coco/ Iced Pistachio coconut milk",
+  "Latte Pistachio Glacé Soja/ Iced Pistachio Latte soya",
+  "Latte Pistachio Glacé lait demi-écrémé/ Iced Pistachio Latte semi-skimmed milk",
+  "Latte Pistachio Glacé lait écrémé/ Iced Pistachio Latte skimmed milk",
+  "Latte Pistachio Noix de Coco/ Pistachio Latte coconut milk",
+  "Latte Pistachio Soja/ Pistachio Latte soya",
+  "Latte Pistachio lait demi-écrémé/ Pistachio Latte semi-skimmed milk",
+  "Latte Pistachio lait écrémé/ Pistachio Latte skimmed milk",
+  "Latte Soja / Latte Soya (instead of milk)",
+  "Latte glacé Avoine / Iced Latte Oat (instead of milk)",
+  "Latte glacé Lait Demi-écrémé / Iced Latte Semi Skimmed milk",
+  "Latte glacé Lait écrémé /Iced Latte Skimmed milk",
+  "Latte glacé Noix de coco / Iced Latte Coconut (instead of milk)",
+  "Latte glacé Soja / Iced Latte Soya (instead of milk)",
+  "Macchiato Avoine / Macchiato Oat (instead of milk)",
+  "Macchiato Lait Demi-écrémé / Macchiato Semi Skimmed milk",
+  "Macchiato Lait écrémé /Macchiato Skimmed milk",
+  "Macchiato Noix de coco / Macchiato Coconut (instead of milk)",
+  "Macchiato Soja / Macchiato Soya (instead of milk)",
+  "Mandarine / Mandarin",
+  "Marshmallow Grillé / Toasted Marshmallow",
+  "Matcha Latte Avoine /Matcha Latte Oat (instead of milk)",
+  "Matcha Latte Framboise glacé Avoine /Iced Raspberry Matcha Latte Oat (instead of milk)",
+  "Matcha Latte Framboise glacé Lait Demi-écrémé / Iced Raspberry Matcha Latte Semi Skimmed milk",
+  "Matcha Latte Framboise glacé Lait écrémé /Iced Raspberry Matcha Latte Skimmed milk",
+  "Matcha Latte Framboise glacé Noix de coco / Iced Raspberry Matcha Latte Coconut (instead of milk)",
+  "Matcha Latte Framboise glacé Soja / Iced Raspberry Matcha Latte Soya (instead of milk)",
+  "Matcha Latte Lait Demi-écrémé / Matcha Latte Semi Skimmed milk",
+  "Matcha Latte Lait écrémé / Matcha Latte Skimmed milk",
+  "Matcha Latte Noix de coco / Matcha Latte Coconut (instead of milk)",
+  "Matcha Latte Soja / Matcha Latte Soya (instead of milk)",
+  "Matcha Latte glacé Avoine /Iced Matcha Latte Oat (instead of milk)",
+  "Matcha Latte glacé Lait Demi-écrémé / Iced Matcha Latte Semi Skimmed milk",
+  "Matcha Latte glacé Lait écrémé / Iced Matcha Latte Skimmed milk",
+  "Matcha Latte glacé Noix de coco / Iced Matcha Latte Coconut (instead of milk)",
+  "Matcha Latte glacé Soja / Iced Matcha Latte Soya (instead of milk)",
+  "Melon & Myrtilles / Melon & Blueberries",
+  "Menthe glaciale / Frosted Mint",
+  "Mocha Avoine / Mocha Oat (instead of milk)",
+  "Mocha Avoine glacé / Iced Mocha Oat (instead of milk)",
+  "Mocha Lait Demi-écrémé / Mocha Semi Skimmed milk",
+  "Mocha Lait Demi-écrémé glacé / Iced Mocha Semi Skimmed milk",
+  "Mocha Lait écrémé / Mocha Skimmed milk",
+  "Mocha Lait écrémé glacé / Iced Mocha Skimmed milk",
+  "Mocha Noix de coco / Mocha Coconut (instead of milk)",
+  "Mocha Noix de coco glacé / Iced Mocha Coconut (instead of milk)",
+  "Mocha Soja / Mocha Soya (instead of milk)",
+  "Mocha Soja glacé / Iced Mocha Soya (instead of milk)",
+  "Morceaux d'ananas / Pineapple pieces",
+  "Mousse au Chocolat avec éclats de pistache*/ Chocolate Mousse with pistachio shreds*",
+  "Noisette/ Hazelnut",
+  "Noix de Coco / Coconut (instead of milk)",
+  "Pain & Beurre / Bread & butter",
+  "Pain Brioché Saumon fumé & Compotée de mangues / Smoked Salmon & Mango Brioche roll",
+  "Pain Brioché Toastie Chèvre & Poivron / Pepper & Goat's Cheese Toastie Roll",
+  "Pain Brioché Toastie Pulled Pork & Cheddar / Pulled Pork & Cheddar Toastie Roll",
+  "Pain Pita / Flatbread",
+  "Pain Pita Poulet Shawarma / Shawarma Chicken Flat Bread",
+  "Pain Rond Avocat, Œuf & Bacon / Avocado, Egg & Bacon Bread Roll",
+  "Pain Rond Caprese / Caprese Bread Roll",
+  "Pains Briochés / Brioche roll",
+  "Part de Brownie / Brownie Cake",
+  "Petit Pot Houmous & Féta / Hummus & Feta Pot",
+  "Petit Pot Mozza, Tomates & Pesto aux noix de cajou / Mozza, Tomato & Cashew Pesto Small Pot",
+  "Petit Pot Patate Douce & Quinoa / Sweet Potato & Quinoa Pot",
+  "Petit Pot Tropical Coco/ Tropical Coco small Pot",
+  "Petit Pot Œufs durs & Epinards / Egg & Spinach Protein Pot",
+  "Petits Pots / Salad pot",
+  "Pinsa / Pinsa",
+  "Pistache / Pistachio",
+  "Plats chauds / Hot pot",
+  "Pommes / Apple",
+  "Pot Fraises & Myrtilles / Strawberry & Blueberry Pot",
+  "Pots desserts /Dessert pot",
+  "Poulet Korma, Riz basmati & sauvage / Chicken Korma, Basmati & Wild Rice",
+  "Pret Smoothies",
+  "Pret a mango / Pret a mango",
+  "Produit / Product",
+  "Protein Box au Saumon fumé/ Smoked Salmon Protein Box",
+  "Préparation chaudes / hot bakes",
+  "Pumpkin & Spice / Pumpkin & Spice",
+  "Pumpkin Spice Latte Glacé avoine/ Iced Pumpkin Spice Latte oat",
+  "Pumpkin Spice Latte Glacé demi-écrémé / Iced Pumpkin Spice Latte semi skimmed milk",
+  "Pumpkin Spice Latte Glacé noix de coco/ Iced Pumpkin Spice Latte coconut",
+  "Pumpkin Spice Latte Glacé soja/ Iced Pumpkin Spice Latte soya",
+  "Pumpkin Spice Latte Glacé écrémé / Iced Pumpkin Spice Latte skimmed milk",
+  "Pumpkin Spice Latte lait avoine/ Pumpkin Spice Latte oat",
+  "Pumpkin Spice Latte lait noix de coco/ Pumpkin Spice Latte coconut milk",
+  "Pumpkin Spice Latte lait soja/ Pumpkin Spice Latte soya",
+  "Pumpkin Spice Latte lait écrémé/ Pumpkin Spice Latte skimmed milk",
+  "Salad Bowl Avocat, Mozzarella & Concassé d'olives noires de Kalamata/ Avocado, Mozzarella & Kalamata black Olive Spread Salad Bowl",
+  "Salade de fruits / Fruits salad",
+  "Salades / Salad bowl",
+  "Sandwich Jambon & Fromage / Ham & Cheese Granary",
+  "Sandwich Poulet, Avocat & Basilic / Chicken, Avocado & Basil Granary",
+  "Sandwich Pret BLT / Pret BLT Sandwich",
+  "Sandwich Thon & Fromage Frais / Tuna & Cream Cheese Sandwich",
+  "Sandwich Toastie Mozza & Cheddar à la Truffe / Truffle & Cheddar, Mozzarella Toastie Sandwich",
+  "Sandwich Toastie Saumon, Avocat & Fromage Frais / Salmon, Avocado & Cream Cheese Toastie Sandwich",
+  "Sandwich pour enfants Jambon-Beurre / Kid's Ham Sandwich",
+  "Sandwich pour enfants au Cheddar / Kid's Cheddar Sandwich",
+  "Sandwichs / Sandwiches",
+  "Sirops & Toppings / Syrups & Toppings",
+  "Smoothie Berries & Cherries / Berries & Cherries Smoothie",
+  "Smoothie Peach Me Up / Peach Me Up Smoothie",
+  "Smoothie Tropical Mint / Tropical Mint Smoothie",
+  "Soja / Soya (instead of milk)",
+  "Soupe Miso / Miso Soup",
+  "Soupe Poulet & Lait de Coco / Chicken & Coconut Soup",
+  "Soupe Poulet, Brocoli & Riz sauvage / Chicken, Broccoli & Wild Rice Soup",
+  "Soupe Vegan Lentilles Masala / Vegan Masala Lentil Soup",
+  "Soupe Velouté de Poulet & champignon / Chicken & Mushroom Soup",
+  "Soupe froide / Cold Soup",
+  "Soupe froide Courgette Menthe / Courgette & Mint Chilled Soup",
+  "Soupe froide Gazpacho / Gazpacho Chilled Soup",
+  "Soupe vegan Harira/ Harira vegan Soup",
+  "Soupe veloutée Potimarron & Châtaignes / Butternut Squash & Chestnut Soup",
+  "Soupes / Soup",
+  "Spéculoos / Speculoos",
+  "Spéculoos Latte glacé avoine/ Iced Speculoos latte oat",
+  "Spéculoos Latte glacé lait demi-écrémé/ Iced Speculoos latte semi skimmed milk",
+  "Spéculoos Latte glacé lait écrémé/ Iced Speculoos latte skimmed milk",
+  "Spéculoos Latte glacé noix de coco/ Iced Speculoos latte coconut milk",
+  "Spéculoos Latte glacé soja/ Iced Speculoos latte soya",
+  "Spéculoos Latte lait avoine/ Speculoos Latte oat",
+  "Spéculoos Latte lait demi-écrémé/ Speculoos Latte semi-skimmed",
+  "Spéculoos Latte lait noix de coco/ Speculoos Latte coconut",
+  "Spéculoos Latte lait soja/ Speculoos Latte soya",
+  "Spéculoos Latte lait écrémé/ Speculoos Latte skimmed",
+  "Super Bowl Poulet Satay / Chicken Satay Super Bowl",
+  "Sweet & Smoky Snack / Sweet & Smoky Snack",
+  "Thé / Tea",
+  "Thé Ceylan / Ceylon tea",
+  "Thé Rooibos Vanille / Vanilla Rooibos tea",
+  "Thé Vert Glacé Sirop Passion & Basilic / Iced Green Tea with Passion Fruit Syrup & Basil",
+  "Thé Vert Glacé Sirop saveur Framboise & Citron vert / Iced Green Tea with Raspberry Syrup & Fresh Lime",
+  "Thé vert / Tropical Green (add milk or milk alternative if White)",
+  "Toasted Marshmallow Latte Lait écrémé/ Toasted Marshmallow Latte skimmed",
+  "Toasted Marshmallow Latte glacé avoine/ Iced Toasted Marshmallow Latte oat",
+  "Toasted Marshmallow Latte glacé lait demi-écrémé/ Iced Toasted Marshmallow Latte semi skimmed milk",
+  "Toasted Marshmallow Latte glacé lait écrémé/ Iced Toasted Marshmallow Latte skimmed milk",
+  "Toasted Marshmallow Latte glacé noix de coco/ Iced Toasted Marshmallow Latte coconut milk",
+  "Toasted Marshmallow Latte glacé soja/ Iced Toasted Marshmallow Latte soya",
+  "Toasted Marshmallow Latte lait avoine/ Toasted Marshmallow Latte oa t",
+  "Toasted Marshmallow Latte lait demi-écrémé/ Toasted Marshmallow Latte semi-skimmed",
+  "Toasted Marshmallow Latte lait noix de coco/ Toasted Marshmallow Latte coconut",
+  "Toasted Marshmallow Latte lait soja/ Toasted Marshmallow Latte soya",
+  "Toastie Tuna Mayo / Tuna Melt Toastie",
+  "Toasties / Toasties",
+  "Vanille / Vanilla",
+  "Very berry croissant",
+  "We prepare our freshly made food and Barista-made drinks in our shops every day. We use many ingredients and shared equipment, and whilst we do our best to manage allergens we cannot guarantee that any of our food or drinks are allergen-free or suitable for those with",
+  "We prepare our freshly made food and Barista-made drinks in our shops every day. We use many ingredients and shared equipment, and whilst we do our best to manage allergens we cannot guarantee that any of our food or drinks are allergen-free or suitable for those with allergies due to the risk of cross-contact. Our vegan food is made to a vegan recipe but not suitable for those",
+  "We prepare our freshly made food and Barista-made drinks in our shops every day. We use many ingredients and shared equipment, and whilst we do our best to manage allergens we cannot guarantee that any of our food or drinks are allergen-free or suitable for those with allergies due to the risk of cross-contact. Our vegan food is made to a vegan recipe but not suitable for those with",
+  "We prepare our freshly made food and Barista-made drinks in our shops every day. We use many ingredients and shared equipment, and whilst we do our best to manage allergens we cannot guarantee that any of our food or drinks are allergen-free or suitable for those with allergies due to the risk of cross-contact. Our vegan food is made to a vegan recipe but not suitable for those with milk and egg allergies.",
+  "Wrap / Cold Wrap",
+  "Wrap Vegan Aubergine Satay / Aubergine Satay Vegan Wrap",
+  "Y (Convient pour / Suitable for",
+  "Y (Convient pour / Suitable for )",
+  "a (Produit contient /",
+  "a (Produit contient / Product contain",
+  "a (Produit contient / Product contain Y (Convient pour / Suitable for",
+  "contain ) Y (Convient pour / Suitable for"
+ ],
+ "sans_ligne_dans_le_pdf": [
+  "Berries & Cherries - Fraise, Mangue, Cerise",
+  "Biscuit cœur fondant Choco-Noisettes",
+  "Box Mix Cookie",
+  "Box Salade Poulet Pesto",
+  "Boîte de pastel de Nata",
+  "Café Frappé",
+  "Cappuccino",
+  "Chai Latte bio",
+  "Chai Latte glacé",
+  "Chocolat Frappé",
+  "Chocolat chaud onctueux",
+  "Coca Cola",
+  "Coca Cola Light",
+  "Coco & Myrtille Bowl",
+  "Cookie aux morceaux de Chocolat",
+  "Cookie éclats chocolat noir et pointe de sel",
+  "Croissant au chocolat",
+  "Dirty Chai bio",
+  "Easy Greens",
+  "Eau aromatisée Canneberge & Framboise",
+  "Frappé Matcha",
+  "Fruits secs, Noix & Chocolat",
+  "Gingerbread Latte",
+  "Gingerbread Latte Glacé",
+  "Golden Latte",
+  "Lait Chocolaté Spéculoos",
+  "Lait Chocolaté Spéculoos Glacé",
+  "Lait chaud bio",
+  "Lait chocolaté bio",
+  "Latte",
+  "Latte glacé",
+  "Limonade Rhubarbe",
+  "Losange Saumon fumé & Fromage frais",
+  "Macchiato",
+  "Mangue sechée",
+  "Matcha Latte Glacé",
+  "Matcha Latte bio",
+  "Mocha",
+  "Mocha Glacé",
+  "Morning Box Viennoiseries (4 recettes)",
+  "Pain Losange & Beurre",
+  "Peach Me Up - Mangue, Pêche, Ananas",
+  "Pomme",
+  "Poulet Korma & Duo de Riz",
+  "Protein Bowl au Saumon fumé",
+  "Pumpkin Spice Latte",
+  "Sandwich Slim Pret Cheddar Chutney",
+  "Smoothie Tropical Mint - Smoothie Tropical Mint Mangue, Ananas, Noix de Coco, Menthe",
+  "Spéculoos Latte",
+  "Spéculoos Latte glacé",
+  "Super Bowl Poulet Green & Red",
+  "Super Club Slim Pret",
+  "Thé Earl Grey",
+  "Toasted Marshmallow Lait Chocolaté Glacé",
+  "Toasted Marshmallow Latte",
+  "Toasted Marshmallow Latte Glacé"
+ ]
+}
