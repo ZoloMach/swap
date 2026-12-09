@@ -8,18 +8,18 @@ export const SOURCES = {
  "mcdonalds": {
   "enseigne": "McDonald's",
   "niveau": "officiel",
-  "document": "Brochure nutritionnelle McDonald's France, edition 2025",
+  "document": "Brochure nutritionnelle McDonald's France, édition 2025, et les allergènes déclarés sur chaque fiche produit de mcdonalds.fr",
   "url": "https://www.mcdonalds.fr",
   "verifie_le": "2026-12-01",
-  "controle": "kcal par produit recoupees avec kcal/100 g x poids de portion"
+  "controle": "kcal par produit recoupées avec kcal/100 g x poids de portion. Les allergènes sont ceux que McDonald's déclare présents dans le produit ; six produits de la brochure n'ont plus de fiche en ligne, ils restent sans allergènes plutôt qu'avec une liste devinée"
  },
  "burgerking": {
   "enseigne": "Burger King",
   "niveau": "officiel",
-  "document": "Fiches produit burgerking.fr, tableau \"Valeurs nutritionnelles\"",
+  "document": "Fiches produit burgerking.fr, tableau \"Valeurs nutritionnelles\" et bloc \"Allergènes\" de la même page",
   "url": "https://www.burgerking.fr",
   "verifie_le": "2026-12-01",
-  "controle": "donnees structurees de la page recoupees avec le tableau affiche"
+  "controle": "données structurées de la page recoupées avec le tableau affiché. Les allergènes sont ceux que Burger King déclare dans la recette ; sa liste séparée de traces éventuelles n'est pas reprise, elle dit le risque de la cuisine, pas le produit"
  },
  "kfc": {
   "enseigne": "KFC",
@@ -49060,7 +49060,11 @@ export const PRODUITS = [
   "kcal": 51.0,
   "prot": 4.0,
   "gluc": 1.5,
-  "lip": 3.0
+  "lip": 3.0,
+  "allergenes": [
+   "lait",
+   "oeuf"
+  ]
  },
  {
   "id": "burg-krispper-tenders-x10",
@@ -49071,7 +49075,10 @@ export const PRODUITS = [
   "kcal": 1101.0,
   "prot": 81.0,
   "gluc": 71.0,
-  "lip": 56.0
+  "lip": 56.0,
+  "allergenes": [
+   "gluten"
+  ]
  },
  {
   "id": "burg-krispper-tenders-x2",
@@ -49082,7 +49089,10 @@ export const PRODUITS = [
   "kcal": 220.0,
   "prot": 16.0,
   "gluc": 14.0,
-  "lip": 11.0
+  "lip": 11.0,
+  "allergenes": [
+   "gluten"
+  ]
  },
  {
   "id": "burg-krispper-tenders-x5",
@@ -49093,7 +49103,10 @@ export const PRODUITS = [
   "kcal": 551.0,
   "prot": 40.0,
   "gluc": 35.0,
-  "lip": 28.0
+  "lip": 28.0,
+  "allergenes": [
+   "gluten"
+  ]
  },
  {
   "id": "burg-cappuccino",
@@ -49104,7 +49117,10 @@ export const PRODUITS = [
   "kcal": 87.0,
   "prot": 5.4,
   "gluc": 6.9,
-  "lip": 3.1
+  "lip": 3.1,
+  "allergenes": [
+   "lait"
+  ]
  },
  {
   "id": "burg-cafe-latte",
@@ -49115,7 +49131,10 @@ export const PRODUITS = [
   "kcal": 105.0,
   "prot": 6.5,
   "gluc": 8.7,
-  "lip": 3.7
+  "lip": 3.7,
+  "allergenes": [
+   "lait"
+  ]
  },
  {
   "id": "burg-king-nuggets-10",
@@ -49126,7 +49145,12 @@ export const PRODUITS = [
   "kcal": 393.0,
   "prot": 24.0,
   "gluc": 33.0,
-  "lip": 19.0
+  "lip": 19.0,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "oeuf"
+  ]
  },
  {
   "id": "burg-double-cheese-bacon",
@@ -49137,7 +49161,14 @@ export const PRODUITS = [
   "kcal": 482.0,
   "prot": 29.0,
   "gluc": 33.0,
-  "lip": 25.0
+  "lip": 25.0,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "moutarde",
+   "sesame"
+  ]
  },
  {
   "id": "burg-big-king-xxl",
@@ -49148,7 +49179,14 @@ export const PRODUITS = [
   "kcal": 964.0,
   "prot": 56.0,
   "gluc": 49.0,
-  "lip": 59.0
+  "lip": 59.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "sesame"
+  ]
  },
  {
   "id": "burg-king-nuggets-7",
@@ -49159,7 +49197,12 @@ export const PRODUITS = [
   "kcal": 260.0,
   "prot": 15.0,
   "gluc": 25.0,
-  "lip": 11.0
+  "lip": 11.0,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "oeuf"
+  ]
  },
  {
   "id": "burg-king-nuggets-4",
@@ -49170,7 +49213,12 @@ export const PRODUITS = [
   "kcal": 174.0,
   "prot": 10.0,
   "gluc": 17.0,
-  "lip": 7.2
+  "lip": 7.2,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "oeuf"
+  ]
  },
  {
   "id": "burg-big-king",
@@ -49181,7 +49229,14 @@ export const PRODUITS = [
   "kcal": 482.0,
   "prot": 27.0,
   "gluc": 30.0,
-  "lip": 28.0
+  "lip": 28.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "sesame"
+  ]
  },
  {
   "id": "burg-double-bbk",
@@ -49192,7 +49247,13 @@ export const PRODUITS = [
   "kcal": 1095.0,
   "prot": 61.0,
   "gluc": 53.0,
-  "lip": 70.0
+  "lip": 70.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ]
  },
  {
   "id": "burg-double-whopper-cheese",
@@ -49203,7 +49264,14 @@ export const PRODUITS = [
   "kcal": 934.0,
   "prot": 52.0,
   "gluc": 49.0,
-  "lip": 58.0
+  "lip": 58.0,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "oeuf",
+   "sesame"
+  ]
  },
  {
   "id": "burg-kingbox-20-king-nuggets",
@@ -49214,7 +49282,12 @@ export const PRODUITS = [
   "kcal": 868.0,
   "prot": 48.0,
   "gluc": 85.0,
-  "lip": 36.0
+  "lip": 36.0,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "oeuf"
+  ]
  },
  {
   "id": "burg-double-steakhouse",
@@ -49225,7 +49298,13 @@ export const PRODUITS = [
   "kcal": 1134.0,
   "prot": 61.0,
   "gluc": 55.0,
-  "lip": 74.0
+  "lip": 74.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ]
  },
  {
   "id": "burg-hamburger",
@@ -49236,7 +49315,13 @@ export const PRODUITS = [
   "kcal": 266.0,
   "prot": 14.0,
   "gluc": 29.0,
-  "lip": 10.0
+  "lip": 10.0,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "moutarde",
+   "sesame"
+  ]
  },
  {
   "id": "burg-cheeseburger",
@@ -49247,7 +49332,14 @@ export const PRODUITS = [
   "kcal": 305.0,
   "prot": 16.0,
   "gluc": 29.0,
-  "lip": 13.0
+  "lip": 13.0,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "moutarde",
+   "sesame"
+  ]
  },
  {
   "id": "burg-master-raclette-fumee",
@@ -49258,7 +49350,13 @@ export const PRODUITS = [
   "kcal": 841.0,
   "prot": 43.0,
   "gluc": 50.0,
-  "lip": 53.0
+  "lip": 53.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ]
  },
  {
   "id": "burg-boisson-cacaotee",
@@ -49269,7 +49367,10 @@ export const PRODUITS = [
   "kcal": 108.0,
   "prot": 5.4,
   "gluc": 18.0,
-  "lip": 1.6
+  "lip": 1.6,
+  "allergenes": [
+   "lait"
+  ]
  },
  {
   "id": "burg-expresso",
@@ -49291,7 +49392,13 @@ export const PRODUITS = [
   "kcal": 838.0,
   "prot": 40.0,
   "gluc": 69.0,
-  "lip": 44.0
+  "lip": 44.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ]
  },
  {
   "id": "burg-caesar-chicken-bowl",
@@ -49302,7 +49409,14 @@ export const PRODUITS = [
   "kcal": 529.0,
   "prot": 25.0,
   "gluc": 32.0,
-  "lip": 33.0
+  "lip": 33.0,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ]
  },
  {
   "id": "burg-cafe-allonge",
@@ -49324,7 +49438,13 @@ export const PRODUITS = [
   "kcal": 788.0,
   "prot": 37.0,
   "gluc": 52.0,
-  "lip": 47.0
+  "lip": 47.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ]
  },
  {
   "id": "burg-double-expresso",
@@ -49346,7 +49466,10 @@ export const PRODUITS = [
   "kcal": 66.0,
   "prot": 3.0,
   "gluc": 11.0,
-  "lip": 1.1
+  "lip": 1.1,
+  "allergenes": [
+   "lait"
+  ]
  },
  {
   "id": "burg-veggie-whopper",
@@ -49357,7 +49480,14 @@ export const PRODUITS = [
   "kcal": 595.0,
   "prot": 27.0,
   "gluc": 57.0,
-  "lip": 29.0
+  "lip": 29.0,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "oeuf",
+   "sesame",
+   "soja"
+  ]
  },
  {
   "id": "burg-chicken-louisiane-steakhouse",
@@ -49368,7 +49498,13 @@ export const PRODUITS = [
   "kcal": 846.0,
   "prot": 38.0,
   "gluc": 68.0,
-  "lip": 46.0
+  "lip": 46.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ]
  },
  {
   "id": "burg-steakhouse",
@@ -49379,7 +49515,13 @@ export const PRODUITS = [
   "kcal": 829.0,
   "prot": 37.0,
   "gluc": 54.0,
-  "lip": 51.0
+  "lip": 51.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ]
  },
  {
   "id": "burg-king-bacon",
@@ -49390,7 +49532,15 @@ export const PRODUITS = [
   "kcal": 403.4,
   "prot": 18.0,
   "gluc": 31.0,
-  "lip": 23.0
+  "lip": 23.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "sesame",
+   "soja"
+  ]
  },
  {
   "id": "burg-whopper",
@@ -49401,7 +49551,13 @@ export const PRODUITS = [
   "kcal": 629.0,
   "prot": 28.0,
   "gluc": 49.0,
-  "lip": 35.0
+  "lip": 35.0,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "oeuf",
+   "sesame"
+  ]
  },
  {
   "id": "burg-king-fish",
@@ -49412,7 +49568,15 @@ export const PRODUITS = [
   "kcal": 397.9,
   "prot": 17.0,
   "gluc": 38.0,
-  "lip": 19.0
+  "lip": 19.0,
+  "allergenes": [
+   "gluten",
+   "moutarde",
+   "oeuf",
+   "poisson",
+   "sesame",
+   "soja"
+  ]
  },
  {
   "id": "burg-veggie-steakhouse",
@@ -49423,7 +49587,14 @@ export const PRODUITS = [
   "kcal": 788.0,
   "prot": 33.0,
   "gluc": 64.0,
-  "lip": 44.0
+  "lip": 44.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "soja"
+  ]
  },
  {
   "id": "burg-double-cbk",
@@ -49434,7 +49605,14 @@ export const PRODUITS = [
   "kcal": 1110.0,
   "prot": 46.0,
   "gluc": 74.0,
-  "lip": 68.0
+  "lip": 68.0,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ]
  },
  {
   "id": "burg-big-fish",
@@ -49445,7 +49623,15 @@ export const PRODUITS = [
   "kcal": 484.0,
   "prot": 20.0,
   "gluc": 41.0,
-  "lip": 26.0
+  "lip": 26.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "poisson",
+   "sesame"
+  ]
  },
  {
   "id": "burg-master-brie",
@@ -49456,7 +49642,12 @@ export const PRODUITS = [
   "kcal": 900.0,
   "prot": 37.0,
   "gluc": 57.0,
-  "lip": 58.0
+  "lip": 58.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde"
+  ]
  },
  {
   "id": "burg-kingbox-10-king-nuggets-10-chili-cheese",
@@ -49467,7 +49658,13 @@ export const PRODUITS = [
   "kcal": 1024.0,
   "prot": 42.0,
   "gluc": 93.0,
-  "lip": 54.0
+  "lip": 54.0,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
  },
  {
   "id": "burg-master-poulet-brie-bacon",
@@ -49478,7 +49675,12 @@ export const PRODUITS = [
   "kcal": 917.0,
   "prot": 37.0,
   "gluc": 74.0,
-  "lip": 53.0
+  "lip": 53.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
  },
  {
   "id": "burg-cbk",
@@ -49489,7 +49691,14 @@ export const PRODUITS = [
   "kcal": 795.0,
   "prot": 30.0,
   "gluc": 62.0,
-  "lip": 46.0
+  "lip": 46.0,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ]
  },
  {
   "id": "burg-kingbox-10-onion-rings-10-king-nuggets",
@@ -49500,7 +49709,12 @@ export const PRODUITS = [
   "kcal": 853.0,
   "prot": 31.0,
   "gluc": 100.0,
-  "lip": 37.0
+  "lip": 37.0,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "oeuf"
+  ]
  },
  {
   "id": "burg-sauce-cheddar-xxl",
@@ -49511,7 +49725,10 @@ export const PRODUITS = [
   "kcal": 163.0,
   "prot": 5.9,
   "gluc": 5.9,
-  "lip": 13.0
+  "lip": 13.0,
+  "allergenes": [
+   "lait"
+  ]
  },
  {
   "id": "burg-master-brie-rosti",
@@ -49522,7 +49739,13 @@ export const PRODUITS = [
   "kcal": 1157.0,
   "prot": 41.0,
   "gluc": 78.0,
-  "lip": 76.0
+  "lip": 76.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ]
  },
  {
   "id": "burg-king-chicken-bacon",
@@ -49533,7 +49756,15 @@ export const PRODUITS = [
   "kcal": 419.5,
   "prot": 14.0,
   "gluc": 41.0,
-  "lip": 21.0
+  "lip": 21.0,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "moutarde",
+   "oeuf",
+   "sesame",
+   "soja"
+  ]
  },
  {
   "id": "burg-tortilla-cheese-bacon",
@@ -49544,7 +49775,14 @@ export const PRODUITS = [
   "kcal": 755.7,
   "prot": 25.0,
   "gluc": 51.0,
-  "lip": 49.0
+  "lip": 49.0,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ]
  },
  {
   "id": "burg-ice-burger-de-noel",
@@ -49555,7 +49793,12 @@ export const PRODUITS = [
   "kcal": 338.0,
   "prot": 11.0,
   "gluc": 54.0,
-  "lip": 8.4
+  "lip": 8.4,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
  },
  {
   "id": "burg-smoky-chicken",
@@ -49566,7 +49809,16 @@ export const PRODUITS = [
   "kcal": 585.0,
   "prot": 19.0,
   "gluc": 42.0,
-  "lip": 37.0
+  "lip": 37.0,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "sesame",
+   "soja"
+  ]
  },
  {
   "id": "burg-wrap-chicken-louisiane",
@@ -49577,7 +49829,14 @@ export const PRODUITS = [
   "kcal": 726.0,
   "prot": 23.0,
   "gluc": 53.0,
-  "lip": 44.0
+  "lip": 44.0,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ]
  },
  {
   "id": "burg-petit-shake-vanille",
@@ -49588,7 +49847,10 @@ export const PRODUITS = [
   "kcal": 160.0,
   "prot": 5.0,
   "gluc": 26.0,
-  "lip": 4.0
+  "lip": 4.0,
+  "allergenes": [
+   "lait"
+  ]
  },
  {
   "id": "burg-chili-cheese-6",
@@ -49599,7 +49861,11 @@ export const PRODUITS = [
   "kcal": 354.0,
   "prot": 11.0,
   "gluc": 31.0,
-  "lip": 21.0
+  "lip": 21.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "burg-veggie-chicken-louisiane-steakhouse",
@@ -49610,7 +49876,15 @@ export const PRODUITS = [
   "kcal": 783.0,
   "prot": 24.0,
   "gluc": 61.0,
-  "lip": 45.0
+  "lip": 45.0,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "soja"
+  ]
  },
  {
   "id": "burg-chili-cheese-9",
@@ -49621,7 +49895,11 @@ export const PRODUITS = [
   "kcal": 531.0,
   "prot": 16.0,
   "gluc": 46.0,
-  "lip": 32.0
+  "lip": 32.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "burg-tortilla-veggie-cheese-bacon",
@@ -49632,7 +49910,15 @@ export const PRODUITS = [
   "kcal": 732.9,
   "prot": 22.0,
   "gluc": 54.0,
-  "lip": 45.0
+  "lip": 45.0,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "soja"
+  ]
  },
  {
   "id": "burg-chili-cheese-4",
@@ -49643,7 +49929,11 @@ export const PRODUITS = [
   "kcal": 236.0,
   "prot": 7.0,
   "gluc": 20.0,
-  "lip": 14.0
+  "lip": 14.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "burg-cappuccino-gourmand-caramel",
@@ -49654,7 +49944,10 @@ export const PRODUITS = [
   "kcal": 196.0,
   "prot": 5.8,
   "gluc": 23.0,
-  "lip": 7.6
+  "lip": 7.6,
+  "allergenes": [
+   "lait"
+  ]
  },
  {
   "id": "burg-wrap-veggie-chicken-louisiane",
@@ -49665,7 +49958,15 @@ export const PRODUITS = [
   "kcal": 710.0,
   "prot": 20.0,
   "gluc": 58.0,
-  "lip": 41.0
+  "lip": 41.0,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "soja"
+  ]
  },
  {
   "id": "burg-ice-burger-au-nutella",
@@ -49676,7 +49977,14 @@ export const PRODUITS = [
   "kcal": 418.0,
   "prot": 11.0,
   "gluc": 56.0,
-  "lip": 16.0
+  "lip": 16.0,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
  },
  {
   "id": "burg-cafe-latte-gourmand-caramel",
@@ -49687,7 +49995,10 @@ export const PRODUITS = [
   "kcal": 179.0,
   "prot": 4.7,
   "gluc": 21.0,
-  "lip": 7.0
+  "lip": 7.0,
+  "allergenes": [
+   "lait"
+  ]
  },
  {
   "id": "burg-kingbox-10-onion-rings-10-chili-cheese",
@@ -49698,7 +50009,11 @@ export const PRODUITS = [
   "kcal": 1009.0,
   "prot": 25.0,
   "gluc": 109.0,
-  "lip": 55.0
+  "lip": 55.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "burg-king-sundae-caramel",
@@ -49709,7 +50024,10 @@ export const PRODUITS = [
   "kcal": 177.0,
   "prot": 4.0,
   "gluc": 30.0,
-  "lip": 4.6
+  "lip": 4.6,
+  "allergenes": [
+   "lait"
+  ]
  },
  {
   "id": "burg-boisson-de-noel-au-cacao",
@@ -49720,7 +50038,12 @@ export const PRODUITS = [
   "kcal": 196.0,
   "prot": 4.4,
   "gluc": 29.0,
-  "lip": 6.4
+  "lip": 6.4,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
  },
  {
   "id": "burg-king-fries-cheddar-bacon",
@@ -49731,7 +50054,10 @@ export const PRODUITS = [
   "kcal": 538.0,
   "prot": 12.0,
   "gluc": 66.0,
-  "lip": 26.0
+  "lip": 26.0,
+  "allergenes": [
+   "lait"
+  ]
  },
  {
   "id": "burg-king-sundae-vanille",
@@ -49742,7 +50068,10 @@ export const PRODUITS = [
   "kcal": 172.0,
   "prot": 3.8,
   "gluc": 29.0,
-  "lip": 4.6
+  "lip": 4.6,
+  "allergenes": [
+   "lait"
+  ]
  },
  {
   "id": "burg-mini-king-sundae-caramel",
@@ -49753,7 +50082,10 @@ export const PRODUITS = [
   "kcal": 82.0,
   "prot": 1.8,
   "gluc": 14.2,
-  "lip": 1.8
+  "lip": 1.8,
+  "allergenes": [
+   "lait"
+  ]
  },
  {
   "id": "burg-mini-king-sundae-vanille",
@@ -49764,7 +50096,10 @@ export const PRODUITS = [
   "kcal": 66.0,
   "prot": 1.4,
   "gluc": 11.0,
-  "lip": 1.8
+  "lip": 1.8,
+  "allergenes": [
+   "lait"
+  ]
  },
  {
   "id": "burg-creamy-shake-chocolate",
@@ -49775,7 +50110,11 @@ export const PRODUITS = [
   "kcal": 324.0,
   "prot": 6.8,
   "gluc": 39.0,
-  "lip": 15.0
+  "lip": 15.0,
+  "allergenes": [
+   "fruits-a-coque",
+   "lait"
+  ]
  },
  {
   "id": "burg-creamy-shake-salted-caramel",
@@ -49786,7 +50125,11 @@ export const PRODUITS = [
   "kcal": 324.0,
   "prot": 6.6,
   "gluc": 41.0,
-  "lip": 14.0
+  "lip": 14.0,
+  "allergenes": [
+   "fruits-a-coque",
+   "lait"
+  ]
  },
  {
   "id": "burg-king-fusion-snickers",
@@ -49797,7 +50140,13 @@ export const PRODUITS = [
   "kcal": 422.0,
   "prot": 8.5,
   "gluc": 64.0,
-  "lip": 13.0
+  "lip": 13.0,
+  "allergenes": [
+   "arachide",
+   "gluten",
+   "lait",
+   "soja"
+  ]
  },
  {
   "id": "burg-king-sundae-chocolat",
@@ -49808,7 +50157,10 @@ export const PRODUITS = [
   "kcal": 196.0,
   "prot": 3.8,
   "gluc": 33.0,
-  "lip": 4.5
+  "lip": 4.5,
+  "allergenes": [
+   "lait"
+  ]
  },
  {
   "id": "burg-extra-king-fusion-de-noel",
@@ -49819,7 +50171,13 @@ export const PRODUITS = [
   "kcal": 495.0,
   "prot": 9.5,
   "gluc": 78.0,
-  "lip": 15.0
+  "lip": 15.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
  },
  {
   "id": "burg-mini-king-sundae-chocolat",
@@ -49830,7 +50188,10 @@ export const PRODUITS = [
   "kcal": 83.4,
   "prot": 1.6,
   "gluc": 14.0,
-  "lip": 2.0
+  "lip": 2.0,
+  "allergenes": [
+   "lait"
+  ]
  },
  {
   "id": "burg-king-fries-double-cheddar",
@@ -49841,7 +50202,10 @@ export const PRODUITS = [
   "kcal": 563.0,
   "prot": 10.0,
   "gluc": 63.0,
-  "lip": 29.0
+  "lip": 29.0,
+  "allergenes": [
+   "lait"
+  ]
  },
  {
   "id": "burg-onion-rings-4",
@@ -49852,7 +50216,10 @@ export const PRODUITS = [
   "kcal": 167.0,
   "prot": 2.9,
   "gluc": 23.0,
-  "lip": 7.6
+  "lip": 7.6,
+  "allergenes": [
+   "gluten"
+  ]
  },
  {
   "id": "burg-onion-rings-9",
@@ -49863,7 +50230,10 @@ export const PRODUITS = [
   "kcal": 377.0,
   "prot": 6.5,
   "gluc": 52.0,
-  "lip": 17.0
+  "lip": 17.0,
+  "allergenes": [
+   "gluten"
+  ]
  },
  {
   "id": "burg-onion-rings-6",
@@ -49874,7 +50244,10 @@ export const PRODUITS = [
   "kcal": 251.0,
   "prot": 4.3,
   "gluc": 35.0,
-  "lip": 11.0
+  "lip": 11.0,
+  "allergenes": [
+   "gluten"
+  ]
  },
  {
   "id": "burg-extra-king-fusion-dubai-style",
@@ -49885,7 +50258,13 @@ export const PRODUITS = [
   "kcal": 388.0,
   "prot": 6.6,
   "gluc": 56.0,
-  "lip": 15.0
+  "lip": 15.0,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "soja"
+  ]
  },
  {
   "id": "burg-king-fusion-dubai-style",
@@ -49896,7 +50275,13 @@ export const PRODUITS = [
   "kcal": 388.0,
   "prot": 6.6,
   "gluc": 56.0,
-  "lip": 15.0
+  "lip": 15.0,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "soja"
+  ]
  },
  {
   "id": "burg-king-fusion-au-nutella",
@@ -49907,7 +50292,12 @@ export const PRODUITS = [
   "kcal": 417.0,
   "prot": 6.8,
   "gluc": 57.0,
-  "lip": 17.0
+  "lip": 17.0,
+  "allergenes": [
+   "fruits-a-coque",
+   "lait",
+   "soja"
+  ]
  },
  {
   "id": "burg-king-fries-cheddar-crispy-onions",
@@ -49918,7 +50308,11 @@ export const PRODUITS = [
   "kcal": 561.0,
   "prot": 8.8,
   "gluc": 71.0,
-  "lip": 28.0
+  "lip": 28.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "burg-donut-chocolat-noisette",
@@ -49929,7 +50323,13 @@ export const PRODUITS = [
   "kcal": 313.0,
   "prot": 4.8,
   "gluc": 27.0,
-  "lip": 20.0
+  "lip": 20.0,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "soja"
+  ]
  },
  {
   "id": "burg-donut-speculoos-lotus-biscoff",
@@ -49940,7 +50340,12 @@ export const PRODUITS = [
   "kcal": 313.0,
   "prot": 4.8,
   "gluc": 27.0,
-  "lip": 20.0
+  "lip": 20.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "soja"
+  ]
  },
  {
   "id": "burg-cookie-duo-chocolat",
@@ -49951,7 +50356,13 @@ export const PRODUITS = [
   "kcal": 400.0,
   "prot": 5.2,
   "gluc": 51.0,
-  "lip": 19.0
+  "lip": 19.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
  },
  {
   "id": "burg-petites-frites",
@@ -49984,7 +50395,10 @@ export const PRODUITS = [
   "kcal": 349.0,
   "prot": 4.3,
   "gluc": 37.0,
-  "lip": 20.0
+  "lip": 20.0,
+  "allergenes": [
+   "gluten"
+  ]
  },
  {
   "id": "burg-moyennes-frites",
@@ -50006,7 +50420,10 @@ export const PRODUITS = [
   "kcal": 247.0,
   "prot": 2.4,
   "gluc": 21.0,
-  "lip": 11.0
+  "lip": 11.0,
+  "allergenes": [
+   "gluten"
+  ]
  },
  {
   "id": "burg-muffin-chocolat-noisette",
@@ -50017,7 +50434,14 @@ export const PRODUITS = [
   "kcal": 391.0,
   "prot": 3.7,
   "gluc": 44.0,
-  "lip": 22.0
+  "lip": 22.0,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
  },
  {
   "id": "burg-sauce-smoky-bacon-flavor",
@@ -50028,7 +50452,11 @@ export const PRODUITS = [
   "kcal": 160.8,
   "prot": 0.5,
   "gluc": 1.4,
-  "lip": 17.0
+  "lip": 17.0,
+  "allergenes": [
+   "moutarde",
+   "oeuf"
+  ]
  },
  {
   "id": "burg-sauce-caesar",
@@ -50039,7 +50467,13 @@ export const PRODUITS = [
   "kcal": 167.0,
   "prot": 0.5,
   "gluc": 4.4,
-  "lip": 17.0
+  "lip": 17.0,
+  "allergenes": [
+   "lait",
+   "moutarde",
+   "oeuf",
+   "poisson"
+  ]
  },
  {
   "id": "burg-nectar-de-pommes-c-est-qui-le-patron-20cl",
@@ -50061,7 +50495,13 @@ export const PRODUITS = [
   "kcal": 157.0,
   "prot": 0.3,
   "gluc": 1.6,
-  "lip": 17.0
+  "lip": 17.0,
+  "allergenes": [
+   "gluten",
+   "moutarde",
+   "oeuf",
+   "soja"
+  ]
  },
  {
   "id": "burg-coca-cola-zero-sucres-saveur-vanille-et-creme-33",
@@ -60494,6 +60934,12 @@ export const PRODUITS = [
   "prot": 59.0,
   "gluc": 44.0,
   "lip": 58.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "sesame"
+  ],
   "page": 22
  },
  {
@@ -60506,6 +60952,10 @@ export const PRODUITS = [
   "prot": 25.0,
   "gluc": 27.0,
   "lip": 21.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ],
   "page": 34
  },
  {
@@ -60518,6 +60968,12 @@ export const PRODUITS = [
   "prot": 30.0,
   "gluc": 38.0,
   "lip": 24.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "sesame"
+  ],
   "page": 30
  },
  {
@@ -60542,6 +60998,14 @@ export const PRODUITS = [
   "prot": 72.0,
   "gluc": 41.0,
   "lip": 81.0,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "sesame"
+  ],
   "page": 28
  },
  {
@@ -60554,6 +61018,12 @@ export const PRODUITS = [
   "prot": 31.0,
   "gluc": 39.0,
   "lip": 27.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "sesame"
+  ],
   "page": 30
  },
  {
@@ -60566,6 +61036,10 @@ export const PRODUITS = [
   "prot": 10.0,
   "gluc": 13.0,
   "lip": 9.0,
+  "allergenes": [
+   "celeri",
+   "gluten"
+  ],
   "page": 14
  },
  {
@@ -60578,6 +61052,12 @@ export const PRODUITS = [
   "prot": 44.0,
   "gluc": 55.0,
   "lip": 41.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
   "page": 23
  },
  {
@@ -60602,6 +61082,12 @@ export const PRODUITS = [
   "prot": 37.0,
   "gluc": 44.0,
   "lip": 40.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "sesame"
+  ],
   "page": 22
  },
  {
@@ -60614,6 +61100,11 @@ export const PRODUITS = [
   "prot": 16.0,
   "gluc": 30.0,
   "lip": 13.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde"
+  ],
   "page": 13
  },
  {
@@ -60626,6 +61117,13 @@ export const PRODUITS = [
   "prot": 29.0,
   "gluc": 36.0,
   "lip": 32.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "sesame"
+  ],
   "page": 29
  },
  {
@@ -60638,6 +61136,14 @@ export const PRODUITS = [
   "prot": 45.0,
   "gluc": 41.0,
   "lip": 56.0,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "sesame"
+  ],
   "page": 28
  },
  {
@@ -60662,6 +61168,10 @@ export const PRODUITS = [
   "prot": 13.0,
   "gluc": 29.0,
   "lip": 8.9,
+  "allergenes": [
+   "gluten",
+   "moutarde"
+  ],
   "page": 13
  },
  {
@@ -60674,6 +61184,10 @@ export const PRODUITS = [
   "prot": 13.0,
   "gluc": 28.0,
   "lip": 9.7,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ],
   "page": 15
  },
  {
@@ -60686,6 +61200,13 @@ export const PRODUITS = [
   "prot": 27.0,
   "gluc": 42.0,
   "lip": 27.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "sesame"
+  ],
   "page": 21
  },
  {
@@ -60698,6 +61219,13 @@ export const PRODUITS = [
   "prot": 24.0,
   "gluc": 44.0,
   "lip": 22.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "poisson"
+  ],
   "page": 26
  },
  {
@@ -60710,6 +61238,10 @@ export const PRODUITS = [
   "prot": 14.0,
   "gluc": 38.0,
   "lip": 7.9,
+  "allergenes": [
+   "gluten",
+   "poisson"
+  ],
   "page": 15
  },
  {
@@ -60722,6 +61254,10 @@ export const PRODUITS = [
   "prot": 8.8,
   "gluc": 14.0,
   "lip": 10.0,
+  "allergenes": [
+   "celeri",
+   "gluten"
+  ],
   "page": 14
  },
  {
@@ -60734,6 +61270,13 @@ export const PRODUITS = [
   "prot": 15.0,
   "gluc": 36.0,
   "lip": 14.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "poisson"
+  ],
   "page": 25
  },
  {
@@ -60770,6 +61313,12 @@ export const PRODUITS = [
   "prot": 19.0,
   "gluc": 45.0,
   "lip": 19.0,
+  "allergenes": [
+   "gluten",
+   "moutarde",
+   "oeuf",
+   "sesame"
+  ],
   "page": 24
  },
  {
@@ -60794,6 +61343,13 @@ export const PRODUITS = [
   "prot": 27.0,
   "gluc": 57.0,
   "lip": 35.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "sesame"
+  ],
   "page": 23
  },
  {
@@ -60818,6 +61374,14 @@ export const PRODUITS = [
   "prot": 22.0,
   "gluc": 56.0,
   "lip": 26.0,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "soja"
+  ],
   "page": 27
  },
  {
@@ -60830,6 +61394,12 @@ export const PRODUITS = [
   "prot": 15.0,
   "gluc": 35.0,
   "lip": 20.0,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "soja"
+  ],
   "page": 34
  },
  {
@@ -60854,6 +61424,9 @@ export const PRODUITS = [
   "prot": 0.0,
   "gluc": 0.7,
   "lip": 18.0,
+  "allergenes": [
+   "fruits-a-coque"
+  ],
   "page": 41
  },
  {

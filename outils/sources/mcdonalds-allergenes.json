@@ -1,0 +1,32 @@
+{
+ "source": "Fiches produit mcdonalds.fr, bloc Allergenes de chaque page /nos-produits/...",
+ "releve_le": "2026-12-07",
+ "lecture": "McDonald's declare les allergenes presents dans le produit, page par page. La cle est le nom du produit dans mcdonalds.json ; page donne la fiche d'ou vient la liste. Les six produits de mcdonalds.json qui n'ont pas de fiche en ligne (P'tit concombre, Big Mac Bacon, Big Arch, McMuffin, Filet-O-Fish Deluxe, McVeggie) n'ont pas d'allergenes publies : ils restent sans.",
+ "produits": {
+  "P’tites tomates": {"page": "/nos-produits/petite-faim/ptites-tomates", "allergenes": []},
+  "Frite petite portion": {"page": "/nos-produits/petite-faim/petite-frite", "allergenes": []},
+  "Hamburger": {"page": "/nos-produits/nos-burgers/hamburger", "allergenes": ["gluten", "moutarde"]},
+  "Croque McDo": {"page": "/nos-produits/nos-burgers/croque-mcdo", "allergenes": ["gluten", "lait"]},
+  "Cheeseburger": {"page": "/nos-produits/nos-burgers/cheeseburger", "allergenes": ["gluten", "lait", "moutarde"]},
+  "Royal Bacon": {"page": "/nos-produits/nos-burgers/royalbacon", "allergenes": ["gluten", "sesame", "lait", "moutarde"]},
+  "Royal Cheese": {"page": "/nos-produits/nos-burgers/royalcheese", "allergenes": ["gluten", "sesame", "lait", "moutarde"]},
+  "Big Mac": {"page": "/nos-produits/nos-burgers/big-mac", "allergenes": ["gluten", "sesame", "lait", "moutarde", "oeuf"]},
+  "Royal Deluxe": {"page": "/nos-produits/nos-burgers/royal-deluxe", "allergenes": ["gluten", "sesame", "lait", "moutarde", "oeuf"]},
+  "Big Tasty 1 steak haché": {"page": "/nos-produits/nos-burgers/big-tasty-1-viande", "allergenes": ["gluten", "sesame", "lait", "oeuf"]},
+  "Le 280 Original": {"page": "/nos-produits/nos-burgers/280-original", "allergenes": ["gluten", "lait", "moutarde", "oeuf"]},
+  "McExtreme 1 steak haché": {"page": "/nos-produits/nos-burgers/mcextreme-1-steak-hache", "allergenes": ["celeri", "gluten", "sesame", "lait", "moutarde", "oeuf"]},
+  "Big Tasty 2 steaks hachés": {"page": "/nos-produits/nos-burgers/big-tasty-2-viandes", "allergenes": ["gluten", "sesame", "lait", "oeuf"]},
+  "McExtreme 2 steaks hachés": {"page": "/nos-produits/nos-burgers/mcextreme-2-steaks-haches", "allergenes": ["celeri", "gluten", "sesame", "lait", "moutarde", "oeuf"]},
+  "McFish": {"page": "/nos-produits/nos-burgers/mcfish", "allergenes": ["gluten", "poisson"]},
+  "Filet-O-Fish": {"page": "/nos-produits/nos-burgers/filet-o-fish", "allergenes": ["gluten", "lait", "moutarde", "oeuf", "poisson"]},
+  "Double Filet-O-Fish": {"page": "/nos-produits/nutriscore-ab/double-filet-o-fish", "allergenes": ["gluten", "lait", "moutarde", "oeuf", "poisson"]},
+  "Chicken McNuggets x4": {"page": "/nos-produits/nos-burgers/chicken-mcnuggetstm", "allergenes": ["celeri", "gluten"]},
+  "McChicken": {"page": "/nos-produits/nos-burgers/mcchicken", "allergenes": ["gluten", "sesame", "moutarde", "oeuf"]},
+  "Le CBO": {"page": "/nos-produits/nos-burgers/cbo", "allergenes": ["gluten", "sesame", "lait", "moutarde", "oeuf"]},
+  "Salade Caesar veggie (sans sauce)": {"page": "/nos-produits/nos-salades-du-jour/salade-caesar-veggie", "allergenes": ["celeri", "gluten", "lait", "soja"]},
+  "Salade Caesar poulet (sans sauce)": {"page": "/nos-produits/nos-salades-du-jour/salade-classic-caesar", "allergenes": ["gluten", "lait"]},
+  "Sauce vinaigrette huile de noisette": {"page": "/nos-produits/nos-frites-et-sauces/vinaigrette-a-l'huile-de-noisette", "allergenes": ["fruits-a-coque"]},
+  "Veggie McPlant Nuggets x4": {"page": "/nos-produits/nos-burgers/4-veggie-mcplant-nuggets", "allergenes": ["celeri", "gluten"]},
+  "McWrap Veggie": {"page": "/nos-produits/nos-burgers/mcwrap-veggie", "allergenes": ["celeri", "gluten", "lait", "moutarde", "oeuf", "soja"]}
+ }
+}

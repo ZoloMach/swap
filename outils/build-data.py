@@ -20,14 +20,24 @@ AUJ = '2026-12-01'
 SOURCES = {
     'mcdonalds': dict(
         enseigne="McDonald's", niveau='officiel',
-        document="Brochure nutritionnelle McDonald's France, edition 2025",
+        document=u"Brochure nutritionnelle McDonald's France, édition 2025,"
+                 u" et les allergènes déclarés sur chaque fiche produit de"
+                 u" mcdonalds.fr",
         url='https://www.mcdonalds.fr', verifie_le=AUJ,
-        controle="kcal par produit recoupees avec kcal/100 g x poids de portion"),
+        controle=u"kcal par produit recoupées avec kcal/100 g x poids de portion."
+                 u" Les allergènes sont ceux que McDonald's déclare présents dans"
+                 u" le produit ; six produits de la brochure n'ont plus de fiche"
+                 u" en ligne, ils restent sans allergènes plutôt qu'avec une"
+                 u" liste devinée"),
     'burgerking': dict(
         enseigne='Burger King', niveau='officiel',
-        document='Fiches produit burgerking.fr, tableau "Valeurs nutritionnelles"',
+        document=u'Fiches produit burgerking.fr, tableau "Valeurs nutritionnelles"'
+                 u' et bloc "Allergènes" de la même page',
         url='https://www.burgerking.fr', verifie_le=AUJ,
-        controle="donnees structurees de la page recoupees avec le tableau affiche"),
+        controle=u"données structurées de la page recoupées avec le tableau affiché."
+                 u" Les allergènes sont ceux que Burger King déclare dans la recette ;"
+                 u" sa liste séparée de traces éventuelles n'est pas reprise, elle dit"
+                 u" le risque de la cuisine, pas le produit"),
     'kfc': dict(
         enseigne='KFC', niveau='officiel',  # table servie par leur carte
         document='Table nutritionnelle complete servie par la carte kfc.fr,'
@@ -295,6 +305,34 @@ def slug(s):
     return s[:48]
 
 
+# Les quatorze allergenes a declaration obligatoire, tels que les enseignes
+# les ecrivent sur leurs fiches, ramenes aux cles stables de l'app. Un libelle
+# inconnu n'est jamais devine : il est signale et laisse de cote.
+LIB_ALLERG = {
+    u'gluten': 'gluten', u'céréales contenant du gluten': 'gluten',
+    u'lait': 'lait', u'oeufs': 'oeuf', u'œufs': 'oeuf', u'oeuf': 'oeuf',
+    u'œuf': 'oeuf', u'soja': 'soja', u'arachides': 'arachide',
+    u'arachide': 'arachide', u'fruits à coques': 'fruits-a-coque',
+    u'fruits à coque': 'fruits-a-coque', u'graines de sésame': 'sesame',
+    u'sésame': 'sesame', u'céleri': 'celeri', u'moutarde': 'moutarde',
+    u'poissons': 'poisson', u'poisson': 'poisson', u'crustacés': 'crustaces',
+    u'mollusques': 'mollusques', u'lupin': 'lupin', u'sulfites': 'sulfites',
+    u'anhydride sulfureux et sulfites': 'sulfites',
+}
+
+
+def allerg(libelles, ens):
+    """Traduit les libelles d'une enseigne, et signale ce qu'on ne connait pas."""
+    out = []
+    for l in (libelles or []):
+        cle = LIB_ALLERG.get(' '.join(l.lower().split()))
+        if cle:
+            out.append(cle)
+        else:
+            alertes.append((ens, l, u"libellé d'allergène inconnu, non publié"))
+    return out
+
+
 def jload(name):
     return json.load(io.open(os.path.join(SRC, name), encoding='utf-8'))
 
@@ -334,15 +372,25 @@ def ajoute(ens, nom, kcal, prot, gluc, lip, poids=None, cat_src=None, extra=None
 
 
 # ── McDonald's : deja au bon format ───────────────────────────────────────
+# Les allergenes viennent des fiches du site, releves a part : la brochure
+# nutritionnelle, elle, ne les donne pas.
+ALLERG_MCDO = jload('mcdonalds-allergenes.json')['produits']
 for p in jload('mcdonalds.json'):
+    a = ALLERG_MCDO.get(p['nom'])
     ajoute('mcdonalds', p['nom'], p['kcal'], p['prot'], p['gluc'], p['lip'],
-           p.get('poids_g'), extra={'page': p.get('page')})
+           p.get('poids_g'), extra={'page': p.get('page')},
+           allergenes=(a or {}).get('allergenes'))
 
 # ── Burger King ───────────────────────────────────────────────────────────
+# Chaque fiche du site porte, sous le tableau, la liste des allergenes de la
+# recette. On ne reprend pas leur liste de traces eventuelles.
+ALLERG_BK = jload(os.path.join('brut', 'bk-allergenes.json'))['produits']
 for r in jload('bk.json'):
     if r['kcal'] is None or r['prot'] is None:
         continue
-    ajoute('burgerking', r['nom'], r['kcal'], r['prot'], r['gluc'], r['lip'], r.get('poids'))
+    a = ALLERG_BK.get(r['slug'])
+    ajoute('burgerking', r['nom'], r['kcal'], r['prot'], r['gluc'], r['lip'], r.get('poids'),
+           allergenes=allerg((a or {}).get('presents'), 'burgerking'))
 
 # ── KFC ───────────────────────────────────────────────────────────────────
 for r in jload('kfc.json'):

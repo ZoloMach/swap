@@ -1190,7 +1190,7 @@ function ouvrirFiche(p) {
         ? `<p class="note">Ils sont écrits sur le paquet, en gras dans la liste d’ingrédients :
             c’est la loi. Swap ne les recopie pas d’une base ouverte, parce qu’un allergène
             oublié à la saisie ferait dire à l’app « il n’y en a pas ». Retourne la barquette.</p>`
-        : `<p class="note">${echappe(e.nom || p.enseigne)} ne publie pas ses allergènes dans un format lisible.
+        : `<p class="note">${echappe(e.nom || p.enseigne)} ne publie pas les allergènes de ce produit.
             Swap préfère te le dire que de te laisser croire qu’il n’y en a pas.</p>`}
 
     ${lieux.length ? `<h3>Où</h3>${lieux.map(({ ad, m }) => {

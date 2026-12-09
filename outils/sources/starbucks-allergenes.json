@@ -1,0 +1,826 @@
+{
+ "source": "PDF « Informations allergènes » food et boissons de starbucks.fr/nutrition",
+ "lecture": "grille lue par la geometrie : coche = present, T = traces (non publiees)",
+ "produits": {
+  "Croissant": {
+   "nom": "Croissant",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf"
+   ],
+   "page": 1,
+   "tableau": 1,
+   "doc": "food"
+  },
+  "Pain au Chocolat": {
+   "nom": "Pain au Chocolat",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf",
+    "soja"
+   ],
+   "page": 1,
+   "tableau": 1,
+   "doc": "food"
+  },
+  "Cinnamon Roll": {
+   "nom": "Cinnamon Roll",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf"
+   ],
+   "page": 1,
+   "tableau": 1,
+   "doc": "food"
+  },
+  "3 Pancakes": {
+   "nom": "3 Pancakes",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf"
+   ],
+   "page": 1,
+   "tableau": 1,
+   "doc": "food"
+  },
+  "Bagel": {
+   "nom": "Bagel",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf"
+   ],
+   "page": 1,
+   "tableau": 1,
+   "doc": "food"
+  },
+  "Banana Bread": {
+   "nom": "Banana Bread",
+   "allergenes": [
+    "fruits-a-coque",
+    "gluten",
+    "lait",
+    "oeuf"
+   ],
+   "page": 1,
+   "tableau": 1,
+   "doc": "food"
+  },
+  "Brownie au Chocolat": {
+   "nom": "Brownie au Chocolat",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf",
+    "soja"
+   ],
+   "page": 1,
+   "tableau": 1,
+   "doc": "food"
+  },
+  "Hazelnut Pyramid": {
+   "nom": "Hazelnut Pyramid",
+   "allergenes": [
+    "fruits-a-coque",
+    "gluten",
+    "lait",
+    "soja"
+   ],
+   "page": 1,
+   "tableau": 1,
+   "doc": "food"
+  },
+  "Pistachio Pyramid": {
+   "nom": "Pistachio Pyramid",
+   "allergenes": [
+    "fruits-a-coque",
+    "gluten",
+    "lait",
+    "soja"
+   ],
+   "page": 1,
+   "tableau": 1,
+   "doc": "food"
+  },
+  "Pistachio Square": {
+   "nom": "Pistachio Square",
+   "allergenes": [
+    "fruits-a-coque",
+    "gluten",
+    "lait",
+    "oeuf"
+   ],
+   "page": 1,
+   "tableau": 1,
+   "doc": "food"
+  },
+  "Hello Dollie": {
+   "nom": "Hello Dollie",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "soja"
+   ],
+   "page": 1,
+   "tableau": 1,
+   "doc": "food"
+  },
+  "Caramel Butter Vanilla Cake": {
+   "nom": "Caramel Butter Vanilla Cake",
+   "allergenes": [
+    "fruits-a-coque",
+    "gluten",
+    "lait",
+    "oeuf",
+    "soja"
+   ],
+   "page": 1,
+   "tableau": 1,
+   "doc": "food"
+  },
+  "Carrot Cake": {
+   "nom": "Carrot Cake",
+   "allergenes": [
+    "fruits-a-coque",
+    "gluten",
+    "lait",
+    "oeuf"
+   ],
+   "page": 1,
+   "tableau": 1,
+   "doc": "food"
+  },
+  "Cake Citron": {
+   "nom": "Cake Citron",
+   "allergenes": [
+    "fruits-a-coque",
+    "gluten",
+    "lait",
+    "oeuf"
+   ],
+   "page": 1,
+   "tableau": 1,
+   "doc": "food"
+  },
+  "Cookie Choco Spice": {
+   "nom": "Cookie Choco Spice",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf",
+    "soja"
+   ],
+   "page": 1,
+   "tableau": 1,
+   "doc": "food"
+  },
+  "Cookie Pépites de Chocolat": {
+   "nom": "Cookie Pépites de Chocolat",
+   "allergenes": [
+    "fruits-a-coque",
+    "gluten",
+    "lait",
+    "oeuf",
+    "soja"
+   ],
+   "page": 1,
+   "tableau": 1,
+   "doc": "food"
+  },
+  "Cookie Chocolat Blanc": {
+   "nom": "Cookie Chocolat Blanc",
+   "allergenes": [
+    "fruits-a-coque",
+    "gluten",
+    "lait",
+    "oeuf",
+    "soja"
+   ],
+   "page": 1,
+   "tableau": 1,
+   "doc": "food"
+  },
+  "Cookie Blanc & Macadamia": {
+   "nom": "Cookie Blanc & Macadamia",
+   "allergenes": [
+    "fruits-a-coque",
+    "gluten",
+    "lait",
+    "oeuf",
+    "soja"
+   ],
+   "page": 1,
+   "tableau": 1,
+   "doc": "food"
+  },
+  "Cookie Toffee Nut": {
+   "nom": "Cookie Toffee Nut",
+   "allergenes": [
+    "fruits-a-coque",
+    "gluten",
+    "lait",
+    "oeuf"
+   ],
+   "page": 1,
+   "tableau": 1,
+   "doc": "food"
+  },
+  "Cheesecake Framboise": {
+   "nom": "Cheesecake Framboise",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf",
+    "soja"
+   ],
+   "page": 1,
+   "tableau": 1,
+   "doc": "food"
+  },
+  "Cheesecake Banane Caramélisée": {
+   "nom": "Cheesecake Banane Caramélisée",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf",
+    "soja"
+   ],
+   "page": 1,
+   "tableau": 1,
+   "doc": "food"
+  },
+  "Cheesecake Nature": {
+   "nom": "Cheesecake Nature",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf",
+    "soja"
+   ],
+   "page": 1,
+   "tableau": 1,
+   "doc": "food"
+  },
+  "Donut Blanc": {
+   "nom": "Donut Blanc",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "soja"
+   ],
+   "page": 1,
+   "tableau": 1,
+   "doc": "food"
+  },
+  "Donut Sucre Cristal": {
+   "nom": "Donut Sucre Cristal",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "soja"
+   ],
+   "page": 1,
+   "tableau": 1,
+   "doc": "food"
+  },
+  "Bearista Donut": {
+   "nom": "Bearista Donut",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "soja"
+   ],
+   "page": 1,
+   "tableau": 1,
+   "doc": "food"
+  },
+  "Maple Pecan Roll Muffin": {
+   "nom": "Maple Pecan Roll Muffin",
+   "allergenes": [
+    "fruits-a-coque",
+    "gluten",
+    "lait",
+    "oeuf"
+   ],
+   "page": 1,
+   "tableau": 1,
+   "doc": "food"
+  },
+  "Pumpkin Spice Roll Muffin": {
+   "nom": "Pumpkin Spice Roll Muffin",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf"
+   ],
+   "page": 1,
+   "tableau": 1,
+   "doc": "food"
+  },
+  "Cinnamon Roll Muffin": {
+   "nom": "Cinnamon Roll Muffin",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf"
+   ],
+   "page": 1,
+   "tableau": 1,
+   "doc": "food"
+  },
+  "Fantasy Muffin": {
+   "nom": "Fantasy Muffin",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf",
+    "soja"
+   ],
+   "page": 1,
+   "tableau": 1,
+   "doc": "food"
+  },
+  "Muffin Hot Chocolate": {
+   "nom": "Muffin Hot Chocolate",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf",
+    "soja"
+   ],
+   "page": 1,
+   "tableau": 1,
+   "doc": "food"
+  },
+  "Muffin Red Velvet": {
+   "nom": "Muffin Red Velvet",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf",
+    "soja"
+   ],
+   "page": 1,
+   "tableau": 1,
+   "doc": "food"
+  },
+  "Muffin Matcha": {
+   "nom": "Muffin Matcha",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf",
+    "soja"
+   ],
+   "page": 1,
+   "tableau": 1,
+   "doc": "food"
+  },
+  "Muffin Vanille": {
+   "nom": "Muffin Vanille",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf",
+    "soja"
+   ],
+   "page": 1,
+   "tableau": 1,
+   "doc": "food"
+  },
+  "Muffin Myrtille": {
+   "nom": "Muffin Myrtille",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf",
+    "soja"
+   ],
+   "page": 1,
+   "tableau": 1,
+   "doc": "food"
+  },
+  "Muffin Double Chocolat": {
+   "nom": "Muffin Double Chocolat",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf",
+    "soja"
+   ],
+   "page": 1,
+   "tableau": 1,
+   "doc": "food"
+  },
+  "Cat Cakepop": {
+   "nom": "Cat Cakepop",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf",
+    "soja"
+   ],
+   "page": 1,
+   "tableau": 1,
+   "doc": "food"
+  },
+  "Pumpkin Cakepop": {
+   "nom": "Pumpkin Cakepop",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf",
+    "soja"
+   ],
+   "page": 1,
+   "tableau": 1,
+   "doc": "food"
+  },
+  "Birthday Cakepop": {
+   "nom": "Birthday Cakepop",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf",
+    "soja"
+   ],
+   "page": 1,
+   "tableau": 1,
+   "doc": "food"
+  },
+  "Cookie and Cream Cakepop": {
+   "nom": "Cookie and Cream Cakepop",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf",
+    "soja"
+   ],
+   "page": 1,
+   "tableau": 1,
+   "doc": "food"
+  },
+  "Cakepop Brown Bear": {
+   "nom": "Cakepop Brown Bear",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf",
+    "soja"
+   ],
+   "page": 1,
+   "tableau": 1,
+   "doc": "food"
+  },
+  "Ham & Cheese Croissant Brioche": {
+   "nom": "Ham & Cheese Croissant Brioche",
+   "allergenes": [
+    "gluten",
+    "lait"
+   ],
+   "page": 2,
+   "tableau": 1,
+   "doc": "food"
+  },
+  "Mini Salmon": {
+   "nom": "Mini Salmon",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf",
+    "poisson"
+   ],
+   "page": 2,
+   "tableau": 1,
+   "doc": "food"
+  },
+  "Mini Turkey and Cheese": {
+   "nom": "Mini Turkey and Cheese",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf",
+    "soja"
+   ],
+   "page": 2,
+   "tableau": 1,
+   "doc": "food"
+  },
+  "FruitCRUSH": {
+   "nom": "FruitCRUSH",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "soja"
+   ],
+   "page": 2,
+   "tableau": 1,
+   "doc": "food"
+  },
+  "Tiramisu": {
+   "nom": "Tiramisu",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf"
+   ],
+   "page": 2,
+   "tableau": 1,
+   "doc": "food"
+  },
+  "Creamy Protéine Stracciatella": {
+   "nom": "Creamy Protéine Stracciatella",
+   "allergenes": [
+    "lait"
+   ],
+   "page": 2,
+   "tableau": 1,
+   "doc": "food"
+  },
+  "Creamy Protéine Pistachio": {
+   "nom": "Creamy Protéine Pistachio",
+   "allergenes": [
+    "fruits-a-coque",
+    "lait",
+    "soja"
+   ],
+   "page": 2,
+   "tableau": 1,
+   "doc": "food"
+  },
+  "Egg & Avocado Muffin": {
+   "nom": "Egg & Avocado Muffin",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf",
+    "soja"
+   ],
+   "page": 2,
+   "tableau": 1,
+   "doc": "food"
+  },
+  "Egg & Bacon Muffin": {
+   "nom": "Egg & Bacon Muffin",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf",
+    "soja"
+   ],
+   "page": 2,
+   "tableau": 1,
+   "doc": "food"
+  },
+  "Œufs Brouillés Fromage": {
+   "nom": "Œufs Brouillés Fromage",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf"
+   ],
+   "page": 2,
+   "tableau": 1,
+   "doc": "food"
+  },
+  "Œufs Brouillés Fromage & Bacon": {
+   "nom": "Œufs Brouillés Fromage & Bacon",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf"
+   ],
+   "page": 2,
+   "tableau": 1,
+   "doc": "food"
+  },
+  "Grilled Chicken Cajun Toastie": {
+   "nom": "Grilled Chicken Cajun Toastie",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf",
+    "sesame",
+    "soja"
+   ],
+   "page": 2,
+   "tableau": 1,
+   "doc": "food"
+  },
+  "Grilled Turkey & Cheese Toastie": {
+   "nom": "Grilled Turkey & Cheese Toastie",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "sesame",
+    "soja"
+   ],
+   "page": 2,
+   "tableau": 1,
+   "doc": "food"
+  },
+  "Ham & Cheese Toastie": {
+   "nom": "Ham & Cheese Toastie",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "moutarde"
+   ],
+   "page": 2,
+   "tableau": 1,
+   "doc": "food"
+  },
+  "Five Cheese Toastie": {
+   "nom": "Five Cheese Toastie",
+   "allergenes": [
+    "gluten",
+    "lait"
+   ],
+   "page": 2,
+   "tableau": 1,
+   "doc": "food"
+  },
+  "Primi Focaccia": {
+   "nom": "Primi Focaccia",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf",
+    "soja"
+   ],
+   "page": 2,
+   "tableau": 1,
+   "doc": "food"
+  },
+  "Veggie Focaccia": {
+   "nom": "Veggie Focaccia",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf"
+   ],
+   "page": 2,
+   "tableau": 1,
+   "doc": "food"
+  },
+  "Croque-Monsieur Chat P": {
+   "nom": "Croque-Monsieur Chat P",
+   "allergenes": [
+    "gluten",
+    "lait"
+   ],
+   "page": 2,
+   "tableau": 1,
+   "doc": "food"
+  },
+  "Chicken & Cheddar Sandwich": {
+   "nom": "Chicken & Cheddar Sandwich",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "moutarde",
+    "oeuf"
+   ],
+   "page": 2,
+   "tableau": 1,
+   "doc": "food"
+  },
+  "Tomato & Mozzarella Sandwich": {
+   "nom": "Tomato & Mozzarella Sandwich",
+   "allergenes": [
+    "gluten",
+    "lait"
+   ],
+   "page": 2,
+   "tableau": 1,
+   "doc": "food"
+  },
+  "Holiday Treat": {
+   "nom": "Holiday Treat",
+   "allergenes": [
+    "fruits-a-coque",
+    "gluten",
+    "lait",
+    "oeuf",
+    "soja"
+   ],
+   "page": 2,
+   "tableau": 1,
+   "doc": "food"
+  },
+  "Gold Coin": {
+   "nom": "Gold Coin",
+   "allergenes": [
+    "lait"
+   ],
+   "page": 2,
+   "tableau": 1,
+   "doc": "food"
+  },
+  "Caramel Waffles": {
+   "nom": "Caramel Waffles",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "soja"
+   ],
+   "page": 2,
+   "tableau": 1,
+   "doc": "food"
+  },
+  "Hazelnut Bar": {
+   "nom": "Hazelnut Bar",
+   "allergenes": [
+    "fruits-a-coque"
+   ],
+   "page": 2,
+   "tableau": 1,
+   "doc": "food"
+  },
+  "Pistachio Bar": {
+   "nom": "Pistachio Bar",
+   "allergenes": [
+    "fruits-a-coque"
+   ],
+   "page": 2,
+   "tableau": 1,
+   "doc": "food"
+  },
+  "Shortbread Biscuits 50g": {
+   "nom": "Shortbread Biscuits 50g",
+   "allergenes": [
+    "gluten",
+    "lait"
+   ],
+   "page": 2,
+   "tableau": 1,
+   "doc": "food"
+  },
+  "Mermaid Candy": {
+   "nom": "Mermaid Candy",
+   "allergenes": [
+    "gluten"
+   ],
+   "page": 2,
+   "tableau": 1,
+   "doc": "food"
+  },
+  "Meteorites": {
+   "nom": "Meteorites",
+   "allergenes": [
+    "gluten"
+   ],
+   "page": 2,
+   "tableau": 1,
+   "doc": "food"
+  },
+  "Apple Juice 33cl": {
+   "nom": "Apple Juice 33cl",
+   "allergenes": [],
+   "page": 2,
+   "tableau": 1,
+   "doc": "food"
+  },
+  "Orange Juice 33cl": {
+   "nom": "Orange Juice 33cl",
+   "allergenes": [],
+   "page": 2,
+   "tableau": 1,
+   "doc": "food"
+  },
+  "Very Berry Smoothie 33cl": {
+   "nom": "Very Berry Smoothie 33cl",
+   "allergenes": [],
+   "page": 2,
+   "tableau": 1,
+   "doc": "food"
+  },
+  "Cookie Straw": {
+   "nom": "Cookie Straw",
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf"
+   ],
+   "page": 2,
+   "tableau": 1,
+   "doc": "food"
+  },
+  "Mix of Nuts": {
+   "nom": "Mix of Nuts",
+   "allergenes": [
+    "arachide",
+    "fruits-a-coque",
+    "lait",
+    "soja"
+   ],
+   "page": 2,
+   "tableau": 1,
+   "doc": "food"
+  }
+ }
+}
