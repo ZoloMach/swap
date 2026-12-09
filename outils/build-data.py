@@ -49,9 +49,14 @@ SOURCES = {
                  " doit peser plus que le petit qu il contient"),
     'cojean': dict(
         enseigne='Cojean', niveau='officiel',
-        document='Fiches produit cojean.fr, tableau pour 100 g et par portion',
+        document='Fiches produit cojean.fr, tableau pour 100 g et par portion ;'
+                 ' allergenes tires de leur PDF "ALLERGENES & VALEURS'
+                 ' NUTRITIONNELLES - Produits", edition hiver 2026',
         url='https://www.cojean.fr', verifie_le=AUJ,
-        controle="colonne portion recoupee avec colonne 100 g x poids"),
+        controle="colonne portion recoupee avec colonne 100 g x poids. Cote"
+                 " allergenes, cojean les ecrit en toutes lettres : un mot hors"
+                 " du vocabulaire connu arrete la lecture plutot que de laisser"
+                 " passer un allergene"),
     'exki': dict(
         enseigne='EXKi', niveau='officiel',
         document='Fiches produit exki.com, valeurs macro-nutritionnelles',
@@ -81,12 +86,17 @@ SOURCES = {
     'dominos': dict(
         enseigne="Domino's Pizza", niveau='officiel',
         document="Carte de l'app de commande, volet \"Infos nutritionnelles & allergenes\""
-                 " (magasin Paris 2, releve le 2026-11-30)",
+                 " (magasin Paris 2, valeurs relevees le 2026-11-30, allergenes le"
+                 " 2026-12-09)",
         url='https://commande.dominos.fr', verifie_le=AUJ,
         controle="les deux tableaux de Domino's (produit entier et pour 100 g) doivent"
                  " donner le meme poids par les calories, les proteines, les glucides"
                  " et les lipides ; une ligne servie a plusieurs tailles a la fois est"
-                 " ecartee, et une Large doit peser plus qu'une Medium"),
+                 " ecartee, et une Large doit peser plus qu'une Medium."
+                 " Cote allergenes, l'API ne declare qu'un niveau, \"Contains\" :"
+                 " la capture s'arrete si un autre apparait, et une liste vide"
+                 " n'est pas publiee comme \"aucun allergene\", parce que c'est"
+                 " une absence de reponse et pas une declaration"),
     'starbucks': dict(
         enseigne='Starbucks', niveau='officiel',
         document=u'Brochure « Food Nutritional Information » Starbucks France'
@@ -107,12 +117,16 @@ SOURCES = {
     'pokawa': dict(
         enseigne='Pokawa', niveau='officiel',
         document=u'Carte pokawa.com, calories et macros par recette'
-                 u' (relevée sur la page, pas recopiée à la main)',
+                 u' (relevée sur la page, pas recopiée à la main) ; allergènes'
+                 u' tirés de leur « Tableau des allergènes France », version du'
+                 u' 26/08/2026',
         url='https://pokawa.com/notre-carte/', verifie_le=AUJ,
         controle=u"énergie recoupée avec les macros (4-4-9). Pokawa ne publie pas le"
                  u" poids de la portion, mais il dit sur quoi il calcule : taille MED, base"
                  u" riz vinaigré avec mangue. Une autre base, une autre taille, et ces"
-                 u" chiffres-là ne sont plus les bons"),
+                 u" chiffres-là ne sont plus les bons. Côté allergènes, seules les croix"
+                 u" du tableau sont publiées : la phrase de traces en tête du document"
+                 u" vaut pour tout le menu et ne dit pas ce que contient une recette"),
     'liife': dict(
         enseigne='Liife', niveau='officiel',
         document=u'Carte liife.fr/menu, calories et macros plat par plat,'
@@ -429,9 +443,16 @@ for r in jload('kfc.json'):
            allergenes=r.get('allergenes'))
 
 # ── Cojean ────────────────────────────────────────────────────────────────
+# Les allergenes viennent de leur PDF << ALLERGENES & VALEURS
+# NUTRITIONNELLES >>, ou cojean les ecrit en toutes lettres. Seuls les
+# produits qui portent le meme nom des deux cotes sont relies : leurs
+# boissons et leurs snacks de marque n'y figurent pas.
+ALLERG_COJ = jload('cojean-allergenes.json')['produits']
 for r in jload('cojean.json'):
     cat_src = r['slug'].split('_')[0].replace('-', ' ')
-    ajoute('cojean', r['nom'], r['kcal'], r['prot'], r['gluc'], r['lip'], r['poids'], cat_src)
+    a = ALLERG_COJ.get(r['nom'])
+    ajoute('cojean', r['nom'], r['kcal'], r['prot'], r['gluc'], r['lip'],
+           r['poids'], cat_src, allergenes=(a or {}).get('allergenes'))
 
 # ── EXKi ──────────────────────────────────────────────────────────────────
 for r in jload('exki.json'):
@@ -452,9 +473,15 @@ for r in jload('subway.json'):
     ajoute('subway', r['nom'], r['kcal'], None, None, None, None, r['cat'])
 
 # ── Domino's Pizza (poids non publie par l'enseigne) ──────────────────────
+# Les allergenes viennent du meme endroit que les calories : l'API de l'app
+# de commande, relevee par capture_dominos_allergenes.js et reliee a nos noms
+# par parse_dominos_allergenes.py. Domino's ne declare qu'un niveau,
+# << Contains >> : pas de traces a ecarter.
+ALLERG_DOM = jload('dominos-allergenes.json')['produits']
 for r in jload('dominos.json'):
+    a = ALLERG_DOM.get(r['nom'])
     ajoute('dominos', r['nom'], r['kcal'], r['prot'], r['gluc'], r['lip'],
-           None, r['cat'])
+           None, r['cat'], allergenes=(a or {}).get('allergenes'))
 
 # ── Starbucks (categorie donnee par les rayons de leur propre brochure) ───
 # Les allergenes viennent d'un autre document que la brochure nutritionnelle :
@@ -545,8 +572,15 @@ for r in jload('paul.json'):
            r.get('poids'), cs, extra=extra or None, allergenes=r.get('allergenes'))
 
 # ── Pokawa (pas de poids publie) ───────────────────────────────────────────────────────────────────
+# Les allergenes viennent de leur tableau PDF, en lien dans le pied de leur
+# carte, lu par parse_pokawa_allergenes.py. Beaucoup de nos lignes restent
+# sans : leur tableau decline souvent par proteine la ou notre carte ne le
+# fait pas, et on ne choisit pas a leur place.
+ALLERG_POK = jload('pokawa-allergenes.json')['produits']
 for r in jload('pokawa.json'):
-    ajoute('pokawa', r['nom'], r['kcal'], r['prot'], r['gluc'], r['lip'], None)
+    a = ALLERG_POK.get(r['nom'])
+    ajoute('pokawa', r['nom'], r['kcal'], r['prot'], r['gluc'], r['lip'], None,
+           allergenes=(a or {}).get('allergenes'))
 
 # ── Liife (pas de poids publie, mais le prix l'est) ───────────────────────
 for r in jload('liife.json'):

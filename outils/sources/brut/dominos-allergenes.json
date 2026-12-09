@@ -1,0 +1,640 @@
+{
+ "source": "API de commande de Domino's, olo-graph.dominos.fr/graphql, requête product, magasin 31923 (Domino's Paris 2, 14 rue Saint-Marc), à emporter",
+ "releve_le": "2026-12-09",
+ "capture": "capture_dominos_allergenes.js, à exécuter dans la page du menu",
+ "comment": "Réponse de l'API, sans retouche. Les 104 produits de la carte ont été interrogés un par un. Le champ levels[].value de Domino's ne vaut « Contains » nulle part ailleurs dans le catalogue : il n'y a ni traces ni « peut contenir » à écarter. Le champ dimensionSets est vide partout, donc la liste vaut pour toutes les tailles et toutes les pâtes du produit. Une liste vide veut dire que l'API ne renvoie rien pour ce produit, pas qu'il est sans allergène.",
+ "produits": {
+  "PCAN": {
+   "nom": "Cannibale",
+   "allergenes": [
+    "Gluten",
+    "Milk"
+   ]
+  },
+  "P4FR": {
+   "nom": "4 Fromages",
+   "allergenes": [
+    "Gluten",
+    "Milk"
+   ]
+  },
+  "PSVY": {
+   "nom": "Savoyarde",
+   "allergenes": [
+    "Gluten",
+    "Milk"
+   ]
+  },
+  "PREI": {
+   "nom": "Reine",
+   "allergenes": [
+    "Gluten",
+    "Milk"
+   ]
+  },
+  "PCMI": {
+   "nom": "Chèvre-Miel",
+   "allergenes": [
+    "Gluten",
+    "Milk"
+   ]
+  },
+  "PCHP": {
+   "nom": "Originale Pepperoni",
+   "allergenes": [
+    "Gluten",
+    "Milk"
+   ]
+  },
+  "PCRM2C": {
+   "nom": "Soul Creeper Meat",
+   "allergenes": [
+    "Egg",
+    "Gluten",
+    "Milk"
+   ]
+  },
+  "PCRC2C": {
+   "nom": "Soul Creeper Cheese",
+   "allergenes": [
+    "Egg",
+    "Gluten",
+    "Milk"
+   ]
+  },
+  "PCNR": {
+   "nom": "Chick'n Raclette",
+   "allergenes": [
+    "Gluten",
+    "Milk"
+   ]
+  },
+  "PRAC": {
+   "nom": "Authentique Raclette",
+   "allergenes": [
+    "Gluten",
+    "Milk"
+   ]
+  },
+  "PCHC": {
+   "nom": "Cheesy Crush",
+   "allergenes": [
+    "Gluten",
+    "Milk"
+   ]
+  },
+  "PULM": {
+   "nom": "Ultimate Meat",
+   "allergenes": [
+    "Gluten",
+    "Milk"
+   ]
+  },
+  "PKNS": {
+   "nom": "Kick’N Spicy",
+   "allergenes": [
+    "Egg",
+    "Gluten",
+    "Milk",
+    "Soy"
+   ]
+  },
+  "PLEX": {
+   "nom": "Extravaganzza",
+   "allergenes": [
+    "Gluten",
+    "Milk"
+   ]
+  },
+  "PNOR": {
+   "nom": "Nordique",
+   "allergenes": [
+    "Fish",
+    "Gluten",
+    "Milk"
+   ]
+  },
+  "PCAMP": {
+   "nom": "Campagnarde",
+   "allergenes": [
+    "Gluten",
+    "Milk"
+   ]
+  },
+  "PCRS": {
+   "nom": "Pizza Crousty",
+   "allergenes": [
+    "Gluten",
+    "Milk",
+    "Mustard",
+    "Soy"
+   ]
+  },
+  "PBCG": {
+   "nom": "Bacon Groovy",
+   "allergenes": [
+    "Gluten",
+    "Milk"
+   ]
+  },
+  "PPPA": {
+   "nom": "Pepperoni Party",
+   "allergenes": [
+    "Gluten",
+    "Milk"
+   ]
+  },
+  "PALG": {
+   "nom": "Algérienne",
+   "allergenes": [
+    "Egg",
+    "Gluten",
+    "Milk"
+   ]
+  },
+  "PCBQ": {
+   "nom": "Chicken BBQ",
+   "allergenes": [
+    "Gluten",
+    "Milk"
+   ]
+  },
+  "PIND": {
+   "nom": "Indienne",
+   "allergenes": [
+    "Gluten",
+    "Milk"
+   ]
+  },
+  "PORI": {
+   "nom": "Orientale",
+   "allergenes": [
+    "Gluten",
+    "Milk"
+   ]
+  },
+  "POCEA": {
+   "nom": "Océana",
+   "allergenes": []
+  },
+  "PPEP": {
+   "nom": "Peppina",
+   "allergenes": [
+    "Gluten",
+    "Milk"
+   ]
+  },
+  "PHAP": {
+   "nom": "Hawaïenne",
+   "allergenes": [
+    "Gluten",
+    "Milk"
+   ]
+  },
+  "PMAR": {
+   "nom": "Margherita",
+   "allergenes": [
+    "Gluten",
+    "Milk"
+   ]
+  },
+  "PCJA": {
+   "nom": "Classique Jambon",
+   "allergenes": [
+    "Gluten",
+    "Milk"
+   ]
+  },
+  "PSBO": {
+   "nom": "Spéciale Bolo",
+   "allergenes": [
+    "Gluten",
+    "Milk"
+   ]
+  },
+  "PDES.MYPIZ": {
+   "nom": "Custom : Créez votre pizza",
+   "allergenes": []
+  },
+  "PDES.HALF": {
+   "nom": "Double Kiff",
+   "allergenes": []
+  },
+  "XBOL": {
+   "nom": "My Domino's Box Pizza Spéciale Bolo",
+   "allergenes": []
+  },
+  "XORI": {
+   "nom": "Pizza Orientale + 2 accompagnements",
+   "allergenes": []
+  },
+  "XREI": {
+   "nom": "Pizza Reine + 2 accompagnements",
+   "allergenes": []
+  },
+  "XCJA": {
+   "nom": "Pizza Classique Jambon + 2 accompagnements",
+   "allergenes": []
+  },
+  "XCHP": {
+   "nom": "Pizza Originale Pepperoni + 2 accompagnements",
+   "allergenes": []
+  },
+  "XCMI": {
+   "nom": "Pizza Chèvre-Miel + 2 accompagnements",
+   "allergenes": []
+  },
+  "XOCE": {
+   "nom": "Pizza Océana + 2 accompagnements",
+   "allergenes": []
+  },
+  "XMAR": {
+   "nom": "Pizza Margherita + 2 accompagnements",
+   "allergenes": []
+  },
+  "ESLBH": {
+   "nom": "Box Cheese & Meat",
+   "allergenes": [
+    "Gluten",
+    "Milk",
+    "Sulphite"
+   ]
+  },
+  "ESLBM": {
+   "nom": "Box Full Meat",
+   "allergenes": [
+    "Gluten",
+    "Milk"
+   ]
+  },
+  "ESLBX": {
+   "nom": "Box Mixte",
+   "allergenes": [
+    "Gluten",
+    "Milk",
+    "Sulphite"
+   ]
+  },
+  "ESLBL": {
+   "nom": "Spéciale Bolo",
+   "allergenes": [
+    "Gluten",
+    "Milk"
+   ]
+  },
+  "ESLCR": {
+   "nom": "Crousty",
+   "allergenes": [
+    "Gluten",
+    "Milk",
+    "Mustard",
+    "Soy"
+   ]
+  },
+  "ESLCG": {
+   "nom": "Cheesy Garlic",
+   "allergenes": [
+    "Gluten",
+    "Milk",
+    "Sulphite"
+   ]
+  },
+  "ESLPP": {
+   "nom": "Pepperoni",
+   "allergenes": [
+    "Gluten",
+    "Milk"
+   ]
+  },
+  "ESLVG": {
+   "nom": "Veggie",
+   "allergenes": [
+    "Gluten",
+    "Milk"
+   ]
+  },
+  "ESLJA": {
+   "nom": "Jambon",
+   "allergenes": [
+    "Gluten",
+    "Milk"
+   ]
+  },
+  "ESLRA": {
+   "nom": "Raclette",
+   "allergenes": [
+    "Gluten",
+    "Milk"
+   ]
+  },
+  "ESLFR": {
+   "nom": "3 fromages",
+   "allergenes": [
+    "Gluten",
+    "Milk"
+   ]
+  },
+  "EBCHR": {
+   "nom": "Cheesy Bread Raclette",
+   "allergenes": [
+    "Gluten",
+    "Milk"
+   ]
+  },
+  "EBCHE": {
+   "nom": "Cheesy Bread",
+   "allergenes": [
+    "Gluten",
+    "Milk",
+    "Sulphite"
+   ]
+  },
+  "EFCRU": {
+   "nom": "Cheesy Crunch",
+   "allergenes": [
+    "Egg",
+    "Gluten",
+    "Milk"
+   ]
+  },
+  "ECBFWSF": {
+   "nom": "Buffalo Wings - 8 pièces",
+   "allergenes": [
+    "Celery",
+    "Milk"
+   ]
+  },
+  "ECKNCSF": {
+   "nom": "Kick'n chicken",
+   "allergenes": [
+    "Gluten",
+    "Milk",
+    "Soy"
+   ]
+  },
+  "ECHIKSF": {
+   "nom": "Chickenito's",
+   "allergenes": [
+    "Gluten",
+    "Milk",
+    "Mustard",
+    "Soy"
+   ]
+  },
+  "EFRIENF": {
+   "nom": "Frites Moyennes",
+   "allergenes": []
+  },
+  "EFRIENH": {
+   "nom": "Frites Petites",
+   "allergenes": []
+  },
+  "EAAIL": {
+   "nom": "Sauce Ail",
+   "allergenes": []
+  },
+  "EAALG": {
+   "nom": "Sauce Algérienne",
+   "allergenes": [
+    "Egg"
+   ]
+  },
+  "EABBQ": {
+   "nom": "Sauce Barbecue",
+   "allergenes": []
+  },
+  "EAKET": {
+   "nom": "Sauce Ketchup",
+   "allergenes": [
+    "Celery"
+   ]
+  },
+  "EAHOT": {
+   "nom": "Sauce Sweet & Spicy",
+   "allergenes": []
+  },
+  "EACUR": {
+   "nom": "Sauce Curry Mangue",
+   "allergenes": [
+    "Celery",
+    "Milk",
+    "Mustard"
+   ]
+  },
+  "EAHPI": {
+   "nom": "Huile Pimentée",
+   "allergenes": []
+  },
+  "EIMLP090": {
+   "nom": "Batonnet Pistache Magnum",
+   "allergenes": []
+  },
+  "EIBGM": {
+   "nom": "Barre Glacée Magnum",
+   "allergenes": [
+    "Gluten",
+    "Milk",
+    "Peanut"
+   ]
+  },
+  "EIBPM": {
+   "nom": "Bouchées à partager Magnum",
+   "allergenes": [
+    "Milk"
+   ]
+  },
+  "EIBPP440": {
+   "nom": "Magnum PAP Caramel Salé",
+   "allergenes": [
+    "Milk"
+   ]
+  },
+  "EICOV": {
+   "nom": "Cookies on Cookie Dough - 100ml",
+   "allergenes": [
+    "Gluten",
+    "Soy",
+    "TreeNut"
+   ]
+  },
+  "EIVBR": {
+   "nom": "Vanilla Pecan Brittle - 100ml",
+   "allergenes": [
+    "Egg",
+    "Milk",
+    "Soy",
+    "TreeNut"
+   ]
+  },
+  "EIVPB": {
+   "nom": "Vanilla Pecan Blondie - 465ml",
+   "allergenes": [
+    "Egg",
+    "Gluten",
+    "Milk",
+    "Soy",
+    "TreeNut"
+   ]
+  },
+  "EICOO": {
+   "nom": "Cookie Dough",
+   "allergenes": [
+    "Egg",
+    "Gluten",
+    "Milk",
+    "Soy"
+   ]
+  },
+  "EICBP": {
+   "nom": "Caramel Brownie Party - 465ml",
+   "allergenes": [
+    "Egg",
+    "Gluten",
+    "Milk",
+    "Soy",
+    "TreeNut"
+   ]
+  },
+  "EICFB": {
+   "nom": "Chocolate Fudge Brownie",
+   "allergenes": [
+    "Egg",
+    "Gluten",
+    "Milk"
+   ]
+  },
+  "ENUTB": {
+   "nom": "Bread au Nutella",
+   "allergenes": []
+  },
+  "EDORO": {
+   "nom": "Oreo® Rolls",
+   "allergenes": [
+    "Gluten",
+    "Milk",
+    "Soy"
+   ]
+  },
+  "EDHCO": {
+   "nom": "Hot Cookimino's",
+   "allergenes": [
+    "Egg",
+    "Gluten",
+    "Soy",
+    "TreeNut"
+   ]
+  },
+  "EDMBE": {
+   "nom": "Mini Beignets Choco-Noisette",
+   "allergenes": [
+    "Egg",
+    "Gluten",
+    "Milk",
+    "Soy",
+    "TreeNut"
+   ]
+  },
+  "DCOK0330": {
+   "nom": "Coca Cola 33cl",
+   "allergenes": []
+  },
+  "DCOK1250": {
+   "nom": "Coca-Cola 1,25L",
+   "allergenes": []
+  },
+  "DCOC0330": {
+   "nom": "Coca-Cola Cherry 33cl",
+   "allergenes": []
+  },
+  "DCOC1250": {
+   "nom": "Coca-Cola Cherry 1.25L",
+   "allergenes": []
+  },
+  "DCOZ0330": {
+   "nom": "Coca-Cola Zero 33cl",
+   "allergenes": []
+  },
+  "DCOZ1250": {
+   "nom": "Coca-Cola Zero 1.25L",
+   "allergenes": []
+  },
+  "DCCZ1250": {
+   "nom": "Coca-Cola Cherry zéro sucres 1,25L",
+   "allergenes": []
+  },
+  "DCTZ0330": {
+   "nom": "Coca-Cola zéro caféine, sucres, calories 33cl",
+   "allergenes": []
+  },
+  "DOTR0330": {
+   "nom": "Oasis Tropical 33cl",
+   "allergenes": []
+  },
+  "DOTR1500": {
+   "nom": "Oasis Tropical",
+   "allergenes": []
+  },
+  "DOPC": {
+   "nom": "Oasis Pomme Cassis Framboise - 33cl",
+   "allergenes": []
+  },
+  "DOFR0330": {
+   "nom": "Oasis Fraise Framboise",
+   "allergenes": []
+  },
+  "DFUP0330": {
+   "nom": "Fuzetea 33cl",
+   "allergenes": []
+  },
+  "DFUP1250": {
+   "nom": "Fuzetea 1.25L",
+   "allergenes": []
+  },
+  "DFAN0330": {
+   "nom": "Fanta Orange 33cl",
+   "allergenes": []
+  },
+  "DFAN1250": {
+   "nom": "Fanta Orange 1.25L",
+   "allergenes": []
+  },
+  "DFAT0330": {
+   "nom": "Fanta Tropical 33cl",
+   "allergenes": []
+  },
+  "DFAF": {
+   "nom": "Fanta Mangue Fruit du Dragon - 33cl",
+   "allergenes": []
+  },
+  "DSPR": {
+   "nom": "Sprite Goût Original - 1,25L",
+   "allergenes": []
+  },
+  "DSCB": {
+   "nom": "Schweppes Agrumes - 33cl",
+   "allergenes": []
+  },
+  "DCPL0500": {
+   "nom": "Cristaline Plate 50cl",
+   "allergenes": []
+  },
+  "DCGZ0500": {
+   "nom": "Cristaline Pétillante 50cl",
+   "allergenes": []
+  },
+  "DMEN0500": {
+   "nom": "Monster Energy - 50cl",
+   "allergenes": []
+  },
+  "DDESO": {
+   "nom": "Desperados® Original 33cl",
+   "allergenes": [
+    "Gluten"
+   ]
+  },
+  "ETHYL": {
+   "nom": "Éthylotest",
+   "allergenes": []
+  }
+ }
+}

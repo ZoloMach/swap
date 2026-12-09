@@ -1,0 +1,215 @@
+{
+ "source": "PDF « ALLERGÈNES & VALEURS NUTRITIONNELLES - Produits » de cojean.fr, édition hiver 2026",
+ "lecture": "cojean écrit ses allergènes en toutes lettres dans une colonne dédiée, et « aucun » quand il n'y en a pas. Les rangées du tableau sont découpées par les rectangles que le document dessine, parce qu'un nom ou une liste peut tenir sur plusieurs lignes. Un mot hors du vocabulaire connu arrête la lecture.",
+ "produits": {
+  "Açaï bowl": {
+   "allergenes": [
+    "fruits-a-coque",
+    "gluten"
+   ]
+  },
+  "Délice abricot pêche romarin*": {
+   "allergenes": [
+    "fruits-a-coque",
+    "gluten",
+    "lait",
+    "oeuf"
+   ]
+  },
+  "Délice choco praliné*": {
+   "allergenes": [
+    "fruits-a-coque",
+    "gluten",
+    "lait",
+    "oeuf",
+    "soja"
+   ]
+  },
+  "Délice praliné façon Paris-Brest*": {
+   "allergenes": [
+    "fruits-a-coque",
+    "gluten",
+    "lait"
+   ]
+  },
+  "Fromage blanc framboise": {
+   "allergenes": [
+    "lait"
+   ]
+  },
+  "Mousse au chocolat*": {
+   "allergenes": [
+    "lait",
+    "oeuf",
+    "soja"
+   ]
+  },
+  "Whey to go": {
+   "allergenes": [
+    "lait"
+   ]
+  },
+  "Mini thon": {
+   "allergenes": [
+    "gluten",
+    "moutarde",
+    "oeuf",
+    "poisson",
+    "sulfites"
+   ]
+  },
+  "Banana bread*": {
+   "allergenes": [
+    "fruits-a-coque",
+    "gluten",
+    "lait",
+    "oeuf"
+   ]
+  },
+  "Brownie noix noisette*": {
+   "allergenes": [
+    "fruits-a-coque",
+    "gluten",
+    "lait",
+    "oeuf",
+    "soja"
+   ]
+  },
+  "Cake citron-pavot*": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf"
+   ]
+  },
+  "Cake marbré*": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf",
+    "soja"
+   ]
+  },
+  "ENERGY BALL BIO Datte peanut butter": {
+   "allergenes": [
+    "arachide"
+   ]
+  },
+  "Flûte bio aux fruits secs & graines": {
+   "allergenes": [
+    "gluten",
+    "sesame"
+   ]
+  },
+  "Pastel de nata": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf"
+   ]
+  },
+  "Scone cheddar ciboulette": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf"
+   ]
+  },
+  "Brioche feuilletée cannelle": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf"
+   ]
+  },
+  "Croissant": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf"
+   ]
+  },
+  "Egg bun provolone": {
+   "allergenes": [
+    "celeri",
+    "gluten",
+    "lait",
+    "moutarde",
+    "oeuf",
+    "sulfites"
+   ]
+  },
+  "Pain au chocolat": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf",
+    "soja"
+   ]
+  },
+  "Œufs brouillés saumon & fines herbes": {
+   "allergenes": [
+    "lait",
+    "oeuf",
+    "poisson"
+   ]
+  }
+ },
+ "sans_ligne_dans_le_document": [
+  "Amandes au chocolat",
+  "Badoit bulles de fruits - citron 33cl",
+  "Barlisotto aux champignons",
+  "Bufala pasta verde",
+  "Cacio e pepe au broccolini & bacon",
+  "Caesar",
+  "Cajou curry de Madras",
+  "Carotte rôtie & crème de feta",
+  "Chips Cojean 100 % françaises, finement salées",
+  "Chips artisanales cojean 100% françaises - zaatar",
+  "Coca cola 33cl",
+  "Coca cola ZZZ 33cl",
+  "Coca cola zero 33cl",
+  "Cojean cold-pressed citronnade 30cl",
+  "Cojean cold-pressed citronnade bleue 30cl",
+  "Cojean cold-pressed citronnade rose 30cl",
+  "Cojean cold-pressed juice bio GREEN LOVE 24cl",
+  "Cojean cold-pressed juice bio NEW PASSION 24cl",
+  "Cojean cold-pressed juice bio POWER UP 24cl",
+  "Cojean cold-pressed juice bio PURPLE MAGIC 24cl",
+  "Cojean cold-pressed juice bio SWEET TONIC 24cl",
+  "Cojean cold-pressed juice bio VITAMIN LIFT 24cl",
+  "Cookie Noir noisette",
+  "Crevettes, spaghetti à l'encre de seiche à l'arrabiata",
+  "Dessert végétal chocolat 58% cacao bio cojean",
+  "Divin - Le bonbon acidulé sans sucre",
+  "Divin - Le bonbon sans sucre",
+  "Egg bun provolone & bacon",
+  "Kombucha bio cojean Sencha citron gingembre 30cl",
+  "Le petit canelé*",
+  "Lentille beluga, courge rôtie, chou rouge, feta, grenade",
+  "Lentille verte épinard 30cl",
+  "Mangue",
+  "Mini banh mi au poulet",
+  "Mini champignons grillés et sauce thaï à la cacahuète",
+  "Mini dinde",
+  "PAF cold-pressed shot BIO - ATTRACTION 6cl",
+  "PAF cold-pressed shot BIO - ÉLÉVATION 6cl",
+  "PAF cold-pressed shot bio - ELIXIR 6cl",
+  "Perle de chia matcha mangue passion",
+  "Petit pain complet multi-céréales",
+  "Poulet, crème champignon, polenta & noisette",
+  "Red superfood salad",
+  "Riz au lait de coco bio",
+  "Salade de fruits de saison",
+  "Saumon crème citron, brocolis & purée de pomme de terre",
+  "Shot d'oméga 3",
+  "Shot gingembre & vinaigre de cidre bio 6cl",
+  "Soba pasta salad",
+  "Taboulé au poulet curry doux & yaourt grec citronné",
+  "Vitamin well - antioxidant 50cl",
+  "Vitamin well - reload 50cl",
+  "Vitamin well boost",
+  "Yaourt cojean - myrtille",
+  "Yaourt cojean - vanille"
+ ]
+}

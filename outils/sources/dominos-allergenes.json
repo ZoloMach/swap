@@ -1,0 +1,1070 @@
+{
+ "source": "API de commande de Domino's, olo-graph.dominos.fr/graphql, requête product, magasin 31923 (Domino's Paris 2, 14 rue Saint-Marc), à emporter",
+ "lecture": "seul le niveau « Contains » de l'API est publié ; la capture s'arrête si un autre niveau apparaît. Une liste vide renvoyée par l'API n'est pas publiée comme « aucun allergène » : c'est une absence de réponse, pas une déclaration.",
+ "produits": {
+  "Chèvre-Miel (Medium, pate classique)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Chèvre-Miel (Medium, pate pan)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Chèvre-Miel (Medium, pate fine)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Chèvre-Miel (Large, pate fine)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Chèvre-Miel (XL, pate fine)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "4 Fromages (Medium, pate classique)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "4 Fromages (Medium, pate pan)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "4 Fromages (Medium, pate fine)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "4 Fromages (Large, pate classique)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "4 Fromages (Large, pate fine)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "4 Fromages (XL, pate fine)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Savoyarde (Medium, pate classique)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Savoyarde (Medium, pate pan)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Savoyarde (Medium, pate fine)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Savoyarde (Large, pate classique)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Savoyarde (Large, pate fine)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Savoyarde (XL, pate fine)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Reine (Medium, pate classique)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Reine (Medium, pate pan)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Reine (Medium, pate fine)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Reine (Large, pate classique)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Reine (Large, pate fine)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Reine (XL, pate fine)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Authentique Raclette (Medium, pate classique)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Authentique Raclette (Medium, pate pan)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Authentique Raclette (Medium, pate fine)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Authentique Raclette (Large, pate classique)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Authentique Raclette (Large, pate fine)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Authentique Raclette (XL, pate fine)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Originale Pepperoni (Medium, pate classique)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Originale Pepperoni (Medium, pate pan)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Originale Pepperoni (Medium, pate fine)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Originale Pepperoni (Large, pate classique)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Originale Pepperoni (Large, pate fine)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Originale Pepperoni (XL, pate fine)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Cheesy Crush (Medium, pate classique)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Cheesy Crush (Medium, pate pan)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Cheesy Crush (Medium, pate fine)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Cheesy Crush (Large, pate classique)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Cheesy Crush (Large, pate fine)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Cheesy Crush (XL, pate fine)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Cannibale (Medium, pate classique)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Cannibale (Medium, pate pan)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Cannibale (Medium, pate fine)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Cannibale (Large, pate classique)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Cannibale (Large, pate fine)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Cannibale (XL, pate fine)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Nordique (Medium, pate classique)": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "poisson"
+   ]
+  },
+  "Nordique (Medium, pate pan)": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "poisson"
+   ]
+  },
+  "Nordique (Medium, pate fine)": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "poisson"
+   ]
+  },
+  "Nordique (Large, pate classique)": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "poisson"
+   ]
+  },
+  "Nordique (Large, pate fine)": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "poisson"
+   ]
+  },
+  "Nordique (XL, pate fine)": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "poisson"
+   ]
+  },
+  "Margherita (Medium, pate classique)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Margherita (Medium, pate pan)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Margherita (Medium, pate fine)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Margherita (Large, pate classique)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Margherita (Large, pate fine)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Margherita (XL, pate fine)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Chick'n Raclette (Medium, pate classique)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Chick'n Raclette (Medium, pate pan)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Chick'n Raclette (Medium, pate fine)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Chick'n Raclette (Large, pate classique)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Chick'n Raclette (Large, pate fine)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Chick'n Raclette (XL, pate fine)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Extravaganzza (Medium, pate classique)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Extravaganzza (Medium, pate pan)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Extravaganzza (Medium, pate fine)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Extravaganzza (Large, pate classique)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Extravaganzza (Large, pate fine)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Extravaganzza (XL, pate fine)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Campagnarde (Medium, pate classique)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Campagnarde (Medium, pate pan)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Campagnarde (Medium, pate fine)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Spéciale Bolo (Medium, pate classique)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Spéciale Bolo (Medium, pate pan)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Spéciale Bolo (Medium, pate fine)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Spéciale Bolo (Large, pate classique)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Spéciale Bolo (Large, pate fine)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Bacon Groovy (Medium, pate classique)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Bacon Groovy (Medium, pate pan)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Bacon Groovy (Medium, pate fine)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Bacon Groovy (Large, pate classique)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Bacon Groovy (Large, pate fine)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Bacon Groovy (XL, pate fine)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Ultimate Meat (Medium, pate classique)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Ultimate Meat (Medium, pate pan)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Ultimate Meat (Medium, pate fine)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Ultimate Meat (Large, pate classique)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Ultimate Meat (Large, pate fine)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Ultimate Meat (XL, pate fine)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Classique Jambon (Medium, pate classique)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Classique Jambon (Medium, pate pan)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Classique Jambon (Medium, pate fine)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Classique Jambon (Large, pate classique)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Classique Jambon (Large, pate fine)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Classique Jambon (XL, pate fine)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Peppina (Medium, pate classique)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Peppina (Medium, pate pan)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Peppina (Medium, pate fine)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Peppina (Large, pate classique)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Peppina (Large, pate fine)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Peppina (XL, pate fine)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Pizza Crousty (Medium, pate classique)": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "moutarde",
+    "soja"
+   ]
+  },
+  "Pizza Crousty (Medium, pate pan)": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "moutarde",
+    "soja"
+   ]
+  },
+  "Pizza Crousty (Medium, pate fine)": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "moutarde",
+    "soja"
+   ]
+  },
+  "Pizza Crousty (Large, pate fine)": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "moutarde",
+    "soja"
+   ]
+  },
+  "Chicken BBQ (Medium, pate classique)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Chicken BBQ (Medium, pate pan)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Chicken BBQ (Medium, pate fine)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Chicken BBQ (Large, pate classique)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Chicken BBQ (Large, pate fine)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Chicken BBQ (XL, pate fine)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Algérienne (Medium, pate classique)": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf"
+   ]
+  },
+  "Algérienne (Medium, pate pan)": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf"
+   ]
+  },
+  "Algérienne (Medium, pate fine)": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf"
+   ]
+  },
+  "Algérienne (Large, pate classique)": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf"
+   ]
+  },
+  "Algérienne (Large, pate fine)": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf"
+   ]
+  },
+  "Algérienne (XL, pate fine)": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf"
+   ]
+  },
+  "Orientale (Medium, pate classique)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Orientale (Medium, pate pan)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Orientale (Medium, pate fine)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Orientale (Large, pate fine)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Orientale (XL, pate fine)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Kick’N Spicy (Medium, pate classique)": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf",
+    "soja"
+   ]
+  },
+  "Kick’N Spicy (Medium, pate pan)": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf",
+    "soja"
+   ]
+  },
+  "Kick’N Spicy (Medium, pate fine)": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf",
+    "soja"
+   ]
+  },
+  "Kick’N Spicy (Large, pate classique)": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf",
+    "soja"
+   ]
+  },
+  "Kick’N Spicy (Large, pate fine)": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf",
+    "soja"
+   ]
+  },
+  "Kick’N Spicy (XL, pate fine)": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf",
+    "soja"
+   ]
+  },
+  "Indienne (Medium, pate classique)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Indienne (Medium, pate pan)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Indienne (Medium, pate fine)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Indienne (Large, pate classique)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Indienne (Large, pate fine)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Indienne (XL, pate fine)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Pepperoni Party (Medium, pate classique)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Pepperoni Party (Medium, pate pan)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Pepperoni Party (Medium, pate fine)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Pepperoni Party (Large, pate classique)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Pepperoni Party (Large, pate fine)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Pepperoni Party (XL, pate fine)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Hawaïenne (Medium, pate classique)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Hawaïenne (Medium, pate pan)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Hawaïenne (Medium, pate fine)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Hawaïenne (Large, pate classique)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Hawaïenne (Large, pate fine)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Hawaïenne (XL, pate fine)": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Cheesy Bread": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "sulfites"
+   ]
+  },
+  "Cheesy Bread Raclette": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Cheesy Crunch": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf"
+   ]
+  },
+  "Buffalo Wings - 8 pièces": {
+   "allergenes": [
+    "celeri",
+    "lait"
+   ]
+  },
+  "Kick'n chicken": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "soja"
+   ]
+  },
+  "Chickenito's": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "moutarde",
+    "soja"
+   ]
+  },
+  "Box Full Meat": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Box Cheese & Meat": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "sulfites"
+   ]
+  },
+  "Box Mixte": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "sulfites"
+   ]
+  },
+  "Slizza Spéciale Bolo": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Slizza Crousty": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "moutarde",
+    "soja"
+   ]
+  },
+  "Slizza Veggie": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Slizza Raclette": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Slizza Jambon": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Slizza Cheesy Garlic": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "sulfites"
+   ]
+  },
+  "Slizza Pepperoni": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Slizza 3 fromages": {
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "Sauce Algérienne": {
+   "allergenes": [
+    "oeuf"
+   ]
+  },
+  "Sauce Ketchup": {
+   "allergenes": [
+    "celeri"
+   ]
+  },
+  "Sauce Curry Mangue": {
+   "allergenes": [
+    "celeri",
+    "lait",
+    "moutarde"
+   ]
+  },
+  "Desperados Original 33cl": {
+   "allergenes": [
+    "gluten"
+   ]
+  }
+ },
+ "sans_reponse_de_l_api": [
+  "Fanta Mangue Fruit du Dragon - 33cl",
+  "Frites Moyennes",
+  "Frites Petites",
+  "Monster Energy - 50cl",
+  "Oasis Pomme Cassis Framboise - 33cl",
+  "Sauce Barbecue",
+  "Sauce Sweet & Spicy",
+  "Schweppes Agrumes - 33cl"
+ ]
+}

@@ -32,10 +32,10 @@ export const SOURCES = {
  "cojean": {
   "enseigne": "Cojean",
   "niveau": "officiel",
-  "document": "Fiches produit cojean.fr, tableau pour 100 g et par portion",
+  "document": "Fiches produit cojean.fr, tableau pour 100 g et par portion ; allergenes tires de leur PDF \"ALLERGENES & VALEURS NUTRITIONNELLES - Produits\", edition hiver 2026",
   "url": "https://www.cojean.fr",
   "verifie_le": "2026-12-01",
-  "controle": "colonne portion recoupee avec colonne 100 g x poids"
+  "controle": "colonne portion recoupee avec colonne 100 g x poids. Cote allergenes, cojean les ecrit en toutes lettres : un mot hors du vocabulaire connu arrete la lecture plutot que de laisser passer un allergene"
  },
  "exki": {
   "enseigne": "EXKi",
@@ -64,10 +64,10 @@ export const SOURCES = {
  "dominos": {
   "enseigne": "Domino's Pizza",
   "niveau": "officiel",
-  "document": "Carte de l'app de commande, volet \"Infos nutritionnelles & allergenes\" (magasin Paris 2, releve le 2026-11-30)",
+  "document": "Carte de l'app de commande, volet \"Infos nutritionnelles & allergenes\" (magasin Paris 2, valeurs relevees le 2026-11-30, allergenes le 2026-12-09)",
   "url": "https://commande.dominos.fr",
   "verifie_le": "2026-12-01",
-  "controle": "les deux tableaux de Domino's (produit entier et pour 100 g) doivent donner le meme poids par les calories, les proteines, les glucides et les lipides ; une ligne servie a plusieurs tailles a la fois est ecartee, et une Large doit peser plus qu'une Medium"
+  "controle": "les deux tableaux de Domino's (produit entier et pour 100 g) doivent donner le meme poids par les calories, les proteines, les glucides et les lipides ; une ligne servie a plusieurs tailles a la fois est ecartee, et une Large doit peser plus qu'une Medium. Cote allergenes, l'API ne declare qu'un niveau, \"Contains\" : la capture s'arrete si un autre apparait, et une liste vide n'est pas publiee comme \"aucun allergene\", parce que c'est une absence de reponse et pas une declaration"
  },
  "starbucks": {
   "enseigne": "Starbucks",
@@ -80,10 +80,10 @@ export const SOURCES = {
  "pokawa": {
   "enseigne": "Pokawa",
   "niveau": "officiel",
-  "document": "Carte pokawa.com, calories et macros par recette (relevée sur la page, pas recopiée à la main)",
+  "document": "Carte pokawa.com, calories et macros par recette (relevée sur la page, pas recopiée à la main) ; allergènes tirés de leur « Tableau des allergènes France », version du 26/08/2026",
   "url": "https://pokawa.com/notre-carte/",
   "verifie_le": "2026-12-01",
-  "controle": "énergie recoupée avec les macros (4-4-9). Pokawa ne publie pas le poids de la portion, mais il dit sur quoi il calcule : taille MED, base riz vinaigré avec mangue. Une autre base, une autre taille, et ces chiffres-là ne sont plus les bons"
+  "controle": "énergie recoupée avec les macros (4-4-9). Pokawa ne publie pas le poids de la portion, mais il dit sur quoi il calcule : taille MED, base riz vinaigré avec mangue. Une autre base, une autre taille, et ces chiffres-là ne sont plus les bons. Côté allergènes, seules les croix du tableau sont publiées : la phrase de traces en tête du document vaut pour tout le menu et ne dit pas ce que contient une recette"
  },
  "liife": {
   "enseigne": "Liife",
@@ -53515,7 +53515,10 @@ export const PRODUITS = [
   "kcal": 151.8,
   "prot": 13.0,
   "gluc": 24.2,
-  "lip": 0.0
+  "lip": 0.0,
+  "allergenes": [
+   "lait"
+  ]
  },
  {
   "id": "coje-whey-to-go",
@@ -53526,7 +53529,10 @@ export const PRODUITS = [
   "kcal": 315.2,
   "prot": 21.1,
   "gluc": 42.2,
-  "lip": 5.8
+  "lip": 5.8,
+  "allergenes": [
+   "lait"
+  ]
  },
  {
   "id": "coje-ufs-brouilles-saumon-fines-herbes",
@@ -53537,7 +53543,12 @@ export const PRODUITS = [
   "kcal": 286.6,
   "prot": 18.9,
   "gluc": 8.4,
-  "lip": 19.5
+  "lip": 19.5,
+  "allergenes": [
+   "lait",
+   "oeuf",
+   "poisson"
+  ]
  },
  {
   "id": "coje-yaourt-cojean-vanille",
@@ -53658,7 +53669,14 @@ export const PRODUITS = [
   "kcal": 266.2,
   "prot": 11.4,
   "gluc": 28.8,
-  "lip": 11.5
+  "lip": 11.5,
+  "allergenes": [
+   "gluten",
+   "moutarde",
+   "oeuf",
+   "poisson",
+   "sulfites"
+  ]
  },
  {
   "id": "coje-barlisotto-aux-champignons",
@@ -53702,7 +53720,15 @@ export const PRODUITS = [
   "kcal": 432.2,
   "prot": 17.5,
   "gluc": 31.5,
-  "lip": 26.2
+  "lip": 26.2,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "sulfites"
+  ]
  },
  {
   "id": "coje-lentille-beluga-courge-rotie-chou-rouge-feta-gre",
@@ -53823,7 +53849,11 @@ export const PRODUITS = [
   "kcal": 206.5,
   "prot": 5.8,
   "gluc": 33.6,
-  "lip": 4.8
+  "lip": 4.8,
+  "allergenes": [
+   "gluten",
+   "sesame"
+  ]
  },
  {
   "id": "coje-cojean-cold-pressed-juice-bio-green-love-24cl",
@@ -53845,7 +53875,12 @@ export const PRODUITS = [
   "kcal": 296.8,
   "prot": 6.8,
   "gluc": 29.6,
-  "lip": 16.8
+  "lip": 16.8,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
  },
  {
   "id": "coje-brioche-feuilletee-cannelle",
@@ -53856,7 +53891,12 @@ export const PRODUITS = [
   "kcal": 422.4,
   "prot": 9.6,
   "gluc": 45.1,
-  "lip": 22.0
+  "lip": 22.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
  },
  {
   "id": "coje-perle-de-chia-matcha-mangue-passion",
@@ -53878,7 +53918,12 @@ export const PRODUITS = [
   "kcal": 313.0,
   "prot": 6.9,
   "gluc": 24.1,
-  "lip": 20.4
+  "lip": 20.4,
+  "allergenes": [
+   "lait",
+   "oeuf",
+   "soja"
+  ]
  },
  {
   "id": "coje-badoit-bulles-de-fruits-citron-33cl",
@@ -53900,7 +53945,12 @@ export const PRODUITS = [
   "kcal": 296.8,
   "prot": 6.1,
   "gluc": 31.2,
-  "lip": 16.0
+  "lip": 16.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
  },
  {
   "id": "coje-cojean-cold-pressed-juice-bio-power-up-24cl",
@@ -53922,7 +53972,13 @@ export const PRODUITS = [
   "kcal": 304.0,
   "prot": 6.2,
   "gluc": 32.8,
-  "lip": 16.0
+  "lip": 16.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
  },
  {
   "id": "coje-cojean-cold-pressed-juice-bio-purple-magic-24cl",
@@ -53944,7 +54000,11 @@ export const PRODUITS = [
   "kcal": 393.9,
   "prot": 7.8,
   "gluc": 58.5,
-  "lip": 11.7
+  "lip": 11.7,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten"
+  ]
  },
  {
   "id": "coje-pastel-de-nata",
@@ -53955,7 +54015,12 @@ export const PRODUITS = [
   "kcal": 150.6,
   "prot": 2.8,
   "gluc": 19.8,
-  "lip": 6.6
+  "lip": 6.6,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
  },
  {
   "id": "coje-mini-champignons-grilles-et-sauce-thai-a-la-caca",
@@ -53977,7 +54042,10 @@ export const PRODUITS = [
   "kcal": 130.3,
   "prot": 2.3,
   "gluc": 17.5,
-  "lip": 5.3
+  "lip": 5.3,
+  "allergenes": [
+   "arachide"
+  ]
  },
  {
   "id": "coje-delice-choco-praline",
@@ -53988,7 +54056,14 @@ export const PRODUITS = [
   "kcal": 305.1,
   "prot": 5.0,
   "gluc": 28.1,
-  "lip": 18.7
+  "lip": 18.7,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
  },
  {
   "id": "coje-cojean-cold-pressed-juice-bio-vitamin-lift-24cl",
@@ -54043,7 +54118,13 @@ export const PRODUITS = [
   "kcal": 179.3,
   "prot": 2.5,
   "gluc": 22.9,
-  "lip": 8.5
+  "lip": 8.5,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
  },
  {
   "id": "coje-brownie-noix-noisette",
@@ -54054,7 +54135,14 @@ export const PRODUITS = [
   "kcal": 340.5,
   "prot": 4.6,
   "gluc": 33.8,
-  "lip": 20.2
+  "lip": 20.2,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
  },
  {
   "id": "coje-cake-marbre",
@@ -54065,7 +54153,13 @@ export const PRODUITS = [
   "kcal": 369.9,
   "prot": 4.9,
   "gluc": 45.0,
-  "lip": 18.9
+  "lip": 18.9,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
  },
  {
   "id": "coje-cookie-noir-noisette",
@@ -54087,7 +54181,13 @@ export const PRODUITS = [
   "kcal": 328.5,
   "prot": 4.3,
   "gluc": 41.4,
-  "lip": 16.2
+  "lip": 16.2,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
  },
  {
   "id": "coje-salade-de-fruits-de-saison",
@@ -54109,7 +54209,12 @@ export const PRODUITS = [
   "kcal": 350.1,
   "prot": 4.4,
   "gluc": 40.5,
-  "lip": 18.9
+  "lip": 18.9,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
  },
  {
   "id": "coje-le-petit-canele",
@@ -54131,7 +54236,12 @@ export const PRODUITS = [
   "kcal": 282.4,
   "prot": 3.3,
   "gluc": 25.6,
-  "lip": 18.4
+  "lip": 18.4,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "coje-mangue",
@@ -54329,7 +54439,11 @@ export const PRODUITS = [
   "kcal": 554.0,
   "prot": 50.0,
   "gluc": 11.0,
-  "lip": 34.0
+  "lip": 34.0,
+  "allergenes": [
+   "celeri",
+   "lait"
+  ]
  },
  {
   "id": "domi-kick-n-chicken",
@@ -54340,7 +54454,12 @@ export const PRODUITS = [
   "kcal": 467.0,
   "prot": 36.0,
   "gluc": 34.0,
-  "lip": 20.0
+  "lip": 20.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "soja"
+  ]
  },
  {
   "id": "domi-chickenito-s",
@@ -54351,7 +54470,13 @@ export const PRODUITS = [
   "kcal": 442.0,
   "prot": 34.0,
   "gluc": 32.0,
-  "lip": 20.0
+  "lip": 20.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "soja"
+  ]
  },
  {
   "id": "domi-campagnarde-medium-pate-fine",
@@ -54362,7 +54487,11 @@ export const PRODUITS = [
   "kcal": 1318.0,
   "prot": 67.0,
   "gluc": 124.0,
-  "lip": 60.0
+  "lip": 60.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-indienne-xl-pate-fine",
@@ -54373,7 +54502,11 @@ export const PRODUITS = [
   "kcal": 2001.0,
   "prot": 100.0,
   "gluc": 209.0,
-  "lip": 82.0
+  "lip": 82.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-indienne-large-pate-fine",
@@ -54384,7 +54517,11 @@ export const PRODUITS = [
   "kcal": 1444.0,
   "prot": 72.0,
   "gluc": 151.0,
-  "lip": 59.0
+  "lip": 59.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-chick-n-raclette-large-pate-fine",
@@ -54395,7 +54532,11 @@ export const PRODUITS = [
   "kcal": 1368.0,
   "prot": 68.0,
   "gluc": 142.0,
-  "lip": 57.0
+  "lip": 57.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-hawaienne-xl-pate-fine",
@@ -54406,7 +54547,11 @@ export const PRODUITS = [
   "kcal": 1831.0,
   "prot": 91.0,
   "gluc": 230.0,
-  "lip": 57.0
+  "lip": 57.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-chick-n-raclette-xl-pate-fine",
@@ -54417,7 +54562,11 @@ export const PRODUITS = [
   "kcal": 1976.0,
   "prot": 98.0,
   "gluc": 203.0,
-  "lip": 83.0
+  "lip": 83.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-hawaienne-large-pate-fine",
@@ -54428,7 +54577,11 @@ export const PRODUITS = [
   "kcal": 1401.0,
   "prot": 69.0,
   "gluc": 179.0,
-  "lip": 43.0
+  "lip": 43.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-ultimate-meat-xl-pate-fine",
@@ -54439,7 +54592,11 @@ export const PRODUITS = [
   "kcal": 3322.0,
   "prot": 163.0,
   "gluc": 300.0,
-  "lip": 160.0
+  "lip": 160.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-extravaganzza-xl-pate-fine",
@@ -54450,7 +54607,11 @@ export const PRODUITS = [
   "kcal": 2844.0,
   "prot": 139.0,
   "gluc": 262.0,
-  "lip": 133.0
+  "lip": 133.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-ultimate-meat-large-pate-fine",
@@ -54461,7 +54622,11 @@ export const PRODUITS = [
   "kcal": 2354.0,
   "prot": 115.0,
   "gluc": 218.0,
-  "lip": 112.0
+  "lip": 112.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-extravaganzza-large-pate-fine",
@@ -54472,7 +54637,11 @@ export const PRODUITS = [
   "kcal": 2089.0,
   "prot": 102.0,
   "gluc": 195.0,
-  "lip": 96.0
+  "lip": 96.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-indienne-medium-pate-fine",
@@ -54483,7 +54652,11 @@ export const PRODUITS = [
   "kcal": 1129.0,
   "prot": 55.0,
   "gluc": 124.0,
-  "lip": 44.0
+  "lip": 44.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-chick-n-raclette-medium-pate-fine",
@@ -54494,7 +54667,11 @@ export const PRODUITS = [
   "kcal": 1130.0,
   "prot": 55.0,
   "gluc": 122.0,
-  "lip": 45.0
+  "lip": 45.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-4-fromages-large-pate-fine",
@@ -54505,7 +54682,11 @@ export const PRODUITS = [
   "kcal": 1853.0,
   "prot": 90.0,
   "gluc": 171.0,
-  "lip": 87.0
+  "lip": 87.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-campagnarde-medium-pate-classique",
@@ -54516,7 +54697,11 @@ export const PRODUITS = [
   "kcal": 1323.0,
   "prot": 64.0,
   "gluc": 137.0,
-  "lip": 56.0
+  "lip": 56.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-4-fromages-xl-pate-fine",
@@ -54527,7 +54712,11 @@ export const PRODUITS = [
   "kcal": 2195.0,
   "prot": 106.0,
   "gluc": 215.0,
-  "lip": 98.0
+  "lip": 98.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-cheesy-crush-xl-pate-fine",
@@ -54538,7 +54727,11 @@ export const PRODUITS = [
   "kcal": 3503.0,
   "prot": 167.0,
   "gluc": 269.0,
-  "lip": 191.0
+  "lip": 191.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-ultimate-meat-medium-pate-fine",
@@ -54549,7 +54742,11 @@ export const PRODUITS = [
   "kcal": 1783.0,
   "prot": 85.0,
   "gluc": 176.0,
-  "lip": 80.0
+  "lip": 80.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-hawaienne-medium-pate-fine",
@@ -54560,7 +54757,11 @@ export const PRODUITS = [
   "kcal": 1008.0,
   "prot": 48.0,
   "gluc": 133.0,
-  "lip": 29.0
+  "lip": 29.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-cannibale-xl-pate-fine",
@@ -54571,7 +54772,11 @@ export const PRODUITS = [
   "kcal": 2606.0,
   "prot": 124.0,
   "gluc": 297.0,
-  "lip": 99.0
+  "lip": 99.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-4-fromages-medium-pate-fine",
@@ -54582,7 +54787,11 @@ export const PRODUITS = [
   "kcal": 1389.0,
   "prot": 66.0,
   "gluc": 135.0,
-  "lip": 63.0
+  "lip": 63.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-reine-xl-pate-fine",
@@ -54593,7 +54802,11 @@ export const PRODUITS = [
   "kcal": 1771.0,
   "prot": 84.0,
   "gluc": 209.0,
-  "lip": 63.0
+  "lip": 63.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-cheesy-crush-large-pate-fine",
@@ -54604,7 +54817,11 @@ export const PRODUITS = [
   "kcal": 2449.0,
   "prot": 116.0,
   "gluc": 192.0,
-  "lip": 133.0
+  "lip": 133.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-cannibale-large-pate-fine",
@@ -54615,7 +54832,11 @@ export const PRODUITS = [
   "kcal": 1647.0,
   "prot": 78.0,
   "gluc": 190.0,
-  "lip": 62.0
+  "lip": 62.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-pepperoni-party-xl-pate-fine",
@@ -54626,7 +54847,11 @@ export const PRODUITS = [
   "kcal": 2649.0,
   "prot": 125.0,
   "gluc": 219.0,
-  "lip": 138.0
+  "lip": 138.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-classique-jambon-xl-pate-fine",
@@ -54637,7 +54862,11 @@ export const PRODUITS = [
   "kcal": 1822.0,
   "prot": 85.0,
   "gluc": 216.0,
-  "lip": 65.0
+  "lip": 65.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-extravaganzza-medium-pate-fine",
@@ -54648,7 +54877,11 @@ export const PRODUITS = [
   "kcal": 1550.0,
   "prot": 72.0,
   "gluc": 159.0,
-  "lip": 67.0
+  "lip": 67.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-reine-large-pate-fine",
@@ -54659,7 +54892,11 @@ export const PRODUITS = [
   "kcal": 1422.0,
   "prot": 66.0,
   "gluc": 171.0,
-  "lip": 50.0
+  "lip": 50.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-pepperoni-party-large-pate-fine",
@@ -54670,7 +54907,11 @@ export const PRODUITS = [
   "kcal": 1857.0,
   "prot": 86.0,
   "gluc": 160.0,
-  "lip": 94.0
+  "lip": 94.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-chicken-bbq-xl-pate-fine",
@@ -54681,7 +54922,11 @@ export const PRODUITS = [
   "kcal": 1922.0,
   "prot": 89.0,
   "gluc": 257.0,
-  "lip": 57.0
+  "lip": 57.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-cheesy-crush-medium-pate-fine",
@@ -54692,7 +54937,11 @@ export const PRODUITS = [
   "kcal": 1840.0,
   "prot": 85.0,
   "gluc": 150.0,
-  "lip": 98.0
+  "lip": 98.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-ultimate-meat-large-pate-classique",
@@ -54703,7 +54952,11 @@ export const PRODUITS = [
   "kcal": 2648.0,
   "prot": 122.0,
   "gluc": 274.0,
-  "lip": 115.0
+  "lip": 115.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-4-fromages-large-pate-classique",
@@ -54714,7 +54967,11 @@ export const PRODUITS = [
   "kcal": 2161.0,
   "prot": 99.0,
   "gluc": 227.0,
-  "lip": 92.0
+  "lip": 92.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-extravaganzza-large-pate-classique",
@@ -54725,7 +54982,11 @@ export const PRODUITS = [
   "kcal": 2315.0,
   "prot": 106.0,
   "gluc": 245.0,
-  "lip": 97.0
+  "lip": 97.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-bacon-groovy-xl-pate-fine",
@@ -54736,7 +54997,11 @@ export const PRODUITS = [
   "kcal": 2273.0,
   "prot": 104.0,
   "gluc": 249.0,
-  "lip": 93.0
+  "lip": 93.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-hawaienne-large-pate-classique",
@@ -54747,7 +55012,11 @@ export const PRODUITS = [
   "kcal": 1685.0,
   "prot": 77.0,
   "gluc": 230.0,
-  "lip": 47.0
+  "lip": 47.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-cannibale-medium-pate-fine",
@@ -54758,7 +55027,11 @@ export const PRODUITS = [
   "kcal": 1270.0,
   "prot": 58.0,
   "gluc": 153.0,
-  "lip": 46.0
+  "lip": 46.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-chick-n-raclette-large-pate-classique",
@@ -54769,7 +55042,11 @@ export const PRODUITS = [
   "kcal": 1709.0,
   "prot": 78.0,
   "gluc": 200.0,
-  "lip": 63.0
+  "lip": 63.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-chick-n-raclette-medium-pate-classique",
@@ -54780,7 +55057,11 @@ export const PRODUITS = [
   "kcal": 1272.0,
   "prot": 58.0,
   "gluc": 149.0,
-  "lip": 47.0
+  "lip": 47.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-ultimate-meat-medium-pate-classique",
@@ -54791,7 +55072,11 @@ export const PRODUITS = [
   "kcal": 1953.0,
   "prot": 89.0,
   "gluc": 208.0,
-  "lip": 83.0
+  "lip": 83.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-indienne-medium-pate-classique",
@@ -54802,7 +55087,11 @@ export const PRODUITS = [
   "kcal": 1273.0,
   "prot": 58.0,
   "gluc": 152.0,
-  "lip": 46.0
+  "lip": 46.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-chicken-bbq-large-pate-fine",
@@ -54813,7 +55102,11 @@ export const PRODUITS = [
   "kcal": 1385.0,
   "prot": 63.0,
   "gluc": 188.0,
-  "lip": 41.0
+  "lip": 41.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-4-fromages-medium-pate-classique",
@@ -54824,7 +55117,11 @@ export const PRODUITS = [
   "kcal": 1627.0,
   "prot": 74.0,
   "gluc": 172.0,
-  "lip": 69.0
+  "lip": 69.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-bacon-groovy-large-pate-fine",
@@ -54835,7 +55132,11 @@ export const PRODUITS = [
   "kcal": 1630.0,
   "prot": 74.0,
   "gluc": 182.0,
-  "lip": 65.0
+  "lip": 65.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-extravaganzza-medium-pate-classique",
@@ -54846,7 +55147,11 @@ export const PRODUITS = [
   "kcal": 1676.0,
   "prot": 76.0,
   "gluc": 181.0,
-  "lip": 68.0
+  "lip": 68.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-reine-medium-pate-fine",
@@ -54857,7 +55162,11 @@ export const PRODUITS = [
   "kcal": 1082.0,
   "prot": 49.0,
   "gluc": 135.0,
-  "lip": 36.0
+  "lip": 36.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-cheesy-crush-large-pate-classique",
@@ -54868,7 +55177,11 @@ export const PRODUITS = [
   "kcal": 2745.0,
   "prot": 124.0,
   "gluc": 248.0,
-  "lip": 136.0
+  "lip": 136.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-nordique-xl-pate-fine",
@@ -54879,7 +55192,12 @@ export const PRODUITS = [
   "kcal": 1885.0,
   "prot": 85.0,
   "gluc": 205.0,
-  "lip": 78.0
+  "lip": 78.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "poisson"
+  ]
  },
  {
   "id": "domi-pepperoni-party-medium-pate-fine",
@@ -54890,7 +55208,11 @@ export const PRODUITS = [
   "kcal": 1380.0,
   "prot": 62.0,
   "gluc": 128.0,
-  "lip": 67.0
+  "lip": 67.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-hawaienne-medium-pate-classique",
@@ -54901,7 +55223,11 @@ export const PRODUITS = [
   "kcal": 1249.0,
   "prot": 56.0,
   "gluc": 174.0,
-  "lip": 34.0
+  "lip": 34.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-nordique-large-pate-fine",
@@ -54912,7 +55238,12 @@ export const PRODUITS = [
   "kcal": 1366.0,
   "prot": 61.0,
   "gluc": 151.0,
-  "lip": 56.0
+  "lip": 56.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "poisson"
+  ]
  },
  {
   "id": "domi-cheesy-crush-medium-pate-classique",
@@ -54923,7 +55254,11 @@ export const PRODUITS = [
   "kcal": 1998.0,
   "prot": 89.0,
   "gluc": 180.0,
-  "lip": 100.0
+  "lip": 100.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-campagnarde-medium-pate-pan",
@@ -54934,7 +55269,11 @@ export const PRODUITS = [
   "kcal": 1394.0,
   "prot": 62.0,
   "gluc": 145.0,
-  "lip": 61.0
+  "lip": 61.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-classique-jambon-medium-pate-fine",
@@ -54945,7 +55284,11 @@ export const PRODUITS = [
   "kcal": 1036.0,
   "prot": 46.0,
   "gluc": 130.0,
-  "lip": 35.0
+  "lip": 35.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-cheesy-crunch",
@@ -54956,7 +55299,12 @@ export const PRODUITS = [
   "kcal": 384.0,
   "prot": 17.0,
   "gluc": 31.0,
-  "lip": 21.0
+  "lip": 21.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
  },
  {
   "id": "domi-chicken-bbq-medium-pate-fine",
@@ -54967,7 +55315,11 @@ export const PRODUITS = [
   "kcal": 1085.0,
   "prot": 48.0,
   "gluc": 152.0,
-  "lip": 30.0
+  "lip": 30.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-cannibale-large-pate-classique",
@@ -54978,7 +55330,11 @@ export const PRODUITS = [
   "kcal": 1902.0,
   "prot": 84.0,
   "gluc": 239.0,
-  "lip": 65.0
+  "lip": 65.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-bacon-groovy-medium-pate-fine",
@@ -54989,7 +55345,11 @@ export const PRODUITS = [
   "kcal": 1223.0,
   "prot": 54.0,
   "gluc": 141.0,
-  "lip": 47.0
+  "lip": 47.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-indienne-large-pate-classique",
@@ -55000,7 +55360,11 @@ export const PRODUITS = [
   "kcal": 1704.0,
   "prot": 75.0,
   "gluc": 205.0,
-  "lip": 62.0
+  "lip": 62.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-nordique-medium-pate-fine",
@@ -55011,7 +55375,12 @@ export const PRODUITS = [
   "kcal": 1068.0,
   "prot": 47.0,
   "gluc": 122.0,
-  "lip": 42.0
+  "lip": 42.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "poisson"
+  ]
  },
  {
   "id": "domi-speciale-bolo-large-pate-fine",
@@ -55022,7 +55391,11 @@ export const PRODUITS = [
   "kcal": 1456.0,
   "prot": 64.0,
   "gluc": 175.0,
-  "lip": 52.0
+  "lip": 52.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-pepperoni-party-large-pate-classique",
@@ -55033,7 +55406,11 @@ export const PRODUITS = [
   "kcal": 2122.0,
   "prot": 93.0,
   "gluc": 210.0,
-  "lip": 98.0
+  "lip": 98.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-algerienne-xl-pate-fine",
@@ -55044,7 +55421,12 @@ export const PRODUITS = [
   "kcal": 2582.0,
   "prot": 113.0,
   "gluc": 258.0,
-  "lip": 118.0
+  "lip": 118.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
  },
  {
   "id": "domi-originale-pepperoni-xl-pate-fine",
@@ -55055,7 +55437,11 @@ export const PRODUITS = [
   "kcal": 2043.0,
   "prot": 89.0,
   "gluc": 214.0,
-  "lip": 89.0
+  "lip": 89.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-cannibale-medium-pate-classique",
@@ -55066,7 +55452,11 @@ export const PRODUITS = [
   "kcal": 1424.0,
   "prot": 62.0,
   "gluc": 181.0,
-  "lip": 48.0
+  "lip": 48.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-reine-large-pate-classique",
@@ -55077,7 +55467,11 @@ export const PRODUITS = [
   "kcal": 1726.0,
   "prot": 75.0,
   "gluc": 227.0,
-  "lip": 54.0
+  "lip": 54.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-pepperoni-party-medium-pate-pan",
@@ -55088,7 +55482,11 @@ export const PRODUITS = [
   "kcal": 2165.0,
   "prot": 94.0,
   "gluc": 208.0,
-  "lip": 103.0
+  "lip": 103.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-algerienne-large-pate-fine",
@@ -55099,7 +55497,12 @@ export const PRODUITS = [
   "kcal": 1961.0,
   "prot": 85.0,
   "gluc": 199.0,
-  "lip": 89.0
+  "lip": 89.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
  },
  {
   "id": "domi-pepperoni-party-medium-pate-classique",
@@ -55110,7 +55513,11 @@ export const PRODUITS = [
   "kcal": 1524.0,
   "prot": 66.0,
   "gluc": 156.0,
-  "lip": 68.0
+  "lip": 68.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-margherita-xl-pate-fine",
@@ -55121,7 +55528,11 @@ export const PRODUITS = [
   "kcal": 1757.0,
   "prot": 76.0,
   "gluc": 211.0,
-  "lip": 64.0
+  "lip": 64.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-ultimate-meat-medium-pate-pan",
@@ -55132,7 +55543,11 @@ export const PRODUITS = [
   "kcal": 2398.0,
   "prot": 103.0,
   "gluc": 254.0,
-  "lip": 105.0
+  "lip": 105.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-speciale-bolo-medium-pate-fine",
@@ -55143,7 +55558,11 @@ export const PRODUITS = [
   "kcal": 1118.0,
   "prot": 48.0,
   "gluc": 140.0,
-  "lip": 38.0
+  "lip": 38.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-chick-n-raclette-medium-pate-pan",
@@ -55154,7 +55573,11 @@ export const PRODUITS = [
   "kcal": 1748.0,
   "prot": 75.0,
   "gluc": 199.0,
-  "lip": 70.0
+  "lip": 70.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-classique-jambon-large-pate-fine",
@@ -55165,7 +55588,11 @@ export const PRODUITS = [
   "kcal": 1401.0,
   "prot": 60.0,
   "gluc": 185.0,
-  "lip": 44.0
+  "lip": 44.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-4-fromages-medium-pate-pan",
@@ -55176,7 +55603,11 @@ export const PRODUITS = [
   "kcal": 1848.0,
   "prot": 79.0,
   "gluc": 196.0,
-  "lip": 81.0
+  "lip": 81.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-algerienne-medium-pate-fine",
@@ -55187,7 +55618,12 @@ export const PRODUITS = [
   "kcal": 1544.0,
   "prot": 66.0,
   "gluc": 163.0,
-  "lip": 67.0
+  "lip": 67.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
  },
  {
   "id": "domi-reine-medium-pate-classique",
@@ -55198,7 +55634,11 @@ export const PRODUITS = [
   "kcal": 1265.0,
   "prot": 54.0,
   "gluc": 168.0,
-  "lip": 39.0
+  "lip": 39.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-originale-pepperoni-large-pate-fine",
@@ -55209,7 +55649,11 @@ export const PRODUITS = [
   "kcal": 1524.0,
   "prot": 65.0,
   "gluc": 165.0,
-  "lip": 64.0
+  "lip": 64.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-classique-jambon-medium-pate-classique",
@@ -55220,7 +55664,11 @@ export const PRODUITS = [
   "kcal": 1220.0,
   "prot": 52.0,
   "gluc": 163.0,
-  "lip": 38.0
+  "lip": 38.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-classique-jambon-large-pate-classique",
@@ -55231,7 +55679,11 @@ export const PRODUITS = [
   "kcal": 1672.0,
   "prot": 71.0,
   "gluc": 221.0,
-  "lip": 52.0
+  "lip": 52.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-extravaganzza-medium-pate-pan",
@@ -55242,7 +55694,11 @@ export const PRODUITS = [
   "kcal": 2144.0,
   "prot": 91.0,
   "gluc": 233.0,
-  "lip": 90.0
+  "lip": 90.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-chicken-bbq-medium-pate-classique",
@@ -55253,7 +55709,11 @@ export const PRODUITS = [
   "kcal": 1228.0,
   "prot": 52.0,
   "gluc": 180.0,
-  "lip": 32.0
+  "lip": 32.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-chicken-bbq-large-pate-classique",
@@ -55264,7 +55724,11 @@ export const PRODUITS = [
   "kcal": 1654.0,
   "prot": 70.0,
   "gluc": 239.0,
-  "lip": 44.0
+  "lip": 44.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-bacon-groovy-large-pate-classique",
@@ -55275,7 +55739,11 @@ export const PRODUITS = [
   "kcal": 1871.0,
   "prot": 79.0,
   "gluc": 230.0,
-  "lip": 68.0
+  "lip": 68.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-indienne-medium-pate-pan",
@@ -55286,7 +55754,11 @@ export const PRODUITS = [
   "kcal": 1754.0,
   "prot": 74.0,
   "gluc": 203.0,
-  "lip": 69.0
+  "lip": 69.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-bacon-groovy-medium-pate-classique",
@@ -55297,7 +55769,11 @@ export const PRODUITS = [
   "kcal": 1375.0,
   "prot": 58.0,
   "gluc": 170.0,
-  "lip": 49.0
+  "lip": 49.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-margherita-large-pate-fine",
@@ -55308,7 +55784,11 @@ export const PRODUITS = [
   "kcal": 1352.0,
   "prot": 57.0,
   "gluc": 168.0,
-  "lip": 47.0
+  "lip": 47.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-hawaienne-medium-pate-pan",
@@ -55319,7 +55799,11 @@ export const PRODUITS = [
   "kcal": 1406.0,
   "prot": 59.0,
   "gluc": 182.0,
-  "lip": 46.0
+  "lip": 46.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-margherita-medium-pate-fine",
@@ -55330,7 +55814,11 @@ export const PRODUITS = [
   "kcal": 1025.0,
   "prot": 43.0,
   "gluc": 131.0,
-  "lip": 35.0
+  "lip": 35.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-cheesy-crush-medium-pate-pan",
@@ -55341,7 +55829,11 @@ export const PRODUITS = [
   "kcal": 2231.0,
   "prot": 93.0,
   "gluc": 231.0,
-  "lip": 100.0
+  "lip": 100.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-classique-jambon-medium-pate-pan",
@@ -55352,7 +55844,11 @@ export const PRODUITS = [
   "kcal": 1368.0,
   "prot": 57.0,
   "gluc": 158.0,
-  "lip": 54.0
+  "lip": 54.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-originale-pepperoni-medium-pate-fine",
@@ -55363,7 +55859,11 @@ export const PRODUITS = [
   "kcal": 1129.0,
   "prot": 47.0,
   "gluc": 130.0,
-  "lip": 45.0
+  "lip": 45.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-nordique-medium-pate-classique",
@@ -55374,7 +55874,12 @@ export const PRODUITS = [
   "kcal": 1206.0,
   "prot": 50.0,
   "gluc": 148.0,
-  "lip": 44.0
+  "lip": 44.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "poisson"
+  ]
  },
  {
   "id": "domi-speciale-bolo-large-pate-classique",
@@ -55385,7 +55890,11 @@ export const PRODUITS = [
   "kcal": 1714.0,
   "prot": 71.0,
   "gluc": 226.0,
-  "lip": 55.0
+  "lip": 55.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-cannibale-medium-pate-pan",
@@ -55396,7 +55905,11 @@ export const PRODUITS = [
   "kcal": 1908.0,
   "prot": 79.0,
   "gluc": 232.0,
-  "lip": 71.0
+  "lip": 71.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-pizza-crousty-large-pate-fine",
@@ -55407,7 +55920,13 @@ export const PRODUITS = [
   "kcal": 1910.0,
   "prot": 79.0,
   "gluc": 236.0,
-  "lip": 70.0
+  "lip": 70.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "soja"
+  ]
  },
  {
   "id": "domi-nordique-large-pate-classique",
@@ -55418,7 +55937,12 @@ export const PRODUITS = [
   "kcal": 1621.0,
   "prot": 67.0,
   "gluc": 200.0,
-  "lip": 59.0
+  "lip": 59.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "poisson"
+  ]
  },
  {
   "id": "domi-algerienne-medium-pate-classique",
@@ -55429,7 +55953,12 @@ export const PRODUITS = [
   "kcal": 1601.0,
   "prot": 66.0,
   "gluc": 183.0,
-  "lip": 65.0
+  "lip": 65.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
  },
  {
   "id": "domi-orientale-xl-pate-fine",
@@ -55440,7 +55969,11 @@ export const PRODUITS = [
   "kcal": 1910.0,
   "prot": 78.0,
   "gluc": 220.0,
-  "lip": 76.0
+  "lip": 76.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-algerienne-large-pate-classique",
@@ -55451,7 +55984,12 @@ export const PRODUITS = [
   "kcal": 2182.0,
   "prot": 89.0,
   "gluc": 247.0,
-  "lip": 89.0
+  "lip": 89.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
  },
  {
   "id": "domi-reine-medium-pate-pan",
@@ -55462,7 +56000,11 @@ export const PRODUITS = [
   "kcal": 1549.0,
   "prot": 63.0,
   "gluc": 193.0,
-  "lip": 55.0
+  "lip": 55.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-orientale-large-pate-fine",
@@ -55473,7 +56015,11 @@ export const PRODUITS = [
   "kcal": 1482.0,
   "prot": 60.0,
   "gluc": 174.0,
-  "lip": 58.0
+  "lip": 58.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-authentique-raclette-xl-pate-fine",
@@ -55484,7 +56030,11 @@ export const PRODUITS = [
   "kcal": 2477.0,
   "prot": 100.0,
   "gluc": 239.0,
-  "lip": 121.0
+  "lip": 121.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-originale-pepperoni-large-pate-classique",
@@ -55495,7 +56045,11 @@ export const PRODUITS = [
   "kcal": 1833.0,
   "prot": 74.0,
   "gluc": 222.0,
-  "lip": 69.0
+  "lip": 69.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-peppina-xl-pate-fine",
@@ -55506,7 +56060,11 @@ export const PRODUITS = [
   "kcal": 1810.0,
   "prot": 73.0,
   "gluc": 220.0,
-  "lip": 66.0
+  "lip": 66.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-pizza-crousty-medium-pate-fine",
@@ -55517,7 +56075,13 @@ export const PRODUITS = [
   "kcal": 1541.0,
   "prot": 62.0,
   "gluc": 195.0,
-  "lip": 55.0
+  "lip": 55.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "soja"
+  ]
  },
  {
   "id": "domi-originale-pepperoni-medium-pate-classique",
@@ -55528,7 +56092,11 @@ export const PRODUITS = [
   "kcal": 1319.0,
   "prot": 53.0,
   "gluc": 163.0,
-  "lip": 48.0
+  "lip": 48.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-kick-n-spicy-xl-pate-fine",
@@ -55539,7 +56107,13 @@ export const PRODUITS = [
   "kcal": 3068.0,
   "prot": 123.0,
   "gluc": 299.0,
-  "lip": 148.0
+  "lip": 148.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
  },
  {
   "id": "domi-bacon-groovy-medium-pate-pan",
@@ -55550,7 +56124,11 @@ export const PRODUITS = [
   "kcal": 1846.0,
   "prot": 74.0,
   "gluc": 219.0,
-  "lip": 72.0
+  "lip": 72.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-chevre-miel-xl-pate-fine",
@@ -55561,7 +56139,11 @@ export const PRODUITS = [
   "kcal": 2125.0,
   "prot": 85.0,
   "gluc": 233.0,
-  "lip": 92.0
+  "lip": 92.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-peppina-large-pate-fine",
@@ -55572,7 +56154,11 @@ export const PRODUITS = [
   "kcal": 1403.0,
   "prot": 56.0,
   "gluc": 173.0,
-  "lip": 50.0
+  "lip": 50.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-chicken-bbq-medium-pate-pan",
@@ -55583,7 +56169,11 @@ export const PRODUITS = [
   "kcal": 1955.0,
   "prot": 78.0,
   "gluc": 263.0,
-  "lip": 63.0
+  "lip": 63.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-orientale-medium-pate-fine",
@@ -55594,7 +56184,11 @@ export const PRODUITS = [
   "kcal": 1084.0,
   "prot": 43.0,
   "gluc": 132.0,
-  "lip": 41.0
+  "lip": 41.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-kick-n-spicy-large-pate-fine",
@@ -55605,7 +56199,13 @@ export const PRODUITS = [
   "kcal": 2326.0,
   "prot": 92.0,
   "gluc": 229.0,
-  "lip": 112.0
+  "lip": 112.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
  },
  {
   "id": "domi-authentique-raclette-large-pate-fine",
@@ -55616,7 +56216,11 @@ export const PRODUITS = [
   "kcal": 1821.0,
   "prot": 72.0,
   "gluc": 181.0,
-  "lip": 87.0
+  "lip": 87.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-nordique-medium-pate-pan",
@@ -55627,7 +56231,12 @@ export const PRODUITS = [
   "kcal": 1698.0,
   "prot": 67.0,
   "gluc": 200.0,
-  "lip": 67.0
+  "lip": 67.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "poisson"
+  ]
  },
  {
   "id": "domi-algerienne-medium-pate-pan",
@@ -55638,7 +56247,12 @@ export const PRODUITS = [
   "kcal": 2107.0,
   "prot": 83.0,
   "gluc": 236.0,
-  "lip": 89.0
+  "lip": 89.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ]
  },
  {
   "id": "domi-margherita-medium-pate-classique",
@@ -55649,7 +56263,11 @@ export const PRODUITS = [
   "kcal": 1221.0,
   "prot": 48.0,
   "gluc": 166.0,
-  "lip": 38.0
+  "lip": 38.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-margherita-large-pate-classique",
@@ -55660,7 +56278,11 @@ export const PRODUITS = [
   "kcal": 1657.0,
   "prot": 65.0,
   "gluc": 225.0,
-  "lip": 52.0
+  "lip": 52.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-kick-n-spicy-medium-pate-fine",
@@ -55671,7 +56293,13 @@ export const PRODUITS = [
   "kcal": 1811.0,
   "prot": 71.0,
   "gluc": 186.0,
-  "lip": 84.0
+  "lip": 84.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
  },
  {
   "id": "domi-chevre-miel-large-pate-fine",
@@ -55682,7 +56310,11 @@ export const PRODUITS = [
   "kcal": 1556.0,
   "prot": 61.0,
   "gluc": 175.0,
-  "lip": 66.0
+  "lip": 66.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-savoyarde-xl-pate-fine",
@@ -55693,7 +56325,11 @@ export const PRODUITS = [
   "kcal": 2401.0,
   "prot": 94.0,
   "gluc": 227.0,
-  "lip": 121.0
+  "lip": 121.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-savoyarde-large-pate-fine",
@@ -55704,7 +56340,11 @@ export const PRODUITS = [
   "kcal": 1742.0,
   "prot": 68.0,
   "gluc": 167.0,
-  "lip": 87.0
+  "lip": 87.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-authentique-raclette-medium-pate-fine",
@@ -55715,7 +56355,11 @@ export const PRODUITS = [
   "kcal": 1440.0,
   "prot": 56.0,
   "gluc": 147.0,
-  "lip": 67.0
+  "lip": 67.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-speciale-bolo-medium-pate-pan",
@@ -55726,7 +56370,11 @@ export const PRODUITS = [
   "kcal": 1749.0,
   "prot": 68.0,
   "gluc": 219.0,
-  "lip": 64.0
+  "lip": 64.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-pizza-crousty-medium-pate-classique",
@@ -55737,7 +56385,13 @@ export const PRODUITS = [
   "kcal": 1598.0,
   "prot": 62.0,
   "gluc": 213.0,
-  "lip": 53.0
+  "lip": 53.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "soja"
+  ]
  },
  {
   "id": "domi-peppina-medium-pate-fine",
@@ -55748,7 +56402,11 @@ export const PRODUITS = [
   "kcal": 1084.0,
   "prot": 42.0,
   "gluc": 138.0,
-  "lip": 37.0
+  "lip": 37.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-savoyarde-medium-pate-fine",
@@ -55759,7 +56417,11 @@ export const PRODUITS = [
   "kcal": 1329.0,
   "prot": 51.0,
   "gluc": 132.0,
-  "lip": 64.0
+  "lip": 64.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-chevre-miel-medium-pate-fine",
@@ -55770,7 +56432,11 @@ export const PRODUITS = [
   "kcal": 1202.0,
   "prot": 46.0,
   "gluc": 142.0,
-  "lip": 49.0
+  "lip": 49.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-authentique-raclette-medium-pate-classique",
@@ -55781,7 +56447,11 @@ export const PRODUITS = [
   "kcal": 1574.0,
   "prot": 60.0,
   "gluc": 175.0,
-  "lip": 68.0
+  "lip": 68.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-slizza-jambon",
@@ -55792,7 +56462,11 @@ export const PRODUITS = [
   "kcal": 656.0,
   "prot": 25.0,
   "gluc": 82.0,
-  "lip": 24.0
+  "lip": 24.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-orientale-medium-pate-classique",
@@ -55803,7 +56477,11 @@ export const PRODUITS = [
   "kcal": 1526.0,
   "prot": 58.0,
   "gluc": 198.0,
-  "lip": 53.0
+  "lip": 53.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-authentique-raclette-large-pate-classique",
@@ -55814,7 +56492,11 @@ export const PRODUITS = [
   "kcal": 2083.0,
   "prot": 79.0,
   "gluc": 233.0,
-  "lip": 89.0
+  "lip": 89.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-kick-n-spicy-large-pate-classique",
@@ -55825,7 +56507,13 @@ export const PRODUITS = [
   "kcal": 2532.0,
   "prot": 96.0,
   "gluc": 277.0,
-  "lip": 111.0
+  "lip": 111.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
  },
  {
   "id": "domi-speciale-bolo-medium-pate-classique",
@@ -55836,7 +56524,11 @@ export const PRODUITS = [
   "kcal": 1425.0,
   "prot": 54.0,
   "gluc": 202.0,
-  "lip": 41.0
+  "lip": 41.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-kick-n-spicy-medium-pate-classique",
@@ -55847,7 +56539,13 @@ export const PRODUITS = [
   "kcal": 1849.0,
   "prot": 70.0,
   "gluc": 204.0,
-  "lip": 80.0
+  "lip": 80.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
  },
  {
   "id": "domi-peppina-large-pate-classique",
@@ -55858,7 +56556,11 @@ export const PRODUITS = [
   "kcal": 1568.0,
   "prot": 59.0,
   "gluc": 211.0,
-  "lip": 50.0
+  "lip": 50.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-margherita-medium-pate-pan",
@@ -55869,7 +56571,11 @@ export const PRODUITS = [
   "kcal": 1366.0,
   "prot": 51.0,
   "gluc": 175.0,
-  "lip": 49.0
+  "lip": 49.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-originale-pepperoni-medium-pate-pan",
@@ -55880,7 +56586,11 @@ export const PRODUITS = [
   "kcal": 1447.0,
   "prot": 54.0,
   "gluc": 174.0,
-  "lip": 57.0
+  "lip": 57.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-peppina-medium-pate-classique",
@@ -55891,7 +56601,11 @@ export const PRODUITS = [
   "kcal": 1262.0,
   "prot": 47.0,
   "gluc": 171.0,
-  "lip": 40.0
+  "lip": 40.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-savoyarde-medium-pate-classique",
@@ -55902,7 +56616,11 @@ export const PRODUITS = [
   "kcal": 1479.0,
   "prot": 55.0,
   "gluc": 160.0,
-  "lip": 66.0
+  "lip": 66.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-savoyarde-large-pate-classique",
@@ -55913,7 +56631,11 @@ export const PRODUITS = [
   "kcal": 1967.0,
   "prot": 73.0,
   "gluc": 213.0,
-  "lip": 88.0
+  "lip": 88.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-kick-n-spicy-medium-pate-pan",
@@ -55924,7 +56646,13 @@ export const PRODUITS = [
   "kcal": 2349.0,
   "prot": 87.0,
   "gluc": 257.0,
-  "lip": 104.0
+  "lip": 104.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ]
  },
  {
   "id": "domi-authentique-raclette-medium-pate-pan",
@@ -55935,7 +56663,11 @@ export const PRODUITS = [
   "kcal": 1948.0,
   "prot": 72.0,
   "gluc": 213.0,
-  "lip": 87.0
+  "lip": 87.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-orientale-medium-pate-pan",
@@ -55946,7 +56678,11 @@ export const PRODUITS = [
   "kcal": 1708.0,
   "prot": 63.0,
   "gluc": 210.0,
-  "lip": 65.0
+  "lip": 65.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-pizza-crousty-medium-pate-pan",
@@ -55957,7 +56693,13 @@ export const PRODUITS = [
   "kcal": 1853.0,
   "prot": 68.0,
   "gluc": 263.0,
-  "lip": 56.0
+  "lip": 56.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "soja"
+  ]
  },
  {
   "id": "domi-savoyarde-medium-pate-pan",
@@ -55968,7 +56710,11 @@ export const PRODUITS = [
   "kcal": 1966.0,
   "prot": 72.0,
   "gluc": 207.0,
-  "lip": 92.0
+  "lip": 92.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-slizza-pepperoni",
@@ -55979,7 +56725,11 @@ export const PRODUITS = [
   "kcal": 739.0,
   "prot": 27.0,
   "gluc": 81.0,
-  "lip": 33.0
+  "lip": 33.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-chevre-miel-medium-pate-classique",
@@ -55990,7 +56740,11 @@ export const PRODUITS = [
   "kcal": 1622.0,
   "prot": 59.0,
   "gluc": 204.0,
-  "lip": 61.0
+  "lip": 61.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-peppina-medium-pate-pan",
@@ -56001,7 +56755,11 @@ export const PRODUITS = [
   "kcal": 1568.0,
   "prot": 57.0,
   "gluc": 198.0,
-  "lip": 57.0
+  "lip": 57.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-box-full-meat",
@@ -56012,7 +56770,11 @@ export const PRODUITS = [
   "kcal": 2068.0,
   "prot": 75.0,
   "gluc": 248.0,
-  "lip": 82.0
+  "lip": 82.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-chevre-miel-medium-pate-pan",
@@ -56023,7 +56785,11 @@ export const PRODUITS = [
   "kcal": 1826.0,
   "prot": 66.0,
   "gluc": 219.0,
-  "lip": 74.0
+  "lip": 74.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-slizza-raclette",
@@ -56034,7 +56800,11 @@ export const PRODUITS = [
   "kcal": 701.0,
   "prot": 25.0,
   "gluc": 80.0,
-  "lip": 30.0
+  "lip": 30.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-slizza-speciale-bolo",
@@ -56045,7 +56815,11 @@ export const PRODUITS = [
   "kcal": 673.0,
   "prot": 24.0,
   "gluc": 86.0,
-  "lip": 25.0
+  "lip": 25.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-slizza-crousty",
@@ -56056,7 +56830,13 @@ export const PRODUITS = [
   "kcal": 760.0,
   "prot": 27.0,
   "gluc": 101.0,
-  "lip": 27.0
+  "lip": 27.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "soja"
+  ]
  },
  {
   "id": "domi-cheesy-bread-raclette",
@@ -56067,7 +56847,11 @@ export const PRODUITS = [
   "kcal": 651.0,
   "prot": 23.0,
   "gluc": 73.0,
-  "lip": 29.0
+  "lip": 29.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-box-cheese-meat",
@@ -56078,7 +56862,12 @@ export const PRODUITS = [
   "kcal": 1807.0,
   "prot": 62.0,
   "gluc": 232.0,
-  "lip": 67.0
+  "lip": 67.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "sulfites"
+  ]
  },
  {
   "id": "domi-slizza-3-fromages",
@@ -56089,7 +56878,11 @@ export const PRODUITS = [
   "kcal": 587.0,
   "prot": 20.0,
   "gluc": 73.0,
-  "lip": 23.0
+  "lip": 23.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-box-mixte",
@@ -56100,7 +56893,12 @@ export const PRODUITS = [
   "kcal": 1903.0,
   "prot": 62.0,
   "gluc": 250.0,
-  "lip": 69.0
+  "lip": 69.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "sulfites"
+  ]
  },
  {
   "id": "domi-cheesy-bread",
@@ -56111,7 +56909,12 @@ export const PRODUITS = [
   "kcal": 639.0,
   "prot": 20.0,
   "gluc": 80.0,
-  "lip": 25.0
+  "lip": 25.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "sulfites"
+  ]
  },
  {
   "id": "domi-slizza-veggie",
@@ -56122,7 +56925,11 @@ export const PRODUITS = [
   "kcal": 600.0,
   "prot": 18.0,
   "gluc": 82.0,
-  "lip": 21.0
+  "lip": 21.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ]
  },
  {
   "id": "domi-slizza-cheesy-garlic",
@@ -56133,7 +56940,12 @@ export const PRODUITS = [
   "kcal": 674.0,
   "prot": 20.0,
   "gluc": 80.0,
-  "lip": 29.0
+  "lip": 29.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "sulfites"
+  ]
  },
  {
   "id": "domi-frites-petites",
@@ -56166,7 +56978,10 @@ export const PRODUITS = [
   "kcal": 115.0,
   "prot": 0.0,
   "gluc": 4.3,
-  "lip": 11.0
+  "lip": 11.0,
+  "allergenes": [
+   "oeuf"
+  ]
  },
  {
   "id": "domi-sauce-ketchup",
@@ -56177,7 +56992,10 @@ export const PRODUITS = [
   "kcal": 25.0,
   "prot": 0.0,
   "gluc": 5.8,
-  "lip": 0.0
+  "lip": 0.0,
+  "allergenes": [
+   "celeri"
+  ]
  },
  {
   "id": "domi-sauce-sweet-spicy",
@@ -56199,7 +57017,12 @@ export const PRODUITS = [
   "kcal": 83.0,
   "prot": 0.0,
   "gluc": 4.5,
-  "lip": 7.0
+  "lip": 7.0,
+  "allergenes": [
+   "celeri",
+   "lait",
+   "moutarde"
+  ]
  },
  {
   "id": "domi-sauce-barbecue",
@@ -56265,7 +57088,10 @@ export const PRODUITS = [
   "kcal": 74.0,
   "prot": 0.0,
   "gluc": 18.0,
-  "lip": 0.0
+  "lip": 0.0,
+  "allergenes": [
+   "gluten"
+  ]
  },
  {
   "id": "exki-salade-poulet-roti",
@@ -69682,7 +70508,13 @@ export const PRODUITS = [
   "kcal": 643.0,
   "prot": 48.0,
   "gluc": 55.0,
-  "lip": 23.0
+  "lip": 23.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "sesame",
+   "soja"
+  ]
  },
  {
   "id": "poka-poke-hyper-proteine-aiguillettes-vegetales",
@@ -69693,7 +70525,12 @@ export const PRODUITS = [
   "kcal": 693.0,
   "prot": 51.0,
   "gluc": 50.0,
-  "lip": 28.0
+  "lip": 28.0,
+  "allergenes": [
+   "lait",
+   "sesame",
+   "soja"
+  ]
  },
  {
   "id": "poka-poke-hyper-proteine-poulet-thon",
@@ -69715,7 +70552,14 @@ export const PRODUITS = [
   "kcal": 632.0,
   "prot": 43.0,
   "gluc": 50.0,
-  "lip": 26.0
+  "lip": 26.0,
+  "allergenes": [
+   "crustaces",
+   "gluten",
+   "lait",
+   "sesame",
+   "soja"
+  ]
  },
  {
   "id": "poka-poke-hyper-proteine-saumon",
@@ -69726,7 +70570,14 @@ export const PRODUITS = [
   "kcal": 718.0,
   "prot": 44.0,
   "gluc": 50.0,
-  "lip": 35.0
+  "lip": 35.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "poisson",
+   "sesame",
+   "soja"
+  ]
  },
  {
   "id": "poka-poke-hyper-proteine-poulet-katsu",
@@ -69737,7 +70588,14 @@ export const PRODUITS = [
   "kcal": 767.0,
   "prot": 45.0,
   "gluc": 70.0,
-  "lip": 31.0
+  "lip": 31.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "sesame",
+   "soja"
+  ]
  },
  {
   "id": "poka-poke-poulet-teriyaki",
@@ -69748,7 +70606,12 @@ export const PRODUITS = [
   "kcal": 610.0,
   "prot": 34.0,
   "gluc": 91.0,
-  "lip": 12.0
+  "lip": 12.0,
+  "allergenes": [
+   "gluten",
+   "sesame",
+   "soja"
+  ]
  },
  {
   "id": "poka-poke-aiguillettes-vegetales",
@@ -69759,7 +70622,12 @@ export const PRODUITS = [
   "kcal": 669.0,
   "prot": 36.0,
   "gluc": 89.0,
-  "lip": 17.0
+  "lip": 17.0,
+  "allergenes": [
+   "gluten",
+   "sesame",
+   "soja"
+  ]
  },
  {
   "id": "poka-spicy-chirashi-poulet-teriyaki",
@@ -69770,7 +70638,13 @@ export const PRODUITS = [
   "kcal": 649.0,
   "prot": 33.0,
   "gluc": 100.0,
-  "lip": 11.0
+  "lip": 11.0,
+  "allergenes": [
+   "arachide",
+   "gluten",
+   "sesame",
+   "soja"
+  ]
  },
  {
   "id": "poka-le-poke-de-diego-thon",
@@ -69781,7 +70655,14 @@ export const PRODUITS = [
   "kcal": 573.0,
   "prot": 28.0,
   "gluc": 75.0,
-  "lip": 16.0
+  "lip": 16.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "poisson",
+   "sesame",
+   "soja"
+  ]
  },
  {
   "id": "poka-poke-hyper-proteine-falafels",
@@ -69792,7 +70673,13 @@ export const PRODUITS = [
   "kcal": 721.0,
   "prot": 35.0,
   "gluc": 62.0,
-  "lip": 32.0
+  "lip": 32.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "sesame",
+   "soja"
+  ]
  },
  {
   "id": "poka-le-poke-de-diego-poulet-teriyaki",
@@ -69803,7 +70690,13 @@ export const PRODUITS = [
   "kcal": 645.0,
   "prot": 31.0,
   "gluc": 101.0,
-  "lip": 12.0
+  "lip": 12.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "sesame",
+   "soja"
+  ]
  },
  {
   "id": "poka-le-poke-de-diego-aiguillettes-vegetales",
@@ -69814,7 +70707,13 @@ export const PRODUITS = [
   "kcal": 696.0,
   "prot": 33.0,
   "gluc": 97.0,
-  "lip": 17.0
+  "lip": 17.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "sesame",
+   "soja"
+  ]
  },
  {
   "id": "poka-poke-thon",
@@ -69825,7 +70724,13 @@ export const PRODUITS = [
   "kcal": 617.0,
   "prot": 29.0,
   "gluc": 90.0,
-  "lip": 15.0
+  "lip": 15.0,
+  "allergenes": [
+   "gluten",
+   "poisson",
+   "sesame",
+   "soja"
+  ]
  },
  {
   "id": "poka-spicy-chirashi-aiguillettes-vegetales",
@@ -69836,7 +70741,13 @@ export const PRODUITS = [
   "kcal": 676.0,
   "prot": 31.0,
   "gluc": 98.0,
-  "lip": 15.0
+  "lip": 15.0,
+  "allergenes": [
+   "arachide",
+   "gluten",
+   "sesame",
+   "soja"
+  ]
  },
  {
   "id": "poka-green-chirashi",
@@ -69869,7 +70780,12 @@ export const PRODUITS = [
   "kcal": 870.0,
   "prot": 39.0,
   "gluc": 162.0,
-  "lip": 6.0
+  "lip": 6.0,
+  "allergenes": [
+   "gluten",
+   "sesame",
+   "soja"
+  ]
  },
  {
   "id": "poka-chirashi-avocat",
@@ -69924,7 +70840,13 @@ export const PRODUITS = [
   "kcal": 639.0,
   "prot": 27.0,
   "gluc": 89.0,
-  "lip": 19.0
+  "lip": 19.0,
+  "allergenes": [
+   "gluten",
+   "poisson",
+   "sesame",
+   "soja"
+  ]
  },
  {
   "id": "poka-poke-crevettes",
@@ -69935,7 +70857,13 @@ export const PRODUITS = [
   "kcal": 577.0,
   "prot": 24.0,
   "gluc": 88.0,
-  "lip": 14.0
+  "lip": 14.0,
+  "allergenes": [
+   "crustaces",
+   "gluten",
+   "sesame",
+   "soja"
+  ]
  },
  {
   "id": "poka-chirashi-hawaien",
@@ -69957,7 +70885,15 @@ export const PRODUITS = [
   "kcal": 655.0,
   "prot": 27.0,
   "gluc": 100.0,
-  "lip": 15.0
+  "lip": 15.0,
+  "allergenes": [
+   "arachide",
+   "gluten",
+   "poisson",
+   "sesame",
+   "soja",
+   "sulfites"
+  ]
  },
  {
   "id": "poka-le-poke-de-diego-crevettes",
@@ -69968,7 +70904,14 @@ export const PRODUITS = [
   "kcal": 635.0,
   "prot": 25.0,
   "gluc": 96.0,
-  "lip": 15.0
+  "lip": 15.0,
+  "allergenes": [
+   "crustaces",
+   "gluten",
+   "lait",
+   "sesame",
+   "soja"
+  ]
  },
  {
   "id": "poka-hot-poke-curry-massaman-aiguillettes-vegetales",
@@ -70001,7 +70944,13 @@ export const PRODUITS = [
   "kcal": 662.0,
   "prot": 25.0,
   "gluc": 88.0,
-  "lip": 22.0
+  "lip": 22.0,
+  "allergenes": [
+   "gluten",
+   "poisson",
+   "sesame",
+   "soja"
+  ]
  },
  {
   "id": "poka-le-poke-de-diego-saumon",
@@ -70012,7 +70961,14 @@ export const PRODUITS = [
   "kcal": 720.0,
   "prot": 27.0,
   "gluc": 96.0,
-  "lip": 24.0
+  "lip": 24.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "poisson",
+   "sesame",
+   "soja"
+  ]
  },
  {
   "id": "poka-spicy-chirashi-crevettes",
@@ -70023,7 +70979,14 @@ export const PRODUITS = [
   "kcal": 615.0,
   "prot": 23.0,
   "gluc": 98.0,
-  "lip": 14.0
+  "lip": 14.0,
+  "allergenes": [
+   "arachide",
+   "crustaces",
+   "gluten",
+   "sesame",
+   "soja"
+  ]
  },
  {
   "id": "poka-poke-poulet-katsu",
@@ -70034,7 +70997,13 @@ export const PRODUITS = [
   "kcal": 712.0,
   "prot": 26.0,
   "gluc": 108.0,
-  "lip": 19.0
+  "lip": 19.0,
+  "allergenes": [
+   "gluten",
+   "oeuf",
+   "sesame",
+   "soja"
+  ]
  },
  {
   "id": "poka-exotic-hot-satay-crevettes",
@@ -70056,7 +71025,14 @@ export const PRODUITS = [
   "kcal": 770.0,
   "prot": 27.0,
   "gluc": 115.0,
-  "lip": 21.0
+  "lip": 21.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "sesame",
+   "soja"
+  ]
  },
  {
   "id": "poka-spicy-chirashi-saumon",
@@ -70067,7 +71043,14 @@ export const PRODUITS = [
   "kcal": 701.0,
   "prot": 24.0,
   "gluc": 97.0,
-  "lip": 22.0
+  "lip": 22.0,
+  "allergenes": [
+   "arachide",
+   "gluten",
+   "poisson",
+   "sesame",
+   "soja"
+  ]
  },
  {
   "id": "poka-exotic-satay-poulet-katsu",
@@ -70100,7 +71083,14 @@ export const PRODUITS = [
   "kcal": 913.0,
   "prot": 27.0,
   "gluc": 115.0,
-  "lip": 38.0
+  "lip": 38.0,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf",
+   "sesame"
+  ]
  },
  {
   "id": "poka-spicy-chirashi-poulet-katsu",
@@ -70111,7 +71101,15 @@ export const PRODUITS = [
   "kcal": 665.0,
   "prot": 18.0,
   "gluc": 108.0,
-  "lip": 16.0
+  "lip": 16.0,
+  "allergenes": [
+   "arachide",
+   "gluten",
+   "lait",
+   "oeuf",
+   "sesame",
+   "soja"
+  ]
  },
  {
   "id": "poka-smart-poke-gyozas-poulet",
@@ -70122,7 +71120,12 @@ export const PRODUITS = [
   "kcal": 900.0,
   "prot": 23.0,
   "gluc": 173.0,
-  "lip": 12.0
+  "lip": 12.0,
+  "allergenes": [
+   "gluten",
+   "sesame",
+   "soja"
+  ]
  },
  {
   "id": "poka-exotic-satay-gyozas-poulet",
@@ -70144,7 +71147,12 @@ export const PRODUITS = [
   "kcal": 639.0,
   "prot": 16.0,
   "gluc": 98.0,
-  "lip": 18.0
+  "lip": 18.0,
+  "allergenes": [
+   "gluten",
+   "sesame",
+   "soja"
+  ]
  },
  {
   "id": "poka-le-poke-de-diego-falafels",
@@ -70155,7 +71163,13 @@ export const PRODUITS = [
   "kcal": 723.0,
   "prot": 18.0,
   "gluc": 108.0,
-  "lip": 21.0
+  "lip": 21.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "sesame",
+   "soja"
+  ]
  },
  {
   "id": "poka-smart-poke-gyozas-legumes",
@@ -70166,7 +71180,12 @@ export const PRODUITS = [
   "kcal": 861.0,
   "prot": 21.0,
   "gluc": 175.0,
-  "lip": 7.0
+  "lip": 7.0,
+  "allergenes": [
+   "gluten",
+   "sesame",
+   "soja"
+  ]
  },
  {
   "id": "poka-exotic-satay-gyozas-legumes",
@@ -70188,7 +71207,12 @@ export const PRODUITS = [
   "kcal": 900.0,
   "prot": 21.0,
   "gluc": 169.0,
-  "lip": 13.0
+  "lip": 13.0,
+  "allergenes": [
+   "gluten",
+   "sesame",
+   "soja"
+  ]
  },
  {
   "id": "poka-smart-poke-tropical-veggie",

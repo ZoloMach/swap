@@ -1,0 +1,322 @@
+{
+ "source": "Tableau des allergènes France de Pokawa (PDF en lien dans le pied de leur carte), version du 26/08/2026",
+ "lecture": "seules les croix sont publiées. La phrase de traces en tête du document vaut pour tout le menu et n'est pas une déclaration de présence. Les colonnes Végétarien et Vegan sont lues pour tenir le compte des seize colonnes, mais ne sont pas des allergènes.",
+ "produits": {
+  "LE POKé DE DIEGO Saumon": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "poisson",
+    "sesame",
+    "soja"
+   ],
+   "ligne": "Poké De Diego Saumon"
+  },
+  "LE POKé DE DIEGO POULET TERIYAKI": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "sesame",
+    "soja"
+   ],
+   "ligne": "Poké De Diego Poulet Teriyaki"
+  },
+  "LE POKé DE DIEGO CREVETTES": {
+   "allergenes": [
+    "crustaces",
+    "gluten",
+    "lait",
+    "sesame",
+    "soja"
+   ],
+   "ligne": "Poké De Diego Crevettes"
+  },
+  "LE POKé DE DIEGO THON": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "poisson",
+    "sesame",
+    "soja"
+   ],
+   "ligne": "Poké De Diego Thon"
+  },
+  "LE POKé DE DIEGO Falafels": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "sesame",
+    "soja"
+   ],
+   "ligne": "Poké De Diego Falafels"
+  },
+  "LE Poké de diego Poulet Katsu": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf",
+    "sesame",
+    "soja"
+   ],
+   "ligne": "Poké De Diego Poulet katsu"
+  },
+  "Le Poké de diego Aiguillettes Végétales": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "sesame",
+    "soja"
+   ],
+   "ligne": "Poké De Diego Aiguillettes végétales"
+  },
+  "Poké Saumon": {
+   "allergenes": [
+    "gluten",
+    "poisson",
+    "sesame",
+    "soja"
+   ],
+   "ligne": "Poké signature Saumon"
+  },
+  "Poké Poulet Teriyaki": {
+   "allergenes": [
+    "gluten",
+    "sesame",
+    "soja"
+   ],
+   "ligne": "Poké signature Poulet Teriyaki"
+  },
+  "Poké Poulet Katsu": {
+   "allergenes": [
+    "gluten",
+    "oeuf",
+    "sesame",
+    "soja"
+   ],
+   "ligne": "Poké signature Poulet Katsu"
+  },
+  "Poké Thon": {
+   "allergenes": [
+    "gluten",
+    "poisson",
+    "sesame",
+    "soja"
+   ],
+   "ligne": "Poké signature Thon ou superprot"
+  },
+  "Poké Super Protéine": {
+   "allergenes": [
+    "gluten",
+    "poisson",
+    "sesame",
+    "soja"
+   ],
+   "ligne": "Poké signature Thon ou superprot"
+  },
+  "Poké Crevettes": {
+   "allergenes": [
+    "crustaces",
+    "gluten",
+    "sesame",
+    "soja"
+   ],
+   "ligne": "Poké signature Crevettes"
+  },
+  "Poké Falafels": {
+   "allergenes": [
+    "gluten",
+    "sesame",
+    "soja"
+   ],
+   "ligne": "Poké signature Falafels"
+  },
+  "Poké Aiguillettes Végétales": {
+   "allergenes": [
+    "gluten",
+    "sesame",
+    "soja"
+   ],
+   "ligne": "Poké signature Aiguillettes végétales"
+  },
+  "Spicy Chirashi Saumon": {
+   "allergenes": [
+    "arachide",
+    "gluten",
+    "poisson",
+    "sesame",
+    "soja"
+   ],
+   "ligne": "Spicy Chirashi Saumon"
+  },
+  "Spicy Chirashi Poulet Teriyaki": {
+   "allergenes": [
+    "arachide",
+    "gluten",
+    "sesame",
+    "soja"
+   ],
+   "ligne": "Spicy Chirashi Poulet"
+  },
+  "Spicy Chirashi Poulet Katsu": {
+   "allergenes": [
+    "arachide",
+    "gluten",
+    "lait",
+    "oeuf",
+    "sesame",
+    "soja"
+   ],
+   "ligne": "Spicy Chirashi Katsu"
+  },
+  "Spicy Chirashi tHON": {
+   "allergenes": [
+    "arachide",
+    "gluten",
+    "poisson",
+    "sesame",
+    "soja",
+    "sulfites"
+   ],
+   "ligne": "Spicy Chirashi Thon"
+  },
+  "Spicy Chirashi Crevettes": {
+   "allergenes": [
+    "arachide",
+    "crustaces",
+    "gluten",
+    "sesame",
+    "soja"
+   ],
+   "ligne": "Spicy Chirashi Crevettes"
+  },
+  "Spicy Chirashi Aiguillettes Végétales": {
+   "allergenes": [
+    "arachide",
+    "gluten",
+    "sesame",
+    "soja"
+   ],
+   "ligne": "Spicy Chirashi Aiguillettes végétales"
+  },
+  "Smart Poké Poulet Teriyaki": {
+   "allergenes": [
+    "gluten",
+    "sesame",
+    "soja"
+   ],
+   "ligne": "Smart poké Poulet"
+  },
+  "Smart Poké Gyozas Poulet": {
+   "allergenes": [
+    "gluten",
+    "sesame",
+    "soja"
+   ],
+   "ligne": "Smart poké Gyozas au poulet"
+  },
+  "Smart Poké Gyozas Légumes": {
+   "allergenes": [
+    "gluten",
+    "sesame",
+    "soja"
+   ],
+   "ligne": "Smart poké Gyozas aux légumes"
+  },
+  "Smart Poké Falafels": {
+   "allergenes": [
+    "gluten",
+    "sesame",
+    "soja"
+   ],
+   "ligne": "Smart poké Falafels"
+  },
+  "POKÉ HYPER PROTÉINÉ SAUMON": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "poisson",
+    "sesame",
+    "soja"
+   ],
+   "ligne": "Poké Hyper Protéine Saumon"
+  },
+  "Poké Hyper Protéiné Poulet Teriyaki": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "sesame",
+    "soja"
+   ],
+   "ligne": "Poké Hyper Protéine Poulet Teriyaki"
+  },
+  "Poké Hyper Protéiné Crevettes": {
+   "allergenes": [
+    "crustaces",
+    "gluten",
+    "lait",
+    "sesame",
+    "soja"
+   ],
+   "ligne": "Poké Hyper Protéine Crevettes"
+  },
+  "Poké Hyper Protéiné Falafels": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "sesame",
+    "soja"
+   ],
+   "ligne": "Poké Hyper Protéine Falafels"
+  },
+  "Poké Hyper Protéiné Poulet Katsu": {
+   "allergenes": [
+    "gluten",
+    "lait",
+    "oeuf",
+    "sesame",
+    "soja"
+   ],
+   "ligne": "Poké Hyper Protéine Poulet Katsu"
+  },
+  "Poké Hyper Protéiné Aiguillettes Végétales": {
+   "allergenes": [
+    "lait",
+    "sesame",
+    "soja"
+   ],
+   "ligne": "Poké Hyper Protéine Aiguillettes végétales"
+  },
+  "Hot Poké Curry Massaman Poulet Katsu": {
+   "allergenes": [
+    "fruits-a-coque",
+    "gluten",
+    "lait",
+    "oeuf",
+    "sesame"
+   ],
+   "ligne": "Massaman Poulet katsu"
+  }
+ },
+ "sans_ligne_utilisable": [
+  "Chirashi Avocat",
+  "Chirashi Hawaien",
+  "Exotic Hot Satay Poulet teriyaki",
+  "Exotic Hot Satay crevettes",
+  "Exotic Satay Aiguillettes Végétales",
+  "Exotic Satay Falafels",
+  "Exotic Satay Gyozas Légumes",
+  "Exotic Satay Gyozas Poulet",
+  "Exotic Satay Poulet Katsu",
+  "Green Chirashi",
+  "Hot Poké Curry Massaman Aiguillettes Végétales",
+  "Hot Poké Curry Massaman Crevettes",
+  "Hot Poké Curry Massaman Falafels",
+  "Hot Poké Curry Massaman Gyozas Légumes",
+  "Hot Poké Curry Massaman Gyozas Poulet",
+  "Hot Poké Curry Massaman Poulet Teriyaki",
+  "Poké Hyper Protéiné Poulet THON",
+  "Smart Poké Tropical Veggie",
+  "Spicy Chirashi Super Protéiné",
+  "Veggie Poké"
+ ]
+}
