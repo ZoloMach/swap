@@ -29,7 +29,7 @@ contient fatalement des erreurs de saisie :
     pour un produit frais de ce rayon ;
   - un poids de paquet publie, sinon on ne sait pas ce qu'on mange.
 """
-import io, json, os, re, sys, time, urllib.parse, urllib.request
+import io, unicodedata, json, os, re, sys, time, urllib.parse, urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 DEST = os.path.join(HERE, 'sources')
@@ -43,10 +43,31 @@ FICHE = 'https://world.openfoodfacts.org/api/v2/product/%s.json'
 PAUSE = 0.35
 
 # categorie Open Food Facts -> (categorie Swap, combien on en garde)
+#
+# Le rayon s'est elargi. Au depart on ne prenait que les sandwichs, les
+# salades en barquette et les wraps ; la base en contient bien d'autres qui
+# repondent a la meme question - un taboule, une part de quiche, une salade de
+# pates, des makis. Le critere n'a pas bouge : ca se mange tel quel, en une
+# fois, sans four et sans assiette.
+#
+# Ce qui reste dehors, et pourquoi : les pizzas (3800 fiches, mais il faut un
+# four), les soupes (6500, mais il faut les chauffer), les samossas (vendus en
+# sachet de plusieurs parts, on ne saurait pas combien en compter).
+#
+# Le nombre est un plafond apres tri : les produits les plus scannes passent
+# en premier, parce que ce sont ceux qu'on trouve vraiment en rayon.
 RAYONS = [
-    ('en:sandwiches', 'sandwich', 150),
-    ('en:prepared-salads', 'salade', 90),
-    ('en:wraps', 'sandwich', 40),
+    ('en:sandwiches', 'sandwich', 350),
+    ('en:prepared-salads', 'salade', 250),
+    ('en:quiches', 'plat', 120),
+    ('en:pasta-salads', 'salade', 120),
+    ('en:club-sandwiches', 'sandwich', 100),
+    ('en:tabbouleh', 'salade', 100),
+    ('en:wraps', 'sandwich', 100),
+    ('en:rice-salads', 'salade', 70),
+    ('en:onigiri', 'plat', 50),
+    ('en:spring-rolls', 'plat', 50),
+    ('en:paninis', 'sandwich', 40),
 ]
 
 POIDS_MIN, POIDS_MAX = 80.0, 450.0
@@ -72,7 +93,7 @@ def lis(url, essais=3, delai=45):
     return None
 
 
-def cherche(categorie, pages=4, taille=100):
+def cherche(categorie, pages=12, taille=100):
     """Les fiches d'un rayon, vendues en France, avec un tableau rempli."""
     q = ('categories:"%s" AND countries:"en:france"' % categorie)
     sortie = []
@@ -114,6 +135,33 @@ def niveau_de(p):
     return 'fabricant' if re.search(r'producers?\b|producer -', s, re.I) else 'etiquette'
 
 
+# Un paquet a emporter se mange tel quel, en une fois. Trois signes disent le
+# contraire : un multiplicateur dans la quantite declaree, un nom qui commence
+# par un compte, un plat a cuire. Les macros d'un lot de quatre ne sont pas
+# celles d'une part, et sans marque on ne retrouve pas le produit en rayon.
+MULTIPLE = re.compile(r'\d+\s*[x*]\s*\d|\bx\s*\d|\blots?\b|\bpacks?\b'
+                      r'|\d+\s*(?:pi[eè]ces?|parts?|portions?|tranches?'
+                      r'|unit[eé]s?|sachets?)\b', re.I)
+COMPTE = re.compile(r'^\s*(\d+)\s*[x*]?\s*[^\d\s]')
+A_CUIRE = re.compile(r'surgel|r[eé]chauff|[aà]\s+cuire|au\s+four', re.I)
+
+
+def une_portion(p):
+    """(motif du refus) ou None : un seul repas, pret a manger, identifiable."""
+    nom = str(p.get('product_name') or '')
+    quantite = str(p.get('quantity') or '')
+    if MULTIPLE.search(quantite):
+        return 'paquet de plusieurs portions : %s' % quantite.strip()
+    m = COMPTE.match(nom)
+    if m and int(m.group(1)) >= 2:
+        return 'nom de lot : %s' % nom.strip()
+    if A_CUIRE.search(nom):
+        return 'plat a cuire ou a rechauffer'
+    if not nom_marque(p):
+        return 'sans marque'
+    return None
+
+
 def retenable(p):
     """Un paquet d'une portion, avec un tableau declare rempli."""
     q = p.get('product_quantity')
@@ -124,7 +172,9 @@ def retenable(p):
     etats = p.get('states_tags') or []
     if 'en:nutrition-facts-completed' not in etats:
         return False
-    return bool(p.get('product_name'))
+    if not p.get('product_name'):
+        return False
+    return une_portion(p) is None
 
 
 def nutriments(code):
@@ -179,11 +229,52 @@ def moissonne():
     return tout
 
 
+def cle_marque(s):
+    """La marque reduite a sa forme comparable : sodebo = Sodebo = SODEBO."""
+    s = unicodedata.normalize('NFD', s.lower())
+    s = ''.join(c for c in s if unicodedata.category(c) != 'Mn')
+    return re.sub(r'[^a-z0-9]+', ' ', s).strip()
+
+
+def harmonise(retenus):
+    """Open Food Facts ecrit la meme marque de plusieurs facons : sodebo,
+    Sodebo, SODEBO, mix-buffet. On garde pour chaque marque la graphie la plus
+    soignee que la base contient elle-meme ; a defaut on deplie l'identifiant.
+    Rien n'est invente : un accent absent de la base reste absent."""
+    familles = {}
+    for prod in retenus:
+        famille = familles.setdefault(cle_marque(prod['marque']), {})
+        famille[prod['marque']] = famille.get(prod['marque'], 0) + 1
+
+    def soin(couple):
+        v, n = couple
+        lettres = [c for c in v if c.isalpha()]
+        criee = bool(lettres) and len(lettres) > 3 and all(
+            c.isupper() for c in lettres)
+        return (not criee, any(c.isupper() for c in v), '-' not in v, n)
+
+    choix = {}
+    for k, variantes in familles.items():
+        meilleure = max(variantes.items(), key=soin)[0]
+        if not any(c.isupper() for c in meilleure):
+            meilleure = meilleure.replace('-', ' ').title()
+        choix[k] = meilleure
+    for prod in retenus:
+        prod['marque'] = choix[cle_marque(prod['marque'])]
+    return retenus
+
+
 def main():
     if '--rafraichir' in sys.argv or not os.path.exists(MOISSON):
         if moissonne() is None:
             return 1
     brut = json.load(io.open(MOISSON, encoding='utf-8'))['produits']
+    # La moisson en cache peut dater d'avant un garde-fou : on le repasse.
+    avant = len(brut)
+    brut = [h for h in brut if une_portion(h) is None]
+    if len(brut) != avant:
+        print('%d fiches ecartees du cache (lot, plat a cuire, sans marque)'
+              % (avant - len(brut)))
 
     # Les plus scannes d'abord : ce sont ceux qu'on trouve vraiment en rayon.
     par_rayon = {}
@@ -239,6 +330,7 @@ def main():
         if i % 50 == 0:
             print('   %d verifiees, %d retenues' % (i, len(retenus)))
 
+    harmonise(retenus)
     io.open(os.path.join(DEST, 'supermarche.json'), 'w', encoding='utf-8').write(
         json.dumps(retenus, ensure_ascii=False, indent=1))
     fab = sum(1 for p in retenus if p['niveau'] == 'fabricant')

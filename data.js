@@ -152,10 +152,10 @@ export const SOURCES = {
  "supermarche": {
   "enseigne": "Supermarché",
   "niveau": "etiquette",
-  "document": "Open Food Facts : étiquettes des paquets vendus en France, rayon à emporter (sandwichs, wraps, salades en barquette)",
+  "document": "Open Food Facts : étiquettes des paquets vendus en France, rayon à emporter (sandwichs, club-sandwichs, wraps, paninis, salades en barquette, salades de pâtes et de riz, taboulés, quiches, onigiri, nems)",
   "url": "https://fr.openfoodfacts.org/",
-  "verifie_le": "2026-12-01",
-  "controle": "base ouverte, pas un document d'enseigne : le chiffre d'origine est l'étiquette que le fabricant doit imprimer, mais quelqu'un l'a recopiée. Chaque produit dit lequel des deux. Mêmes garde-fous qu'ailleurs : 4-4-9, macros qui tiennent dans le paquet, densité énergétique et teneur en protéines vraisemblables, poids publié. Les allergènes sont lus dans la liste d'ingrédients du paquet, recopiée elle aussi, et ne sont publiés que là où deux lectures de cette liste disent la même chose : les allergènes enregistrés par la base, et ceux qu'on retrouve dans le texte. Les traces éventuelles ne sont pas reprises. La liste imprimée sur le paquet reste la référence. Swap sait qu'un supermarché a un rayon à emporter ; il ne sait pas si celui d'à côté a ce produit-là aujourd'hui"
+  "verifie_le": "2026-12-10",
+  "controle": "base ouverte, pas un document d'enseigne : le chiffre d'origine est l'étiquette que le fabricant doit imprimer, mais quelqu'un l'a recopiée. Chaque produit dit lequel des deux. Mêmes garde-fous qu'ailleurs : 4-4-9, macros qui tiennent dans le paquet, densité énergétique et teneur en protéines vraisemblables, poids publié. Un paquet doit se manger tel quel, en une fois : les lots de deux ou quatre, dont les chiffres sont ceux du paquet entier, et les plats à cuire ou à réchauffer sont écartés. Les allergènes sont lus dans la liste d'ingrédients du paquet, recopiée elle aussi, et ne sont publiés que là où deux lectures de cette liste disent la même chose : les allergènes enregistrés par la base, et ceux qu'on retrouve dans le texte. Les traces éventuelles ne sont pas reprises. La liste imprimée sur le paquet reste la référence. Swap sait qu'un supermarché a un rayon à emporter ; il ne sait pas si celui d'à côté a ce produit-là aujourd'hui"
  }
 };
 
@@ -51881,7 +51881,10 @@ export const PRODUITS = [
   "kcal": 342.0,
   "prot": 11.6,
   "gluc": 70.0,
-  "lip": 0.8
+  "lip": 0.8,
+  "allergenes": [
+   "gluten"
+  ]
  },
  {
   "id": "brio-chocolat-viennois-moyen",
@@ -51976,7 +51979,10 @@ export const PRODUITS = [
   "kcal": 552.0,
   "prot": 18.2,
   "gluc": 113.0,
-  "lip": 2.0
+  "lip": 2.0,
+  "allergenes": [
+   "gluten"
+  ]
  },
  {
   "id": "brio-chai-latte-moyen",
@@ -53089,22 +53095,6 @@ export const PRODUITS = [
    "gluten",
    "lait",
    "oeuf"
-  ]
- },
- {
-  "id": "brio-wrap-libanais",
-  "enseigne": "briochedoree",
-  "nom": "Wrap libanais",
-  "categorie": "sandwich",
-  "poids_g": 300.0,
-  "kcal": 544.0,
-  "prot": 6.0,
-  "gluc": 20.9,
-  "lip": 47.1,
-  "allergenes": [
-   "gluten",
-   "oeuf",
-   "sulfites"
   ]
  },
  {
@@ -66597,39 +66587,6 @@ export const PRODUITS = [
   "page": 41
  },
  {
-  "id": "miec-club-sandwich-saumon",
-  "enseigne": "miecaline",
-  "nom": "CLUB SANDWICH SAUMON",
-  "categorie": "sandwich",
-  "poids_g": 485.0,
-  "kcal": 955.4,
-  "prot": 66.0,
-  "gluc": 23.8,
-  "lip": 65.0,
-  "allergenes": [
-   "gluten",
-   "lait",
-   "poisson",
-   "sesame"
-  ]
- },
- {
-  "id": "miec-club-sandwich-jambon-camembert",
-  "enseigne": "miecaline",
-  "nom": "CLUB SANDWICH JAMBON CAMEMBERT",
-  "categorie": "sandwich",
-  "poids_g": 525.0,
-  "kcal": 1123.5,
-  "prot": 77.2,
-  "gluc": 10.0,
-  "lip": 85.6,
-  "allergenes": [
-   "gluten",
-   "lait",
-   "moutarde"
-  ]
- },
- {
   "id": "miec-cafe-noisette",
   "enseigne": "miecaline",
   "nom": "CAFE NOISETTE",
@@ -66771,22 +66728,6 @@ export const PRODUITS = [
   ]
  },
  {
-  "id": "miec-sandwich-p-rsquo-tit-creux-rosette-cornichons",
-  "enseigne": "miecaline",
-  "nom": "SANDWICH P&rsquo;TIT CREUX ROSETTE CORNICHONS",
-  "categorie": "sandwich",
-  "poids_g": 92.0,
-  "kcal": 237.4,
-  "prot": 11.9,
-  "gluc": 3.5,
-  "lip": 19.4,
-  "allergenes": [
-   "gluten",
-   "lait",
-   "sulfites"
-  ]
- },
- {
   "id": "miec-croque-monsieur",
   "enseigne": "miecaline",
   "nom": "CROQUE MONSIEUR",
@@ -66881,21 +66822,6 @@ export const PRODUITS = [
    "lait",
    "moutarde",
    "oeuf"
-  ]
- },
- {
-  "id": "miec-sandwich-p-rsquo-tit-creux-camembert-roquette",
-  "enseigne": "miecaline",
-  "nom": "SANDWICH P&rsquo;TIT CREUX CAMEMBERT ROQUETTE",
-  "categorie": "sandwich",
-  "poids_g": 94.0,
-  "kcal": 281.1,
-  "prot": 13.1,
-  "gluc": 2.3,
-  "lip": 24.3,
-  "allergenes": [
-   "gluten",
-   "lait"
   ]
  },
  {
@@ -83408,6 +83334,308 @@ export const PRODUITS = [
   "code": "3256222240473"
  },
  {
+  "id": "supe-salademexicaine-au-thon-aldi-les-doris",
+  "enseigne": "supermarche",
+  "nom": "SaladeMexicaine au thon — Aldi, Les Doris",
+  "categorie": "salade",
+  "poids_g": 280.0,
+  "kcal": 238.0,
+  "prot": 24.9,
+  "gluc": 20.2,
+  "lip": 4.2,
+  "allergenes": [
+   "poisson"
+  ],
+  "niveau": "etiquette",
+  "marque": "Aldi, Les Doris",
+  "code": "26015064"
+ },
+ {
+  "id": "supe-museau-de-boeuf-300-g-massifie-trad-monique-rano",
+  "enseigne": "supermarche",
+  "nom": "MUSEAU DE BOEUF 300 G massifié TRAD — Monique ranou",
+  "categorie": "salade",
+  "poids_g": 300.0,
+  "kcal": 300.0,
+  "prot": 29.1,
+  "gluc": 3.6,
+  "lip": 16.2,
+  "allergenes": [
+   "moutarde"
+  ],
+  "niveau": "fabricant",
+  "marque": "Monique ranou",
+  "code": "3250390473657"
+ },
+ {
+  "id": "supe-les-saladieres-mexicana-bolton-food-saupiquet",
+  "enseigne": "supermarche",
+  "nom": "Les saladieres mexicana — Bolton Food, Saupiquet",
+  "categorie": "salade",
+  "poids_g": 220.0,
+  "kcal": 206.8,
+  "prot": 19.6,
+  "gluc": 15.6,
+  "lip": 5.5,
+  "allergenes": [
+   "poisson"
+  ],
+  "niveau": "etiquette",
+  "marque": "Bolton Food, Saupiquet",
+  "code": "3165950217070"
+ },
+ {
+  "id": "supe-salade-orientale-peny",
+  "enseigne": "supermarche",
+  "nom": "Salade Orientale — Peny",
+  "categorie": "salade",
+  "poids_g": 300.0,
+  "kcal": 429.0,
+  "prot": 39.6,
+  "gluc": 21.6,
+  "lip": 18.3,
+  "niveau": "etiquette",
+  "marque": "Peny",
+  "code": "3106220030784"
+ },
+ {
+  "id": "supe-salade-au-thon-mexicaine-zapi",
+  "enseigne": "supermarche",
+  "nom": "Salade au Thon mexicaine — Zapi",
+  "categorie": "salade",
+  "poids_g": 280.0,
+  "kcal": 252.0,
+  "prot": 23.2,
+  "gluc": 20.4,
+  "lip": 7.8,
+  "niveau": "etiquette",
+  "marque": "Zapi",
+  "code": "27089477"
+ },
+ {
+  "id": "supe-quiche-lorraine-sans-pate-marie",
+  "enseigne": "supermarche",
+  "nom": "Quiche Lorraine sans Pâte — Marie",
+  "categorie": "plat",
+  "poids_g": 180.0,
+  "kcal": 266.4,
+  "prot": 23.4,
+  "gluc": 16.0,
+  "lip": 12.1,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "niveau": "etiquette",
+  "marque": "Marie",
+  "code": "3248830002864"
+ },
+ {
+  "id": "supe-salade-catalane-au-thon-marque-repere-cote-snack",
+  "enseigne": "supermarche",
+  "nom": "Salade catalane au thon — Marque-Repere, Côté Snack",
+  "categorie": "salade",
+  "poids_g": 250.0,
+  "kcal": 265.0,
+  "prot": 23.0,
+  "gluc": 14.2,
+  "lip": 15.0,
+  "allergenes": [
+   "gluten",
+   "moutarde",
+   "oeuf",
+   "poisson"
+  ],
+  "niveau": "fabricant",
+  "marque": "Marque-Repere, Côté Snack",
+  "code": "3564700842331"
+ },
+ {
+  "id": "supe-salade-mexicaine-au-thon-belle-france",
+  "enseigne": "supermarche",
+  "nom": "Salade Mexicaine, au thon — Belle France",
+  "categorie": "salade",
+  "poids_g": 280.0,
+  "kcal": 280.0,
+  "prot": 24.1,
+  "gluc": 30.8,
+  "lip": 4.2,
+  "allergenes": [
+   "poisson"
+  ],
+  "niveau": "etiquette",
+  "marque": "Belle France",
+  "code": "3258561220574"
+ },
+ {
+  "id": "supe-la-salade-composee-franprix",
+  "enseigne": "supermarche",
+  "nom": "La salade composée — Franprix",
+  "categorie": "salade",
+  "poids_g": 250.0,
+  "kcal": 50.0,
+  "prot": 4.3,
+  "gluc": 2.0,
+  "lip": 0.0,
+  "niveau": "etiquette",
+  "marque": "Franprix",
+  "code": "3263856488812"
+ },
+ {
+  "id": "supe-quiche-lorraine-sans-pate-weight-watchers",
+  "enseigne": "supermarche",
+  "nom": "Quiche Lorraine sans pate — Weight Watchers",
+  "categorie": "plat",
+  "poids_g": 135.0,
+  "kcal": 173.6,
+  "prot": 14.9,
+  "gluc": 13.0,
+  "lip": 6.5,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "Weight Watchers",
+  "code": "3248832940584"
+ },
+ {
+  "id": "supe-salade-de-riz-aux-gambas-et-au-sesame-avec-une-s",
+  "enseigne": "supermarche",
+  "nom": "Salade de Riz aux Gambas et au Sésame avec une Sauce Teriyaki — Marks & Spencer",
+  "categorie": "salade",
+  "poids_g": 205.0,
+  "kcal": 243.9,
+  "prot": 20.9,
+  "gluc": 18.7,
+  "lip": 6.8,
+  "allergenes": [
+   "crustaces",
+   "sesame",
+   "soja"
+  ],
+  "niveau": "etiquette",
+  "marque": "Marks & Spencer",
+  "code": "00981255"
+ },
+ {
+  "id": "supe-rouleau-de-printemps-a-la-crevette-sushi-gourmet",
+  "enseigne": "supermarche",
+  "nom": "Rouleau de printemps à la crevette — Sushi Gourmet",
+  "categorie": "plat",
+  "poids_g": 180.0,
+  "kcal": 126.0,
+  "prot": 10.6,
+  "gluc": 17.3,
+  "lip": 1.1,
+  "niveau": "etiquette",
+  "marque": "Sushi Gourmet",
+  "code": "3760228710910"
+ },
+ {
+  "id": "supe-salade-a-la-mexicaine-petit-navire",
+  "enseigne": "supermarche",
+  "nom": "Salade à la mexicaine — Petit Navire",
+  "categorie": "salade",
+  "poids_g": 220.0,
+  "kcal": 250.0,
+  "prot": 21.0,
+  "gluc": 31.0,
+  "lip": 7.0,
+  "allergenes": [
+   "poisson"
+  ],
+  "niveau": "etiquette",
+  "marque": "Petit Navire",
+  "code": "3019080021505"
+ },
+ {
+  "id": "supe-salade-au-thon-mexicaine-odyssee",
+  "enseigne": "supermarche",
+  "nom": "Salade au thon mexicaine — Odyssee",
+  "categorie": "salade",
+  "poids_g": 250.0,
+  "kcal": 251.5,
+  "prot": 21.0,
+  "gluc": 14.5,
+  "lip": 10.5,
+  "allergenes": [
+   "poisson"
+  ],
+  "niveau": "fabricant",
+  "marque": "Odyssee",
+  "code": "3250390106630"
+ },
+ {
+  "id": "supe-salade-maxi-composee-sachet-350g-u",
+  "enseigne": "supermarche",
+  "nom": "Salade Maxi Composée - Sachet 350g — U",
+  "categorie": "salade",
+  "poids_g": 350.0,
+  "kcal": 80.5,
+  "prot": 6.6,
+  "gluc": 8.4,
+  "lip": 0.7,
+  "niveau": "fabricant",
+  "marque": "U",
+  "code": "3256223800270"
+ },
+ {
+  "id": "supe-salade-au-thon-piemontaise-odyssee",
+  "enseigne": "supermarche",
+  "nom": "Salade au thon piémontaise — Odyssee",
+  "categorie": "salade",
+  "poids_g": 250.0,
+  "kcal": 226.2,
+  "prot": 18.2,
+  "gluc": 13.2,
+  "lip": 10.2,
+  "allergenes": [
+   "lait",
+   "moutarde",
+   "oeuf",
+   "poisson",
+   "sulfites"
+  ],
+  "niveau": "fabricant",
+  "marque": "Odyssee",
+  "code": "3250390797876"
+ },
+ {
+  "id": "supe-salade-a-l-americaine-au-thon-casino",
+  "enseigne": "supermarche",
+  "nom": "Salade à l'Américaine au thon — Casino",
+  "categorie": "salade",
+  "poids_g": 250.0,
+  "kcal": 255.0,
+  "prot": 20.2,
+  "gluc": 23.2,
+  "lip": 7.5,
+  "allergenes": [
+   "moutarde",
+   "poisson"
+  ],
+  "niveau": "fabricant",
+  "marque": "Casino",
+  "code": "3222472263814"
+ },
+ {
+  "id": "supe-egg-ham-cherry-tomato-salad-marks-spencers",
+  "enseigne": "supermarche",
+  "nom": "Egg, Ham & Cherry Tomato Salad — Marks Spencers",
+  "categorie": "salade",
+  "poids_g": 250.0,
+  "kcal": 155.0,
+  "prot": 12.2,
+  "gluc": 8.0,
+  "lip": 7.5,
+  "niveau": "etiquette",
+  "marque": "Marks Spencers",
+  "code": "00505871"
+ },
+ {
   "id": "supe-salade-de-thon-mexicaine-auchan-l-oiseau",
   "enseigne": "supermarche",
   "nom": "Salade de thon Mexicaine — Auchan, L'oiseau",
@@ -83442,6 +83670,24 @@ export const PRODUITS = [
   "niveau": "fabricant",
   "marque": "Carrefour",
   "code": "3560071008208"
+ },
+ {
+  "id": "supe-extra-chicken-burger-sauce-barbecue-x1-le-gauloi",
+  "enseigne": "supermarche",
+  "nom": "extra chicken burger sauce barbecue x1 — Le Gaulois, Le gaulois boucherie",
+  "categorie": "sandwich",
+  "poids_g": 215.0,
+  "kcal": 361.2,
+  "prot": 27.9,
+  "gluc": 51.6,
+  "lip": 4.1,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ],
+  "niveau": "fabricant",
+  "marque": "Le Gaulois, Le gaulois boucherie",
+  "code": "3283040057440"
  },
  {
   "id": "supe-salade-nicoise-de-thon-simple",
@@ -83500,6 +83746,43 @@ export const PRODUITS = [
   "code": "20183165"
  },
  {
+  "id": "supe-salade-a-la-catalane-au-thon-lidl",
+  "enseigne": "supermarche",
+  "nom": "Salade à la Catalane au thon — Lidl",
+  "categorie": "salade",
+  "poids_g": 220.0,
+  "kcal": 288.2,
+  "prot": 21.8,
+  "gluc": 21.6,
+  "lip": 12.8,
+  "allergenes": [
+   "gluten",
+   "poisson"
+  ],
+  "niveau": "etiquette",
+  "marque": "Lidl",
+  "code": "4056489090557"
+ },
+ {
+  "id": "supe-salade-de-thon-piemontaise-marque-repere-cote-sn",
+  "enseigne": "supermarche",
+  "nom": "Salade de Thon Piémontaise — Marque-Repere, Côté Snack",
+  "categorie": "salade",
+  "poids_g": 250.0,
+  "kcal": 270.0,
+  "prot": 20.2,
+  "gluc": 9.8,
+  "lip": 16.0,
+  "allergenes": [
+   "moutarde",
+   "oeuf",
+   "poisson"
+  ],
+  "niveau": "fabricant",
+  "marque": "Marque-Repere, Côté Snack",
+  "code": "3564700842171"
+ },
+ {
   "id": "supe-salad-bowl-duo-de-lentilles-thon-oeuf-carrefour-",
   "enseigne": "supermarche",
   "nom": "SALAD BOWL DUO DE LENTILLES Thon, oeuf — Carrefour, Extra carrefour",
@@ -83512,6 +83795,57 @@ export const PRODUITS = [
   "niveau": "fabricant",
   "marque": "Carrefour, Extra carrefour",
   "code": "3560071235581"
+ },
+ {
+  "id": "supe-salade-riz-et-thon-netto",
+  "enseigne": "supermarche",
+  "nom": "Salade Riz et Thon — Netto",
+  "categorie": "salade",
+  "poids_g": 250.0,
+  "kcal": 277.5,
+  "prot": 20.2,
+  "gluc": 29.5,
+  "lip": 8.8,
+  "allergenes": [
+   "poisson"
+  ],
+  "niveau": "fabricant",
+  "marque": "Netto",
+  "code": "3250391427789"
+ },
+ {
+  "id": "supe-osaka-thon-sushi-market",
+  "enseigne": "supermarche",
+  "nom": "Osaka thon — Sushi Market",
+  "categorie": "salade",
+  "poids_g": 380.0,
+  "kcal": 778.6,
+  "prot": 55.9,
+  "gluc": 42.2,
+  "lip": 42.9,
+  "allergenes": [
+   "poisson",
+   "sesame",
+   "soja",
+   "sulfites"
+  ],
+  "niveau": "etiquette",
+  "marque": "Sushi Market",
+  "code": "3700469190348"
+ },
+ {
+  "id": "supe-l-incontournable-salade-au-poulet-seazon",
+  "enseigne": "supermarche",
+  "nom": "L’incontournable salade au poulet — Seazon",
+  "categorie": "salade",
+  "poids_g": 400.0,
+  "kcal": 508.0,
+  "prot": 36.0,
+  "gluc": 52.0,
+  "lip": 16.0,
+  "niveau": "etiquette",
+  "marque": "Seazon",
+  "code": "0748367059759"
  },
  {
   "id": "supe-salade-de-thon-catalane-auchan",
@@ -83535,23 +83869,141 @@ export const PRODUITS = [
   "code": "3596710089482"
  },
  {
-  "id": "supe-kebab-de-poulet-nobles",
+  "id": "supe-salade-de-thon-daylicious",
   "enseigne": "supermarche",
-  "nom": "Kebab de Poulet — Nobles",
-  "categorie": "sandwich",
-  "poids_g": 410.0,
-  "kcal": 699.0,
-  "prot": 49.2,
-  "gluc": 65.6,
-  "lip": 26.6,
+  "nom": "Salade de thon — Daylicious",
+  "categorie": "salade",
+  "poids_g": 200.0,
+  "kcal": 284.0,
+  "prot": 20.0,
+  "gluc": 20.0,
+  "lip": 13.2,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "poisson"
+  ],
   "niveau": "etiquette",
-  "marque": "Nobles",
-  "code": "8436000466119"
+  "marque": "Daylicious",
+  "code": "4068262107994"
+ },
+ {
+  "id": "supe-salade-de-riz-au-thon",
+  "enseigne": "supermarche",
+  "nom": "Salade de riz au thon",
+  "categorie": "salade",
+  "poids_g": 250.0,
+  "kcal": 310.0,
+  "prot": 21.8,
+  "gluc": 27.5,
+  "lip": 11.2,
+  "allergenes": [
+   "poisson"
+  ],
+  "niveau": "fabricant",
+  "marque": "U",
+  "code": "3256222240503"
+ },
+ {
+  "id": "supe-bol-gourmand-hyper-proteine-thon-mix-buffet",
+  "enseigne": "supermarche",
+  "nom": "Bol gourmand hyper protéiné Thon — Mix Buffet",
+  "categorie": "salade",
+  "poids_g": 200.0,
+  "kcal": 286.0,
+  "prot": 20.0,
+  "gluc": 20.0,
+  "lip": 13.2,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "poisson"
+  ],
+  "niveau": "fabricant",
+  "marque": "Mix Buffet",
+  "code": "3700009284827"
+ },
+ {
+  "id": "supe-salade-repas-dietbon",
+  "enseigne": "supermarche",
+  "nom": "Salade-Repas — Dietbon",
+  "categorie": "salade",
+  "poids_g": 270.0,
+  "kcal": 332.1,
+  "prot": 23.2,
+  "gluc": 29.7,
+  "lip": 13.0,
+  "allergenes": [
+   "celeri",
+   "poisson"
+  ],
+  "niveau": "fabricant",
+  "marque": "Dietbon",
+  "code": "3700569021382"
+ },
+ {
+  "id": "supe-bol-base-skyr-poulet-tomates-pates-amandes-prote",
+  "enseigne": "supermarche",
+  "nom": "Bol base skyr Poulet, tomates, pates & amandes Protéines — Toque du Chef",
+  "categorie": "salade",
+  "poids_g": 200.0,
+  "kcal": 318.0,
+  "prot": 22.2,
+  "gluc": 23.0,
+  "lip": 13.8,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
+  "niveau": "etiquette",
+  "marque": "Toque du Chef",
+  "code": "4335619283572"
+ },
+ {
+  "id": "supe-salade-du-soleil-au-thon-danival",
+  "enseigne": "supermarche",
+  "nom": "Salade du Soleil au Thon — Danival",
+  "categorie": "salade",
+  "poids_g": 200.0,
+  "kcal": 130.0,
+  "prot": 9.0,
+  "gluc": 14.0,
+  "lip": 3.6,
+  "allergenes": [
+   "poisson"
+  ],
+  "niveau": "etiquette",
+  "marque": "Danival",
+  "code": "3431590004043"
+ },
+ {
+  "id": "supe-salad-mexicana-delhaize",
+  "enseigne": "supermarche",
+  "nom": "Salad' Mexicana — Delhaize",
+  "categorie": "salade",
+  "poids_g": 250.0,
+  "kcal": 420.0,
+  "prot": 29.0,
+  "gluc": 24.2,
+  "lip": 21.8,
+  "allergenes": [
+   "poisson"
+  ],
+  "niveau": "etiquette",
+  "marque": "Delhaize",
+  "code": "5400113576990"
  },
  {
   "id": "supe-salade-mexicaine-aux-legumes-et-au-thon-leader-p",
   "enseigne": "supermarche",
-  "nom": "Salade mexicaine aux légumes et au Thon — Leader-Price",
+  "nom": "Salade mexicaine aux légumes et au Thon — Leader Price",
   "categorie": "salade",
   "poids_g": 250.0,
   "kcal": 332.5,
@@ -83563,52 +84015,170 @@ export const PRODUITS = [
    "sulfites"
   ],
   "niveau": "etiquette",
-  "marque": "Leader-Price",
+  "marque": "Leader Price",
   "code": "3263851284365"
  },
  {
-  "id": "supe-carrefour-the-market-porc-cordon-bleu-hache",
+  "id": "supe-fajitas-de-poulet-roti-a-la-mexicaine",
   "enseigne": "supermarche",
-  "nom": "Carrefour The Market Porc Cordon Bleu Haché",
+  "nom": "Fajitas de poulet rôti à la méxicaine",
   "categorie": "sandwich",
-  "poids_g": 260.0,
-  "kcal": 644.8,
-  "prot": 44.2,
-  "gluc": 28.6,
-  "lip": 39.0,
-  "allergenes": [
-   "celeri",
-   "gluten",
-   "lait",
-   "moutarde",
-   "oeuf",
-   "soja"
-  ],
+  "poids_g": 155.0,
+  "kcal": 297.6,
+  "prot": 20.2,
+  "gluc": 37.2,
+  "lip": 7.1,
   "niveau": "fabricant",
-  "marque": "Carrefour",
-  "code": "5400101252455"
+  "marque": "U",
+  "code": "3256226092627"
  },
  {
-  "id": "supe-carrefour-the-market-porc-steak-hache-ardennais",
+  "id": "supe-salade-aux-legumes-au-thon-et-au-riz-carrefour",
   "enseigne": "supermarche",
-  "nom": "Carrefour The Market Porc Steak Hache Ardennais",
-  "categorie": "sandwich",
-  "poids_g": 260.0,
-  "kcal": 652.6,
-  "prot": 44.2,
-  "gluc": 6.2,
-  "lip": 49.4,
+  "nom": "Salade aux légumes au Thon et au riz — Carrefour",
+  "categorie": "salade",
+  "poids_g": 250.0,
+  "kcal": 352.5,
+  "prot": 23.8,
+  "gluc": 30.0,
+  "lip": 14.2,
   "allergenes": [
-   "celeri",
-   "gluten",
-   "lait",
-   "moutarde",
-   "oeuf",
-   "soja"
+   "poisson"
   ],
   "niveau": "fabricant",
   "marque": "Carrefour",
-  "code": "5400101039643"
+  "code": "3560070897421"
+ },
+ {
+  "id": "supe-salade-gnocchetti-complets-legumes-poulet-picard",
+  "enseigne": "supermarche",
+  "nom": "Salade gnocchetti complets légumes poulet — Picard",
+  "categorie": "salade",
+  "poids_g": 300.0,
+  "kcal": 324.0,
+  "prot": 21.6,
+  "gluc": 39.0,
+  "lip": 7.5,
+  "allergenes": [
+   "gluten",
+   "moutarde",
+   "soja"
+  ],
+  "niveau": "etiquette",
+  "marque": "Picard",
+  "code": "3270160895151"
+ },
+ {
+  "id": "supe-salade-thon-oeuf-crudites-aldi-bistro-vite",
+  "enseigne": "supermarche",
+  "nom": "Salade thon oeuf crudités — Aldi, Bistro Vite !",
+  "categorie": "salade",
+  "poids_g": 250.0,
+  "kcal": 242.5,
+  "prot": 16.0,
+  "gluc": 8.0,
+  "lip": 15.5,
+  "niveau": "etiquette",
+  "marque": "Aldi, Bistro Vite !",
+  "code": "26018003"
+ },
+ {
+  "id": "supe-tuna-sweetcorn-sandwhich-sainsbury-s",
+  "enseigne": "supermarche",
+  "nom": "Tuna & Sweetcorn Sandwhich — Sainsbury S",
+  "categorie": "sandwich",
+  "poids_g": 190.0,
+  "kcal": 323.0,
+  "prot": 21.3,
+  "gluc": 34.8,
+  "lip": 9.5,
+  "niveau": "etiquette",
+  "marque": "Sainsbury S",
+  "code": "00235624"
+ },
+ {
+  "id": "supe-salade-riz-au-thon-la-cuisine-d-oceane",
+  "enseigne": "supermarche",
+  "nom": "Salade riz au thon — La Cuisine d’Oceane",
+  "categorie": "salade",
+  "poids_g": 240.0,
+  "kcal": 314.4,
+  "prot": 20.6,
+  "gluc": 28.8,
+  "lip": 12.0,
+  "allergenes": [
+   "poisson"
+  ],
+  "niveau": "etiquette",
+  "marque": "La Cuisine d’Oceane",
+  "code": "3414122249211"
+ },
+ {
+  "id": "supe-salade-de-thon-a-l-italienne-marque-repere-cote-",
+  "enseigne": "supermarche",
+  "nom": "Salade de thon à l'italienne — Marque-Repere, Côté Snack",
+  "categorie": "salade",
+  "poids_g": 250.0,
+  "kcal": 335.0,
+  "prot": 21.8,
+  "gluc": 24.0,
+  "lip": 15.5,
+  "allergenes": [
+   "gluten",
+   "oeuf",
+   "poisson"
+  ],
+  "niveau": "fabricant",
+  "marque": "Marque-Repere, Côté Snack",
+  "code": "3564700842294"
+ },
+ {
+  "id": "supe-protein-wraps-aldi-trader-joe-amp-039-s",
+  "enseigne": "supermarche",
+  "nom": "Protein wraps — Aldi, Trader Joe&amp;#039;s",
+  "categorie": "sandwich",
+  "poids_g": 320.0,
+  "kcal": 886.4,
+  "prot": 57.6,
+  "gluc": 105.6,
+  "lip": 21.4,
+  "allergenes": [
+   "gluten"
+  ],
+  "niveau": "etiquette",
+  "marque": "Aldi, Trader Joe&amp;#039;s",
+  "code": "4068706955914"
+ },
+ {
+  "id": "supe-salade-de-thon-boulgour-pois-chiches-poivrons-he",
+  "enseigne": "supermarche",
+  "nom": "Salade de thon, boulgour, pois chiches, poivrons, herbes de Provence — Petit Navire",
+  "categorie": "salade",
+  "poids_g": 220.0,
+  "kcal": 338.8,
+  "prot": 22.0,
+  "gluc": 24.2,
+  "lip": 15.6,
+  "niveau": "etiquette",
+  "marque": "Petit Navire",
+  "code": "3019089045168"
+ },
+ {
+  "id": "supe-salade-de-riz-au-thon-comme-j-aime",
+  "enseigne": "supermarche",
+  "nom": "Salade de riz au thon — Comme J'Aime",
+  "categorie": "salade",
+  "poids_g": 300.0,
+  "kcal": 342.0,
+  "prot": 22.2,
+  "gluc": 37.8,
+  "lip": 10.5,
+  "allergenes": [
+   "poisson"
+  ],
+  "niveau": "fabricant",
+  "marque": "Comme J'Aime",
+  "code": "3700977702064"
  },
  {
   "id": "supe-le-specialita-con-tonno-al-vapore-mareblu",
@@ -83625,6 +84195,82 @@ export const PRODUITS = [
   "code": "8054729871207"
  },
  {
+  "id": "supe-salade-de-riz-noir-bio-poulet-et-butternut-seazo",
+  "enseigne": "supermarche",
+  "nom": "Salade de riz noir bio, poulet et butternut — Seazon",
+  "categorie": "salade",
+  "poids_g": 380.0,
+  "kcal": 528.2,
+  "prot": 34.2,
+  "gluc": 41.8,
+  "lip": 22.8,
+  "niveau": "etiquette",
+  "marque": "Seazon",
+  "code": "3701456310275"
+ },
+ {
+  "id": "supe-salad-bowl-carrefour",
+  "enseigne": "supermarche",
+  "nom": "Salad'Bowl — Carrefour",
+  "categorie": "salade",
+  "poids_g": 250.0,
+  "kcal": 297.5,
+  "prot": 19.2,
+  "gluc": 15.2,
+  "lip": 16.2,
+  "allergenes": [
+   "gluten",
+   "moutarde",
+   "oeuf",
+   "poisson"
+  ],
+  "niveau": "fabricant",
+  "marque": "Carrefour",
+  "code": "3560070897339"
+ },
+ {
+  "id": "supe-tarte-chevre-epinard-180g-marie-sans-pate-qti",
+  "enseigne": "supermarche",
+  "nom": "Tarte chèvre Epinard 180G Marie - sans pâte QTI",
+  "categorie": "plat",
+  "poids_g": 180.0,
+  "kcal": 270.0,
+  "prot": 17.1,
+  "gluc": 12.1,
+  "lip": 16.6,
+  "niveau": "fabricant",
+  "marque": "Marie",
+  "code": "3248830000402"
+ },
+ {
+  "id": "supe-salade-de-riz-thon-olives-la-cuisine-d-oceane",
+  "enseigne": "supermarche",
+  "nom": "Salade de riz thon olives — La Cuisine d’Oceane",
+  "categorie": "salade",
+  "poids_g": 220.0,
+  "kcal": 281.6,
+  "prot": 17.8,
+  "gluc": 21.6,
+  "lip": 12.5,
+  "niveau": "etiquette",
+  "marque": "La Cuisine d’Oceane",
+  "code": "10143742"
+ },
+ {
+  "id": "supe-chicken-stuffing-with-mayonnaise-on-malted-bread",
+  "enseigne": "supermarche",
+  "nom": "Chicken & Stuffing with Mayonnaise on Malted Bread — Co-op",
+  "categorie": "sandwich",
+  "poids_g": 199.0,
+  "kcal": 380.0,
+  "prot": 24.0,
+  "gluc": 50.0,
+  "lip": 9.0,
+  "niveau": "etiquette",
+  "marque": "Co-op",
+  "code": "5000128661393"
+ },
+ {
   "id": "supe-thunfisch-salat-italiano-followfood",
   "enseigne": "supermarche",
   "nom": "Thunfisch-Salat Italiano — Followfood",
@@ -83639,6 +84285,23 @@ export const PRODUITS = [
   "code": "4250073453227"
  },
  {
+  "id": "supe-salade-de-riz-au-thon-marque-repere-cote-snack",
+  "enseigne": "supermarche",
+  "nom": "Salade de riz au thon — Marque-Repere, Côté Snack",
+  "categorie": "salade",
+  "poids_g": 250.0,
+  "kcal": 348.0,
+  "prot": 21.8,
+  "gluc": 23.0,
+  "lip": 18.0,
+  "allergenes": [
+   "poisson"
+  ],
+  "niveau": "fabricant",
+  "marque": "Marque-Repere, Côté Snack",
+  "code": "3564700842133"
+ },
+ {
   "id": "supe-prawn-and-mayonnaise-sandwich-marks-spencer",
   "enseigne": "supermarche",
   "nom": "Prawn and Mayonnaise Sandwich — Marks & Spencer",
@@ -83651,6 +84314,71 @@ export const PRODUITS = [
   "niveau": "etiquette",
   "marque": "Marks & Spencer",
   "code": "00185905"
+ },
+ {
+  "id": "supe-mon-croque-jambon-bechamel-emmental-madrange",
+  "enseigne": "supermarche",
+  "nom": "Mon Croque Jambon Bechamel Emmental — Madrange",
+  "categorie": "sandwich",
+  "poids_g": 200.0,
+  "kcal": 484.0,
+  "prot": 30.0,
+  "gluc": 34.0,
+  "lip": 24.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ],
+  "niveau": "etiquette",
+  "marque": "Madrange",
+  "code": "3180940089017"
+ },
+ {
+  "id": "supe-salade-caesar-marque-repere-cote-snack",
+  "enseigne": "supermarche",
+  "nom": "Salade Caesar — Marque-Repere, Côté Snack",
+  "categorie": "salade",
+  "poids_g": 250.0,
+  "kcal": 277.5,
+  "prot": 17.2,
+  "gluc": 5.5,
+  "lip": 20.0,
+  "allergenes": [
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "Marque-Repere, Côté Snack",
+  "code": "3564700696217"
+ },
+ {
+  "id": "supe-ma-salade-thon-germon-tian-de-legumes-au-vinaigr",
+  "enseigne": "supermarche",
+  "nom": "Ma salade thon germon, tian de légumes au vinaigre de Xerès — La belle-iloise",
+  "categorie": "salade",
+  "poids_g": 175.0,
+  "kcal": 231.0,
+  "prot": 14.3,
+  "gluc": 13.5,
+  "lip": 13.7,
+  "niveau": "etiquette",
+  "marque": "La belle-iloise",
+  "code": "3660088177017"
+ },
+ {
+  "id": "supe-sandwich-proteines-poulet-bacon-sauce-skyr-mouta",
+  "enseigne": "supermarche",
+  "nom": "Sandwich Protéines Poulet bacon sauce skyr moutarde — Daunat",
+  "categorie": "sandwich",
+  "poids_g": 165.0,
+  "kcal": 321.8,
+  "prot": 19.8,
+  "gluc": 39.6,
+  "lip": 8.4,
+  "niveau": "etiquette",
+  "marque": "Daunat",
+  "code": "3367651010459"
  },
  {
   "id": "supe-high-protein-wraps-lidl",
@@ -83670,6 +84398,40 @@ export const PRODUITS = [
   "code": "4056489983507"
  },
  {
+  "id": "supe-poulet-au-citron-vert-mini-epis-de-mais-et-riz-c",
+  "enseigne": "supermarche",
+  "nom": "Poulet au citron vert, mini epis de mais et riz complet — Marks And Spencer",
+  "categorie": "salade",
+  "poids_g": 260.0,
+  "kcal": 322.4,
+  "prot": 19.8,
+  "gluc": 34.8,
+  "lip": 10.9,
+  "niveau": "etiquette",
+  "marque": "Marks And Spencer",
+  "code": "00189286"
+ },
+ {
+  "id": "supe-salade-cesarpoulet-roti-oeuf-dur-copeaux-de-parm",
+  "enseigne": "supermarche",
+  "nom": "Salade CésarPoulet rôti, Oeuf dur, Copeaux de parmesan et croûtons. Sauce — Auchan, Pallse Snack",
+  "categorie": "salade",
+  "poids_g": 250.0,
+  "kcal": 450.0,
+  "prot": 27.5,
+  "gluc": 15.0,
+  "lip": 30.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "Auchan, Pallse Snack",
+  "code": "3596710398485"
+ },
+ {
   "id": "supe-saladiere-nicoise-saupiquet",
   "enseigne": "supermarche",
   "nom": "Saladière Niçoise — Saupiquet",
@@ -83687,25 +84449,63 @@ export const PRODUITS = [
   "code": "3165950217254"
  },
  {
-  "id": "supe-poulet-caesar-pain-de-mie-au-ble-malte-monop-dai",
+  "id": "supe-salade-garden-oceane-thon-sauce-vinaigrette-a-l-",
   "enseigne": "supermarche",
-  "nom": "Poulet Caesar - Pain de mie au blé malté — Monop'Daily, Monoprix",
-  "categorie": "sandwich",
-  "poids_g": 170.0,
-  "kcal": 336.6,
-  "prot": 20.4,
-  "gluc": 34.0,
-  "lip": 12.4,
+  "nom": "Salade garden Océane Thon sauce vinaigrette à l'échalote — Sodebo",
+  "categorie": "salade",
+  "poids_g": 240.0,
+  "kcal": 321.6,
+  "prot": 19.4,
+  "gluc": 18.7,
+  "lip": 17.8,
   "allergenes": [
    "gluten",
    "lait",
    "moutarde",
    "oeuf",
-   "poisson"
+   "poisson",
+   "sulfites"
   ],
   "niveau": "etiquette",
-  "marque": "Monop'Daily, Monoprix",
-  "code": "3350033093157"
+  "marque": "Sodebo",
+  "code": "3242271001820"
+ },
+ {
+  "id": "supe-sodebo-wrap-poulet-caesar",
+  "enseigne": "supermarche",
+  "nom": "Sodebo wrap poulet caesar",
+  "categorie": "sandwich",
+  "poids_g": 190.0,
+  "kcal": 367.0,
+  "prot": 22.0,
+  "gluc": 38.2,
+  "lip": 13.1,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "Sodebo",
+  "code": "3242272990055"
+ },
+ {
+  "id": "supe-salade-de-riz-et-thon-marque-repere-peche-ocean",
+  "enseigne": "supermarche",
+  "nom": "Salade de riz et thon — Marque-Repere, Pêche Océan",
+  "categorie": "salade",
+  "poids_g": 250.0,
+  "kcal": 347.8,
+  "prot": 20.8,
+  "gluc": 16.2,
+  "lip": 21.2,
+  "allergenes": [
+   "poisson"
+  ],
+  "niveau": "fabricant",
+  "marque": "Marque-Repere, Pêche Océan",
+  "code": "3564700713600"
  },
  {
   "id": "supe-delices-d-orient-la-belle-iloise",
@@ -83726,25 +84526,38 @@ export const PRODUITS = [
   "code": "3660088162600"
  },
  {
-  "id": "supe-chicken-bagel-le-gaulois",
+  "id": "supe-hoisin-no-duck-plant-pioneers",
   "enseigne": "supermarche",
-  "nom": "Chicken Bagel — Le Gaulois",
+  "nom": "Hoisin No Duck — Plant Pioneers",
   "categorie": "sandwich",
-  "poids_g": 160.0,
-  "kcal": 392.5,
-  "prot": 23.4,
-  "gluc": 40.6,
-  "lip": 14.7,
+  "poids_g": 204.0,
+  "kcal": 479.4,
+  "prot": 28.6,
+  "gluc": 48.6,
+  "lip": 17.7,
+  "niveau": "etiquette",
+  "marque": "Plant Pioneers",
+  "code": "00453479"
+ },
+ {
+  "id": "supe-sandwich-polaire-poulet-tandoori-chef-select-to-",
+  "enseigne": "supermarche",
+  "nom": "Sandwich polaire poulet tandoori — Chef Select to Go",
+  "categorie": "sandwich",
+  "poids_g": 135.0,
+  "kcal": 276.8,
+  "prot": 16.5,
+  "gluc": 40.4,
+  "lip": 9.6,
   "allergenes": [
    "gluten",
    "lait",
    "moutarde",
-   "oeuf",
-   "sesame"
+   "oeuf"
   ],
   "niveau": "etiquette",
-  "marque": "Le Gaulois",
-  "code": "3283040625793"
+  "marque": "Chef Select to Go",
+  "code": "20638634"
  },
  {
   "id": "supe-wrap-proteine-fit-protein",
@@ -83764,27 +84577,62 @@ export const PRODUITS = [
   "code": "3175681305861"
  },
  {
-  "id": "supe-panciotti-jambon-cuit-et-fromage-corte-del-gusto",
+  "id": "supe-high-protein-carrefour",
   "enseigne": "supermarche",
-  "nom": "Panciotti jambon cuit et fromage — Corte del Gusto",
-  "categorie": "sandwich",
-  "poids_g": 130.0,
-  "kcal": 330.2,
-  "prot": 19.5,
-  "gluc": 40.3,
-  "lip": 11.3,
+  "nom": "High protein — Carrefour",
+  "categorie": "salade",
+  "poids_g": 250.0,
+  "kcal": 422.5,
+  "prot": 25.0,
+  "gluc": 30.0,
+  "lip": 20.8,
+  "niveau": "fabricant",
+  "marque": "Carrefour",
+  "code": "3560071540531"
+ },
+ {
+  "id": "supe-quiche-lorraine-sans-pate-toupargel",
+  "enseigne": "supermarche",
+  "nom": "Quiche Lorraine sans pâte — Toupargel",
+  "categorie": "plat",
+  "poids_g": 200.0,
+  "kcal": 444.0,
+  "prot": 26.0,
+  "gluc": 24.0,
+  "lip": 26.0,
   "allergenes": [
+   "celeri",
    "gluten",
-   "lait"
+   "lait",
+   "oeuf"
   ],
   "niveau": "etiquette",
-  "marque": "Corte del Gusto",
-  "code": "3700656402322"
+  "marque": "Toupargel",
+  "code": "3350808485002"
+ },
+ {
+  "id": "supe-maxi-bacon-burger-lidl-select-go",
+  "enseigne": "supermarche",
+  "nom": "Maxi Bacon Burger — Lidl, Select & Go",
+  "categorie": "sandwich",
+  "poids_g": 195.0,
+  "kcal": 446.6,
+  "prot": 26.1,
+  "gluc": 46.2,
+  "lip": 16.8,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "sesame"
+  ],
+  "niveau": "etiquette",
+  "marque": "Lidl, Select & Go",
+  "code": "20593940"
  },
  {
   "id": "supe-salad-pasta-paysanne-poulet-roti-bon-app-carrefo",
   "enseigne": "supermarche",
-  "nom": "SALAD' PASTA Paysanne Poulet rôti — Bon App' Carrefour, Bon App",
+  "nom": "SALAD' PASTA Paysanne Poulet rôti — Bon App Carrefour, Bon App.",
   "categorie": "salade",
   "poids_g": 250.0,
   "kcal": 277.5,
@@ -83792,7 +84640,7 @@ export const PRODUITS = [
   "gluc": 27.5,
   "lip": 10.5,
   "niveau": "fabricant",
-  "marque": "Bon App' Carrefour, Bon App",
+  "marque": "Bon App Carrefour, Bon App.",
   "code": "3560070771035"
  },
  {
@@ -83814,6 +84662,78 @@ export const PRODUITS = [
   "code": "3596710066070"
  },
  {
+  "id": "supe-saumon-teriyaki-frichti-shaki-shaki",
+  "enseigne": "supermarche",
+  "nom": "Saumon teriyaki — Frichti, Shaki Shaki",
+  "categorie": "plat",
+  "poids_g": 125.0,
+  "kcal": 123.8,
+  "prot": 7.2,
+  "gluc": 15.5,
+  "lip": 3.3,
+  "niveau": "etiquette",
+  "marque": "Frichti, Shaki Shaki",
+  "code": "3770013958915"
+ },
+ {
+  "id": "supe-chicken-burger-le-gaulois",
+  "enseigne": "supermarche",
+  "nom": "Chicken Burger — Le Gaulois",
+  "categorie": "sandwich",
+  "poids_g": 150.0,
+  "kcal": 337.5,
+  "prot": 19.6,
+  "gluc": 31.3,
+  "lip": 14.1,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "sesame",
+   "sulfites"
+  ],
+  "niveau": "etiquette",
+  "marque": "Le Gaulois",
+  "code": "3283040492364"
+ },
+ {
+  "id": "supe-wrap-chicken-salsa-mcennedy",
+  "enseigne": "supermarche",
+  "nom": "Wrap Chicken Salsa — McEnnedy",
+  "categorie": "sandwich",
+  "poids_g": 190.0,
+  "kcal": 313.5,
+  "prot": 18.2,
+  "gluc": 40.1,
+  "lip": 8.2,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait"
+  ],
+  "niveau": "etiquette",
+  "marque": "McEnnedy",
+  "code": "20455002"
+ },
+ {
+  "id": "supe-salade-americaine-au-thon-cora",
+  "enseigne": "supermarche",
+  "nom": "Salade americaine au thon — Cora",
+  "categorie": "salade",
+  "poids_g": 250.0,
+  "kcal": 320.0,
+  "prot": 18.5,
+  "gluc": 19.5,
+  "lip": 17.2,
+  "allergenes": [
+   "moutarde",
+   "poisson"
+  ],
+  "niveau": "etiquette",
+  "marque": "Cora",
+  "code": "3257980832993"
+ },
+ {
   "id": "supe-wraps-proteines-ww-weight-watchers",
   "enseigne": "supermarche",
   "nom": "Wraps proteinés — Ww, Weight Watchers",
@@ -83829,6 +84749,223 @@ export const PRODUITS = [
   "niveau": "etiquette",
   "marque": "Ww, Weight Watchers",
   "code": "3175681287242"
+ },
+ {
+  "id": "supe-sandwich-thon-delhaize",
+  "enseigne": "supermarche",
+  "nom": "Sandwich thon — Delhaize",
+  "categorie": "sandwich",
+  "poids_g": 160.0,
+  "kcal": 305.6,
+  "prot": 17.6,
+  "gluc": 35.2,
+  "lip": 10.6,
+  "niveau": "etiquette",
+  "marque": "Delhaize",
+  "code": "5400119538251"
+ },
+ {
+  "id": "supe-gourmets-de-l-artois-panini-montagnard-leadle",
+  "enseigne": "supermarche",
+  "nom": "Gourmets De L'artois Panini Montagnard — Leadle",
+  "categorie": "sandwich",
+  "poids_g": 250.0,
+  "kcal": 477.5,
+  "prot": 27.5,
+  "gluc": 65.0,
+  "lip": 12.0,
+  "niveau": "etiquette",
+  "marque": "Leadle",
+  "code": "3498940007215"
+ },
+ {
+  "id": "supe-club-sandwich-avec-du-pain-toaste-a-l-ancienne-m",
+  "enseigne": "supermarche",
+  "nom": "Club Sandwich avec du Pain Toasté à l'Ancienne — Marks & Spencer",
+  "categorie": "sandwich",
+  "poids_g": 260.0,
+  "kcal": 542.9,
+  "prot": 31.2,
+  "gluc": 49.4,
+  "lip": 23.4,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
+  "niveau": "etiquette",
+  "marque": "Marks & Spencer",
+  "code": "00897389"
+ },
+ {
+  "id": "supe-nutty-super-wholefood-m-s-food",
+  "enseigne": "supermarche",
+  "nom": "Nutty Super Wholefood — M&S Food",
+  "categorie": "salade",
+  "poids_g": 285.0,
+  "kcal": 413.2,
+  "prot": 23.7,
+  "gluc": 33.3,
+  "lip": 25.1,
+  "niveau": "etiquette",
+  "marque": "M&S Food",
+  "code": "00961035"
+ },
+ {
+  "id": "supe-high-protein-salade-penne-completes-oeufs-duo-de",
+  "enseigne": "supermarche",
+  "nom": "HIGH PROTEIN Salade penne complètes, oeufs, duo de saumon, graines de courge — Carrefour",
+  "categorie": "salade",
+  "poids_g": 250.0,
+  "kcal": 410.0,
+  "prot": 23.5,
+  "gluc": 25.0,
+  "lip": 22.5,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "poisson"
+  ],
+  "niveau": "fabricant",
+  "marque": "Carrefour",
+  "code": "3560071540500"
+ },
+ {
+  "id": "supe-sandwich-club-poulet-roti-salade-belle-france",
+  "enseigne": "supermarche",
+  "nom": "Sandwich Club Poulet Rôti Salade — Belle France",
+  "categorie": "sandwich",
+  "poids_g": 145.0,
+  "kcal": 291.4,
+  "prot": 16.7,
+  "gluc": 32.6,
+  "lip": 9.4,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
+  "niveau": "etiquette",
+  "marque": "Belle France",
+  "code": "3258561471075"
+ },
+ {
+  "id": "supe-salade-prete-a-deguster-saveurs-de-toscane-poivr",
+  "enseigne": "supermarche",
+  "nom": "Salade prête à déguster - Saveurs de Toscane, poivrons et riz noir au thon germon — La belle-iloise",
+  "categorie": "salade",
+  "poids_g": 165.0,
+  "kcal": 231.0,
+  "prot": 13.2,
+  "gluc": 26.4,
+  "lip": 9.2,
+  "allergenes": [
+   "gluten",
+   "poisson",
+   "sulfites"
+  ],
+  "niveau": "fabricant",
+  "marque": "La belle-iloise",
+  "code": "3660088162563"
+ },
+ {
+  "id": "supe-mini-cheeseburgers-x10-155g",
+  "enseigne": "supermarche",
+  "nom": "Mini cheeseburgers, x10 155g",
+  "categorie": "sandwich",
+  "poids_g": 155.0,
+  "kcal": 406.1,
+  "prot": 23.2,
+  "gluc": 38.8,
+  "lip": 17.1,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "oeuf",
+   "sesame"
+  ],
+  "niveau": "fabricant",
+  "marque": "U",
+  "code": "3256224755661"
+ },
+ {
+  "id": "supe-panini-poulet-curry-delice-cook",
+  "enseigne": "supermarche",
+  "nom": "Panini poulet curry — Delice Cook",
+  "categorie": "sandwich",
+  "poids_g": 210.0,
+  "kcal": 516.6,
+  "prot": 29.4,
+  "gluc": 60.9,
+  "lip": 16.4,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "soja"
+  ],
+  "niveau": "etiquette",
+  "marque": "Delice Cook",
+  "code": "3760269810730"
+ },
+ {
+  "id": "supe-salade-trois-haricots-mark-spencer",
+  "enseigne": "supermarche",
+  "nom": "Salade Trois Haricots — Mark&Spencer",
+  "categorie": "salade",
+  "poids_g": 250.0,
+  "kcal": 285.0,
+  "prot": 16.2,
+  "gluc": 37.0,
+  "lip": 4.5,
+  "niveau": "etiquette",
+  "marque": "Mark&Spencer",
+  "code": "00899468"
+ },
+ {
+  "id": "supe-big-cheese-burger-double-steak-hache-100-pur-boe",
+  "enseigne": "supermarche",
+  "nom": "Big cheese burger double steak haché 100% pur boeuf",
+  "categorie": "sandwich",
+  "poids_g": 220.0,
+  "kcal": 580.8,
+  "prot": 33.0,
+  "gluc": 41.8,
+  "lip": 30.8,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "sesame"
+  ],
+  "niveau": "fabricant",
+  "marque": "U",
+  "code": "3256226092610"
+ },
+ {
+  "id": "supe-club-poulet-kebab-dia",
+  "enseigne": "supermarche",
+  "nom": "Club poulet kebab — Dia",
+  "categorie": "sandwich",
+  "poids_g": 120.0,
+  "kcal": 274.8,
+  "prot": 15.6,
+  "gluc": 33.1,
+  "lip": 8.3,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
+  "niveau": "etiquette",
+  "marque": "Dia",
+  "code": "8480017835680"
  },
  {
   "id": "supe-sandwich-maxi-thon-uf-salade-x2-lidl-select-go",
@@ -83851,38 +84988,24 @@ export const PRODUITS = [
   "code": "20296711"
  },
  {
-  "id": "supe-sandwich-toast-emmental-jambon-chef-select-conde",
+  "id": "supe-le-charolais-burger-tradition-jean-roze",
   "enseigne": "supermarche",
-  "nom": "Sandwich Toast Emmental & Jambon — Chef-Select, Condeli-Gmbh",
+  "nom": "Le Charolais Burger Tradition — Jean Rozé",
   "categorie": "sandwich",
-  "poids_g": 200.0,
-  "kcal": 452.0,
-  "prot": 25.6,
-  "gluc": 52.0,
-  "lip": 14.6,
-  "niveau": "etiquette",
-  "marque": "Chef-Select, Condeli-Gmbh",
-  "code": "4056489008491"
- },
- {
-  "id": "supe-mini-bacon-burger-x6-paso-traiteur",
-  "enseigne": "supermarche",
-  "nom": "Mini Bacon Burger x6 — Paso traiteur",
-  "categorie": "sandwich",
-  "poids_g": 210.0,
-  "kcal": 560.7,
-  "prot": 31.5,
-  "gluc": 39.9,
-  "lip": 31.5,
+  "poids_g": 220.0,
+  "kcal": 600.6,
+  "prot": 33.9,
+  "gluc": 46.0,
+  "lip": 30.4,
   "allergenes": [
    "gluten",
    "lait",
-   "oeuf",
-   "sesame"
+   "moutarde",
+   "oeuf"
   ],
-  "niveau": "etiquette",
-  "marque": "Paso traiteur",
-  "code": "3760298510595"
+  "niveau": "fabricant",
+  "marque": "Jean Rozé",
+  "code": "3250392226688"
  },
  {
   "id": "supe-lentilles-et-tofu-fume-sauce-vinaigrette-monopri",
@@ -83897,6 +85020,106 @@ export const PRODUITS = [
   "niveau": "fabricant",
   "marque": "Monoprix Bio !, Monoprix",
   "code": "3350030157876"
+ },
+ {
+  "id": "supe-la-quiche-lorraine-genereuse-pur-beurre-daunat",
+  "enseigne": "supermarche",
+  "nom": "La quiche Lorraine généreuse pur beurre — Daunat",
+  "categorie": "plat",
+  "poids_g": 190.0,
+  "kcal": 383.8,
+  "prot": 21.5,
+  "gluc": 24.3,
+  "lip": 21.3,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "niveau": "etiquette",
+  "marque": "Daunat",
+  "code": "3367651004458"
+ },
+ {
+  "id": "supe-sandwiches-au-poulet-roti-entr-acte",
+  "enseigne": "supermarche",
+  "nom": "Sandwiches au poulet rôti — Entr'acte",
+  "categorie": "sandwich",
+  "poids_g": 125.0,
+  "kcal": 290.0,
+  "prot": 16.2,
+  "gluc": 31.2,
+  "lip": 9.1,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
+  "niveau": "etiquette",
+  "marque": "Entr'acte",
+  "code": "3283040196767"
+ },
+ {
+  "id": "supe-cheese-burger-le-marche-carrefour",
+  "enseigne": "supermarche",
+  "nom": "Cheese burger le marché — Carrefour",
+  "categorie": "sandwich",
+  "poids_g": 150.0,
+  "kcal": 376.5,
+  "prot": 21.0,
+  "gluc": 33.0,
+  "lip": 18.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "sesame"
+  ],
+  "niveau": "etiquette",
+  "marque": "Carrefour",
+  "code": "3245415887533"
+ },
+ {
+  "id": "supe-cheeseburger-casino",
+  "enseigne": "supermarche",
+  "nom": "Cheeseburger — Casino",
+  "categorie": "sandwich",
+  "poids_g": 145.0,
+  "kcal": 365.4,
+  "prot": 20.3,
+  "gluc": 31.9,
+  "lip": 17.4,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "sesame",
+   "sulfites"
+  ],
+  "niveau": "fabricant",
+  "marque": "Casino",
+  "code": "3222475958410"
+ },
+ {
+  "id": "supe-panini-jambon-tomates-mozzarella-maison-sapresti",
+  "enseigne": "supermarche",
+  "nom": "Panini Jambon Tomates / Mozzarella — Maison Sapresti",
+  "categorie": "sandwich",
+  "poids_g": 160.0,
+  "kcal": 374.4,
+  "prot": 20.8,
+  "gluc": 41.6,
+  "lip": 12.8,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "sulfites"
+  ],
+  "niveau": "etiquette",
+  "marque": "Maison Sapresti",
+  "code": "3287390072801"
  },
  {
   "id": "supe-salade-radiatori-aux-3-fromages",
@@ -83917,6 +85140,25 @@ export const PRODUITS = [
   "niveau": "fabricant",
   "marque": "U",
   "code": "3256226386801"
+ },
+ {
+  "id": "supe-high-protein-poulet-mozzarella-carrefour",
+  "enseigne": "supermarche",
+  "nom": "High protein poulet mozzarella — Carrefour",
+  "categorie": "sandwich",
+  "poids_g": 150.0,
+  "kcal": 352.5,
+  "prot": 19.5,
+  "gluc": 31.5,
+  "lip": 15.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "Carrefour",
+  "code": "3560071585631"
  },
  {
   "id": "supe-club-turkey-bacon-crous-languedoc-roussillon",
@@ -83940,18 +85182,205 @@ export const PRODUITS = [
   "code": "00012317"
  },
  {
-  "id": "supe-tesco-egg-bacon-malted-brown-bread-sandwich",
+  "id": "supe-burger-vegetal-tomate-barbecue-sojasun",
   "enseigne": "supermarche",
-  "nom": "Tesco Egg Bacon Malted Brown Bread Sandwich",
+  "nom": "Burger vegetal tomate barbecue — Sojasun",
   "categorie": "sandwich",
-  "poids_g": 198.0,
-  "kcal": 427.7,
-  "prot": 23.6,
-  "gluc": 42.2,
-  "lip": 17.8,
+  "poids_g": 180.0,
+  "kcal": 374.4,
+  "prot": 20.7,
+  "gluc": 36.0,
+  "lip": 14.0,
   "niveau": "etiquette",
-  "marque": "Tesco",
-  "code": "50436040"
+  "marque": "Sojasun",
+  "code": "3273220086537"
+ },
+ {
+  "id": "supe-salade-au-thon-americaine-netto",
+  "enseigne": "supermarche",
+  "nom": "Salade au thon américaine — Netto",
+  "categorie": "salade",
+  "poids_g": 250.0,
+  "kcal": 307.5,
+  "prot": 17.0,
+  "gluc": 14.5,
+  "lip": 20.8,
+  "allergenes": [
+   "poisson"
+  ],
+  "niveau": "fabricant",
+  "marque": "Netto",
+  "code": "3250392331801"
+ },
+ {
+  "id": "supe-double-cheese-monique-ranou",
+  "enseigne": "supermarche",
+  "nom": "Double Cheese — Monique ranou",
+  "categorie": "sandwich",
+  "poids_g": 225.0,
+  "kcal": 612.0,
+  "prot": 33.8,
+  "gluc": 42.8,
+  "lip": 33.8,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "sesame"
+  ],
+  "niveau": "fabricant",
+  "marque": "Monique ranou",
+  "code": "3250391473175"
+ },
+ {
+  "id": "supe-le-big-burger-charal",
+  "enseigne": "supermarche",
+  "nom": "Le Big Burger — Charal",
+  "categorie": "sandwich",
+  "poids_g": 220.0,
+  "kcal": 558.8,
+  "prot": 30.8,
+  "gluc": 39.6,
+  "lip": 30.8,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "sesame",
+   "sulfites"
+  ],
+  "niveau": "etiquette",
+  "marque": "Charal",
+  "code": "3181238939748"
+ },
+ {
+  "id": "supe-pulled-beef-carrefour",
+  "enseigne": "supermarche",
+  "nom": "-pulled beef — Carrefour",
+  "categorie": "sandwich",
+  "poids_g": 195.0,
+  "kcal": 495.3,
+  "prot": 27.3,
+  "gluc": 48.8,
+  "lip": 19.5,
+  "niveau": "fabricant",
+  "marque": "Carrefour",
+  "code": "3245415704229"
+ },
+ {
+  "id": "supe-sandwich-trio-poulet-roti-pain-de-mie-complet-ca",
+  "enseigne": "supermarche",
+  "nom": "Sandwich Trio poulet rôti pain de mie complet — Casino",
+  "categorie": "sandwich",
+  "poids_g": 195.0,
+  "kcal": 460.2,
+  "prot": 25.3,
+  "gluc": 54.6,
+  "lip": 14.4,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "Casino",
+  "code": "3222475978463"
+ },
+ {
+  "id": "supe-cheeseburger-netto-145g",
+  "enseigne": "supermarche",
+  "nom": "Cheeseburger - NETTO - 145g",
+  "categorie": "sandwich",
+  "poids_g": 145.0,
+  "kcal": 370.0,
+  "prot": 20.3,
+  "gluc": 31.9,
+  "lip": 17.4,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "sesame"
+  ],
+  "niveau": "fabricant",
+  "marque": "Netto",
+  "code": "3250391414628"
+ },
+ {
+  "id": "supe-very-best-burger-charal",
+  "enseigne": "supermarche",
+  "nom": "Very Best Burger — Charal",
+  "categorie": "sandwich",
+  "poids_g": 220.0,
+  "kcal": 563.2,
+  "prot": 30.8,
+  "gluc": 48.4,
+  "lip": 26.4,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde"
+  ],
+  "niveau": "etiquette",
+  "marque": "Charal",
+  "code": "3181232138758"
+ },
+ {
+  "id": "supe-panini-boeuf-saveur-3-fromages-charal",
+  "enseigne": "supermarche",
+  "nom": "Panini Boeuf saveur 3 Fromages — Charal",
+  "categorie": "sandwich",
+  "poids_g": 175.0,
+  "kcal": 448.0,
+  "prot": 24.5,
+  "gluc": 40.2,
+  "lip": 21.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ],
+  "niveau": "etiquette",
+  "marque": "Charal",
+  "code": "3181238926571"
+ },
+ {
+  "id": "supe-le-club-oeuf-jambon-bacon-dailymonop-monoprix",
+  "enseigne": "supermarche",
+  "nom": "Le Club Oeuf Jambon Bacon — Dailymonop, Monoprix",
+  "categorie": "sandwich",
+  "poids_g": 255.0,
+  "kcal": 512.5,
+  "prot": 28.0,
+  "gluc": 48.4,
+  "lip": 21.9,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
+  "niveau": "etiquette",
+  "marque": "Dailymonop, Monoprix",
+  "code": "3350033038868"
+ },
+ {
+  "id": "supe-salad-bowl-new-delhi-riz-lentilles-corail-poulet",
+  "enseigne": "supermarche",
+  "nom": "SALAD' BOWL NEW DELHI* Riz, lentilles corail, poulet — Carrefour",
+  "categorie": "salade",
+  "poids_g": 250.0,
+  "kcal": 302.5,
+  "prot": 16.5,
+  "gluc": 42.5,
+  "lip": 6.8,
+  "allergenes": [
+   "moutarde"
+  ],
+  "niveau": "fabricant",
+  "marque": "Carrefour",
+  "code": "3560071448189"
  },
  {
   "id": "supe-salade-de-lentilles-epeautre-tofu-fume-soy",
@@ -83973,39 +85402,214 @@ export const PRODUITS = [
   "code": "3259011178919"
  },
  {
-  "id": "supe-mini-cheeseburgers-mix-buffet",
+  "id": "supe-salad-bowl-a-l-italienne-carrefour-france",
   "enseigne": "supermarche",
-  "nom": "Mini Cheeseburgers — Mix Buffet",
+  "nom": "Salad'bowl à l'Italienne — Carrefour France",
+  "categorie": "salade",
+  "poids_g": 250.0,
+  "kcal": 355.0,
+  "prot": 19.2,
+  "gluc": 18.0,
+  "lip": 21.8,
+  "allergenes": [
+   "gluten",
+   "oeuf",
+   "poisson"
+  ],
+  "niveau": "fabricant",
+  "marque": "Carrefour France",
+  "code": "3560070897216"
+ },
+ {
+  "id": "supe-salade-de-thon-italienne-auchan",
+  "enseigne": "supermarche",
+  "nom": "Salade de thon italienne — Auchan",
+  "categorie": "salade",
+  "poids_g": 250.0,
+  "kcal": 355.0,
+  "prot": 19.2,
+  "gluc": 18.0,
+  "lip": 21.8,
+  "allergenes": [
+   "gluten",
+   "oeuf",
+   "poisson",
+   "sulfites"
+  ],
+  "niveau": "fabricant",
+  "marque": "Auchan",
+  "code": "3596710444670"
+ },
+ {
+  "id": "supe-escales-gourmandes-poulet-roti-gruyere-de-france",
+  "enseigne": "supermarche",
+  "nom": "ESCALES GOURMANDES Poulet rôti gruyère de France — Daunat",
   "categorie": "sandwich",
-  "poids_g": 240.0,
-  "kcal": 669.6,
-  "prot": 36.0,
-  "gluc": 48.0,
-  "lip": 36.0,
+  "poids_g": 190.0,
+  "kcal": 423.7,
+  "prot": 22.8,
+  "gluc": 41.8,
+  "lip": 17.5,
   "allergenes": [
    "gluten",
    "lait",
-   "oeuf",
-   "sesame",
-   "soja"
+   "moutarde",
+   "oeuf"
   ],
   "niveau": "etiquette",
-  "marque": "Mix Buffet",
-  "code": "3700009273593"
+  "marque": "Daunat",
+  "code": "3367651004229"
  },
  {
-  "id": "supe-4-chicken-burgers-birds-eye",
+  "id": "supe-salade-poulet-tomate-basilic-marks-spencers-mark",
   "enseigne": "supermarche",
-  "nom": "4 Chicken Burgers — Birds Eye",
-  "categorie": "sandwich",
-  "poids_g": 200.0,
-  "kcal": 516.0,
-  "prot": 27.6,
-  "gluc": 44.0,
-  "lip": 24.8,
+  "nom": "Salade Poulet Tomate Basilic — Marks-Spencers, Marks & Spencer",
+  "categorie": "salade",
+  "poids_g": 380.0,
+  "kcal": 558.6,
+  "prot": 30.0,
+  "gluc": 58.1,
+  "lip": 21.7,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
   "niveau": "etiquette",
-  "marque": "Birds Eye",
-  "code": "5000116101641"
+  "marque": "Marks-Spencers, Marks & Spencer",
+  "code": "00900577"
+ },
+ {
+  "id": "supe-onigiri-tuna-migros",
+  "enseigne": "supermarche",
+  "nom": "Onigiri Tuna — Migros",
+  "categorie": "plat",
+  "poids_g": 110.0,
+  "kcal": 163.9,
+  "prot": 8.8,
+  "gluc": 24.8,
+  "lip": 3.1,
+  "allergenes": [
+   "poisson",
+   "sesame"
+  ],
+  "niveau": "etiquette",
+  "marque": "Migros",
+  "code": "7613269513575"
+ },
+ {
+  "id": "supe-bol-snacking-250g-poulet-crudites-monique-ranou",
+  "enseigne": "supermarche",
+  "nom": "Bol snacking 250g poulet crudites — Monique ranou",
+  "categorie": "salade",
+  "poids_g": 250.0,
+  "kcal": 261.0,
+  "prot": 14.0,
+  "gluc": 11.0,
+  "lip": 17.5,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "Monique ranou",
+  "code": "3250391144112"
+ },
+ {
+  "id": "supe-salade-a-la-catalane-petit-navire",
+  "enseigne": "supermarche",
+  "nom": "Salade a la catalane — Petit Navire",
+  "categorie": "salade",
+  "poids_g": 220.0,
+  "kcal": 317.0,
+  "prot": 17.0,
+  "gluc": 22.0,
+  "lip": 17.0,
+  "allergenes": [
+   "gluten",
+   "oeuf",
+   "poisson"
+  ],
+  "niveau": "etiquette",
+  "marque": "Petit Navire",
+  "code": "3019080021512"
+ },
+ {
+  "id": "supe-salade-lentille-ufs-poche-chou-frise-oignon-roug",
+  "enseigne": "supermarche",
+  "nom": "Salade lentille œufs poché chou frise oignon rouge — Monoprix",
+  "categorie": "salade",
+  "poids_g": 300.0,
+  "kcal": 510.0,
+  "prot": 27.3,
+  "gluc": 42.0,
+  "lip": 23.1,
+  "niveau": "etiquette",
+  "marque": "Monoprix",
+  "code": "3350034047166"
+ },
+ {
+  "id": "supe-bacon-burger-mr-195g-monique-ranou",
+  "enseigne": "supermarche",
+  "nom": "Bacon Burger - MR - 195g — Monique ranou",
+  "categorie": "sandwich",
+  "poids_g": 195.0,
+  "kcal": 473.7,
+  "prot": 25.3,
+  "gluc": 48.8,
+  "lip": 18.9,
+  "niveau": "fabricant",
+  "marque": "Monique ranou",
+  "code": "3250391473298"
+ },
+ {
+  "id": "supe-salad-pasta-caesar-poulet-roti-bon-app-carrefour",
+  "enseigne": "supermarche",
+  "nom": "SALAD' PASTA Caesar Poulet rôti — Bon App', Carrefour",
+  "categorie": "salade",
+  "poids_g": 250.0,
+  "kcal": 352.5,
+  "prot": 18.8,
+  "gluc": 24.8,
+  "lip": 19.0,
+  "niveau": "fabricant",
+  "marque": "Bon App', Carrefour",
+  "code": "3560070785087"
+ },
+ {
+  "id": "supe-salade-pates-poulet-et-parmesan",
+  "enseigne": "supermarche",
+  "nom": "Salade pâtes poulet et parmesan",
+  "categorie": "salade",
+  "poids_g": 250.0,
+  "kcal": 352.5,
+  "prot": 18.8,
+  "gluc": 24.8,
+  "lip": 19.0,
+  "niveau": "fabricant",
+  "marque": "U",
+  "code": "3256227549601"
+ },
+ {
+  "id": "supe-wrap-truffle-chicken-foodmaker",
+  "enseigne": "supermarche",
+  "nom": "Wrap truffle chicken — Foodmaker",
+  "categorie": "sandwich",
+  "poids_g": 210.0,
+  "kcal": 472.5,
+  "prot": 25.2,
+  "gluc": 42.6,
+  "lip": 20.8,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "niveau": "etiquette",
+  "marque": "Foodmaker",
+  "code": "5407009903823"
  },
  {
   "id": "supe-salade-legumes-et-thon-saupiquet",
@@ -84025,6 +85629,64 @@ export const PRODUITS = [
   "code": "3165950222272"
  },
  {
+  "id": "supe-original-burger-bacon-charal",
+  "enseigne": "supermarche",
+  "nom": "Original burger BACON — Charal",
+  "categorie": "sandwich",
+  "poids_g": 155.0,
+  "kcal": 381.3,
+  "prot": 20.2,
+  "gluc": 32.6,
+  "lip": 18.6,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "sesame",
+   "sulfites"
+  ],
+  "niveau": "etiquette",
+  "marque": "Charal",
+  "code": "3181232138307"
+ },
+ {
+  "id": "supe-sandwich-au-pain-complet-jambon-et-emmental-145g",
+  "enseigne": "supermarche",
+  "nom": "Sandwich au pain complet, jambon et emmental 145g",
+  "categorie": "sandwich",
+  "poids_g": 145.0,
+  "kcal": 355.2,
+  "prot": 18.8,
+  "gluc": 34.8,
+  "lip": 14.5,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "U",
+  "code": "3256226087265"
+ },
+ {
+  "id": "supe-mini-croque-monsieur-picard",
+  "enseigne": "supermarche",
+  "nom": "Mini Croque-Monsieur — Picard",
+  "categorie": "sandwich",
+  "poids_g": 240.0,
+  "kcal": 417.6,
+  "prot": 22.1,
+  "gluc": 40.8,
+  "lip": 18.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ],
+  "niveau": "etiquette",
+  "marque": "Picard",
+  "code": "3270160473441"
+ },
+ {
   "id": "supe-salade-preparee-thon-oeuf-crudites-daunat",
   "enseigne": "supermarche",
   "nom": "Salade Préparée THON OEUF CRUDITES — Daunat",
@@ -84039,23 +85701,62 @@ export const PRODUITS = [
   "code": "3367651004892"
  },
  {
-  "id": "supe-20-mini-croque-poulet-tomate-moutarde-a-l-ancien",
+  "id": "supe-sandwich-poulet-roti-mayonnaise-allegee-marque-r",
   "enseigne": "supermarche",
-  "nom": "20 mini-croque poulet, tomate, moutarde à l'ancienne — Picard",
+  "nom": "Sandwich poulet rôti mayonnaise allégée — Marque-Repere, Côté Snack",
   "categorie": "sandwich",
-  "poids_g": 190.0,
-  "kcal": 399.0,
-  "prot": 20.9,
-  "gluc": 28.5,
-  "lip": 20.9,
+  "poids_g": 145.0,
+  "kcal": 301.6,
+  "prot": 15.9,
+  "gluc": 33.4,
+  "lip": 10.6,
   "allergenes": [
    "gluten",
    "lait",
-   "moutarde"
+   "moutarde",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "Marque-Repere, Côté Snack",
+  "code": "3564700329290"
+ },
+ {
+  "id": "supe-crudites-thon-mayonnaise-allegee-maxi-chef-selec",
+  "enseigne": "supermarche",
+  "nom": "Crudités Thon Mayonnaise allégée Maxi — Chef Select to Go",
+  "categorie": "sandwich",
+  "poids_g": 230.0,
+  "kcal": 437.0,
+  "prot": 23.0,
+  "gluc": 50.6,
+  "lip": 14.3,
+  "allergenes": [
+   "gluten",
+   "moutarde",
+   "oeuf",
+   "poisson"
   ],
   "niveau": "etiquette",
-  "marque": "Picard",
-  "code": "3270160891054"
+  "marque": "Chef Select to Go",
+  "code": "20594008"
+ },
+ {
+  "id": "supe-panini-du-ch-ti-min-au-gill-gourmets-de-l-artois",
+  "enseigne": "supermarche",
+  "nom": "Panini du Ch'ti - Min au Gill — Gourmets de l'Artois, Sans marque",
+  "categorie": "sandwich",
+  "poids_g": 250.0,
+  "kcal": 475.0,
+  "prot": 25.0,
+  "gluc": 65.0,
+  "lip": 11.8,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ],
+  "niveau": "etiquette",
+  "marque": "Gourmets de l'Artois, Sans marque",
+  "code": "3498940007208"
  },
  {
   "id": "supe-salad-parisienne-jambon-emmental-bon-app-carrefo",
@@ -84072,30 +85773,102 @@ export const PRODUITS = [
   "code": "3560070561186"
  },
  {
-  "id": "supe-butternut-burger-extra-a-l-emmental-et-fourre-au",
+  "id": "supe-salade-caesar-penne-eminces-de-poulet-roti-mix-b",
   "enseigne": "supermarche",
-  "nom": "Butternut Burger Extra à l'emmental et fourré au persil — Delhaize, Delhaize Bio",
-  "categorie": "sandwich",
-  "poids_g": 220.0,
-  "kcal": 464.2,
-  "prot": 24.2,
-  "gluc": 30.8,
-  "lip": 26.4,
+  "nom": "Salade Caesar : Penne & Émincés de Poulet rôti — Mix Buffet",
+  "categorie": "salade",
+  "poids_g": 280.0,
+  "kcal": 434.0,
+  "prot": 22.7,
+  "gluc": 36.4,
+  "lip": 21.0,
   "allergenes": [
-   "fruits-a-coque",
+   "gluten",
    "lait",
    "moutarde",
+   "oeuf"
+  ],
+  "niveau": "etiquette",
+  "marque": "Mix Buffet",
+  "code": "3700009256220"
+ },
+ {
+  "id": "supe-cheeseburger-reghalal",
+  "enseigne": "supermarche",
+  "nom": "Cheeseburger — Réghalal",
+  "categorie": "sandwich",
+  "poids_g": 145.0,
+  "kcal": 340.8,
+  "prot": 17.8,
+  "gluc": 38.3,
+  "lip": 12.5,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "sesame",
+   "soja"
+  ],
+  "niveau": "etiquette",
+  "marque": "Réghalal",
+  "code": "3283040411877"
+ },
+ {
+  "id": "supe-salade-proteinee-monoprix",
+  "enseigne": "supermarche",
+  "nom": "Salade protéinée — Monoprix",
+  "categorie": "salade",
+  "poids_g": 330.0,
+  "kcal": 524.7,
+  "prot": 27.4,
+  "gluc": 49.5,
+  "lip": 21.1,
+  "allergenes": [
+   "gluten",
    "oeuf",
    "soja"
   ],
   "niveau": "etiquette",
-  "marque": "Delhaize, Delhaize Bio",
-  "code": "5400112269503"
+  "marque": "Monoprix",
+  "code": "3350034053327"
  },
  {
-  "id": "supe-jambon-emmental-sur-pain-de-mie-complet-monoprix",
+  "id": "supe-burger-b-uf-charolais-bistrot-vite",
   "enseigne": "supermarche",
-  "nom": "Jambon emmental sur pain de mie complet — Monoprix",
+  "nom": "burger bœuf Charolais — Bistrot Vite",
+  "categorie": "sandwich",
+  "poids_g": 180.0,
+  "kcal": 518.4,
+  "prot": 27.0,
+  "gluc": 43.2,
+  "lip": 25.2,
+  "niveau": "etiquette",
+  "marque": "Bistrot Vite",
+  "code": "2006050026074"
+ },
+ {
+  "id": "supe-maxi-club-jambon-cheddar-monoprix",
+  "enseigne": "supermarche",
+  "nom": "Maxi Club jambon cheddar — Monoprix",
+  "categorie": "sandwich",
+  "poids_g": 220.0,
+  "kcal": 550.0,
+  "prot": 28.6,
+  "gluc": 50.6,
+  "lip": 24.2,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "soja"
+  ],
+  "niveau": "etiquette",
+  "marque": "Monoprix",
+  "code": "3350034053457"
+ },
+ {
+  "id": "supe-sandwich-jambon-emmental-franprix",
+  "enseigne": "supermarche",
+  "nom": "Sandwich jambon emmental — Franprix",
   "categorie": "sandwich",
   "poids_g": 145.0,
   "kcal": 334.9,
@@ -84108,23 +85881,40 @@ export const PRODUITS = [
    "moutarde",
    "oeuf"
   ],
-  "niveau": "fabricant",
-  "marque": "Monoprix",
-  "code": "3350030177447"
+  "niveau": "etiquette",
+  "marque": "Franprix",
+  "code": "3263858057429"
  },
  {
-  "id": "supe-jambon-emmental-maxx-daunat",
+  "id": "supe-griega-edulis",
   "enseigne": "supermarche",
-  "nom": "Jambon emmental maxx — Daunat",
-  "categorie": "sandwich",
-  "poids_g": 270.0,
-  "kcal": 623.7,
-  "prot": 32.4,
-  "gluc": 64.8,
-  "lip": 25.1,
+  "nom": "Griega — Edulis",
+  "categorie": "salade",
+  "poids_g": 280.0,
+  "kcal": 210.0,
+  "prot": 10.9,
+  "gluc": 4.2,
+  "lip": 15.4,
   "niveau": "etiquette",
-  "marque": "Daunat",
-  "code": "3367651008241"
+  "marque": "Edulis",
+  "code": "20706654"
+ },
+ {
+  "id": "supe-salade-de-riz-carrefour",
+  "enseigne": "supermarche",
+  "nom": "Salade de riz — Carrefour",
+  "categorie": "salade",
+  "poids_g": 250.0,
+  "kcal": 395.0,
+  "prot": 20.5,
+  "gluc": 32.5,
+  "lip": 19.8,
+  "allergenes": [
+   "poisson"
+  ],
+  "niveau": "fabricant",
+  "marque": "Carrefour",
+  "code": "8431876110326"
  },
  {
   "id": "supe-wrap-poulet-a-la-jamaicaine-marks-spencer",
@@ -84145,50 +85935,158 @@ export const PRODUITS = [
   "code": "00099332"
  },
  {
-  "id": "supe-sandwich-au-pain-polaire-duo-de-saumon-dia",
+  "id": "supe-wrap-poulet-roti-sauce-cesar-auchan",
   "enseigne": "supermarche",
-  "nom": "Sandwich au pain polaire duo de saumon — Dia",
+  "nom": "Wrap poulet rôti sauce cesar — Auchan",
   "categorie": "sandwich",
-  "poids_g": 135.0,
-  "kcal": 310.5,
-  "prot": 16.1,
-  "gluc": 34.0,
-  "lip": 11.5,
+  "poids_g": 190.0,
+  "kcal": 402.8,
+  "prot": 20.9,
+  "gluc": 45.6,
+  "lip": 13.9,
+  "niveau": "fabricant",
+  "marque": "Auchan",
+  "code": "3596710548378"
+ },
+ {
+  "id": "supe-sandwich-poulet-roti-uf-pain-complet-monique-ran",
+  "enseigne": "supermarche",
+  "nom": "Sandwich poulet rôti œuf pain complet — Monique ranou",
+  "categorie": "sandwich",
+  "poids_g": 125.0,
+  "kcal": 278.8,
+  "prot": 14.4,
+  "gluc": 31.5,
+  "lip": 9.6,
+  "niveau": "fabricant",
+  "marque": "Monique ranou",
+  "code": "3250392764685"
+ },
+ {
+  "id": "supe-bacon-crisp-burger-carrefour",
+  "enseigne": "supermarche",
+  "nom": "Bacon Crisp Burger — Carrefour",
+  "categorie": "sandwich",
+  "poids_g": 180.0,
+  "kcal": 453.6,
+  "prot": 23.4,
+  "gluc": 43.2,
+  "lip": 19.8,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "niveau": "etiquette",
+  "marque": "Carrefour",
+  "code": "3245415620949"
+ },
+ {
+  "id": "supe-super-salade-boulgour-tuna-gentiles-and-basil-pe",
+  "enseigne": "supermarche",
+  "nom": "Super Salade Boulgour, Tuna, Gentiles And Basil — Petit Navire",
+  "categorie": "salade",
+  "poids_g": 220.0,
+  "kcal": 426.8,
+  "prot": 22.0,
+  "gluc": 26.4,
+  "lip": 24.2,
+  "allergenes": [
+   "gluten",
+   "poisson",
+   "soja"
+  ],
+  "niveau": "etiquette",
+  "marque": "Petit Navire",
+  "code": "3019089045151"
+ },
+ {
+  "id": "supe-panini-italien-gourmets-de-l-artois",
+  "enseigne": "supermarche",
+  "nom": "Panini italien — Gourmets De L Artois",
+  "categorie": "sandwich",
+  "poids_g": 220.0,
+  "kcal": 470.8,
+  "prot": 24.2,
+  "gluc": 66.0,
+  "lip": 11.0,
+  "niveau": "etiquette",
+  "marque": "Gourmets De L Artois",
+  "code": "3498940012158"
+ },
+ {
+  "id": "supe-cheesburger-monoprix",
+  "enseigne": "supermarche",
+  "nom": "Cheesburger — Monoprix",
+  "categorie": "sandwich",
+  "poids_g": 260.0,
+  "kcal": 657.8,
+  "prot": 33.8,
+  "gluc": 54.6,
+  "lip": 33.8,
   "allergenes": [
    "gluten",
    "lait",
    "moutarde",
-   "oeuf",
+   "sesame",
+   "soja"
+  ],
+  "niveau": "fabricant",
+  "marque": "Monoprix",
+  "code": "3350030168247"
+ },
+ {
+  "id": "supe-salade-riz-et-thon-casino",
+  "enseigne": "supermarche",
+  "nom": "Salade riz et thon — Casino",
+  "categorie": "salade",
+  "poids_g": 250.0,
+  "kcal": 405.0,
+  "prot": 20.8,
+  "gluc": 32.5,
+  "lip": 20.2,
+  "allergenes": [
+   "poisson"
+  ],
+  "niveau": "fabricant",
+  "marque": "Casino",
+  "code": "3222472846093"
+ },
+ {
+  "id": "supe-salade-riz-et-thon-leader-price",
+  "enseigne": "supermarche",
+  "nom": "Salade riz et thon — Leader Price",
+  "categorie": "salade",
+  "poids_g": 250.0,
+  "kcal": 405.0,
+  "prot": 20.8,
+  "gluc": 32.5,
+  "lip": 20.2,
+  "niveau": "etiquette",
+  "marque": "Leader Price",
+  "code": "3263851284419"
+ },
+ {
+  "id": "supe-salade-de-riz-leader-price",
+  "enseigne": "supermarche",
+  "nom": "Salade de riz — Leader Price",
+  "categorie": "salade",
+  "poids_g": 250.0,
+  "kcal": 405.0,
+  "prot": 20.8,
+  "gluc": 32.5,
+  "lip": 20.2,
+  "allergenes": [
    "poisson"
   ],
   "niveau": "etiquette",
-  "marque": "Dia",
-  "code": "8480017130204"
- },
- {
-  "id": "supe-sandwich-baguette-de-campagne-poulet-tomate-sala",
-  "enseigne": "supermarche",
-  "nom": "Sandwich baguette de campagne poulet tomate salade — Marque-Repere, Côté Snack",
-  "categorie": "sandwich",
-  "poids_g": 220.0,
-  "kcal": 471.0,
-  "prot": 24.2,
-  "gluc": 61.6,
-  "lip": 13.0,
-  "allergenes": [
-   "gluten",
-   "lait",
-   "moutarde",
-   "oeuf"
-  ],
-  "niveau": "fabricant",
-  "marque": "Marque-Repere, Côté Snack",
-  "code": "3564700994092"
+  "marque": "Leader Price",
+  "code": "3263851284464"
  },
  {
   "id": "supe-salade-de-lentilles-et-son-emince-d-oignons-pier",
   "enseigne": "supermarche",
-  "nom": "Salade de lentilles et son Emincé d'Oignons — Pierre-Martinet",
+  "nom": "Salade de lentilles et son Emincé d'Oignons — Pierre Martinet",
   "categorie": "salade",
   "poids_g": 200.0,
   "kcal": 222.0,
@@ -84196,109 +86094,237 @@ export const PRODUITS = [
   "gluc": 24.0,
   "lip": 6.4,
   "niveau": "etiquette",
-  "marque": "Pierre-Martinet",
+  "marque": "Pierre Martinet",
   "code": "3281780887891"
  },
  {
-  "id": "supe-xxl-3-thon-crudites-1-gratuit-daunat",
+  "id": "supe-bagel-pastrami-mozzarella-sauce-aux-2-poivres-ma",
   "enseigne": "supermarche",
-  "nom": "XXL 3 thon crudités + 1 gratuit — Daunat",
+  "nom": "Bagel Pastrami Mozzarella sauce aux 2 poivres — Marie",
   "categorie": "sandwich",
-  "poids_g": 320.0,
-  "kcal": 574.4,
-  "prot": 29.4,
-  "gluc": 74.6,
-  "lip": 17.6,
+  "poids_g": 180.0,
+  "kcal": 421.2,
+  "prot": 21.6,
+  "gluc": 50.4,
+  "lip": 14.2,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "sesame"
+  ],
+  "niveau": "etiquette",
+  "marque": "Marie",
+  "code": "3248830013334"
+ },
+ {
+  "id": "supe-mini-farfalle-carrefour",
+  "enseigne": "supermarche",
+  "nom": "Mini farfalle — Carrefour",
+  "categorie": "salade",
+  "poids_g": 180.0,
+  "kcal": 325.8,
+  "prot": 16.7,
+  "gluc": 28.8,
+  "lip": 15.7,
+  "niveau": "fabricant",
+  "marque": "Carrefour",
+  "code": "3560070997787"
+ },
+ {
+  "id": "supe-les-saladieres-parisienne-saupiquet",
+  "enseigne": "supermarche",
+  "nom": "Les Saladières PARISIENNE — Saupiquet",
+  "categorie": "salade",
+  "poids_g": 220.0,
+  "kcal": 279.4,
+  "prot": 14.3,
+  "gluc": 9.0,
+  "lip": 20.0,
+  "allergenes": [
+   "moutarde",
+   "poisson"
+  ],
+  "niveau": "etiquette",
+  "marque": "Saupiquet",
+  "code": "3165950217100"
+ },
+ {
+  "id": "supe-pause-pasta-daunat",
+  "enseigne": "supermarche",
+  "nom": "Pause Pasta — Daunat",
+  "categorie": "salade",
+  "poids_g": 280.0,
+  "kcal": 459.2,
+  "prot": 23.5,
+  "gluc": 39.2,
+  "lip": 22.7,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "poisson",
+   "soja"
+  ],
+  "niveau": "etiquette",
+  "marque": "Daunat",
+  "code": "3367651008876"
+ },
+ {
+  "id": "supe-poulet-crudites-casino",
+  "enseigne": "supermarche",
+  "nom": "Poulet Crudités — Casino",
+  "categorie": "sandwich",
+  "poids_g": 145.0,
+  "kcal": 270.0,
+  "prot": 13.8,
+  "gluc": 33.4,
+  "lip": 8.1,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "sulfites"
+  ],
+  "niveau": "etiquette",
+  "marque": "Casino",
+  "code": "3222475074950"
+ },
+ {
+  "id": "supe-maxi-cheeseburger-195g-auchan",
+  "enseigne": "supermarche",
+  "nom": "Maxi Cheeseburger 195g — Auchan",
+  "categorie": "sandwich",
+  "poids_g": 195.0,
+  "kcal": 495.3,
+  "prot": 25.3,
+  "gluc": 46.8,
+  "lip": 21.4,
+  "niveau": "fabricant",
+  "marque": "Auchan",
+  "code": "3596710515868"
+ },
+ {
+  "id": "supe-burger-raclette-mr-180g-monique-ranou",
+  "enseigne": "supermarche",
+  "nom": "Burger Raclette - MR - 180g — Monique ranou",
+  "categorie": "sandwich",
+  "poids_g": 180.0,
+  "kcal": 458.3,
+  "prot": 23.4,
+  "gluc": 45.0,
+  "lip": 19.8,
+  "niveau": "etiquette",
+  "marque": "Monique ranou",
+  "code": "3250393434518"
+ },
+ {
+  "id": "supe-salade-de-thon-a-la-catalane-odyssee",
+  "enseigne": "supermarche",
+  "nom": "Salade de thon à la catalane — Odyssee",
+  "categorie": "salade",
+  "poids_g": 250.0,
+  "kcal": 377.0,
+  "prot": 19.2,
+  "gluc": 20.0,
+  "lip": 23.5,
+  "allergenes": [
+   "gluten",
+   "oeuf",
+   "poisson"
+  ],
+  "niveau": "fabricant",
+  "marque": "Odyssee",
+  "code": "3250393473340"
+ },
+ {
+  "id": "supe-thunfisch-salat-mexicana-saupiquet-rio-mare",
+  "enseigne": "supermarche",
+  "nom": "Thunfisch-Salat Mexicana — Saupiquet RIO mare",
+  "categorie": "salade",
+  "poids_g": 160.0,
+  "kcal": 315.2,
+  "prot": 16.0,
+  "gluc": 13.3,
+  "lip": 20.8,
+  "niveau": "etiquette",
+  "marque": "Saupiquet RIO mare",
+  "code": "3165950580860"
+ },
+ {
+  "id": "supe-sandwich-thon-oeuf-mayonnaise-allegee-roland-mon",
+  "enseigne": "supermarche",
+  "nom": "Sandwich thon oeuf mayonnaise allégée — Roland Monterrat",
+  "categorie": "sandwich",
+  "poids_g": 125.0,
+  "kcal": 295.6,
+  "prot": 15.0,
+  "gluc": 35.0,
+  "lip": 10.6,
   "allergenes": [
    "gluten",
    "moutarde",
    "oeuf",
    "poisson"
   ],
-  "niveau": "etiquette",
-  "marque": "Daunat",
-  "code": "3367651003697"
+  "niveau": "fabricant",
+  "marque": "Roland Monterrat",
+  "code": "3323790322075"
  },
  {
-  "id": "supe-quarter-pounder-rustlers",
+  "id": "supe-salade-parisienne-au-thon-et-pommes-de-terres",
   "enseigne": "supermarche",
-  "nom": "Quarter Pounder — Rustlers",
+  "nom": "Salade Parisienne au thon et pommes de terres",
+  "categorie": "salade",
+  "poids_g": 250.0,
+  "kcal": 395.0,
+  "prot": 20.0,
+  "gluc": 14.8,
+  "lip": 27.5,
+  "allergenes": [
+   "moutarde",
+   "poisson"
+  ],
+  "niveau": "fabricant",
+  "marque": "U",
+  "code": "3256226081737"
+ },
+ {
+  "id": "supe-cote-snack-230-g-marque-repere-cote-snack",
+  "enseigne": "supermarche",
+  "nom": "Côté Snack - 230 G — Marque-Repere, Côté Snack",
   "categorie": "sandwich",
-  "poids_g": 190.0,
-  "kcal": 505.4,
-  "prot": 25.8,
-  "gluc": 42.6,
-  "lip": 25.1,
+  "poids_g": 230.0,
+  "kcal": 437.0,
+  "prot": 22.1,
+  "gluc": 52.9,
+  "lip": 13.6,
   "allergenes": [
    "gluten",
-   "lait",
    "moutarde",
    "oeuf",
-   "sesame",
-   "soja"
-  ],
-  "niveau": "etiquette",
-  "marque": "Rustlers",
-  "code": "5099556007538"
- },
- {
-  "id": "supe-tendre-croc-bistrot-a-la-bechamel-jambon-fromage",
-  "enseigne": "supermarche",
-  "nom": "Tendre Croc' Bistrot à la béchamel Jambon Fromage à gratiner — Herta, Tendre Croc'",
-  "categorie": "sandwich",
-  "poids_g": 250.0,
-  "kcal": 590.0,
-  "prot": 30.0,
-  "gluc": 60.0,
-  "lip": 25.0,
-  "allergenes": [
-   "celeri",
-   "gluten",
-   "lait",
-   "oeuf"
-  ],
-  "niveau": "etiquette",
-  "marque": "Herta, Tendre Croc'",
-  "code": "7613035495937"
- },
- {
-  "id": "supe-pain-polaire-poulet-a-l-indienne-marque-repere-c",
-  "enseigne": "supermarche",
-  "nom": "Pain Polaire Poulet à l'indienne — Marque-Repere, Côté Snack",
-  "categorie": "sandwich",
-  "poids_g": 135.0,
-  "kcal": 309.2,
-  "prot": 15.7,
-  "gluc": 33.1,
-  "lip": 12.0,
-  "allergenes": [
-   "gluten",
-   "moutarde",
-   "oeuf"
+   "poisson"
   ],
   "niveau": "fabricant",
   "marque": "Marque-Repere, Côté Snack",
-  "code": "3564700511541"
+  "code": "3564700728369"
  },
  {
-  "id": "supe-wrap-chicken-rosti-lardons-le-gaulois-le-gaulois",
+  "id": "supe-club-sandwich-thon-crudites-select-go",
   "enseigne": "supermarche",
-  "nom": "Wrap Chicken Rösti Lardons — Le Gaulois, Le gaulois boucherie",
+  "nom": "Club sandwich thon crudités — Select & Go",
   "categorie": "sandwich",
-  "poids_g": 160.0,
-  "kcal": 348.8,
-  "prot": 17.6,
-  "gluc": 35.2,
-  "lip": 14.7,
-  "allergenes": [
-   "gluten",
-   "lait",
-   "moutarde",
-   "oeuf"
-  ],
-  "niveau": "fabricant",
-  "marque": "Le Gaulois, Le gaulois boucherie",
-  "code": "3283040057525"
+  "poids_g": 145.0,
+  "kcal": 275.5,
+  "prot": 13.9,
+  "gluc": 31.9,
+  "lip": 9.0,
+  "niveau": "etiquette",
+  "marque": "Select & Go",
+  "code": "4056489040477"
  },
  {
   "id": "supe-salad-pasta-poulet-roti-mimolette-cheddar-bon-ap",
@@ -84315,9 +86341,23 @@ export const PRODUITS = [
   "code": "3560070708833"
  },
  {
+  "id": "supe-croque-monsieur-jambon-sans-nitrite-fromage-hert",
+  "enseigne": "supermarche",
+  "nom": "Croque-monsieur jambon sans nitrite fromage — Herta",
+  "categorie": "sandwich",
+  "poids_g": 200.0,
+  "kcal": 518.0,
+  "prot": 26.0,
+  "gluc": 56.0,
+  "lip": 20.0,
+  "niveau": "etiquette",
+  "marque": "Herta",
+  "code": "7613036724722"
+ },
+ {
   "id": "supe-classic-thon-crudites-bon-app-carrefour",
   "enseigne": "supermarche",
-  "nom": "CLASSIC' Thon Crudités — Bon app', Carrefour",
+  "nom": "CLASSIC' Thon Crudités — Bon App', Carrefour",
   "categorie": "sandwich",
   "poids_g": 145.0,
   "kcal": 265.3,
@@ -84331,26 +86371,80 @@ export const PRODUITS = [
    "poisson"
   ],
   "niveau": "fabricant",
-  "marque": "Bon app', Carrefour",
+  "marque": "Bon App', Carrefour",
   "code": "3560070953325"
  },
  {
-  "id": "supe-le-petit-zinc-jambon-emmental-gratine-roland-mon",
+  "id": "supe-panini-exquis-le-croquet",
   "enseigne": "supermarche",
-  "nom": "Le Petit Zinc Jambon Emmental Gratiné — Roland Monterrat",
+  "nom": "Panini exquis — Le croquet",
   "categorie": "sandwich",
-  "poids_g": 280.0,
-  "kcal": 616.0,
-  "prot": 30.8,
-  "gluc": 70.0,
-  "lip": 22.7,
+  "poids_g": 285.0,
+  "kcal": 627.0,
+  "prot": 31.4,
+  "gluc": 74.1,
+  "lip": 22.8,
   "allergenes": [
    "gluten",
-   "lait"
+   "lait",
+   "soja"
   ],
   "niveau": "etiquette",
-  "marque": "Roland Monterrat",
-  "code": "3323790132568"
+  "marque": "Le croquet",
+  "code": "3505340011015"
+ },
+ {
+  "id": "supe-maxi-pain-viennois-thon-tomate-oeuf-casino",
+  "enseigne": "supermarche",
+  "nom": "Maxi Pain viennois Thon tomate oeuf — Casino",
+  "categorie": "sandwich",
+  "poids_g": 250.0,
+  "kcal": 550.0,
+  "prot": 27.5,
+  "gluc": 62.5,
+  "lip": 21.0,
+  "allergenes": [
+   "gluten",
+   "moutarde",
+   "oeuf",
+   "poisson"
+  ],
+  "niveau": "fabricant",
+  "marque": "Casino",
+  "code": "3222474018443"
+ },
+ {
+  "id": "supe-pates-et-saladepoulet-cruditessauce-cocktail-auc",
+  "enseigne": "supermarche",
+  "nom": "Pâtes et SaladePoulet cruditésSauce Cocktail — Auchan",
+  "categorie": "salade",
+  "poids_g": 250.0,
+  "kcal": 270.0,
+  "prot": 13.5,
+  "gluc": 35.0,
+  "lip": 7.5,
+  "allergenes": [
+   "gluten",
+   "moutarde",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "Auchan",
+  "code": "3596710452682"
+ },
+ {
+  "id": "supe-chicken-spring-rolls-trader-joe-s",
+  "enseigne": "supermarche",
+  "nom": "Chicken Spring Rolls — Trader Joe S",
+  "categorie": "plat",
+  "poids_g": 255.0,
+  "kcal": 500.0,
+  "prot": 25.0,
+  "gluc": 55.0,
+  "lip": 20.0,
+  "niveau": "etiquette",
+  "marque": "Trader Joe S",
+  "code": "00555715"
  },
  {
   "id": "supe-wraps-poulet-roti-sauce-au-fromage-blanc-carotte",
@@ -84365,6 +86459,137 @@ export const PRODUITS = [
   "niveau": "etiquette",
   "marque": "Lidl",
   "code": "4335619282964"
+ },
+ {
+  "id": "supe-farfalles-a-la-nicoise-carrefour",
+  "enseigne": "supermarche",
+  "nom": "Farfalles à la niçoise — Carrefour",
+  "categorie": "salade",
+  "poids_g": 350.0,
+  "kcal": 497.0,
+  "prot": 24.8,
+  "gluc": 52.5,
+  "lip": 19.2,
+  "allergenes": [
+   "gluten",
+   "moutarde",
+   "oeuf",
+   "poisson"
+  ],
+  "niveau": "etiquette",
+  "marque": "Carrefour",
+  "code": "3700009277911"
+ },
+ {
+  "id": "supe-sandwich-thon-crudites-franprix",
+  "enseigne": "supermarche",
+  "nom": "Sandwich thon crudités — Franprix",
+  "categorie": "sandwich",
+  "poids_g": 145.0,
+  "kcal": 266.8,
+  "prot": 13.3,
+  "gluc": 31.9,
+  "lip": 8.6,
+  "allergenes": [
+   "gluten",
+   "moutarde",
+   "oeuf",
+   "poisson"
+  ],
+  "niveau": "etiquette",
+  "marque": "Franprix",
+  "code": "3263858057726"
+ },
+ {
+  "id": "supe-tendre-croc-brioche-jambon-emmental-herta-tendre",
+  "enseigne": "supermarche",
+  "nom": "Tendre Croc' Brioché Jambon & Emmental — Herta, Tendre Croque",
+  "categorie": "sandwich",
+  "poids_g": 190.0,
+  "kcal": 495.5,
+  "prot": 24.7,
+  "gluc": 51.3,
+  "lip": 20.9,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "niveau": "etiquette",
+  "marque": "Herta, Tendre Croque",
+  "code": "7613035145108"
+ },
+ {
+  "id": "supe-le-sandwich-poulet-crudites-franprix",
+  "enseigne": "supermarche",
+  "nom": "Le sandwich poulet crudités — Franprix",
+  "categorie": "sandwich",
+  "poids_g": 145.0,
+  "kcal": 319.0,
+  "prot": 15.9,
+  "gluc": 33.4,
+  "lip": 12.8,
+  "allergenes": [
+   "gluten",
+   "moutarde",
+   "oeuf"
+  ],
+  "niveau": "etiquette",
+  "marque": "Franprix",
+  "code": "3263858057627"
+ },
+ {
+  "id": "supe-lentilles-a-la-paysanne-aux-oignons-grelots-les-",
+  "enseigne": "supermarche",
+  "nom": "Lentilles à la Paysanne aux oignons grelots — Les mousquetaires, Mix Buffet",
+  "categorie": "salade",
+  "poids_g": 300.0,
+  "kcal": 903.0,
+  "prot": 45.0,
+  "gluc": 60.0,
+  "lip": 45.0,
+  "allergenes": [
+   "gluten",
+   "moutarde"
+  ],
+  "niveau": "etiquette",
+  "marque": "Les mousquetaires, Mix Buffet",
+  "code": "3700009207697"
+ },
+ {
+  "id": "supe-croque-monsieur-poulet-herta",
+  "enseigne": "supermarche",
+  "nom": "Croque-monsieur poulet — Herta",
+  "categorie": "sandwich",
+  "poids_g": 200.0,
+  "kcal": 522.0,
+  "prot": 26.0,
+  "gluc": 58.0,
+  "lip": 20.0,
+  "niveau": "etiquette",
+  "marque": "Herta",
+  "code": "3154230800637"
+ },
+ {
+  "id": "supe-crudites-poulet-fromage-nature-sodebo",
+  "enseigne": "supermarche",
+  "nom": "Crudités poulet fromage nature — Sodebo",
+  "categorie": "salade",
+  "poids_g": 240.0,
+  "kcal": 348.0,
+  "prot": 17.3,
+  "gluc": 12.5,
+  "lip": 24.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "sulfites"
+  ],
+  "niveau": "fabricant",
+  "marque": "Sodebo",
+  "code": "3242275050053"
  },
  {
   "id": "supe-leader-snack-leader-price-leader-snack",
@@ -84388,49 +86613,15 @@ export const PRODUITS = [
   "code": "3263853238519"
  },
  {
-  "id": "supe-bacon-burger-b-uf-bacon-emmental-daunat",
+  "id": "supe-salade-uf-poulet-parmesan-franprix",
   "enseigne": "supermarche",
-  "nom": "Bacon Burger - Bœuf Bacon Emmental — Daunat",
-  "categorie": "sandwich",
-  "poids_g": 160.0,
-  "kcal": 435.2,
-  "prot": 21.6,
-  "gluc": 46.9,
-  "lip": 17.3,
-  "niveau": "etiquette",
-  "marque": "Daunat",
-  "code": "3367651006827"
- },
- {
-  "id": "supe-sandwich-au-filet-de-poulet-crudites-et-parmesan",
-  "enseigne": "supermarche",
-  "nom": "Sandwich au filet de poulet crudités et parmesan — Monop'daily",
-  "categorie": "sandwich",
-  "poids_g": 190.0,
-  "kcal": 461.7,
-  "prot": 22.8,
-  "gluc": 39.9,
-  "lip": 22.8,
-  "allergenes": [
-   "gluten",
-   "lait",
-   "moutarde",
-   "oeuf"
-  ],
-  "niveau": "etiquette",
-  "marque": "Monop'daily",
-  "code": "3350033247819"
- },
- {
-  "id": "supe-sandwich-maxi-poulet-roti-crudites-marque-repere",
-  "enseigne": "supermarche",
-  "nom": "Sandwich maxi poulet rôti crudités — Marque-Repere, Côté Snack",
-  "categorie": "sandwich",
-  "poids_g": 200.0,
-  "kcal": 405.2,
-  "prot": 20.0,
-  "gluc": 48.0,
-  "lip": 13.2,
+  "nom": "Salade Œuf, Poulet, Parmesan — Franprix",
+  "categorie": "salade",
+  "poids_g": 320.0,
+  "kcal": 444.8,
+  "prot": 22.1,
+  "gluc": 33.6,
+  "lip": 23.7,
   "allergenes": [
    "gluten",
    "lait",
@@ -84438,20 +86629,218 @@ export const PRODUITS = [
    "oeuf",
    "sulfites"
   ],
-  "niveau": "fabricant",
-  "marque": "Marque-Repere, Côté Snack",
-  "code": "3564700347737"
+  "niveau": "etiquette",
+  "marque": "Franprix",
+  "code": "3263858021116"
  },
  {
-  "id": "supe-les-petits-gourmands-jambon-comte-a-o-p-daunat",
+  "id": "supe-jambon-fromage-frais-qizini",
   "enseigne": "supermarche",
-  "nom": "Les Petits Gourmands Jambon Comté A.O.P. — Daunat",
+  "nom": "Jambon Fromage frais — Qizini",
+  "categorie": "sandwich",
+  "poids_g": 145.0,
+  "kcal": 279.8,
+  "prot": 13.9,
+  "gluc": 36.2,
+  "lip": 8.0,
+  "niveau": "etiquette",
+  "marque": "Qizini",
+  "code": "8718924544556"
+ },
+ {
+  "id": "supe-le-club-oeuf-bacon-monoprix",
+  "enseigne": "supermarche",
+  "nom": "Le club oeuf bacon — Monoprix",
+  "categorie": "sandwich",
+  "poids_g": 175.0,
+  "kcal": 386.8,
+  "prot": 19.2,
+  "gluc": 31.5,
+  "lip": 19.2,
+  "allergenes": [
+   "gluten",
+   "moutarde",
+   "oeuf",
+   "soja"
+  ],
+  "niveau": "etiquette",
+  "marque": "Monoprix",
+  "code": "3350033961548"
+ },
+ {
+  "id": "supe-sandwich-pain-de-mie-cplt-jambon-cuit-choix-beur",
+  "enseigne": "supermarche",
+  "nom": "Sandwich pain de mie cplt jambon cuit choix beurre - 125g",
+  "categorie": "sandwich",
+  "poids_g": 125.0,
+  "kcal": 302.5,
+  "prot": 15.0,
+  "gluc": 30.0,
+  "lip": 12.5,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ],
+  "niveau": "fabricant",
+  "marque": "U",
+  "code": "3256220060844"
+ },
+ {
+  "id": "supe-salade-la-meridionale-riz-et-thon-marque-repere-",
+  "enseigne": "supermarche",
+  "nom": "Salade la meridionale riz et thon — Marque-Repere, Côté Snack",
+  "categorie": "salade",
+  "poids_g": 250.0,
+  "kcal": 327.5,
+  "prot": 16.2,
+  "gluc": 20.2,
+  "lip": 19.5,
+  "allergenes": [
+   "oeuf",
+   "poisson"
+  ],
+  "niveau": "fabricant",
+  "marque": "Marque-Repere, Côté Snack",
+  "code": "3564700443194"
+ },
+ {
+  "id": "supe-buddha-bowl-thon-fume-chef-select-to-go",
+  "enseigne": "supermarche",
+  "nom": "Buddha bowl thon fumé — Chef Select to Go",
+  "categorie": "salade",
+  "poids_g": 310.0,
+  "kcal": 331.7,
+  "prot": 16.4,
+  "gluc": 31.0,
+  "lip": 14.0,
+  "niveau": "etiquette",
+  "marque": "Chef Select to Go",
+  "code": "40882635"
+ },
+ {
+  "id": "supe-mini-viennois-poulet-emmental-mayonnaise-allegee",
+  "enseigne": "supermarche",
+  "nom": "Mini viennois poulet emmental mayonnaise allégée* — Auchan",
   "categorie": "sandwich",
   "poids_g": 130.0,
-  "kcal": 336.7,
-  "prot": 16.6,
-  "gluc": 40.2,
-  "lip": 11.7,
+  "kcal": 341.9,
+  "prot": 16.9,
+  "gluc": 36.4,
+  "lip": 14.3,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "Auchan",
+  "code": "3596710472352"
+ },
+ {
+  "id": "supe-pause-snack-sandwich-jambon-cru-mozarella-laitue",
+  "enseigne": "supermarche",
+  "nom": "Pause Snack - Sandwich Jambon cru Mozarella Laitue Roquette — Auchan",
+  "categorie": "sandwich",
+  "poids_g": 210.0,
+  "kcal": 522.9,
+  "prot": 25.8,
+  "gluc": 45.8,
+  "lip": 25.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ],
+  "niveau": "fabricant",
+  "marque": "Auchan",
+  "code": "3596710378289"
+ },
+ {
+  "id": "supe-croque-monsieur-jambon-superieur-emmental-gratin",
+  "enseigne": "supermarche",
+  "nom": "Croque Monsieur Jambon Supérieur Emmental Gratiné — Maison Monterrat",
+  "categorie": "sandwich",
+  "poids_g": 360.0,
+  "kcal": 802.8,
+  "prot": 39.6,
+  "gluc": 93.6,
+  "lip": 25.2,
+  "niveau": "etiquette",
+  "marque": "Maison Monterrat",
+  "code": "3323790130335"
+ },
+ {
+  "id": "supe-big-burger-abbelen",
+  "enseigne": "supermarche",
+  "nom": "Big Burger — Abbelen",
+  "categorie": "sandwich",
+  "poids_g": 195.0,
+  "kcal": 467.0,
+  "prot": 23.0,
+  "gluc": 48.6,
+  "lip": 20.1,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "sesame"
+  ],
+  "niveau": "etiquette",
+  "marque": "Abbelen",
+  "code": "4132500000375"
+ },
+ {
+  "id": "supe-maxi-cheese-burger-lidl-select-go",
+  "enseigne": "supermarche",
+  "nom": "Maxi Cheese Burger — Lidl, Select & Go",
+  "categorie": "sandwich",
+  "poids_g": 195.0,
+  "kcal": 487.5,
+  "prot": 24.0,
+  "gluc": 48.0,
+  "lip": 21.6,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "sesame"
+  ],
+  "niveau": "etiquette",
+  "marque": "Lidl, Select & Go",
+  "code": "20534431"
+ },
+ {
+  "id": "supe-sandwich-gourmand-jambon-italien-sauce-au-fromag",
+  "enseigne": "supermarche",
+  "nom": "Sandwich gourmand - Jambon italien sauce au fromage frais — Casino",
+  "categorie": "sandwich",
+  "poids_g": 200.0,
+  "kcal": 488.0,
+  "prot": 24.0,
+  "gluc": 46.0,
+  "lip": 22.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "sesame"
+  ],
+  "niveau": "fabricant",
+  "marque": "Casino",
+  "code": "3222476017963"
+ },
+ {
+  "id": "supe-salade-bistrot-bol-poulet-frit-mix-buffet",
+  "enseigne": "supermarche",
+  "nom": "Salade Bistrot Bol Poulet frit — Mix Buffet",
+  "categorie": "salade",
+  "poids_g": 250.0,
+  "kcal": 457.5,
+  "prot": 22.5,
+  "gluc": 40.0,
+  "lip": 22.0,
   "allergenes": [
    "gluten",
    "lait",
@@ -84459,67 +86848,395 @@ export const PRODUITS = [
    "oeuf"
   ],
   "niveau": "etiquette",
-  "marque": "Daunat",
-  "code": "3367651004236"
+  "marque": "Mix Buffet",
+  "code": "3700009284858"
  },
  {
-  "id": "supe-cheese-burger-halal-oriental-viandes",
+  "id": "supe-salade-de-riz-noir-bio-poulet-au-thym-courgettes",
   "enseigne": "supermarche",
-  "nom": "Cheese Burger Halal — Oriental viandes",
+  "nom": "Salade de riz noir bio poulet au thym courgettes et Pesto — Seazon",
+  "categorie": "salade",
+  "poids_g": 390.0,
+  "kcal": 692.0,
+  "prot": 34.0,
+  "gluc": 48.7,
+  "lip": 38.3,
+  "niveau": "etiquette",
+  "marque": "Seazon",
+  "code": "3701456314495"
+ },
+ {
+  "id": "supe-maxi-thon-oeuf-salade-sodebo",
+  "enseigne": "supermarche",
+  "nom": "Maxi Thon Oeuf Salade — Sodebo",
   "categorie": "sandwich",
-  "poids_g": 125.0,
-  "kcal": 328.8,
-  "prot": 16.1,
-  "gluc": 33.1,
+  "poids_g": 200.0,
+  "kcal": 444.0,
+  "prot": 21.8,
+  "gluc": 45.4,
+  "lip": 18.6,
+  "allergenes": [
+   "gluten",
+   "moutarde",
+   "oeuf",
+   "poisson"
+  ],
+  "niveau": "fabricant",
+  "marque": "Sodebo",
+  "code": "3242272897552"
+ },
+ {
+  "id": "supe-cheeseburger-145g-monique-ranou",
+  "enseigne": "supermarche",
+  "nom": "Cheeseburger - 145g — Monique ranou",
+  "categorie": "sandwich",
+  "poids_g": 145.0,
+  "kcal": 383.1,
+  "prot": 18.8,
+  "gluc": 33.4,
+  "lip": 18.8,
+  "niveau": "fabricant",
+  "marque": "Monique ranou",
+  "code": "3250391390526"
+ },
+ {
+  "id": "supe-cheese-burger-charal",
+  "enseigne": "supermarche",
+  "nom": "Cheese burger — Charal",
+  "categorie": "sandwich",
+  "poids_g": 290.0,
+  "kcal": 768.5,
+  "prot": 37.7,
+  "gluc": 60.9,
+  "lip": 40.6,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "sesame",
+   "sulfites"
+  ],
+  "niveau": "etiquette",
+  "marque": "Charal",
+  "code": "3181232138369"
+ },
+ {
+  "id": "supe-poulet-curry-pain-polaire-bon-app-carrefour",
+  "enseigne": "supermarche",
+  "nom": "Poulet Curry Pain Polaire — Bon App', Carrefour",
+  "categorie": "sandwich",
+  "poids_g": 150.0,
+  "kcal": 306.0,
+  "prot": 15.0,
+  "gluc": 42.0,
+  "lip": 7.9,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "Bon App', Carrefour",
+  "code": "3560070773978"
+ },
+ {
+  "id": "supe-club-sandwich-jambon-emmental-chef-select",
+  "enseigne": "supermarche",
+  "nom": "Club sandwich jambon emmental — Chef Select",
+  "categorie": "sandwich",
+  "poids_g": 145.0,
+  "kcal": 334.9,
+  "prot": 16.4,
+  "gluc": 33.5,
   "lip": 13.9,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
+  "niveau": "etiquette",
+  "marque": "Chef Select",
+  "code": "20146160"
+ },
+ {
+  "id": "supe-maxi-cheese-charal",
+  "enseigne": "supermarche",
+  "nom": "Maxi cheese — Charal",
+  "categorie": "sandwich",
+  "poids_g": 195.0,
+  "kcal": 516.8,
+  "prot": 25.3,
+  "gluc": 44.9,
+  "lip": 25.3,
+  "niveau": "etiquette",
+  "marque": "Charal",
+  "code": "3181239105661"
+ },
+ {
+  "id": "supe-burger-charolais-franprix",
+  "enseigne": "supermarche",
+  "nom": "Burger charolais — Franprix",
+  "categorie": "sandwich",
+  "poids_g": 195.0,
+  "kcal": 516.8,
+  "prot": 25.3,
+  "gluc": 46.8,
+  "lip": 25.3,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
+  "niveau": "etiquette",
+  "marque": "Franprix",
+  "code": "3263858078516"
+ },
+ {
+  "id": "supe-burger-charolais-cheddar-fondu-sauce-au-poivre-c",
+  "enseigne": "supermarche",
+  "nom": "Burger charolais cheddar fondu, sauce au poivre — Casino",
+  "categorie": "sandwich",
+  "poids_g": 195.0,
+  "kcal": 516.8,
+  "prot": 25.3,
+  "gluc": 46.8,
+  "lip": 25.3,
+  "niveau": "fabricant",
+  "marque": "Casino",
+  "code": "3222476432452"
+ },
+ {
+  "id": "supe-salade-bol-jambon-crudite-250g",
+  "enseigne": "supermarche",
+  "nom": "Salade Bol jambon crudité, 250g",
+  "categorie": "salade",
+  "poids_g": 250.0,
+  "kcal": 302.5,
+  "prot": 14.8,
+  "gluc": 5.0,
+  "lip": 23.5,
+  "allergenes": [
+   "lait",
+   "moutarde",
+   "sulfites"
+  ],
+  "niveau": "fabricant",
+  "marque": "U",
+  "code": "3256223890431"
+ },
+ {
+  "id": "supe-le-classic-jambon-superieur-emmental-sodebo",
+  "enseigne": "supermarche",
+  "nom": "Le classic jambon supérieur emmental — Sodebo",
+  "categorie": "sandwich",
+  "poids_g": 160.0,
+  "kcal": 425.6,
+  "prot": 20.8,
+  "gluc": 46.4,
+  "lip": 16.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ],
+  "niveau": "etiquette",
+  "marque": "Sodebo",
+  "code": "3242272875451"
+ },
+ {
+  "id": "supe-sandwich-gourmand-jambon-fume-crudites-oeuf-cibo",
+  "enseigne": "supermarche",
+  "nom": "Sandwich gourmand jambon fumé crudités oeuf ciboulette",
+  "categorie": "sandwich",
+  "poids_g": 210.0,
+  "kcal": 399.0,
+  "prot": 19.5,
+  "gluc": 42.0,
+  "lip": 15.5,
   "allergenes": [
    "gluten",
    "lait",
    "moutarde",
    "oeuf",
    "sesame",
-   "soja",
    "sulfites"
   ],
-  "niveau": "etiquette",
-  "marque": "Oriental viandes",
-  "code": "3436590082015"
+  "niveau": "fabricant",
+  "marque": "U",
+  "code": "3256224756859"
  },
  {
-  "id": "supe-jambon-cheddar-et-roquette-monop-daily-monoprix",
+  "id": "supe-herta-croque-monsieur-chevre-sans-nitrite-x2-200",
   "enseigne": "supermarche",
-  "nom": "Jambon cheddar et roquette — Monop'Daily, Monoprix",
+  "nom": "HERTA Croque-Monsieur Chèvre sans nitrite x2 200G — Herta, Tendre Croc'",
+  "categorie": "sandwich",
+  "poids_g": 200.0,
+  "kcal": 532.8,
+  "prot": 26.0,
+  "gluc": 56.0,
+  "lip": 22.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ],
+  "niveau": "fabricant",
+  "marque": "Herta, Tendre Croc'",
+  "code": "3154230800422"
+ },
+ {
+  "id": "supe-herta-croque-monsieur-campagne-sans-nitrite-x2-2",
+  "enseigne": "supermarche",
+  "nom": "HERTA Croque-Monsieur Campagne sans nitrite x2 200G — Herta, Tendre Croc'",
+  "categorie": "sandwich",
+  "poids_g": 200.0,
+  "kcal": 533.2,
+  "prot": 26.0,
+  "gluc": 56.0,
+  "lip": 22.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "Herta, Tendre Croc'",
+  "code": "3154230800453"
+ },
+ {
+  "id": "supe-jambon-chevre-fromage-frais-auchan",
+  "enseigne": "supermarche",
+  "nom": "Jambon chèvre Fromage frais — Auchan",
+  "categorie": "sandwich",
+  "poids_g": 145.0,
+  "kcal": 326.2,
+  "prot": 15.9,
+  "gluc": 33.4,
+  "lip": 13.2,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ],
+  "niveau": "fabricant",
+  "marque": "Auchan",
+  "code": "3596710378197"
+ },
+ {
+  "id": "supe-le-fresh-poulet-roti-fromage-frais-fines-herbes-",
+  "enseigne": "supermarche",
+  "nom": "Le Fresh poulet rôti, fromage frais fines herbes & ail — Sodebo",
+  "categorie": "sandwich",
+  "poids_g": 190.0,
+  "kcal": 385.7,
+  "prot": 18.8,
+  "gluc": 43.7,
+  "lip": 13.1,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ],
+  "niveau": "fabricant",
+  "marque": "Sodebo",
+  "code": "3242272944157"
+ },
+ {
+  "id": "supe-le-club-poulet-facon-caesar-monoprix",
+  "enseigne": "supermarche",
+  "nom": "Le Club Poulet Façon Caesar — Monoprix",
   "categorie": "sandwich",
   "poids_g": 180.0,
-  "kcal": 407.5,
+  "kcal": 406.8,
   "prot": 19.8,
-  "gluc": 37.8,
-  "lip": 18.0,
+  "gluc": 30.6,
+  "lip": 21.6,
   "allergenes": [
    "gluten",
-   "lait"
+   "lait",
+   "moutarde",
+   "oeuf",
+   "soja"
   ],
   "niveau": "etiquette",
-  "marque": "Monop'Daily, Monoprix",
-  "code": "3350033199552"
+  "marque": "Monoprix",
+  "code": "3350033961562"
  },
  {
-  "id": "supe-panciotti-speck-et-fromage-corte-gusto",
+  "id": "supe-herta-croque-monsieur-maxi-montagnard-csn-x2-310",
   "enseigne": "supermarche",
-  "nom": "Panciotti Speck et Fromage — Corte Gusto",
+  "nom": "HERTA Croque-Monsieur Maxi montagnard CSN x2 310G — Herta, Tendre Croc'",
   "categorie": "sandwich",
-  "poids_g": 130.0,
-  "kcal": 430.3,
-  "prot": 20.8,
-  "gluc": 40.3,
-  "lip": 22.1,
+  "poids_g": 310.0,
+  "kcal": 828.3,
+  "prot": 40.3,
+  "gluc": 74.4,
+  "lip": 40.3,
   "allergenes": [
    "gluten",
    "lait"
   ],
+  "niveau": "fabricant",
+  "marque": "Herta, Tendre Croc'",
+  "code": "3154230815877"
+ },
+ {
+  "id": "supe-jambon-beurre-comte-aop-bon-app-carrefour",
+  "enseigne": "supermarche",
+  "nom": "Jambon Beurre & Comté AOP — Bon App', Carrefour",
+  "categorie": "sandwich",
+  "poids_g": 190.0,
+  "kcal": 469.3,
+  "prot": 22.8,
+  "gluc": 39.9,
+  "lip": 22.8,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ],
+  "niveau": "fabricant",
+  "marque": "Bon App', Carrefour",
+  "code": "3560070773886"
+ },
+ {
+  "id": "supe-jambon-emmental-daunat",
+  "enseigne": "supermarche",
+  "nom": "Jambon emmental — Daunat",
+  "categorie": "sandwich",
+  "poids_g": 160.0,
+  "kcal": 363.2,
+  "prot": 17.6,
+  "gluc": 41.6,
+  "lip": 13.1,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
   "niveau": "etiquette",
-  "marque": "Corte Gusto",
-  "code": "3700656402346"
+  "marque": "Daunat",
+  "code": "3367651000061"
+ },
+ {
+  "id": "supe-pate-et-saladethon-cruditessauce-allegee-aux-her",
+  "enseigne": "supermarche",
+  "nom": "Pâte et saladeThon cruditésSauce allégée aux herbes — Auchan",
+  "categorie": "salade",
+  "poids_g": 250.0,
+  "kcal": 300.0,
+  "prot": 14.5,
+  "gluc": 27.5,
+  "lip": 14.0,
+  "allergenes": [
+   "gluten",
+   "moutarde",
+   "oeuf",
+   "poisson"
+  ],
+  "niveau": "fabricant",
+  "marque": "Auchan",
+  "code": "3596710472413"
  },
  {
   "id": "supe-salade-de-museau-de-porc-marque-repere-menu-frai",
@@ -84536,26 +87253,119 @@ export const PRODUITS = [
   "code": "3564700330951"
  },
  {
-  "id": "supe-le-poulet-chorizo-monop-daily-monoprix",
+  "id": "supe-sandwich-club-duo-thon-crudites-pain-complet-145",
   "enseigne": "supermarche",
-  "nom": "Le Poulet Chorizo — Monop'Daily, Monoprix",
+  "nom": "Sandwich club Duo thon crudités - Pain complet - 145g — Intermarché, Monique ranou",
   "categorie": "sandwich",
-  "poids_g": 185.0,
-  "kcal": 460.7,
-  "prot": 22.2,
-  "gluc": 38.9,
-  "lip": 24.1,
+  "poids_g": 145.0,
+  "kcal": 275.5,
+  "prot": 13.3,
+  "gluc": 37.7,
+  "lip": 6.8,
+  "allergenes": [
+   "gluten",
+   "moutarde",
+   "oeuf",
+   "poisson"
+  ],
+  "niveau": "fabricant",
+  "marque": "Intermarché, Monique ranou",
+  "code": "3250393434365"
+ },
+ {
+  "id": "supe-maxi-x2-jambon-beurre-carrefour",
+  "enseigne": "supermarche",
+  "nom": "MAXI' x2 Jambon Beurre — Carrefour",
+  "categorie": "sandwich",
+  "poids_g": 190.0,
+  "kcal": 433.2,
+  "prot": 20.9,
+  "gluc": 43.7,
+  "lip": 18.2,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ],
+  "niveau": "fabricant",
+  "marque": "Carrefour",
+  "code": "3560071498641"
+ },
+ {
+  "id": "supe-maxi-poulet-roti-pain-de-mie-complet-casino",
+  "enseigne": "supermarche",
+  "nom": "MAXI Poulet rôti - pain de mie complet — Casino",
+  "categorie": "sandwich",
+  "poids_g": 200.0,
+  "kcal": 398.0,
+  "prot": 19.2,
+  "gluc": 48.0,
+  "lip": 13.0,
   "allergenes": [
    "gluten",
    "lait",
    "moutarde",
    "oeuf",
-   "soja",
    "sulfites"
   ],
+  "niveau": "fabricant",
+  "marque": "Casino",
+  "code": "3222472694632"
+ },
+ {
+  "id": "supe-tuna-sweetcorn-pasta-tesco",
+  "enseigne": "supermarche",
+  "nom": "Tuna & Sweetcorn Pasta — Tesco",
+  "categorie": "salade",
+  "poids_g": 300.0,
+  "kcal": 448.0,
+  "prot": 21.6,
+  "gluc": 51.0,
+  "lip": 15.0,
   "niveau": "etiquette",
-  "marque": "Monop'Daily, Monoprix",
-  "code": "3350033162433"
+  "marque": "Tesco",
+  "code": "10089156"
+ },
+ {
+  "id": "supe-chicken-honey-and-mustard-pasta-salad-m-s-food",
+  "enseigne": "supermarche",
+  "nom": "Chicken Honey and Mustard Pasta Salad — M&S Food",
+  "categorie": "salade",
+  "poids_g": 360.0,
+  "kcal": 597.6,
+  "prot": 28.8,
+  "gluc": 74.9,
+  "lip": 19.1,
+  "niveau": "etiquette",
+  "marque": "M&S Food",
+  "code": "00681612"
+ },
+ {
+  "id": "supe-salade-caesar-bistro-vite",
+  "enseigne": "supermarche",
+  "nom": "Salade Caesar — Bistro Vite",
+  "categorie": "salade",
+  "poids_g": 250.0,
+  "kcal": 405.0,
+  "prot": 19.5,
+  "gluc": 32.5,
+  "lip": 21.0,
+  "niveau": "etiquette",
+  "marque": "Bistro Vite",
+  "code": "26084176"
+ },
+ {
+  "id": "supe-salade-caesar-chef-to-go-select",
+  "enseigne": "supermarche",
+  "nom": "Salade Caesar — Chef to go select",
+  "categorie": "salade",
+  "poids_g": 250.0,
+  "kcal": 405.0,
+  "prot": 19.5,
+  "gluc": 32.5,
+  "lip": 21.0,
+  "niveau": "etiquette",
+  "marque": "Chef to go select",
+  "code": "20712389"
  },
  {
   "id": "supe-sandwich-club-duo-poulet-roti-mayonnaise-legere-",
@@ -84575,6 +87385,20 @@ export const PRODUITS = [
   "niveau": "fabricant",
   "marque": "Monique ranou",
   "code": "3250392764715"
+ },
+ {
+  "id": "supe-sandwich-au-pain-complet-garni-de-saumon-fume-d-",
+  "enseigne": "supermarche",
+  "nom": "Sandwich au pain complet garni de saumon Fumé D Ecosse, beurre et Specialite Fromage — Marks & Spencer",
+  "categorie": "sandwich",
+  "poids_g": 185.0,
+  "kcal": 473.6,
+  "prot": 22.8,
+  "gluc": 34.4,
+  "lip": 26.1,
+  "niveau": "etiquette",
+  "marque": "Marks & Spencer",
+  "code": "00897372"
  },
  {
   "id": "supe-wrap-poulet-caesar-monoprix",
@@ -84598,15 +87422,15 @@ export const PRODUITS = [
   "code": "3350033181977"
  },
  {
-  "id": "supe-tendre-croc-l-original-jambon-fromage-herta-tend",
+  "id": "supe-tendre-croc-l-original-jambon-fromage-25-de-sel-",
   "enseigne": "supermarche",
-  "nom": "Tendre Croc' L'Original Jambon Fromage — Herta, Tendre Croc",
+  "nom": "Tendre Croc' L'Original Jambon Fromage -25% de Sel — Herta, Tendre Croc'",
   "categorie": "sandwich",
-  "poids_g": 210.0,
-  "kcal": 525.6,
-  "prot": 25.2,
-  "gluc": 52.5,
-  "lip": 23.1,
+  "poids_g": 200.0,
+  "kcal": 541.6,
+  "prot": 26.0,
+  "gluc": 54.0,
+  "lip": 24.0,
   "allergenes": [
    "celeri",
    "gluten",
@@ -84614,19 +87438,39 @@ export const PRODUITS = [
    "oeuf"
   ],
   "niveau": "etiquette",
-  "marque": "Herta, Tendre Croc",
-  "code": "7613035513037"
+  "marque": "Herta, Tendre Croc'",
+  "code": "3154230041207"
  },
  {
-  "id": "supe-trio-de-wraps-monop-daily-monoprix",
+  "id": "supe-sandwich-mini-viennois-poulet-2x65g",
   "enseigne": "supermarche",
-  "nom": "Trio de wraps — Monop Daily, Monoprix",
+  "nom": "Sandwich mini Viennois Poulet 2x65g",
   "categorie": "sandwich",
-  "poids_g": 320.0,
-  "kcal": 736.0,
-  "prot": 35.2,
-  "gluc": 73.6,
-  "lip": 32.0,
+  "poids_g": 130.0,
+  "kcal": 325.0,
+  "prot": 15.6,
+  "gluc": 39.0,
+  "lip": 11.4,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "U",
+  "code": "3256225121793"
+ },
+ {
+  "id": "supe-le-wrap-poulet-cesar-monoprix",
+  "enseigne": "supermarche",
+  "nom": "Le wrap poulet cesar — Monoprix",
+  "categorie": "sandwich",
+  "poids_g": 205.0,
+  "kcal": 512.5,
+  "prot": 24.6,
+  "gluc": 47.1,
+  "lip": 24.6,
   "allergenes": [
    "gluten",
    "lait",
@@ -84635,19 +87479,113 @@ export const PRODUITS = [
    "poisson"
   ],
   "niveau": "fabricant",
-  "marque": "Monop Daily, Monoprix",
-  "code": "3350033129894"
+  "marque": "Monoprix",
+  "code": "3350033831766"
  },
  {
-  "id": "supe-sandwich-poulet-roti-crudite-et-bacon-pain-polai",
+  "id": "supe-quiche-lorraine-reflets-de-france-carrefour",
   "enseigne": "supermarche",
-  "nom": "Sandwich poulet roti crudité et bacon - pain polaire — Monop'Daily",
+  "nom": "Quiche Lorraine — Reflets-De-France, Carrefour",
+  "categorie": "plat",
+  "poids_g": 440.0,
+  "kcal": 1192.4,
+  "prot": 57.2,
+  "gluc": 61.6,
+  "lip": 79.2,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "Reflets-De-France, Carrefour",
+  "code": "3560070812172"
+ },
+ {
+  "id": "supe-sandwich-poulet-roti-oeuf-pain-nature-monique-ra",
+  "enseigne": "supermarche",
+  "nom": "Sandwich poulet rôti, oeuf, pain nature — Monique ranou",
+  "categorie": "sandwich",
+  "poids_g": 240.0,
+  "kcal": 496.8,
+  "prot": 23.8,
+  "gluc": 63.6,
+  "lip": 15.6,
+  "allergenes": [
+   "gluten",
+   "moutarde",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "Monique ranou",
+  "code": "3250392746193"
+ },
+ {
+  "id": "supe-asian-salad-bouchees-de-poulet-gingembre-sodebo",
+  "enseigne": "supermarche",
+  "nom": "Asian Salad - Bouchées De Poulet Gingembre — Sodebo",
+  "categorie": "salade",
+  "poids_g": 300.0,
+  "kcal": 351.0,
+  "prot": 16.8,
+  "gluc": 33.0,
+  "lip": 14.7,
+  "allergenes": [
+   "gluten",
+   "oeuf",
+   "soja"
+  ],
+  "niveau": "fabricant",
+  "marque": "Sodebo",
+  "code": "3242271000946"
+ },
+ {
+  "id": "supe-le-burger-rosti-charal",
+  "enseigne": "supermarche",
+  "nom": "Le Burger Rosti — Charal",
+  "categorie": "sandwich",
+  "poids_g": 220.0,
+  "kcal": 552.2,
+  "prot": 26.4,
+  "gluc": 50.6,
+  "lip": 26.4,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ],
+  "niveau": "etiquette",
+  "marque": "Charal",
+  "code": "3181232137805"
+ },
+ {
+  "id": "supe-panini-3-fromages-sapresti",
+  "enseigne": "supermarche",
+  "nom": "Panini 3 fromages — Sapresti",
   "categorie": "sandwich",
   "poids_g": 160.0,
-  "kcal": 371.2,
-  "prot": 17.6,
-  "gluc": 44.8,
-  "lip": 12.6,
+  "kcal": 468.8,
+  "prot": 22.4,
+  "gluc": 46.4,
+  "lip": 20.8,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "niveau": "etiquette",
+  "marque": "Sapresti",
+  "code": "3287390072795"
+ },
+ {
+  "id": "supe-leader-snack-mon-sandwich-poulet-a-l-indienne-le",
+  "enseigne": "supermarche",
+  "nom": "Leader Snack - Mon sandwich - Poulet à l'indienne — Leader Price",
+  "categorie": "sandwich",
+  "poids_g": 135.0,
+  "kcal": 311.9,
+  "prot": 14.9,
+  "gluc": 37.8,
+  "lip": 10.8,
   "allergenes": [
    "gluten",
    "lait",
@@ -84655,8 +87593,78 @@ export const PRODUITS = [
    "oeuf"
   ],
   "niveau": "etiquette",
-  "marque": "Monop'Daily",
-  "code": "3350030148249"
+  "marque": "Leader Price",
+  "code": "3263859494711"
+ },
+ {
+  "id": "supe-salade-pates-uf-fromage-pasta-bol",
+  "enseigne": "supermarche",
+  "nom": "Salade pates œuf fromage — Pasta BOL",
+  "categorie": "salade",
+  "poids_g": 250.0,
+  "kcal": 387.5,
+  "prot": 18.5,
+  "gluc": 30.0,
+  "lip": 20.8,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
+  "niveau": "etiquette",
+  "marque": "Pasta BOL",
+  "code": "4056489195221"
+ },
+ {
+  "id": "supe-sandwich-au-pain-special-garni-de-jambon-cuit-ch",
+  "enseigne": "supermarche",
+  "nom": "Sandwich au pain spécial garni de jambon cuit choix d'emmental et de salade",
+  "categorie": "sandwich",
+  "poids_g": 140.0,
+  "kcal": 382.2,
+  "prot": 18.2,
+  "gluc": 40.6,
+  "lip": 15.4,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ],
+  "niveau": "fabricant",
+  "marque": "U",
+  "code": "3256224756781"
+ },
+ {
+  "id": "supe-sandwich-le-fresh-thon-sodebo",
+  "enseigne": "supermarche",
+  "nom": "Sandwich le fresh thon — Sodebo",
+  "categorie": "sandwich",
+  "poids_g": 190.0,
+  "kcal": 364.8,
+  "prot": 17.3,
+  "gluc": 45.6,
+  "lip": 11.0,
+  "niveau": "fabricant",
+  "marque": "Sodebo",
+  "code": "3242272944355"
+ },
+ {
+  "id": "supe-croque-monsieur-x2-auchan",
+  "enseigne": "supermarche",
+  "nom": "Croque monsieur x2 — Auchan",
+  "categorie": "sandwich",
+  "poids_g": 280.0,
+  "kcal": 666.4,
+  "prot": 31.6,
+  "gluc": 58.5,
+  "lip": 32.8,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ],
+  "niveau": "fabricant",
+  "marque": "Auchan",
+  "code": "3254560433397"
  },
  {
   "id": "supe-wrap-jambon-speck-mix",
@@ -84679,6 +87687,46 @@ export const PRODUITS = [
   "code": "3700009260418"
  },
  {
+  "id": "supe-le-club-jambon-uf-bacon-monop-daily",
+  "enseigne": "supermarche",
+  "nom": "Le Club Jambon, Œuf, Bacon — Monop' daily",
+  "categorie": "sandwich",
+  "poids_g": 185.0,
+  "kcal": 390.4,
+  "prot": 18.5,
+  "gluc": 35.1,
+  "lip": 18.5,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
+  "niveau": "etiquette",
+  "marque": "Monop' daily",
+  "code": "3350033199538"
+ },
+ {
+  "id": "supe-club-poulet-facon-caesar-carrefour",
+  "enseigne": "supermarche",
+  "nom": "Club poulet façon caesar — Carrefour",
+  "categorie": "sandwich",
+  "poids_g": 170.0,
+  "kcal": 323.0,
+  "prot": 15.3,
+  "gluc": 30.6,
+  "lip": 14.4,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "Carrefour",
+  "code": "3560071593544"
+ },
+ {
   "id": "supe-original-grilled-cheese-and-ham-sandwich-herta",
   "enseigne": "supermarche",
   "nom": "Original Grilled Cheese And Ham Sandwich — Herta",
@@ -84696,6 +87744,66 @@ export const PRODUITS = [
   "niveau": "etiquette",
   "marque": "Herta",
   "code": "3154230800545"
+ },
+ {
+  "id": "supe-sandwich-pain-de-mie-jambon-emmental-mayo-allege",
+  "enseigne": "supermarche",
+  "nom": "Sandwich pain de mie jambon/emmental/mayo allégée - 145G — U, Super U",
+  "categorie": "sandwich",
+  "poids_g": 145.0,
+  "kcal": 336.4,
+  "prot": 15.9,
+  "gluc": 33.4,
+  "lip": 14.4,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "U, Super U",
+  "code": "3256220172837"
+ },
+ {
+  "id": "supe-club-suedois-jambon-cheddar-daunat",
+  "enseigne": "supermarche",
+  "nom": "Club suedois jambon cheddar — Daunat",
+  "categorie": "sandwich",
+  "poids_g": 140.0,
+  "kcal": 355.6,
+  "prot": 16.8,
+  "gluc": 43.4,
+  "lip": 12.2,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
+  "niveau": "etiquette",
+  "marque": "Daunat",
+  "code": "3367651005325"
+ },
+ {
+  "id": "supe-quiche-saumon-poireaux-o-terra-sdb-traiteur",
+  "enseigne": "supermarche",
+  "nom": "Quiche Saumon poireaux O'TERRA — SDB Traiteur",
+  "categorie": "plat",
+  "poids_g": 320.0,
+  "kcal": 745.6,
+  "prot": 35.2,
+  "gluc": 48.0,
+  "lip": 44.8,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "poisson"
+  ],
+  "niveau": "etiquette",
+  "marque": "SDB Traiteur",
+  "code": "3573400001498"
  },
  {
   "id": "supe-le-classique-jambon-emmental-monique-ranou",
@@ -84718,58 +87826,194 @@ export const PRODUITS = [
   "code": "3250392764777"
  },
  {
-  "id": "supe-sandwich-club-duo-jambon-emmental-mayo-x2-pain-c",
+  "id": "supe-plaisir-gourmandise-poulet-crudites-marque-reper",
   "enseigne": "supermarche",
-  "nom": "Sandwich club Duo - Jambon Emmental Mayo x2 - Pain complet - 145g — Netto",
+  "nom": "Plaisir & Gourmandise Poulet Crudités — Marque-Repere, Côté Snack",
   "categorie": "sandwich",
   "poids_g": 145.0,
-  "kcal": 337.4,
-  "prot": 15.9,
-  "gluc": 34.8,
-  "lip": 13.8,
-  "allergenes": [
-   "gluten",
-   "lait",
-   "moutarde",
-   "oeuf"
-  ],
-  "niveau": "fabricant",
-  "marque": "Netto",
-  "code": "3250392765644"
- },
- {
-  "id": "supe-samourai-burger-oriental-viandes",
-  "enseigne": "supermarche",
-  "nom": "Samouraï Burger — Oriental Viandes",
-  "categorie": "sandwich",
-  "poids_g": 125.0,
-  "kcal": 341.9,
-  "prot": 16.1,
-  "gluc": 31.7,
-  "lip": 16.0,
+  "kcal": 288.6,
+  "prot": 13.6,
+  "gluc": 33.4,
+  "lip": 10.2,
   "allergenes": [
    "gluten",
    "lait",
    "moutarde",
    "oeuf",
-   "sesame",
-   "soja",
    "sulfites"
   ],
-  "niveau": "etiquette",
-  "marque": "Oriental Viandes",
-  "code": "3436590082145"
+  "niveau": "fabricant",
+  "marque": "Marque-Repere, Côté Snack",
+  "code": "3564700360323"
  },
  {
-  "id": "supe-thon-crudites-pain-de-mie-au-ble-maltais-monop-d",
+  "id": "supe-honey-mustard-chicken-pasta-tesco",
   "enseigne": "supermarche",
-  "nom": "Thon crudités pain de mie au blé maltais — Monop' Daily, Monoprix",
+  "nom": "Honey & Mustard Chicken Pasta — Tesco",
+  "categorie": "salade",
+  "poids_g": 300.0,
+  "kcal": 503.0,
+  "prot": 23.7,
+  "gluc": 65.4,
+  "lip": 15.3,
+  "niveau": "etiquette",
+  "marque": "Tesco",
+  "code": "10089149"
+ },
+ {
+  "id": "supe-salade-penne-thon-et-legumes-marque-repere-menu-",
+  "enseigne": "supermarche",
+  "nom": "Salade penne thon et légumes — Marque-Repere, Menu Fraîcheur",
+  "categorie": "salade",
+  "poids_g": 300.0,
+  "kcal": 351.0,
+  "prot": 16.5,
+  "gluc": 42.0,
+  "lip": 12.0,
+  "allergenes": [
+   "gluten",
+   "moutarde",
+   "oeuf",
+   "poisson"
+  ],
+  "niveau": "fabricant",
+  "marque": "Marque-Repere, Menu Fraîcheur",
+  "code": "3564706535336"
+ },
+ {
+  "id": "supe-thon-crudites-citron-et-coriandre-le-kiosque-a-s",
+  "enseigne": "supermarche",
+  "nom": "thon, crudités, citron et coriandre — Le Kiosque à Sandwiches",
   "categorie": "sandwich",
   "poids_g": 190.0,
-  "kcal": 340.1,
-  "prot": 16.0,
-  "gluc": 39.9,
-  "lip": 12.2,
+  "kcal": 332.3,
+  "prot": 15.6,
+  "gluc": 44.8,
+  "lip": 10.1,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "poisson"
+  ],
+  "niveau": "etiquette",
+  "marque": "Le Kiosque à Sandwiches",
+  "code": "3700365053266"
+ },
+ {
+  "id": "supe-sandwich-saumon-aneth-franprix",
+  "enseigne": "supermarche",
+  "nom": "Sandwich saumon aneth — Franprix",
+  "categorie": "sandwich",
+  "poids_g": 130.0,
+  "kcal": 305.5,
+  "prot": 14.3,
+  "gluc": 31.2,
+  "lip": 12.9,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "poisson"
+  ],
+  "niveau": "etiquette",
+  "marque": "Franprix",
+  "code": "3263856485514"
+ },
+ {
+  "id": "supe-sandwich-pavo-cheddar-lm-sandwich",
+  "enseigne": "supermarche",
+  "nom": "Sandwich Pavo Cheddar — LM Sandwich",
+  "categorie": "sandwich",
+  "poids_g": 150.0,
+  "kcal": 321.0,
+  "prot": 15.0,
+  "gluc": 48.2,
+  "lip": 7.6,
+  "niveau": "etiquette",
+  "marque": "LM Sandwich",
+  "code": "8437000199335"
+ },
+ {
+  "id": "supe-sandwich-jambon-emmental-lustucru",
+  "enseigne": "supermarche",
+  "nom": "Sandwich jambon emmental — Lustucru",
+  "categorie": "sandwich",
+  "poids_g": 230.0,
+  "kcal": 591.1,
+  "prot": 27.6,
+  "gluc": 62.1,
+  "lip": 25.3,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ],
+  "niveau": "fabricant",
+  "marque": "Lustucru",
+  "code": "3323790303814"
+ },
+ {
+  "id": "supe-roulade-aux-olives-2x7t-250g-netto",
+  "enseigne": "supermarche",
+  "nom": "Roulade aux olives 2x7t 250g — Netto",
+  "categorie": "sandwich",
+  "poids_g": 250.0,
+  "kcal": 589.0,
+  "prot": 27.5,
+  "gluc": 4.8,
+  "lip": 50.0,
+  "allergenes": [
+   "lait"
+  ],
+  "niveau": "fabricant",
+  "marque": "Netto",
+  "code": "3250390859482"
+ },
+ {
+  "id": "supe-buddha-bowl-pates-au-basilic-picard",
+  "enseigne": "supermarche",
+  "nom": "Buddha Bowl Pâtes au basilic — Picard",
+  "categorie": "salade",
+  "poids_g": 350.0,
+  "kcal": 480.0,
+  "prot": 22.4,
+  "gluc": 56.0,
+  "lip": 15.0,
+  "allergenes": [
+   "gluten",
+   "soja"
+  ],
+  "niveau": "etiquette",
+  "marque": "Picard",
+  "code": "3270160861606"
+ },
+ {
+  "id": "supe-croque-monsieur-gratine-carrefour",
+  "enseigne": "supermarche",
+  "nom": "Croque-monsieur🥪🍞 gratiné — Carrefour",
+  "categorie": "sandwich",
+  "poids_g": 260.0,
+  "kcal": 512.2,
+  "prot": 23.9,
+  "gluc": 57.2,
+  "lip": 20.3,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ],
+  "niveau": "fabricant",
+  "marque": "Carrefour",
+  "code": "3245411869298"
+ },
+ {
+  "id": "supe-penne-chicken-cesar-foodmaker",
+  "enseigne": "supermarche",
+  "nom": "Penne Chicken Cesar — Foodmaker",
+  "categorie": "salade",
+  "poids_g": 300.0,
+  "kcal": 618.0,
+  "prot": 28.8,
+  "gluc": 51.9,
+  "lip": 32.1,
   "allergenes": [
    "gluten",
    "lait",
@@ -84778,38 +88022,209 @@ export const PRODUITS = [
    "poisson"
   ],
   "niveau": "etiquette",
-  "marque": "Monop' Daily, Monoprix",
-  "code": "3350033093188"
+  "marque": "Foodmaker",
+  "code": "5407009900235"
  },
  {
-  "id": "supe-sandwich-jambon-fume-cantal-aop-daunat",
+  "id": "supe-chicken-tomato-basil-pasta-tesco",
   "enseigne": "supermarche",
-  "nom": "Sandwich Jambon fumé Cantal AOP — Daunat",
+  "nom": "Chicken, Tomato & Basil Pasta — Tesco",
+  "categorie": "salade",
+  "poids_g": 300.0,
+  "kcal": 464.0,
+  "prot": 21.6,
+  "gluc": 71.7,
+  "lip": 8.7,
+  "niveau": "etiquette",
+  "marque": "Tesco",
+  "code": "03258743"
+ },
+ {
+  "id": "supe-salade-radiatori-picard",
+  "enseigne": "supermarche",
+  "nom": "Salade radiatori — Picard",
+  "categorie": "salade",
+  "poids_g": 300.0,
+  "kcal": 510.0,
+  "prot": 23.7,
+  "gluc": 48.0,
+  "lip": 23.1,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "poisson"
+  ],
+  "niveau": "etiquette",
+  "marque": "Picard",
+  "code": "3270160892938"
+ },
+ {
+  "id": "supe-tendre-croque-chef-poelee-forestiere-bacon-emmen",
+  "enseigne": "supermarche",
+  "nom": "Tendre Croque Chef Poêlée Forestière Bacon Emmental — Herta, Tendre Croque",
   "categorie": "sandwich",
-  "poids_g": 190.0,
-  "kcal": 444.6,
-  "prot": 20.9,
-  "gluc": 45.6,
-  "lip": 19.0,
+  "poids_g": 220.0,
+  "kcal": 559.7,
+  "prot": 26.0,
+  "gluc": 46.0,
+  "lip": 29.0,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait"
+  ],
+  "niveau": "etiquette",
+  "marque": "Herta, Tendre Croque",
+  "code": "7613034964663"
+ },
+ {
+  "id": "supe-salade-snacking-bol-caesar-250g-mix-mix-buffet",
+  "enseigne": "supermarche",
+  "nom": "Salade Snacking Bol Caesar 250g MIX — Mix Buffet",
+  "categorie": "salade",
+  "poids_g": 250.0,
+  "kcal": 405.0,
+  "prot": 18.8,
+  "gluc": 35.0,
+  "lip": 20.5,
   "allergenes": [
    "gluten",
    "lait",
    "moutarde",
    "oeuf"
   ],
-  "niveau": "etiquette",
-  "marque": "Daunat",
-  "code": "3367651004205"
+  "niveau": "fabricant",
+  "marque": "Mix Buffet",
+  "code": "3700009252567"
  },
  {
-  "id": "supe-les-minis-maxi-moelleux-poulet-emmental-daunat",
+  "id": "supe-club-sandwich-jambon-beurre-bistro-vite",
   "enseigne": "supermarche",
-  "nom": "Les minis maxi moelleux poulet emmental — Daunat",
+  "nom": "Club sandwich jambon beurre — Bistro Vite",
   "categorie": "sandwich",
-  "poids_g": 130.0,
-  "kcal": 334.1,
-  "prot": 15.6,
-  "gluc": 37.7,
+  "poids_g": 125.0,
+  "kcal": 297.5,
+  "prot": 13.8,
+  "gluc": 30.0,
+  "lip": 12.5,
+  "niveau": "etiquette",
+  "marque": "Bistro Vite",
+  "code": "4068262057008"
+ },
+ {
+  "id": "supe-grilled-burger-carrefour",
+  "enseigne": "supermarche",
+  "nom": "Grilled Burger — Carrefour",
+  "categorie": "sandwich",
+  "poids_g": 195.0,
+  "kcal": 547.9,
+  "prot": 25.3,
+  "gluc": 44.9,
+  "lip": 29.2,
+  "niveau": "etiquette",
+  "marque": "Carrefour",
+  "code": "3245415702775"
+ },
+ {
+  "id": "supe-salad-bowl-saumon-mix-buffet",
+  "enseigne": "supermarche",
+  "nom": "Salad Bowl Saumon — Mix Buffet",
+  "categorie": "salade",
+  "poids_g": 350.0,
+  "kcal": 591.5,
+  "prot": 27.3,
+  "gluc": 42.0,
+  "lip": 32.9,
+  "allergenes": [
+   "gluten",
+   "poisson",
+   "sesame",
+   "soja"
+  ],
+  "niveau": "etiquette",
+  "marque": "Mix Buffet",
+  "code": "3700009277454"
+ },
+ {
+  "id": "supe-salade-et-penne-caesar-lidl-select-go",
+  "enseigne": "supermarche",
+  "nom": "Salade et penne Caesar — Lidl, Select & Go",
+  "categorie": "salade",
+  "poids_g": 250.0,
+  "kcal": 407.5,
+  "prot": 18.8,
+  "gluc": 35.5,
+  "lip": 20.5,
+  "niveau": "etiquette",
+  "marque": "Lidl, Select & Go",
+  "code": "4056489276968"
+ },
+ {
+  "id": "supe-sandwich-simple-bon-jambon-emmental-sodebo",
+  "enseigne": "supermarche",
+  "nom": "Sandwich Simple & Bon ! - Jambon Emmental — Sodebo",
+  "categorie": "sandwich",
+  "poids_g": 145.0,
+  "kcal": 377.9,
+  "prot": 17.4,
+  "gluc": 36.2,
+  "lip": 17.4,
+  "niveau": "fabricant",
+  "marque": "Sodebo",
+  "code": "3242272861553"
+ },
+ {
+  "id": "supe-big-fried-chicken-burger-picard",
+  "enseigne": "supermarche",
+  "nom": "Big fried chicken burger — Picard",
+  "categorie": "sandwich",
+  "poids_g": 230.0,
+  "kcal": 549.7,
+  "prot": 25.3,
+  "gluc": 57.5,
+  "lip": 23.0,
+  "niveau": "etiquette",
+  "marque": "Picard",
+  "code": "3270160892464"
+ },
+ {
+  "id": "supe-cheese-burger-bio-charal",
+  "enseigne": "supermarche",
+  "nom": "Cheese burger bio — Charal",
+  "categorie": "sandwich",
+  "poids_g": 145.0,
+  "kcal": 408.9,
+  "prot": 18.8,
+  "gluc": 36.2,
+  "lip": 20.3,
+  "niveau": "etiquette",
+  "marque": "Charal",
+  "code": "3181788958039"
+ },
+ {
+  "id": "supe-salade-de-riz-facon-nicoise-kitchen",
+  "enseigne": "supermarche",
+  "nom": "Salade de riz façon niçoise — Kitchen",
+  "categorie": "salade",
+  "poids_g": 300.0,
+  "kcal": 483.0,
+  "prot": 22.2,
+  "gluc": 54.0,
+  "lip": 20.1,
+  "niveau": "etiquette",
+  "marque": "Kitchen",
+  "code": "3700569008420"
+ },
+ {
+  "id": "supe-sandwich-wrap-poulet-roti-caesar-180g",
+  "enseigne": "supermarche",
+  "nom": "Sandwich Wrap poulet rôti caesar, 180g",
+  "categorie": "sandwich",
+  "poids_g": 180.0,
+  "kcal": 392.4,
+  "prot": 18.0,
+  "gluc": 48.6,
   "lip": 13.0,
   "allergenes": [
    "gluten",
@@ -84817,105 +88232,121 @@ export const PRODUITS = [
    "moutarde",
    "oeuf"
   ],
-  "niveau": "etiquette",
-  "marque": "Daunat",
-  "code": "3367651001891"
+  "niveau": "fabricant",
+  "marque": "U",
+  "code": "3256225038367"
  },
  {
-  "id": "supe-tr-xxl-sued-jbn-ched-daunat",
+  "id": "supe-salade-de-pates-saupiquet",
   "enseigne": "supermarche",
-  "nom": "Tr.xxl Sued.jbn Ched. — Daunat",
+  "nom": "Salade de pâtes — Saupiquet",
+  "categorie": "salade",
+  "poids_g": 220.0,
+  "kcal": 479.6,
+  "prot": 22.0,
+  "gluc": 26.4,
+  "lip": 30.8,
+  "niveau": "etiquette",
+  "marque": "Saupiquet",
+  "code": "3165950217094"
+ },
+ {
+  "id": "supe-maxi-x3-thon-crudites-uf-bon-app-carrefour",
+  "enseigne": "supermarche",
+  "nom": "MAXI' x3 Thon Crudités Œuf — Bon App', Carrefour",
   "categorie": "sandwich",
   "poids_g": 230.0,
-  "kcal": 557.0,
-  "prot": 26.0,
-  "gluc": 66.0,
-  "lip": 20.0,
-  "niveau": "etiquette",
-  "marque": "Daunat",
-  "code": "3367651001853"
- },
- {
-  "id": "supe-sandwich-au-jambon-cuit-superieur-et-au-beurre-m",
-  "enseigne": "supermarche",
-  "nom": "Sandwich au jambon cuit supérieur et au beurre — Monop'Daily, Monoprix",
-  "categorie": "sandwich",
-  "poids_g": 125.0,
-  "kcal": 322.5,
-  "prot": 15.0,
-  "gluc": 38.8,
-  "lip": 11.4,
+  "kcal": 466.9,
+  "prot": 21.4,
+  "gluc": 59.8,
+  "lip": 14.3,
   "allergenes": [
    "gluten",
-   "lait"
+   "moutarde",
+   "oeuf",
+   "poisson"
   ],
-  "niveau": "etiquette",
-  "marque": "Monop'Daily, Monoprix",
-  "code": "3350033021143"
+  "niveau": "fabricant",
+  "marque": "Bon App', Carrefour",
+  "code": "3560070953080"
  },
  {
-  "id": "supe-tendre-croc-herta",
+  "id": "supe-salade-aux-2-lentilles-carte-nature",
   "enseigne": "supermarche",
-  "nom": "tendre croc — Herta",
+  "nom": "Salade aux 2 lentilles — Carte nature",
+  "categorie": "salade",
+  "poids_g": 160.0,
+  "kcal": 216.0,
+  "prot": 9.9,
+  "gluc": 17.6,
+  "lip": 10.4,
+  "niveau": "etiquette",
+  "marque": "Carte nature",
+  "code": "3760018883046"
+ },
+ {
+  "id": "supe-panini-3-fromages-tomate-basilic-picard",
+  "enseigne": "supermarche",
+  "nom": "Panini 3 fromages, tomate, basilic — Picard",
+  "categorie": "sandwich",
+  "poids_g": 200.0,
+  "kcal": 524.0,
+  "prot": 24.0,
+  "gluc": 66.0,
+  "lip": 17.0,
+  "niveau": "etiquette",
+  "marque": "Picard",
+  "code": "3270160837885"
+ },
+ {
+  "id": "supe-tendre-croc-poulet-herta",
+  "enseigne": "supermarche",
+  "nom": "Tendre croc Poulet — Herta",
   "categorie": "sandwich",
   "poids_g": 210.0,
-  "kcal": 543.9,
+  "kcal": 550.2,
   "prot": 25.2,
   "gluc": 56.7,
   "lip": 23.1,
   "allergenes": [
-   "celeri",
    "gluten",
    "lait",
    "oeuf"
   ],
   "niveau": "etiquette",
   "marque": "Herta",
-  "code": "7613035512894"
+  "code": "7613035513006"
  },
  {
-  "id": "supe-club-jambon-sup-emm-beurre-sel-de-guerande-berga",
+  "id": "supe-maxi-jambon-emmental-crudites-pain-de-mie-comple",
   "enseigne": "supermarche",
-  "nom": "Club Jambon Sup. Emm. Beurre Sel De Guerande — Bergams",
+  "nom": "Maxi Jambon Emmental Crudités Pain de mie complet — Bon App', Carrefour",
   "categorie": "sandwich",
-  "poids_g": 135.0,
-  "kcal": 384.8,
-  "prot": 17.8,
-  "gluc": 35.9,
-  "lip": 17.6,
-  "niveau": "etiquette",
-  "marque": "Bergams",
-  "code": "3700365051132"
- },
- {
-  "id": "supe-jambon-fume-oeuf-salade-monoprix",
-  "enseigne": "supermarche",
-  "nom": "Jambon fumé oeuf salade — Monoprix",
-  "categorie": "sandwich",
-  "poids_g": 130.0,
-  "kcal": 307.0,
-  "prot": 14.0,
-  "gluc": 30.0,
-  "lip": 14.0,
+  "poids_g": 200.0,
+  "kcal": 424.0,
+  "prot": 19.4,
+  "gluc": 48.0,
+  "lip": 16.2,
   "allergenes": [
    "gluten",
+   "lait",
    "moutarde",
    "oeuf"
   ],
-  "niveau": "etiquette",
-  "marque": "Monoprix",
-  "code": "3350030194857"
+  "niveau": "fabricant",
+  "marque": "Bon App', Carrefour",
+  "code": "3245412697692"
  },
  {
-  "id": "supe-sandwich-les-minis-jambon-emmental-daunat",
+  "id": "supe-penne-a-la-caesar-mixer-buffet",
   "enseigne": "supermarche",
-  "nom": "Sandwich Les Minis jambon emmental — Daunat",
-  "categorie": "sandwich",
-  "poids_g": 130.0,
-  "kcal": 343.2,
-  "prot": 15.6,
-  "gluc": 37.7,
-  "lip": 14.3,
+  "nom": "Penne à la caesar — Mixer Buffet",
+  "categorie": "salade",
+  "poids_g": 350.0,
+  "kcal": 588.0,
+  "prot": 26.9,
+  "gluc": 59.5,
+  "lip": 25.9,
   "allergenes": [
    "gluten",
    "lait",
@@ -84923,55 +88354,80 @@ export const PRODUITS = [
    "oeuf"
   ],
   "niveau": "etiquette",
-  "marque": "Daunat",
-  "code": "3367651001884"
+  "marque": "Mixer Buffet",
+  "code": "3700009277904"
  },
  {
-  "id": "supe-ciabatta-jambon-emmental-beurre-doux-le-kiosque-",
+  "id": "supe-mon-sandwich-jambon-tomate-oeuf-leader-price",
   "enseigne": "supermarche",
-  "nom": "Ciabatta Jambon Emmental Beurre Doux — Le kiosque à sandwiches",
+  "nom": "Mon Sandwich Jambon Tomate Oeuf — Leader Price",
   "categorie": "sandwich",
-  "poids_g": 180.0,
-  "kcal": 496.8,
-  "prot": 22.5,
-  "gluc": 57.2,
-  "lip": 18.5,
+  "poids_g": 250.0,
+  "kcal": 557.5,
+  "prot": 25.5,
+  "gluc": 61.8,
+  "lip": 21.8,
   "allergenes": [
    "gluten",
-   "lait"
+   "lait",
+   "moutarde",
+   "oeuf"
   ],
   "niveau": "etiquette",
-  "marque": "Le kiosque à sandwiches",
-  "code": "3700365097000"
+  "marque": "Leader Price",
+  "code": "3263859498610"
  },
  {
-  "id": "supe-croque-bistrot-bechamel-gratine-a-l-emmental-et-",
+  "id": "supe-tarte-saumons-poireaux-a-la-creme-fraiche-auchan",
   "enseigne": "supermarche",
-  "nom": "CROQUE BISTROT BÉCHAMEL GRATINÉ À L'EMMENTAL et JAMBON SUPÉRIEUR — Auchan",
-  "categorie": "sandwich",
-  "poids_g": 320.0,
-  "kcal": 652.8,
-  "prot": 29.4,
+  "nom": "Tarte saumons, poireaux à la crème fraiche — Auchan",
+  "categorie": "plat",
+  "poids_g": 400.0,
+  "kcal": 788.0,
+  "prot": 36.0,
   "gluc": 80.0,
-  "lip": 22.4,
+  "lip": 35.2,
   "allergenes": [
    "gluten",
-   "lait"
+   "lait",
+   "oeuf",
+   "poisson",
+   "sulfites"
   ],
   "niveau": "fabricant",
   "marque": "Auchan",
-  "code": "3596710421350"
+  "code": "3596710457540"
  },
  {
-  "id": "supe-tendre-croc-campagne-herta-tendre-croc",
+  "id": "supe-classic-poulet-emmental-carrefour",
   "enseigne": "supermarche",
-  "nom": "Tendre Croc' Campagne — Herta, Tendre Croc'",
+  "nom": "CLASSIC' Poulet Emmental — Carrefour",
   "categorie": "sandwich",
-  "poids_g": 210.0,
-  "kcal": 562.8,
-  "prot": 25.2,
-  "gluc": 58.8,
-  "lip": 24.4,
+  "poids_g": 140.0,
+  "kcal": 337.4,
+  "prot": 15.4,
+  "gluc": 35.0,
+  "lip": 14.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "Carrefour",
+  "code": "3560071247270"
+ },
+ {
+  "id": "supe-tendre-croc-maxi-jambon-fromage-herta-tendre-cro",
+  "enseigne": "supermarche",
+  "nom": "Tendre croc' - maxi jambon fromage — Herta, Tendre Croc'",
+  "categorie": "sandwich",
+  "poids_g": 300.0,
+  "kcal": 789.0,
+  "prot": 36.0,
+  "gluc": 76.5,
+  "lip": 37.5,
   "allergenes": [
    "celeri",
    "gluten",
@@ -84980,18 +88436,347 @@ export const PRODUITS = [
   ],
   "niveau": "etiquette",
   "marque": "Herta, Tendre Croc'",
-  "code": "7613035512979"
+  "code": "7613035556225"
  },
  {
-  "id": "supe-16-canapes-traiteur-tipiak-traiteur-patissier",
+  "id": "supe-croque-monsieur-cheddar-jambon-cru-createur-de-s",
   "enseigne": "supermarche",
-  "nom": "16 canapés traiteur — Tipiak Traiteur Pâtissier",
+  "nom": "Croque Monsieur Cheddar Jambon cru — Créateur de Saveurs",
   "categorie": "sandwich",
-  "poids_g": 115.0,
-  "kcal": 244.9,
-  "prot": 10.9,
-  "gluc": 20.7,
+  "poids_g": 160.0,
+  "kcal": 337.6,
+  "prot": 15.4,
+  "gluc": 36.2,
   "lip": 13.8,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ],
+  "niveau": "etiquette",
+  "marque": "Créateur de Saveurs",
+  "code": "3273230371067"
+ },
+ {
+  "id": "supe-le-club-classique-thon-et-oeuf-daunat",
+  "enseigne": "supermarche",
+  "nom": "Le Club Classique - Thon Et Oeuf — Daunat",
+  "categorie": "sandwich",
+  "poids_g": 160.0,
+  "kcal": 329.0,
+  "prot": 15.0,
+  "gluc": 41.0,
+  "lip": 10.0,
+  "allergenes": [
+   "gluten",
+   "moutarde",
+   "oeuf",
+   "poisson"
+  ],
+  "niveau": "etiquette",
+  "marque": "Daunat",
+  "code": "3367651000016"
+ },
+ {
+  "id": "supe-jambon-emmental-sandwich-au-pain-polaire-cora",
+  "enseigne": "supermarche",
+  "nom": "Jambon Emmental - Sandwich au pain polaire — Cora",
+  "categorie": "sandwich",
+  "poids_g": 130.0,
+  "kcal": 315.9,
+  "prot": 14.4,
+  "gluc": 36.3,
+  "lip": 12.1,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
+  "niveau": "etiquette",
+  "marque": "Cora",
+  "code": "3257981083660"
+ },
+ {
+  "id": "supe-thon-crudites-oeuf-auchan",
+  "enseigne": "supermarche",
+  "nom": "Thon crudités oeuf — Auchan",
+  "categorie": "sandwich",
+  "poids_g": 230.0,
+  "kcal": 450.8,
+  "prot": 20.5,
+  "gluc": 52.9,
+  "lip": 15.6,
+  "allergenes": [
+   "gluten",
+   "moutarde",
+   "oeuf",
+   "poisson"
+  ],
+  "niveau": "fabricant",
+  "marque": "Auchan",
+  "code": "3596710521869"
+ },
+ {
+  "id": "supe-sandwich-pain-suedois-poulet-roti-moutarde-a-l-a",
+  "enseigne": "supermarche",
+  "nom": "Sandwich Pain Suédois - Poulet rôti Moutarde à l'ancienne - NETTO - 135g",
+  "categorie": "sandwich",
+  "poids_g": 135.0,
+  "kcal": 290.5,
+  "prot": 13.2,
+  "gluc": 40.5,
+  "lip": 7.8,
+  "allergenes": [
+   "gluten",
+   "moutarde",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "Netto",
+  "code": "3250391713172"
+ },
+ {
+  "id": "supe-burgers-montagnards-charal",
+  "enseigne": "supermarche",
+  "nom": "Burgers montagnards — Charal",
+  "categorie": "sandwich",
+  "poids_g": 440.0,
+  "kcal": 1166.0,
+  "prot": 52.8,
+  "gluc": 110.0,
+  "lip": 52.8,
+  "niveau": "etiquette",
+  "marque": "Charal",
+  "code": "3181238928391"
+ },
+ {
+  "id": "supe-burger-saisonnier-charal",
+  "enseigne": "supermarche",
+  "nom": "Burger saisonnier — Charal",
+  "categorie": "sandwich",
+  "poids_g": 220.0,
+  "kcal": 583.0,
+  "prot": 26.4,
+  "gluc": 55.0,
+  "lip": 26.4,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ],
+  "niveau": "etiquette",
+  "marque": "Charal",
+  "code": "3181238928377"
+ },
+ {
+  "id": "supe-salade-thon-pates-crudites-leader-price",
+  "enseigne": "supermarche",
+  "nom": "Salade thon pâtes crudités — Leader Price",
+  "categorie": "salade",
+  "poids_g": 250.0,
+  "kcal": 265.0,
+  "prot": 12.0,
+  "gluc": 21.2,
+  "lip": 13.8,
+  "niveau": "etiquette",
+  "marque": "Leader Price",
+  "code": "3263859101510"
+ },
+ {
+  "id": "supe-sandwich-thon-crudites-pain-de-mie-complet-casin",
+  "enseigne": "supermarche",
+  "nom": "Sandwich Thon Crudités Pain de mie complet — Casino",
+  "categorie": "sandwich",
+  "poids_g": 145.0,
+  "kcal": 287.1,
+  "prot": 13.0,
+  "gluc": 34.8,
+  "lip": 9.6,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "poisson"
+  ],
+  "niveau": "fabricant",
+  "marque": "Casino",
+  "code": "3222475401640"
+ },
+ {
+  "id": "supe-jambon-cheddar-carrefour",
+  "enseigne": "supermarche",
+  "nom": "Jambon Cheddar — Carrefour",
+  "categorie": "sandwich",
+  "poids_g": 135.0,
+  "kcal": 329.1,
+  "prot": 14.9,
+  "gluc": 39.2,
+  "lip": 11.5,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "Carrefour",
+  "code": "3560070351329"
+ },
+ {
+  "id": "supe-quiche-saumon-carrefour",
+  "enseigne": "supermarche",
+  "nom": "Quiche Saumon — Carrefour",
+  "categorie": "plat",
+  "poids_g": 280.0,
+  "kcal": 680.4,
+  "prot": 30.8,
+  "gluc": 53.2,
+  "lip": 39.2,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "poisson"
+  ],
+  "niveau": "fabricant",
+  "marque": "Carrefour",
+  "code": "3273230245702"
+ },
+ {
+  "id": "supe-quiche-aux-saumons-auchan-traiteur",
+  "enseigne": "supermarche",
+  "nom": "Quiche aux saumons — Auchan Traiteur",
+  "categorie": "plat",
+  "poids_g": 300.0,
+  "kcal": 729.0,
+  "prot": 33.0,
+  "gluc": 57.0,
+  "lip": 42.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "poisson"
+  ],
+  "niveau": "etiquette",
+  "marque": "Auchan Traiteur",
+  "code": "3254567902032"
+ },
+ {
+  "id": "supe-sandwich-club-duo-jambon-beurre-x2-pain-complet-",
+  "enseigne": "supermarche",
+  "nom": "Sandwich club Duo - Jambon Beurre x2 - Pain complet - 125g — Netto",
+  "categorie": "sandwich",
+  "poids_g": 125.0,
+  "kcal": 304.9,
+  "prot": 13.8,
+  "gluc": 32.5,
+  "lip": 12.4,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ],
+  "niveau": "fabricant",
+  "marque": "Netto",
+  "code": "3250391733194"
+ },
+ {
+  "id": "supe-sandwich-club-duo-jambon-beurre-x2-pain-complet--2",
+  "enseigne": "supermarche",
+  "nom": "Sandwich club Duo - Jambon Beurre x2 - Pain complet - 125g — Monique ranou",
+  "categorie": "sandwich",
+  "poids_g": 125.0,
+  "kcal": 304.9,
+  "prot": 13.8,
+  "gluc": 32.5,
+  "lip": 12.4,
+  "niveau": "fabricant",
+  "marque": "Monique ranou",
+  "code": "3250390702016"
+ },
+ {
+  "id": "supe-sandwich-jambon-emmental-carrefour",
+  "enseigne": "supermarche",
+  "nom": "sandwich jambon emmental — Carrefour",
+  "categorie": "sandwich",
+  "poids_g": 230.0,
+  "kcal": 508.3,
+  "prot": 23.0,
+  "gluc": 52.9,
+  "lip": 21.4,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "Carrefour",
+  "code": "3560071528478"
+ },
+ {
+  "id": "supe-thon-epice-tomate-monoprix",
+  "enseigne": "supermarche",
+  "nom": "Thon épicé tomate — Monoprix",
+  "categorie": "sandwich",
+  "poids_g": 160.0,
+  "kcal": 353.6,
+  "prot": 16.0,
+  "gluc": 33.6,
+  "lip": 15.7,
+  "allergenes": [
+   "gluten",
+   "moutarde",
+   "oeuf",
+   "poisson",
+   "soja"
+  ],
+  "niveau": "etiquette",
+  "marque": "Monoprix",
+  "code": "3350034040518"
+ },
+ {
+  "id": "supe-croque-monsieur-gratine-x2-croques-a-l-emmental-",
+  "enseigne": "supermarche",
+  "nom": "CROQUE MONSIEUR GRATINÉ X2 CROQUES À l'emmental français — Casino",
+  "categorie": "plat",
+  "poids_g": 260.0,
+  "kcal": 517.4,
+  "prot": 23.4,
+  "gluc": 57.2,
+  "lip": 20.8,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ],
+  "niveau": "fabricant",
+  "marque": "Casino",
+  "code": "3222472821908"
+ },
+ {
+  "id": "supe-sandwich-thon-oeuf-pain-complet-monique-ranou",
+  "enseigne": "supermarche",
+  "nom": "Sandwich - thon oeuf - pain complet — Monique ranou",
+  "categorie": "sandwich",
+  "poids_g": 125.0,
+  "kcal": 278.8,
+  "prot": 12.6,
+  "gluc": 33.1,
+  "lip": 9.5,
+  "niveau": "fabricant",
+  "marque": "Monique ranou",
+  "code": "3250392764746"
+ },
+ {
+  "id": "supe-thon-crudites-cora",
+  "enseigne": "supermarche",
+  "nom": "Thon Crudités — Cora",
+  "categorie": "sandwich",
+  "poids_g": 140.0,
+  "kcal": 287.7,
+  "prot": 13.0,
+  "gluc": 32.8,
+  "lip": 10.8,
   "allergenes": [
    "gluten",
    "lait",
@@ -85000,48 +88785,576 @@ export const PRODUITS = [
    "poisson"
   ],
   "niveau": "etiquette",
-  "marque": "Tipiak Traiteur Pâtissier",
-  "code": "3450350032324"
+  "marque": "Cora",
+  "code": "3257980977366"
  },
  {
-  "id": "supe-burger-le-bacon-boeuf-cheddar-daunat",
+  "id": "supe-radiatori-3-fromages-sauce-parmesan-1-madeleine-",
   "enseigne": "supermarche",
-  "nom": "BURGER Le Bacon Boeuf cheddar — Daunat",
+  "nom": "Radiatori 3 Fromages Sauce Parmesan + 1 madeleine pour beurre — Chef Select to Go, Chef to go select",
+  "categorie": "salade",
+  "poids_g": 310.0,
+  "kcal": 604.5,
+  "prot": 27.3,
+  "gluc": 65.1,
+  "lip": 25.1,
+  "niveau": "etiquette",
+  "marque": "Chef Select to Go, Chef to go select",
+  "code": "20680947"
+ },
+ {
+  "id": "supe-sandwich-poulet-roti-salade-bistro-vite",
+  "enseigne": "supermarche",
+  "nom": "Sandwich poulet roti salade — Bistro Vite",
+  "categorie": "sandwich",
+  "poids_g": 145.0,
+  "kcal": 276.9,
+  "prot": 12.5,
+  "gluc": 33.4,
+  "lip": 9.6,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ],
+  "niveau": "etiquette",
+  "marque": "Bistro Vite",
+  "code": "26046532"
+ },
+ {
+  "id": "supe-pain-de-mie-completpoulet-roti-crudites-mayonnai",
+  "enseigne": "supermarche",
+  "nom": "Pain de mie completpoulet rôti crudités mayonnaise allégée en matières grasses — Auchan",
+  "categorie": "sandwich",
+  "poids_g": 145.0,
+  "kcal": 276.9,
+  "prot": 12.5,
+  "gluc": 33.4,
+  "lip": 9.6,
+  "allergenes": [
+   "gluten",
+   "moutarde",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "Auchan",
+  "code": "3596710452521"
+ },
+ {
+  "id": "supe-bagel-poulet-oignons-rouges-cheddar-bacon-picard",
+  "enseigne": "supermarche",
+  "nom": "Bagel poulet, oignons rouges, cheddar, bacon — Picard",
   "categorie": "sandwich",
   "poids_g": 180.0,
-  "kcal": 487.8,
-  "prot": 21.6,
-  "gluc": 46.8,
-  "lip": 23.4,
+  "kcal": 518.4,
+  "prot": 23.4,
+  "gluc": 61.2,
+  "lip": 19.8,
+  "niveau": "etiquette",
+  "marque": "Picard",
+  "code": "3270160895144"
+ },
+ {
+  "id": "supe-herta-croque-monsieur-jambon-fromage-sans-nitrit",
+  "enseigne": "supermarche",
+  "nom": "HERTA Croque-Monsieur Jambon fromage sans nitrite x4 400G — Herta, Tendre Croc'",
+  "categorie": "sandwich",
+  "poids_g": 400.0,
+  "kcal": 1064.0,
+  "prot": 48.0,
+  "gluc": 116.0,
+  "lip": 44.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ],
+  "niveau": "fabricant",
+  "marque": "Herta, Tendre Croc'",
+  "code": "3154230800514"
+ },
+ {
+  "id": "supe-sandwich-jambon-emmental-pain-de-mie-complet-cas",
+  "enseigne": "supermarche",
+  "nom": "Sandwich Jambon Emmental Pain de mie complet — Casino",
+  "categorie": "sandwich",
+  "poids_g": 145.0,
+  "kcal": 385.7,
+  "prot": 17.4,
+  "gluc": 37.7,
+  "lip": 17.4,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ],
+  "niveau": "fabricant",
+  "marque": "Casino",
+  "code": "3222472642473"
+ },
+ {
+  "id": "supe-sandwich-crudites-poulet-roti-mayonnaise-allegee",
+  "enseigne": "supermarche",
+  "nom": "Sandwich Crudités Poulet Rôti Mayonnaise Allégée — Chef to go select",
+  "categorie": "sandwich",
+  "poids_g": 230.0,
+  "kcal": 443.9,
+  "prot": 20.0,
+  "gluc": 55.2,
+  "lip": 14.5,
+  "allergenes": [
+   "gluten",
+   "moutarde",
+   "oeuf"
+  ],
+  "niveau": "etiquette",
+  "marque": "Chef to go select",
+  "code": "20593971"
+ },
+ {
+  "id": "supe-salade-au-thon-et-au-boulghour-saupiquet",
+  "enseigne": "supermarche",
+  "nom": "Salade au thon et au boulghour — Saupiquet",
+  "categorie": "salade",
+  "poids_g": 220.0,
+  "kcal": 420.2,
+  "prot": 18.9,
+  "gluc": 33.0,
+  "lip": 21.8,
+  "allergenes": [
+   "gluten",
+   "poisson"
+  ],
+  "niveau": "etiquette",
+  "marque": "Saupiquet",
+  "code": "3165950218329"
+ },
+ {
+  "id": "supe-herta-croque-monsieur-maxi-jambon-fromage-ss-nit",
+  "enseigne": "supermarche",
+  "nom": "HERTA Croque-Monsieur Maxi Jambon fromage ss nitrite x2 300G — Herta, Tendre Croc'",
+  "categorie": "sandwich",
+  "poids_g": 300.0,
+  "kcal": 800.4,
+  "prot": 36.0,
+  "gluc": 81.0,
+  "lip": 36.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "Herta, Tendre Croc'",
+  "code": "3154230800668"
+ },
+ {
+  "id": "supe-le-trio-poulet-crudites-intermarche-les-delices-",
+  "enseigne": "supermarche",
+  "nom": "Le Trio Poulet crudités — Intermarché, Les Délices de Saint Léonard",
+  "categorie": "sandwich",
+  "poids_g": 230.0,
+  "kcal": 446.2,
+  "prot": 20.0,
+  "gluc": 55.2,
+  "lip": 14.5,
+  "niveau": "fabricant",
+  "marque": "Intermarché, Les Délices de Saint Léonard",
+  "code": "3250392764951"
+ },
+ {
+  "id": "supe-sandwich-club-jambon-emmental-belle-france",
+  "enseigne": "supermarche",
+  "nom": "Sandwich Club Jambon Emmental — Belle France",
+  "categorie": "sandwich",
+  "poids_g": 145.0,
+  "kcal": 343.6,
+  "prot": 15.4,
+  "gluc": 34.8,
+  "lip": 14.6,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ],
+  "niveau": "etiquette",
+  "marque": "Belle France",
+  "code": "3258561471051"
+ },
+ {
+  "id": "supe-sandwich-jambon-beurre-belle-france",
+  "enseigne": "supermarche",
+  "nom": "Sandwich Jambon beurre — Belle France",
+  "categorie": "sandwich",
+  "poids_g": 125.0,
+  "kcal": 303.8,
+  "prot": 13.6,
+  "gluc": 32.2,
+  "lip": 12.4,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ],
+  "niveau": "etiquette",
+  "marque": "Belle France",
+  "code": "3258561471037"
+ },
+ {
+  "id": "supe-farfalle-poulet-sauce-basilic-monoprix",
+  "enseigne": "supermarche",
+  "nom": "Farfalle poulet, sauce basilic — Monoprix",
+  "categorie": "salade",
+  "poids_g": 270.0,
+  "kcal": 531.9,
+  "prot": 23.8,
+  "gluc": 59.4,
+  "lip": 20.8,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "sulfites"
+  ],
+  "niveau": "fabricant",
+  "marque": "Monoprix",
+  "code": "3350033059801"
+ },
+ {
+  "id": "supe-sandwich-viennois-thon-crudites-leader-snack",
+  "enseigne": "supermarche",
+  "nom": "Sandwich viennois thon crudités — Leader Snack",
+  "categorie": "sandwich",
+  "poids_g": 230.0,
+  "kcal": 561.2,
+  "prot": 25.1,
+  "gluc": 68.1,
+  "lip": 19.3,
+  "niveau": "etiquette",
+  "marque": "Leader Snack",
+  "code": "3263859498726"
+ },
+ {
+  "id": "supe-pain-viennois-jambon-crudite-emmental-monique-ra",
+  "enseigne": "supermarche",
+  "nom": "Pain viennois jambon & crudité emmental — Monique-Ranou, Intermarché",
+  "categorie": "sandwich",
+  "poids_g": 185.0,
+  "kcal": 438.5,
+  "prot": 19.6,
+  "gluc": 45.3,
+  "lip": 18.7,
   "allergenes": [
    "gluten",
    "lait",
    "moutarde",
    "oeuf"
   ],
-  "niveau": "etiquette",
-  "marque": "Daunat",
-  "code": "3367651006599"
+  "niveau": "fabricant",
+  "marque": "Monique-Ranou, Intermarché",
+  "code": "3250391158232"
  },
  {
-  "id": "supe-sandwich-baguette-poulet-crudites-monoprix",
+  "id": "supe-tendre-croque-jambon-fromage-pain-de-mie-sans-cr",
   "enseigne": "supermarche",
-  "nom": "Sandwich Baguette Poulet Crudités — Monoprix",
+  "nom": "Tendre croque jambon fromage pain de mie sans croûte — Herta, Tendre Croque",
   "categorie": "sandwich",
-  "poids_g": 250.0,
-  "kcal": 450.0,
-  "prot": 19.8,
-  "gluc": 55.0,
-  "lip": 14.2,
+  "poids_g": 200.0,
+  "kcal": 510.2,
+  "prot": 22.8,
+  "gluc": 52.2,
+  "lip": 22.6,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "niveau": "etiquette",
+  "marque": "Herta, Tendre Croque",
+  "code": "3154230050292"
+ },
+ {
+  "id": "supe-club-poulet-cornichons-produits-blancs",
+  "enseigne": "supermarche",
+  "nom": "Club poulet cornichons — Produits Blancs",
+  "categorie": "sandwich",
+  "poids_g": 145.0,
+  "kcal": 324.8,
+  "prot": 14.5,
+  "gluc": 36.2,
+  "lip": 12.8,
   "allergenes": [
    "gluten",
    "moutarde",
+   "oeuf"
+  ],
+  "niveau": "etiquette",
+  "marque": "Produits Blancs",
+  "code": "3560070565702"
+ },
+ {
+  "id": "supe-leader-snack-ma-salade-jambon-ufs-emmental-leade",
+  "enseigne": "supermarche",
+  "nom": "Leader snack Ma Salade Jambon œufs, emmental — Leader Price",
+  "categorie": "salade",
+  "poids_g": 320.0,
+  "kcal": 515.2,
+  "prot": 23.0,
+  "gluc": 44.8,
+  "lip": 26.2,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
    "oeuf",
-   "sesame"
+   "sulfites"
+  ],
+  "niveau": "etiquette",
+  "marque": "Leader Price",
+  "code": "3263853238410"
+ },
+ {
+  "id": "supe-crudite-thon-mais-et-oeuf-riz-long-chef-select-t",
+  "enseigne": "supermarche",
+  "nom": "Crudité Thon Maïs et Oeuf Riz long — Chef Select to Go",
+  "categorie": "salade",
+  "poids_g": 320.0,
+  "kcal": 480.0,
+  "prot": 21.4,
+  "gluc": 37.4,
+  "lip": 26.2,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "poisson",
+   "soja",
+   "sulfites"
+  ],
+  "niveau": "etiquette",
+  "marque": "Chef Select to Go",
+  "code": "20594268"
+ },
+ {
+  "id": "supe-beef-classic-lidl-to-go",
+  "enseigne": "supermarche",
+  "nom": "Beef Classic — Lidl to Go",
+  "categorie": "sandwich",
+  "poids_g": 115.0,
+  "kcal": 276.0,
+  "prot": 12.3,
+  "gluc": 34.0,
+  "lip": 9.5,
+  "allergenes": [
+   "gluten",
+   "moutarde"
+  ],
+  "niveau": "etiquette",
+  "marque": "Lidl to Go",
+  "code": "20995003"
+ },
+ {
+  "id": "supe-club-poulet-roti-crudites-daunat",
+  "enseigne": "supermarche",
+  "nom": "Club poulet rôti crudités — Daunat",
+  "categorie": "sandwich",
+  "poids_g": 160.0,
+  "kcal": 299.2,
+  "prot": 13.3,
+  "gluc": 41.6,
+  "lip": 8.0,
+  "allergenes": [
+   "gluten",
+   "moutarde",
+   "oeuf"
+  ],
+  "niveau": "etiquette",
+  "marque": "Daunat",
+  "code": "3367651005059"
+ },
+ {
+  "id": "supe-mon-hot-dog-new-yorkais-knack-pulled-pork-chedda",
+  "enseigne": "supermarche",
+  "nom": "Mon hot-dog New Yorkais knack, pulled pork & Cheddar — Madrange",
+  "categorie": "sandwich",
+  "poids_g": 165.0,
+  "kcal": 445.5,
+  "prot": 19.8,
+  "gluc": 49.5,
+  "lip": 18.1,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "niveau": "etiquette",
+  "marque": "Madrange",
+  "code": "3180940088980"
+ },
+ {
+  "id": "supe-tarte-saumon-et-poireau-marque-repere-cote-table",
+  "enseigne": "supermarche",
+  "nom": "Tarte saumon et poireau — Marque-Repere, Côté Table",
+  "categorie": "plat",
+  "poids_g": 400.0,
+  "kcal": 792.0,
+  "prot": 35.2,
+  "gluc": 80.0,
+  "lip": 35.6,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "poisson"
+  ],
+  "niveau": "fabricant",
+  "marque": "Marque-Repere, Côté Table",
+  "code": "3564700691380"
+ },
+ {
+  "id": "supe-salade-de-cereales-completes-marks-spencer",
+  "enseigne": "supermarche",
+  "nom": "Salade de Céréales Complètes — Marks & Spencer",
+  "categorie": "salade",
+  "poids_g": 215.0,
+  "kcal": 337.6,
+  "prot": 15.0,
+  "gluc": 29.5,
+  "lip": 14.4,
+  "niveau": "etiquette",
+  "marque": "Marks & Spencer",
+  "code": "00899574"
+ },
+ {
+  "id": "supe-tendre-croque-comte-herta-tendre-croque",
+  "enseigne": "supermarche",
+  "nom": "Tendre Croque Comté — Herta, Tendre Croque",
+  "categorie": "sandwich",
+  "poids_g": 200.0,
+  "kcal": 535.8,
+  "prot": 23.8,
+  "gluc": 55.2,
+  "lip": 23.8,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ],
+  "niveau": "etiquette",
+  "marque": "Herta, Tendre Croque",
+  "code": "3154230088547"
+ },
+ {
+  "id": "supe-museau-de-porc-300g",
+  "enseigne": "supermarche",
+  "nom": "Museau de porc 300g",
+  "categorie": "salade",
+  "poids_g": 300.0,
+  "kcal": 588.0,
+  "prot": 26.1,
+  "gluc": 5.1,
+  "lip": 51.0,
+  "niveau": "fabricant",
+  "marque": "U",
+  "code": "3256225718214"
+ },
+ {
+  "id": "supe-salade-de-pates-jambon-speck-et-mozzarella-sodeb",
+  "enseigne": "supermarche",
+  "nom": "Salade de pâtes, jambon speck et mozzarella — Sodebo",
+  "categorie": "salade",
+  "poids_g": 270.0,
+  "kcal": 518.4,
+  "prot": 23.0,
+  "gluc": 45.9,
+  "lip": 25.7,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "sulfites"
+  ],
+  "niveau": "fabricant",
+  "marque": "Sodebo",
+  "code": "3242271000670"
+ },
+ {
+  "id": "supe-wrap-poulet-sauce-caesar-marque-repere-cote-snac",
+  "enseigne": "supermarche",
+  "nom": "Wrap poulet sauce caesar — Marque-Repere, Côté Snack",
+  "categorie": "sandwich",
+  "poids_g": 190.0,
+  "kcal": 399.0,
+  "prot": 17.7,
+  "gluc": 45.6,
+  "lip": 14.8,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "Marque-Repere, Côté Snack",
+  "code": "3564706529564"
+ },
+ {
+  "id": "supe-tramezzino-jambon-cuit-roti-provolone-et-articha",
+  "enseigne": "supermarche",
+  "nom": "Tramezzino Jambon Cuit Roti, Provolone et Artichauts — l'Italie des saveurs",
+  "categorie": "sandwich",
+  "poids_g": 170.0,
+  "kcal": 462.4,
+  "prot": 20.4,
+  "gluc": 30.6,
+  "lip": 27.2,
+  "allergenes": [
+   "crustaces",
+   "gluten",
+   "lait",
+   "lupin",
+   "moutarde",
+   "oeuf",
+   "poisson",
+   "sesame",
+   "soja"
+  ],
+  "niveau": "etiquette",
+  "marque": "l'Italie des saveurs",
+  "code": "8059070744132"
+ },
+ {
+  "id": "supe-le-club-jambon-emmental-crudites-monoprix",
+  "enseigne": "supermarche",
+  "nom": "Le club Jambon Emmental crudités — Monoprix",
+  "categorie": "sandwich",
+  "poids_g": 180.0,
+  "kcal": 408.6,
+  "prot": 18.0,
+  "gluc": 32.4,
+  "lip": 21.6,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "soja"
   ],
   "niveau": "etiquette",
   "marque": "Monoprix",
-  "code": "3350033093126"
+  "code": "3350033961555"
+ },
+ {
+  "id": "supe-classic-poulet-roti-crudites-bon-app-carrefour",
+  "enseigne": "supermarche",
+  "nom": "Classic' poulet rôti crudités — Bon App', Carrefour",
+  "categorie": "sandwich",
+  "poids_g": 145.0,
+  "kcal": 284.2,
+  "prot": 12.5,
+  "gluc": 37.7,
+  "lip": 8.1,
+  "allergenes": [
+   "gluten",
+   "moutarde",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "Bon App', Carrefour",
+  "code": "3560070574124"
  },
  {
   "id": "supe-les-saladieres-salade-au-thon-cereales-et-legume",
@@ -85060,6 +89373,25 @@ export const PRODUITS = [
   "niveau": "etiquette",
   "marque": "Saupiquet",
   "code": "3165950216349"
+ },
+ {
+  "id": "supe-club-duo-de-saumon-the-bread-bandits",
+  "enseigne": "supermarche",
+  "nom": "Club duo de saumon — The Bread Bandits",
+  "categorie": "sandwich",
+  "poids_g": 170.0,
+  "kcal": 336.6,
+  "prot": 14.8,
+  "gluc": 42.5,
+  "lip": 11.9,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "poisson"
+  ],
+  "niveau": "etiquette",
+  "marque": "The Bread Bandits",
+  "code": "3760373400933"
  },
  {
   "id": "supe-sandwich-maxi-jambon-emmental-salade-x2-lidl-sel",
@@ -85082,18 +89414,171 @@ export const PRODUITS = [
   "code": "20296827"
  },
  {
-  "id": "supe-barbecue-burger-daunat",
+  "id": "supe-poulet-roti-crudites-auchan",
   "enseigne": "supermarche",
-  "nom": "Barbecue Burger — Daunat",
+  "nom": "Poulet rôti crudités — Auchan",
   "categorie": "sandwich",
-  "poids_g": 160.0,
-  "kcal": 420.8,
-  "prot": 18.4,
-  "gluc": 46.2,
-  "lip": 17.3,
+  "poids_g": 230.0,
+  "kcal": 460.0,
+  "prot": 20.2,
+  "gluc": 52.9,
+  "lip": 16.6,
+  "allergenes": [
+   "gluten",
+   "moutarde",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "Auchan",
+  "code": "3596710521852"
+ },
+ {
+  "id": "supe-simple-et-bon-thon-oeuf-sodebo-simple-bon-club",
+  "enseigne": "supermarche",
+  "nom": "Simple et bon thon oeuf — Sodebo, Simple & Bon Club",
+  "categorie": "sandwich",
+  "poids_g": 125.0,
+  "kcal": 306.2,
+  "prot": 13.4,
+  "gluc": 32.9,
+  "lip": 12.9,
+  "allergenes": [
+   "gluten",
+   "moutarde",
+   "oeuf",
+   "poisson"
+  ],
+  "niveau": "fabricant",
+  "marque": "Sodebo, Simple & Bon Club",
+  "code": "3242272863151"
+ },
+ {
+  "id": "supe-le-gourmand-jambon-superieur-comte-pavot-sodebo",
+  "enseigne": "supermarche",
+  "nom": "Le gourmand jambon supérieur comté pavot — Sodebo",
+  "categorie": "sandwich",
+  "poids_g": 180.0,
+  "kcal": 412.2,
+  "prot": 18.0,
+  "gluc": 41.4,
+  "lip": 18.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ],
   "niveau": "etiquette",
-  "marque": "Daunat",
-  "code": "3367651006896"
+  "marque": "Sodebo",
+  "code": "3242272846055"
+ },
+ {
+  "id": "supe-salade-de-riz-et-fruits-de-mer-grecque-auchan",
+  "enseigne": "supermarche",
+  "nom": "SALADE DE RIZ et FRUITS DE MER GRECQUE — Auchan",
+  "categorie": "salade",
+  "poids_g": 250.0,
+  "kcal": 247.5,
+  "prot": 10.8,
+  "gluc": 27.5,
+  "lip": 10.0,
+  "allergenes": [
+   "mollusques",
+   "sulfites"
+  ],
+  "niveau": "fabricant",
+  "marque": "Auchan",
+  "code": "3596710523238"
+ },
+ {
+  "id": "supe-thai-salade-de-pates-vermicelles-aux-legumes-et-",
+  "enseigne": "supermarche",
+  "nom": "Thaï - Salade de pâtes vermicelles aux légumes et poulet traité en salaison cuit rôti — Pierre Martinet",
+  "categorie": "salade",
+  "poids_g": 250.0,
+  "kcal": 332.5,
+  "prot": 14.5,
+  "gluc": 37.5,
+  "lip": 12.5,
+  "allergenes": [
+   "gluten",
+   "oeuf",
+   "sesame",
+   "soja"
+  ],
+  "niveau": "etiquette",
+  "marque": "Pierre Martinet",
+  "code": "3281780892918"
+ },
+ {
+  "id": "supe-salade-riz-uf-thon-crudites-casino",
+  "enseigne": "supermarche",
+  "nom": "Salade riz œuf thon crudités — Casino",
+  "categorie": "salade",
+  "poids_g": 320.0,
+  "kcal": 544.0,
+  "prot": 23.7,
+  "gluc": 51.2,
+  "lip": 25.6,
+  "niveau": "fabricant",
+  "marque": "Casino",
+  "code": "3222475471902"
+ },
+ {
+  "id": "supe-sanwich-club-maxi-jambon-beurre-marque-repere-co",
+  "enseigne": "supermarche",
+  "nom": "Sanwich club maxi jambon-beurre — Marque-Repere, Côté Snack",
+  "categorie": "sandwich",
+  "poids_g": 200.0,
+  "kcal": 455.2,
+  "prot": 19.8,
+  "gluc": 46.0,
+  "lip": 20.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ],
+  "niveau": "fabricant",
+  "marque": "Marque-Repere, Côté Snack",
+  "code": "3564700564394"
+ },
+ {
+  "id": "supe-rosette-beurre-monoprix",
+  "enseigne": "supermarche",
+  "nom": "Rosette Beurre — Monoprix",
+  "categorie": "sandwich",
+  "poids_g": 125.0,
+  "kcal": 402.5,
+  "prot": 17.5,
+  "gluc": 31.2,
+  "lip": 23.1,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ],
+  "niveau": "fabricant",
+  "marque": "Monoprix",
+  "code": "3350033149298"
+ },
+ {
+  "id": "supe-bacon-burger-picard",
+  "enseigne": "supermarche",
+  "nom": "Bacon Burger — Picard",
+  "categorie": "sandwich",
+  "poids_g": 180.0,
+  "kcal": 538.2,
+  "prot": 23.4,
+  "gluc": 43.2,
+  "lip": 30.6,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "sesame"
+  ],
+  "niveau": "etiquette",
+  "marque": "Picard",
+  "code": "3270160891795"
  },
  {
   "id": "supe-curry-in-a-naan-chicken-tikka-tuk-in",
@@ -85108,24 +89593,6 @@ export const PRODUITS = [
   "niveau": "etiquette",
   "marque": "Tuk In",
   "code": "5060460300091"
- },
- {
-  "id": "supe-pave-le-montagnard-jambon-raclette-pain-aux-grai",
-  "enseigne": "supermarche",
-  "nom": "Pavé Le Montagnard - Jambon, Raclette, Pain aux Graines — Daunat",
-  "categorie": "sandwich",
-  "poids_g": 180.0,
-  "kcal": 523.8,
-  "prot": 22.7,
-  "gluc": 48.8,
-  "lip": 25.4,
-  "allergenes": [
-   "gluten",
-   "lait"
-  ],
-  "niveau": "etiquette",
-  "marque": "Daunat",
-  "code": "3367651004144"
  },
  {
   "id": "supe-wrap-saumon-fume-concombre-monoprix",
@@ -85148,6 +89615,46 @@ export const PRODUITS = [
   "code": "3350033130289"
  },
  {
+  "id": "supe-bagel-poulet-crudites-carrefour-bon-appetit-carr",
+  "enseigne": "supermarche",
+  "nom": "BAGEL Poulet crudités — Carrefour Bon Appétit, Carrefour",
+  "categorie": "sandwich",
+  "poids_g": 145.0,
+  "kcal": 284.2,
+  "prot": 12.3,
+  "gluc": 39.1,
+  "lip": 8.3,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "sesame"
+  ],
+  "niveau": "fabricant",
+  "marque": "Carrefour Bon Appétit, Carrefour",
+  "code": "3560070903207"
+ },
+ {
+  "id": "supe-maxi-poulet-roti-crudites-carrefour",
+  "enseigne": "supermarche",
+  "nom": "MAXI Poulet rôti crudités — Carrefour",
+  "categorie": "sandwich",
+  "poids_g": 200.0,
+  "kcal": 384.0,
+  "prot": 16.6,
+  "gluc": 52.0,
+  "lip": 10.8,
+  "allergenes": [
+   "gluten",
+   "moutarde",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "Carrefour",
+  "code": "3245412697739"
+ },
+ {
   "id": "supe-be-wrappy-poulet-roti-facon-fajitas-daunat",
   "enseigne": "supermarche",
   "nom": "Be wrappy poulet rôti façon fajitas — Daunat",
@@ -85162,28 +89669,129 @@ export const PRODUITS = [
   "code": "3367651004274"
  },
  {
-  "id": "supe-toast-chevre-lardons-cobral-traiteur-sans-marque",
+  "id": "supe-wrap-poulet-piri-piri-marks-spencer",
   "enseigne": "supermarche",
-  "nom": "Toast chèvre Lardons — Cobral Traiteur, Sans marque",
+  "nom": "Wrap poulet piri piri — Marks & Spencer",
   "categorie": "sandwich",
-  "poids_g": 280.0,
-  "kcal": 624.4,
-  "prot": 26.9,
-  "gluc": 80.6,
-  "lip": 20.7,
+  "poids_g": 204.0,
+  "kcal": 495.7,
+  "prot": 21.4,
+  "gluc": 51.8,
+  "lip": 14.7,
+  "allergenes": [
+   "gluten",
+   "moutarde",
+   "oeuf",
+   "sulfites"
+  ],
+  "niveau": "etiquette",
+  "marque": "Marks & Spencer",
+  "code": "00995245"
+ },
+ {
+  "id": "supe-le-classic-thon-oeuf-sodebo",
+  "enseigne": "supermarche",
+  "nom": "Le classic thon oeuf — Sodebo",
+  "categorie": "sandwich",
+  "poids_g": 160.0,
+  "kcal": 408.0,
+  "prot": 17.6,
+  "gluc": 51.2,
+  "lip": 13.9,
+  "niveau": "etiquette",
+  "marque": "Sodebo",
+  "code": "3242272877455"
+ },
+ {
+  "id": "supe-salade-asian-sodebo",
+  "enseigne": "supermarche",
+  "nom": "Salade asian — Sodebo",
+  "categorie": "salade",
+  "poids_g": 300.0,
+  "kcal": 306.0,
+  "prot": 13.2,
+  "gluc": 29.1,
+  "lip": 13.8,
+  "allergenes": [
+   "gluten",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "Sodebo",
+  "code": "3242271000939"
+ },
+ {
+  "id": "supe-sandwich-atun-naming-s-l-naming",
+  "enseigne": "supermarche",
+  "nom": "Sandwich atún — Ñaming S.l., Ñaming",
+  "categorie": "sandwich",
+  "poids_g": 130.0,
+  "kcal": 301.6,
+  "prot": 13.0,
+  "gluc": 33.8,
+  "lip": 12.3,
+  "niveau": "etiquette",
+  "marque": "Ñaming S.l., Ñaming",
+  "code": "8424058000515"
+ },
+ {
+  "id": "supe-sandwich-le-parisien-la-vie",
+  "enseigne": "supermarche",
+  "nom": "Sandwich Le Parisien — La Vie",
+  "categorie": "sandwich",
+  "poids_g": 145.0,
+  "kcal": 327.7,
+  "prot": 14.1,
+  "gluc": 40.6,
+  "lip": 11.0,
+  "niveau": "etiquette",
+  "marque": "La Vie",
+  "code": "3770018078397"
+ },
+ {
+  "id": "supe-mon-snack-sandwiches-jambon-cheddar-monique-rano",
+  "enseigne": "supermarche",
+  "nom": "Mon snack - Sandwiches jambon cheddar — Monique ranou",
+  "categorie": "sandwich",
+  "poids_g": 140.0,
+  "kcal": 323.4,
+  "prot": 13.9,
+  "gluc": 37.7,
+  "lip": 12.3,
   "allergenes": [
    "gluten",
    "lait",
+   "moutarde",
    "oeuf"
   ],
+  "niveau": "fabricant",
+  "marque": "Monique ranou",
+  "code": "3250391331192"
+ },
+ {
+  "id": "supe-maxi-hot-dog-new-york-style-charal",
+  "enseigne": "supermarche",
+  "nom": "Maxi Hot Dog New York Style — Charal",
+  "categorie": "sandwich",
+  "poids_g": 160.0,
+  "kcal": 409.6,
+  "prot": 17.6,
+  "gluc": 43.2,
+  "lip": 17.6,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "sulfites"
+  ],
   "niveau": "etiquette",
-  "marque": "Cobral Traiteur, Sans marque",
-  "code": "3330131400255"
+  "marque": "Charal",
+  "code": "3181238941963"
  },
  {
   "id": "supe-wrap-trip-kebab-mix-buffet",
   "enseigne": "supermarche",
-  "nom": "Wrap Trip Kebab — Mix buffet",
+  "nom": "Wrap Trip Kebab — Mix Buffet",
   "categorie": "sandwich",
   "poids_g": 180.0,
   "kcal": 356.4,
@@ -85197,8 +89805,22 @@ export const PRODUITS = [
    "oeuf"
   ],
   "niveau": "fabricant",
-  "marque": "Mix buffet",
+  "marque": "Mix Buffet",
   "code": "3700009280492"
+ },
+ {
+  "id": "supe-salade-surimi-oeuf-sauce-cocktail-chef-select-to",
+  "enseigne": "supermarche",
+  "nom": "Salade Surimi & Oeuf Sauce Cocktail — Chef Select to Go",
+  "categorie": "salade",
+  "poids_g": 250.0,
+  "kcal": 245.0,
+  "prot": 10.5,
+  "gluc": 10.5,
+  "lip": 17.0,
+  "niveau": "etiquette",
+  "marque": "Chef Select to Go",
+  "code": "20159511"
  },
  {
   "id": "supe-wrap-poulet-caesar-190g-intermarche-monique-rano",
@@ -85221,24 +89843,185 @@ export const PRODUITS = [
   "code": "3250391885244"
  },
  {
-  "id": "supe-tendre-croque-3-fromages-herta-tendre-croque",
+  "id": "supe-onigiri-shiitake-yakitori-du-gout-a-emporter",
   "enseigne": "supermarche",
-  "nom": "Tendre Croque 3 Fromages — Herta, Tendre Croque",
+  "nom": "Onigiri shiitake, Yakitori — Du Gout A Emporter",
+  "categorie": "plat",
+  "poids_g": 125.0,
+  "kcal": 201.2,
+  "prot": 8.6,
+  "gluc": 35.0,
+  "lip": 3.2,
+  "niveau": "etiquette",
+  "marque": "Du Gout A Emporter",
+  "code": "3760373402548"
+ },
+ {
+  "id": "supe-jambon-emmental-bon-app-carrefour-bon-app",
+  "enseigne": "supermarche",
+  "nom": "jambon emmental — Bon App Carrefour, Bon App.",
+  "categorie": "sandwich",
+  "poids_g": 230.0,
+  "kcal": 538.2,
+  "prot": 23.0,
+  "gluc": 55.2,
+  "lip": 23.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "Bon App Carrefour, Bon App.",
+  "code": "3560071005085"
+ },
+ {
+  "id": "supe-pita-greek-style-eridanous",
+  "enseigne": "supermarche",
+  "nom": "Pita greek style — Eridanous",
   "categorie": "sandwich",
   "poids_g": 200.0,
-  "kcal": 536.2,
-  "prot": 22.8,
-  "gluc": 57.2,
-  "lip": 23.4,
+  "kcal": 562.0,
+  "prot": 24.0,
+  "gluc": 56.0,
+  "lip": 26.0,
   "allergenes": [
-   "celeri",
+   "gluten",
+   "lait",
+   "moutarde"
+  ],
+  "niveau": "etiquette",
+  "marque": "Eridanous",
+  "code": "20713997"
+ },
+ {
+  "id": "supe-toasts-chevre-lardons-cobral-cobral-traiteur",
+  "enseigne": "supermarche",
+  "nom": "Toasts chèvre lardons — Cobral, Cobral traiteur",
+  "categorie": "sandwich",
+  "poids_g": 280.0,
+  "kcal": 624.4,
+  "prot": 26.6,
+  "gluc": 80.6,
+  "lip": 20.7,
+  "allergenes": [
    "gluten",
    "lait",
    "oeuf"
   ],
   "niveau": "etiquette",
-  "marque": "Herta, Tendre Croque",
-  "code": "7613035353237"
+  "marque": "Cobral, Cobral traiteur",
+  "code": "3330131400286"
+ },
+ {
+  "id": "supe-le-ciabatta-poulet-gruyere-sauce-mayo-daunat",
+  "enseigne": "supermarche",
+  "nom": "Le ciabatta poulet gruyère sauce mayo — Daunat",
+  "categorie": "sandwich",
+  "poids_g": 200.0,
+  "kcal": 564.0,
+  "prot": 24.0,
+  "gluc": 58.0,
+  "lip": 26.0,
+  "niveau": "etiquette",
+  "marque": "Daunat",
+  "code": "3367651007022"
+ },
+ {
+  "id": "supe-escales-gourmandes-bacon-grille-et-fume-chevre-d",
+  "enseigne": "supermarche",
+  "nom": "Escales gourmandes bacon grillé et fumé chèvre — Daunat",
+  "categorie": "sandwich",
+  "poids_g": 190.0,
+  "kcal": 446.5,
+  "prot": 19.0,
+  "gluc": 45.6,
+  "lip": 20.9,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "niveau": "etiquette",
+  "marque": "Daunat",
+  "code": "3367651004601"
+ },
+ {
+  "id": "supe-sandwich-poulet-crudites-oeuf-carrefour",
+  "enseigne": "supermarche",
+  "nom": "Sandwich Poulet crudités oeuf — Carrefour",
+  "categorie": "sandwich",
+  "poids_g": 230.0,
+  "kcal": 519.8,
+  "prot": 22.1,
+  "gluc": 71.3,
+  "lip": 12.9,
+  "allergenes": [
+   "gluten",
+   "moutarde",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "Carrefour",
+  "code": "3560071196394"
+ },
+ {
+  "id": "supe-poulet-parmesan-fusili-monoprix",
+  "enseigne": "supermarche",
+  "nom": "Poulet parmesan fusili — Monoprix",
+  "categorie": "salade",
+  "poids_g": 400.0,
+  "kcal": 668.0,
+  "prot": 28.4,
+  "gluc": 80.0,
+  "lip": 24.8,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
+  "niveau": "etiquette",
+  "marque": "Monoprix",
+  "code": "3350034040778"
+ },
+ {
+  "id": "supe-maxi-poulet-roti-crudites-sodebo",
+  "enseigne": "supermarche",
+  "nom": "Maxi Poulet Rôti Crudités — Sodebo",
+  "categorie": "sandwich",
+  "poids_g": 200.0,
+  "kcal": 442.8,
+  "prot": 18.8,
+  "gluc": 49.6,
+  "lip": 18.8,
+  "allergenes": [
+   "gluten",
+   "moutarde",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "Sodebo",
+  "code": "3242272897750"
+ },
+ {
+  "id": "supe-piada-jambon-cru-et-fromage-corte-del-gusto",
+  "enseigne": "supermarche",
+  "nom": "Piada Jambon cru et fromage — Corte del Gusto",
+  "categorie": "sandwich",
+  "poids_g": 180.0,
+  "kcal": 637.2,
+  "prot": 27.0,
+  "gluc": 54.0,
+  "lip": 37.8,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ],
+  "niveau": "etiquette",
+  "marque": "Corte del Gusto",
+  "code": "8032484861787"
  },
  {
   "id": "supe-salad-jar-la-parisienne-jambon-farfalles-emmenta",
@@ -85278,24 +90061,98 @@ export const PRODUITS = [
   "code": "3414120001194"
  },
  {
-  "id": "supe-car-wraps-saumon-fume-2pc-carrefour-lunch-time",
+  "id": "supe-sandwich-le-mega-baguette-thon-oeuf-sauce-cockta",
   "enseigne": "supermarche",
-  "nom": "CAR Wraps saumon fumé 2PC — Carrefour, Lunch Time",
+  "nom": "Sandwich le méga baguette thon oeuf sauce cocktail — Sodebo",
   "categorie": "sandwich",
-  "poids_g": 210.0,
-  "kcal": 432.6,
-  "prot": 18.3,
-  "gluc": 44.1,
-  "lip": 19.7,
+  "poids_g": 270.0,
+  "kcal": 702.0,
+  "prot": 29.7,
+  "gluc": 70.2,
+  "lip": 32.4,
+  "niveau": "fabricant",
+  "marque": "Sodebo",
+  "code": "3242272922056"
+ },
+ {
+  "id": "supe-hot-dog-ketchup-charal",
+  "enseigne": "supermarche",
+  "nom": "Hot dog ketchup — Charal",
+  "categorie": "sandwich",
+  "poids_g": 120.0,
+  "kcal": 312.0,
+  "prot": 13.2,
+  "gluc": 33.6,
+  "lip": 13.2,
   "allergenes": [
    "gluten",
-   "lait",
-   "moutarde",
-   "poisson"
+   "lait"
   ],
+  "niveau": "etiquette",
+  "marque": "Charal",
+  "code": "3181232138901"
+ },
+ {
+  "id": "supe-sandwich-jambon-emmental-the-french-bandit",
+  "enseigne": "supermarche",
+  "nom": "Sandwich Jambon Emmental — The French bandit",
+  "categorie": "sandwich",
+  "poids_g": 240.0,
+  "kcal": 739.2,
+  "prot": 31.2,
+  "gluc": 76.8,
+  "lip": 33.6,
+  "niveau": "etiquette",
+  "marque": "The French bandit",
+  "code": "3760373401039"
+ },
+ {
+  "id": "supe-museau-de-porc-carrefour",
+  "enseigne": "supermarche",
+  "nom": "Museau de porc — Carrefour",
+  "categorie": "salade",
+  "poids_g": 300.0,
+  "kcal": 633.0,
+  "prot": 26.7,
+  "gluc": 2.4,
+  "lip": 57.0,
   "niveau": "fabricant",
-  "marque": "Carrefour, Lunch Time",
-  "code": "5400101034976"
+  "marque": "Carrefour",
+  "code": "3560071426712"
+ },
+ {
+  "id": "supe-sandwich-le-gourmand-club-jambon-cheddar-sodebo-",
+  "enseigne": "supermarche",
+  "nom": "Sandwich Le Gourmand Club - Jambon Cheddar — Sodebo, Le Gourmand Club",
+  "categorie": "sandwich",
+  "poids_g": 190.0,
+  "kcal": 450.7,
+  "prot": 19.0,
+  "gluc": 47.5,
+  "lip": 19.0,
+  "niveau": "fabricant",
+  "marque": "Sodebo, Le Gourmand Club",
+  "code": "3242272845058"
+ },
+ {
+  "id": "supe-hot-dog-fromage-x-2-baguette-nestle-herta",
+  "enseigne": "supermarche",
+  "nom": "Hot Dog Fromage x 2 (Baguette) — Nestle, Herta",
+  "categorie": "sandwich",
+  "poids_g": 230.0,
+  "kcal": 638.2,
+  "prot": 26.9,
+  "gluc": 70.1,
+  "lip": 26.9,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "niveau": "etiquette",
+  "marque": "Nestle, Herta",
+  "code": "7613033634055"
  },
  {
   "id": "supe-le-club-b-uf-seche-cheddar-pousses-d-epinards-mo",
@@ -85318,15 +90175,48 @@ export const PRODUITS = [
   "code": "3350033312241"
  },
  {
-  "id": "supe-la-baguette-jambon-cruditeo-monop-daily-monoprix",
+  "id": "supe-wrap-poulet-roti-tex-mex-carrefour",
   "enseigne": "supermarche",
-  "nom": "La Baguette Jambon Cruditéo — Monop'daily, Monoprix",
+  "nom": "Wrap Poulet rôti Tex-Mex — Carrefour",
   "categorie": "sandwich",
-  "poids_g": 225.0,
-  "kcal": 454.5,
-  "prot": 19.1,
-  "gluc": 58.5,
-  "lip": 15.1,
+  "poids_g": 190.0,
+  "kcal": 380.0,
+  "prot": 16.0,
+  "gluc": 51.3,
+  "lip": 11.2,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "poisson"
+  ],
+  "niveau": "fabricant",
+  "marque": "Carrefour",
+  "code": "3560071413620"
+ },
+ {
+  "id": "supe-sandwich-club-trio-thon-oeufs-crudites-monique-r",
+  "enseigne": "supermarche",
+  "nom": "Sandwich club Trio - Thon oeufs crudités — Monique ranou",
+  "categorie": "sandwich",
+  "poids_g": 230.0,
+  "kcal": 503.7,
+  "prot": 21.2,
+  "gluc": 69.0,
+  "lip": 13.1,
+  "niveau": "fabricant",
+  "marque": "Monique ranou",
+  "code": "3250392765019"
+ },
+ {
+  "id": "supe-salade-repas-poulet-pane-caesar-bistro-vite",
+  "enseigne": "supermarche",
+  "nom": "Salade repas poulet pane caesar — Bistro Vite",
+  "categorie": "salade",
+  "poids_g": 320.0,
+  "kcal": 666.0,
+  "prot": 28.0,
+  "gluc": 64.0,
+  "lip": 32.0,
   "allergenes": [
    "gluten",
    "lait",
@@ -85334,47 +90224,52 @@ export const PRODUITS = [
    "oeuf"
   ],
   "niveau": "etiquette",
-  "marque": "Monop'daily, Monoprix",
-  "code": "3350033093133"
+  "marque": "Bistro Vite",
+  "code": "2006050067206"
  },
  {
-  "id": "supe-poulet-crudites-monoprix-monop-daily",
+  "id": "supe-sandwich-au-jambon-fume-fromage-frais-ciboulette",
   "enseigne": "supermarche",
-  "nom": "Poulet Crudités — Monoprix, Monop'Daily",
+  "nom": "Sandwich au jambon fumé fromage frais ciboulette — Monique ranou",
   "categorie": "sandwich",
-  "poids_g": 165.0,
-  "kcal": 321.8,
-  "prot": 13.5,
-  "gluc": 41.2,
-  "lip": 11.4,
+  "poids_g": 135.0,
+  "kcal": 305.1,
+  "prot": 12.8,
+  "gluc": 41.4,
+  "lip": 9.2,
   "allergenes": [
    "gluten",
    "lait",
    "moutarde",
    "oeuf"
   ],
-  "niveau": "etiquette",
-  "marque": "Monoprix, Monop'Daily",
-  "code": "3350033093195"
+  "niveau": "fabricant",
+  "marque": "Monique ranou",
+  "code": "3250391101733"
  },
  {
-  "id": "supe-le-club-chevre-concombre-pesto-daunat-daunature",
+  "id": "supe-poulet-roti-emmental-daunat",
   "enseigne": "supermarche",
-  "nom": "Le Club Chèvre concombre Pesto - Daunat — Daunature",
-  "categorie": "sandwich",
-  "poids_g": 160.0,
-  "kcal": 344.0,
-  "prot": 14.4,
-  "gluc": 45.1,
-  "lip": 12.8,
+  "nom": "Poulet rôti emmental — Daunat",
+  "categorie": "salade",
+  "poids_g": 240.0,
+  "kcal": 424.8,
+  "prot": 17.8,
+  "gluc": 43.2,
+  "lip": 19.9,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
   "niveau": "etiquette",
-  "marque": "Daunature",
-  "code": "3367651002669"
+  "marque": "Daunat",
+  "code": "3367651009354"
  },
  {
   "id": "supe-wrap-cu-piept-de-pui-chef-select",
   "enseigne": "supermarche",
-  "nom": "WRAP cu piept de pui — Chef-Select",
+  "nom": "WRAP cu piept de pui — Chef Select",
   "categorie": "sandwich",
   "poids_g": 230.0,
   "kcal": 368.0,
@@ -85382,47 +90277,513 @@ export const PRODUITS = [
   "gluc": 38.2,
   "lip": 15.6,
   "niveau": "etiquette",
-  "marque": "Chef-Select",
+  "marque": "Chef Select",
   "code": "20790363"
  },
  {
-  "id": "supe-croque-monsieur-jambon-fomage-carrefour-bon-app",
+  "id": "supe-les-trios-saumon-fume-ciboulette-fromage-frais-c",
   "enseigne": "supermarche",
-  "nom": "Croque Monsieur Jambon Fomage — Carrefour Bon App",
+  "nom": "Les Trios: saumon fumé, ciboulette - fromage frais, concombre - mimolette, salade / pain polaire — Casino",
   "categorie": "sandwich",
-  "poids_g": 150.0,
+  "poids_g": 180.0,
+  "kcal": 430.2,
+  "prot": 18.0,
+  "gluc": 48.6,
+  "lip": 17.1,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "poisson"
+  ],
+  "niveau": "fabricant",
+  "marque": "Casino",
+  "code": "3222473575688"
+ },
+ {
+  "id": "supe-pates-au-thon-300-g-mini-farfalles-monique-ranou",
+  "enseigne": "supermarche",
+  "nom": "PATES AU THON 300 G mini farfalles — Monique ranou",
+  "categorie": "salade",
+  "poids_g": 300.0,
   "kcal": 430.5,
   "prot": 18.0,
-  "gluc": 37.5,
-  "lip": 22.5,
+  "gluc": 45.0,
+  "lip": 18.9,
   "allergenes": [
+   "gluten",
+   "moutarde",
+   "oeuf",
+   "poisson"
+  ],
+  "niveau": "fabricant",
+  "marque": "Monique ranou",
+  "code": "3250392325480"
+ },
+ {
+  "id": "supe-maxi-simple-et-bon-complet-jambon-beurre-sodebo-",
+  "enseigne": "supermarche",
+  "nom": "Maxi simple et bon complet jambon beurre — Sodebo, Maxi Simple & Bon Club",
+  "categorie": "sandwich",
+  "poids_g": 190.0,
+  "kcal": 455.0,
+  "prot": 19.0,
+  "gluc": 49.4,
+  "lip": 19.0,
+  "niveau": "fabricant",
+  "marque": "Sodebo, Maxi Simple & Bon Club",
+  "code": "3242272907152"
+ },
+ {
+  "id": "supe-sandwich-pain-viennois-maxi-poulet-tomate-oeuf-c",
+  "enseigne": "supermarche",
+  "nom": "Sandwich Pain Viennois Maxi Poulet Tomate Oeuf — Casino",
+  "categorie": "sandwich",
+  "poids_g": 250.0,
+  "kcal": 575.0,
+  "prot": 24.0,
+  "gluc": 67.5,
+  "lip": 23.2,
+  "allergenes": [
+   "gluten",
+   "moutarde",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "Casino",
+  "code": "3222474018436"
+ },
+ {
+  "id": "supe-salade-et-penne-caesar-lidl",
+  "enseigne": "supermarche",
+  "nom": "Salade et penne caesar — Lidl",
+  "categorie": "salade",
+  "poids_g": 250.0,
+  "kcal": 412.5,
+  "prot": 17.2,
+  "gluc": 37.5,
+  "lip": 20.8,
+  "niveau": "etiquette",
+  "marque": "Lidl",
+  "code": "4056489512981"
+ },
+ {
+  "id": "supe-le-classic-poulet-roti-mayo-legere-uf-sodebo",
+  "enseigne": "supermarche",
+  "nom": "Le classic poulet rôti mayo légère œuf — Sodebo",
+  "categorie": "sandwich",
+  "poids_g": 160.0,
+  "kcal": 384.0,
+  "prot": 16.0,
+  "gluc": 46.4,
+  "lip": 13.4,
+  "niveau": "etiquette",
+  "marque": "Sodebo",
+  "code": "3242272876250"
+ },
+ {
+  "id": "supe-sandwich-jambon-serrano-bien-fait",
+  "enseigne": "supermarche",
+  "nom": "Sandwich jambon serrano — Bien fait",
+  "categorie": "sandwich",
+  "poids_g": 165.0,
+  "kcal": 379.5,
+  "prot": 15.8,
+  "gluc": 44.5,
+  "lip": 14.2,
+  "niveau": "etiquette",
+  "marque": "Bien fait",
+  "code": "3367651008500"
+ },
+ {
+  "id": "supe-croque-monsieur-prix-mini",
+  "enseigne": "supermarche",
+  "nom": "Croque monsieur — Prix Mini",
+  "categorie": "sandwich",
+  "poids_g": 350.0,
+  "kcal": 689.5,
+  "prot": 28.7,
+  "gluc": 87.5,
+  "lip": 23.8,
+  "niveau": "etiquette",
+  "marque": "Prix Mini",
+  "code": "3660992013548"
+ },
+ {
+  "id": "supe-bol-gourmand-saumon-fume-tzatziki-mix-buffet",
+  "enseigne": "supermarche",
+  "nom": "Bol Gourmand Saumon Fumé & Tzatziki — Mix Buffet",
+  "categorie": "salade",
+  "poids_g": 250.0,
+  "kcal": 372.5,
+  "prot": 15.5,
+  "gluc": 35.0,
+  "lip": 17.8,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "poisson"
+  ],
+  "niveau": "fabricant",
+  "marque": "Mix Buffet",
+  "code": "3700009278468"
+ },
+ {
+  "id": "supe-mega-pain-viennois-poulet-cheddar-sodebo",
+  "enseigne": "supermarche",
+  "nom": "Méga pain viennois poulet cheddar — Sodebo",
+  "categorie": "sandwich",
+  "poids_g": 230.0,
+  "kcal": 524.4,
+  "prot": 21.8,
+  "gluc": 71.3,
+  "lip": 15.4,
+  "niveau": "etiquette",
+  "marque": "Sodebo",
+  "code": "3242271001585"
+ },
+ {
+  "id": "supe-tarte-saumon-epinard-carrefour",
+  "enseigne": "supermarche",
+  "nom": "Tarte Saumon Épinard — Carrefour",
+  "categorie": "plat",
+  "poids_g": 190.0,
+  "kcal": 370.5,
+  "prot": 15.4,
+  "gluc": 20.9,
+  "lip": 24.7,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "poisson"
+  ],
+  "niveau": "fabricant",
+  "marque": "Carrefour",
+  "code": "3560071080396"
+ },
+ {
+  "id": "supe-pasta-salade-sodebo",
+  "enseigne": "supermarche",
+  "nom": "Pasta salade — Sodebo",
+  "categorie": "salade",
+  "poids_g": 250.0,
+  "kcal": 457.5,
+  "prot": 19.0,
+  "gluc": 40.0,
+  "lip": 22.8,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "sulfites"
+  ],
+  "niveau": "fabricant",
+  "marque": "Sodebo",
+  "code": "3242274700553"
+ },
+ {
+  "id": "supe-les-paves-gourmands-jambon-fromage-sauce-provenc",
+  "enseigne": "supermarche",
+  "nom": "Les Pavés Gourmands Jambon Fromage & Sauce Provençale — Herta",
+  "categorie": "sandwich",
+  "poids_g": 240.0,
+  "kcal": 520.8,
+  "prot": 21.6,
+  "gluc": 74.4,
+  "lip": 14.4,
+  "allergenes": [
+   "celeri",
    "gluten",
    "lait",
    "oeuf"
   ],
-  "niveau": "fabricant",
-  "marque": "Carrefour Bon App",
-  "code": "3560070556496"
+  "niveau": "etiquette",
+  "marque": "Herta",
+  "code": "7613034113627"
  },
  {
-  "id": "supe-sandwich-club-gourmet-jambon-cheddar-marque-repe",
+  "id": "supe-salade-xxl-poulet-roti-mimolette-daunat",
   "enseigne": "supermarche",
-  "nom": "Sandwich Club Gourmet jambon cheddar — Marque-Repere, Côté Snack",
-  "categorie": "sandwich",
-  "poids_g": 190.0,
-  "kcal": 430.9,
-  "prot": 17.9,
-  "gluc": 45.6,
-  "lip": 19.0,
+  "nom": "Salade XXL poulet rôti mimolette — Daunat",
+  "categorie": "salade",
+  "poids_g": 280.0,
+  "kcal": 473.2,
+  "prot": 19.6,
+  "gluc": 42.0,
+  "lip": 24.9,
   "allergenes": [
    "gluten",
    "lait",
    "moutarde",
    "oeuf"
   ],
+  "niveau": "etiquette",
+  "marque": "Daunat",
+  "code": "3367651008869"
+ },
+ {
+  "id": "supe-poulet-roti-sauce-caesar-leader-price",
+  "enseigne": "supermarche",
+  "nom": "Poulet rôti sauce Caesar — Leader Price",
+  "categorie": "sandwich",
+  "poids_g": 180.0,
+  "kcal": 381.6,
+  "prot": 15.8,
+  "gluc": 42.8,
+  "lip": 14.9,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "poisson"
+  ],
+  "niveau": "etiquette",
+  "marque": "Leader Price",
+  "code": "3263859100117"
+ },
+ {
+  "id": "supe-sandwich-pain-de-mie-complet-rosette-de-lyon-et-",
+  "enseigne": "supermarche",
+  "nom": "Sandwich pain de mie complet rosette de Lyon et cornichons 125g — U",
+  "categorie": "sandwich",
+  "poids_g": 125.0,
+  "kcal": 362.5,
+  "prot": 15.0,
+  "gluc": 31.2,
+  "lip": 18.8,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "sulfites"
+  ],
+  "niveau": "fabricant",
+  "marque": "U",
+  "code": "3256225036233"
+ },
+ {
+  "id": "supe-duo-de-saumons-concombre-tomate-monoprix",
+  "enseigne": "supermarche",
+  "nom": "Duo de saumons Concombre, Tomate — Monoprix",
+  "categorie": "sandwich",
+  "poids_g": 200.0,
+  "kcal": 406.0,
+  "prot": 16.8,
+  "gluc": 46.0,
+  "lip": 16.2,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "poisson"
+  ],
+  "niveau": "etiquette",
+  "marque": "Monoprix",
+  "code": "3350033288782"
+ },
+ {
+  "id": "supe-quiche-lorraine-casino",
+  "enseigne": "supermarche",
+  "nom": "Quiche lorraine — Casino",
+  "categorie": "plat",
+  "poids_g": 400.0,
+  "kcal": 968.0,
+  "prot": 40.0,
+  "gluc": 76.0,
+  "lip": 56.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "Casino",
+  "code": "3222471091692"
+ },
+ {
+  "id": "supe-jambon-tomate-uf-bon-app-carrefour",
+  "enseigne": "supermarche",
+  "nom": "Jambon tomate œuf — Bon App', Carrefour",
+  "categorie": "sandwich",
+  "poids_g": 230.0,
+  "kcal": 506.0,
+  "prot": 20.9,
+  "gluc": 71.3,
+  "lip": 14.0,
+  "allergenes": [
+   "gluten",
+   "moutarde",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "Bon App', Carrefour",
+  "code": "3560071196387"
+ },
+ {
+  "id": "supe-sandwich-thon-tomates-marinees-bienfait",
+  "enseigne": "supermarche",
+  "nom": "Sandwich thon tomates marinées — BienFait",
+  "categorie": "sandwich",
+  "poids_g": 160.0,
+  "kcal": 348.8,
+  "prot": 14.4,
+  "gluc": 36.8,
+  "lip": 14.9,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "poisson"
+  ],
+  "niveau": "etiquette",
+  "marque": "BienFait",
+  "code": "3367651008517"
+ },
+ {
+  "id": "supe-sandwich-thon-tomate-uf-baguette-viennoise-bon-a",
+  "enseigne": "supermarche",
+  "nom": "Sandwich thon tomate œuf baguette viennoise — Bon App', Carrefour",
+  "categorie": "sandwich",
+  "poids_g": 230.0,
+  "kcal": 496.8,
+  "prot": 20.5,
+  "gluc": 69.0,
+  "lip": 14.7,
+  "allergenes": [
+   "gluten",
+   "moutarde",
+   "oeuf",
+   "poisson"
+  ],
+  "niveau": "fabricant",
+  "marque": "Bon App', Carrefour",
+  "code": "3560071196400"
+ },
+ {
+  "id": "supe-salade-duo-saumon-select-go",
+  "enseigne": "supermarche",
+  "nom": "Salade duo saumon — Select & Go",
+  "categorie": "salade",
+  "poids_g": 250.0,
+  "kcal": 400.0,
+  "prot": 16.5,
+  "gluc": 42.5,
+  "lip": 17.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "poisson"
+  ],
+  "niveau": "etiquette",
+  "marque": "Select & Go",
+  "code": "4056489513018"
+ },
+ {
+  "id": "supe-le-charolais-poivre-daunat",
+  "enseigne": "supermarche",
+  "nom": "Le charolais poivre — Daunat",
+  "categorie": "sandwich",
+  "poids_g": 180.0,
+  "kcal": 523.8,
+  "prot": 21.6,
+  "gluc": 46.8,
+  "lip": 27.0,
+  "niveau": "etiquette",
+  "marque": "Daunat",
+  "code": "3367651008302"
+ },
+ {
+  "id": "supe-salade-marque-repere-cote-snack",
+  "enseigne": "supermarche",
+  "nom": "Salade — Marque-Repere, Côté Snack",
+  "categorie": "salade",
+  "poids_g": 250.0,
+  "kcal": 417.5,
+  "prot": 17.2,
+  "gluc": 37.5,
+  "lip": 21.0,
   "niveau": "fabricant",
   "marque": "Marque-Repere, Côté Snack",
-  "code": "3564706530102"
+  "code": "3564700889220"
+ },
+ {
+  "id": "supe-quiche-lorraine-marie",
+  "enseigne": "supermarche",
+  "nom": "Quiche lorraine — Marie",
+  "categorie": "plat",
+  "poids_g": 400.0,
+  "kcal": 972.0,
+  "prot": 40.0,
+  "gluc": 76.0,
+  "lip": 56.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "Marie",
+  "code": "3248830000662"
+ },
+ {
+  "id": "supe-quiche-lorraine-marks-spencers-marks-spencer",
+  "enseigne": "supermarche",
+  "nom": "Quiche Lorraine — Marks-Spencers, Marks & Spencer",
+  "categorie": "plat",
+  "poids_g": 400.0,
+  "kcal": 1128.0,
+  "prot": 46.4,
+  "gluc": 58.0,
+  "lip": 78.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
+  "niveau": "etiquette",
+  "marque": "Marks-Spencers, Marks & Spencer",
+  "code": "00159623"
+ },
+ {
+  "id": "supe-poulet-roti-sauce-barbecue-sodebo",
+  "enseigne": "supermarche",
+  "nom": "POULET RÔTI Sauce Barbecue — Sodebo",
+  "categorie": "sandwich",
+  "poids_g": 270.0,
+  "kcal": 564.3,
+  "prot": 23.2,
+  "gluc": 81.0,
+  "lip": 14.3,
+  "niveau": "fabricant",
+  "marque": "Sodebo",
+  "code": "3242272923671"
+ },
+ {
+  "id": "supe-quiche-lorraine-la-french-special-micro-ondes",
+  "enseigne": "supermarche",
+  "nom": "Quiche Lorraine la french, spécial micro-ondes",
+  "categorie": "plat",
+  "poids_g": 220.0,
+  "kcal": 589.6,
+  "prot": 24.2,
+  "gluc": 24.2,
+  "lip": 44.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "U",
+  "code": "3256226092672"
  },
  {
   "id": "supe-club-sandwich-poulet-crudites-select-go",
@@ -85444,18 +90805,46 @@ export const PRODUITS = [
   "code": "4056489040484"
  },
  {
-  "id": "supe-bagel-saumon-franprix",
+  "id": "supe-simple-bon-duo-de-saumon-sodebo",
   "enseigne": "supermarche",
-  "nom": "Bagel saumon — Franprix",
+  "nom": "Simple & Bon! Duo de Saumon — Sodebo",
   "categorie": "sandwich",
   "poids_g": 145.0,
-  "kcal": 307.4,
-  "prot": 12.6,
-  "gluc": 39.1,
-  "lip": 10.7,
-  "niveau": "etiquette",
-  "marque": "Franprix",
-  "code": "3263859496326"
+  "kcal": 343.8,
+  "prot": 14.1,
+  "gluc": 43.5,
+  "lip": 12.6,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "poisson"
+  ],
+  "niveau": "fabricant",
+  "marque": "Sodebo",
+  "code": "3242272864356"
+ },
+ {
+  "id": "supe-sandwich-maxi-jambon-emmental-crudites-marque-re",
+  "enseigne": "supermarche",
+  "nom": "Sandwich maxi jambon/emmental crudités — Marque-Repere, Côté Snack",
+  "categorie": "sandwich",
+  "poids_g": 200.0,
+  "kcal": 419.6,
+  "prot": 17.2,
+  "gluc": 44.0,
+  "lip": 18.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "sulfites"
+  ],
+  "niveau": "fabricant",
+  "marque": "Marque-Repere, Côté Snack",
+  "code": "3564700347805"
  },
  {
   "id": "supe-jambon-fromage-daunat",
@@ -85470,6 +90859,95 @@ export const PRODUITS = [
   "niveau": "etiquette",
   "marque": "Daunat",
   "code": "3367651002218"
+ },
+ {
+  "id": "supe-les-tartinades-thon-fromage-frais-ciboulette-dau",
+  "enseigne": "supermarche",
+  "nom": "Les tartinades thon fromage frais ciboulette — Daunat",
+  "categorie": "sandwich",
+  "poids_g": 135.0,
+  "kcal": 320.0,
+  "prot": 13.1,
+  "gluc": 41.9,
+  "lip": 10.4,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "poisson"
+  ],
+  "niveau": "etiquette",
+  "marque": "Daunat",
+  "code": "3367651008098"
+ },
+ {
+  "id": "supe-onigiri-thon-mayo-spicy-shaki-shaki",
+  "enseigne": "supermarche",
+  "nom": "Onigiri thon mayo spicy — Shaki Shaki",
+  "categorie": "plat",
+  "poids_g": 125.0,
+  "kcal": 158.8,
+  "prot": 6.5,
+  "gluc": 16.2,
+  "lip": 7.3,
+  "niveau": "etiquette",
+  "marque": "Shaki Shaki",
+  "code": "3770013978548"
+ },
+ {
+  "id": "supe-mini-jambon-emmental-chef-to-go-select-lidl",
+  "enseigne": "supermarche",
+  "nom": "Mini jambon emmental — Chef to go select, Lidl",
+  "categorie": "sandwich",
+  "poids_g": 130.0,
+  "kcal": 349.7,
+  "prot": 14.3,
+  "gluc": 40.3,
+  "lip": 14.3,
+  "niveau": "etiquette",
+  "marque": "Chef to go select, Lidl",
+  "code": "20637811"
+ },
+ {
+  "id": "supe-salade-compagnie-manhattan-pates-crudites-uf-pou",
+  "enseigne": "supermarche",
+  "nom": "Salade & Compagnie - Manhattan - pâtes, crudités, œuf, poulet rôti, carottes et fromage. — Sodebo",
+  "categorie": "salade",
+  "poids_g": 320.0,
+  "kcal": 186.0,
+  "prot": 7.6,
+  "gluc": 14.0,
+  "lip": 11.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "sulfites"
+  ],
+  "niveau": "fabricant",
+  "marque": "Sodebo",
+  "code": "3242274000059"
+ },
+ {
+  "id": "supe-wrap-poulet-roti-lidl",
+  "enseigne": "supermarche",
+  "nom": "Wrap poulet rôti — Lidl",
+  "categorie": "sandwich",
+  "poids_g": 190.0,
+  "kcal": 433.2,
+  "prot": 17.7,
+  "gluc": 55.1,
+  "lip": 14.8,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
+  "niveau": "etiquette",
+  "marque": "Lidl",
+  "code": "20637842"
  },
  {
   "id": "supe-be-wrappy-poulet-roti-tomates-marinees-sauce-pes",
@@ -85493,143 +90971,498 @@ export const PRODUITS = [
   "code": "3367651002959"
  },
  {
-  "id": "supe-wrap-poulet-roti-lidl",
+  "id": "supe-pates-salade-thon-oeuf-sauce-cocktail-daunat",
   "enseigne": "supermarche",
-  "nom": "Wrap poulet rôti — Lidl",
-  "categorie": "sandwich",
-  "poids_g": 190.0,
-  "kcal": 433.2,
-  "prot": 17.7,
-  "gluc": 55.1,
-  "lip": 14.8,
-  "allergenes": [
-   "gluten",
-   "lait",
-   "moutarde",
-   "oeuf"
-  ],
+  "nom": "Pâtes & Salade Thon Oeuf Sauce Cocktail — Daunat",
+  "categorie": "salade",
+  "poids_g": 250.0,
+  "kcal": 355.0,
+  "prot": 14.5,
+  "gluc": 35.0,
+  "lip": 16.2,
   "niveau": "etiquette",
-  "marque": "Lidl",
-  "code": "20637842"
+  "marque": "Daunat",
+  "code": "3367651009972"
  },
  {
-  "id": "supe-croque-monsieur-chevre-jambon-marque-repere-cote",
+  "id": "supe-baguette-jambon-emmental-bon-app-carrefour",
   "enseigne": "supermarche",
-  "nom": "Croque monsieur chèvre - jambon — Marque-Repere, Côté Croc",
+  "nom": "BAGUETTE Jambon Emmental — Bon App', Carrefour",
   "categorie": "sandwich",
-  "poids_g": 200.0,
-  "kcal": 540.0,
+  "poids_g": 220.0,
+  "kcal": 539.0,
   "prot": 22.0,
-  "gluc": 58.0,
-  "lip": 24.0,
+  "gluc": 61.6,
+  "lip": 22.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
   "niveau": "fabricant",
-  "marque": "Marque-Repere, Côté Croc",
-  "code": "3564700467831"
+  "marque": "Bon App', Carrefour",
+  "code": "3560070953141"
  },
  {
-  "id": "supe-xxl-poulet-emmental-daunat",
+  "id": "supe-le-wrap-poulet-cheddar-mais-poivrons-epices-mono",
   "enseigne": "supermarche",
-  "nom": "XXL poulet emmental — Daunat",
-  "categorie": "sandwich",
-  "poids_g": 230.0,
-  "kcal": 492.0,
-  "prot": 20.0,
-  "gluc": 67.0,
-  "lip": 15.0,
-  "allergenes": [
-   "gluten",
-   "lait",
-   "moutarde",
-   "oeuf"
-  ],
-  "niveau": "etiquette",
-  "marque": "Daunat",
-  "code": "3367651003550"
- },
- {
-  "id": "supe-le-360-jambon-cheddar-sauce-burger-daunat",
-  "enseigne": "supermarche",
-  "nom": "Le 360 Jambon Cheddar Sauce Burger — Daunat",
-  "categorie": "sandwich",
-  "poids_g": 190.0,
-  "kcal": 425.6,
-  "prot": 17.3,
-  "gluc": 45.8,
-  "lip": 18.6,
-  "allergenes": [
-   "gluten",
-   "lait",
-   "moutarde",
-   "oeuf"
-  ],
-  "niveau": "etiquette",
-  "marque": "Daunat",
-  "code": "3367651006322"
- },
- {
-  "id": "supe-club-sandwich-jambon-beurre-daunat",
-  "enseigne": "supermarche",
-  "nom": "Club sandwich jambon beurre — Daunat",
-  "categorie": "sandwich",
-  "poids_g": 125.0,
-  "kcal": 322.5,
-  "prot": 13.1,
-  "gluc": 32.9,
-  "lip": 14.6,
-  "niveau": "etiquette",
-  "marque": "Daunat",
-  "code": "3367651000023"
- },
- {
-  "id": "supe-chicken-burger-oriental-viandes",
-  "enseigne": "supermarche",
-  "nom": "Chicken Burger — Oriental Viandes",
-  "categorie": "sandwich",
-  "poids_g": 140.0,
-  "kcal": 372.4,
-  "prot": 15.1,
-  "gluc": 43.0,
-  "lip": 15.0,
-  "niveau": "etiquette",
-  "marque": "Oriental Viandes",
-  "code": "3436590082039"
- },
- {
-  "id": "supe-wrap-poulet-bacon-findus",
-  "enseigne": "supermarche",
-  "nom": "Wrap Poulet Bacon — Findus",
-  "categorie": "sandwich",
-  "poids_g": 300.0,
-  "kcal": 630.3,
-  "prot": 25.5,
-  "gluc": 81.0,
-  "lip": 21.3,
-  "allergenes": [
-   "celeri",
-   "gluten",
-   "lait"
-  ],
-  "niveau": "etiquette",
-  "marque": "Findus",
-  "code": "3599740009765"
- },
- {
-  "id": "supe-giga-jambon-cheddar-sur-pain-polaire-monoprix",
-  "enseigne": "supermarche",
-  "nom": "Giga jambon cheddar sur pain polaire — Monoprix",
+  "nom": "Le wrap poulet cheddar, maïs, poivrons, épices — Monoprix",
   "categorie": "sandwich",
   "poids_g": 210.0,
-  "kcal": 436.8,
-  "prot": 17.6,
-  "gluc": 50.4,
-  "lip": 17.6,
+  "kcal": 499.8,
+  "prot": 20.4,
+  "gluc": 46.2,
+  "lip": 25.2,
   "allergenes": [
    "gluten",
-   "lait"
+   "lait",
+   "moutarde",
+   "soja"
   ],
   "niveau": "fabricant",
   "marque": "Monoprix",
-  "code": "3350033181991"
+  "code": "3350033832060"
+ },
+ {
+  "id": "supe-classic-saumon-salade-bon-app-carrefour",
+  "enseigne": "supermarche",
+  "nom": "CLASSIC' Saumon Salade — Bon App', Carrefour",
+  "categorie": "sandwich",
+  "poids_g": 130.0,
+  "kcal": 276.9,
+  "prot": 11.3,
+  "gluc": 32.5,
+  "lip": 10.1,
+  "niveau": "fabricant",
+  "marque": "Bon App', Carrefour",
+  "code": "3245413537706"
+ },
+ {
+  "id": "supe-legumes-thon-saupiquet",
+  "enseigne": "supermarche",
+  "nom": "Legumes & thon — Saupiquet",
+  "categorie": "salade",
+  "poids_g": 160.0,
+  "kcal": 372.8,
+  "prot": 15.2,
+  "gluc": 22.4,
+  "lip": 24.0,
+  "niveau": "etiquette",
+  "marque": "Saupiquet",
+  "code": "3165950222296"
+ },
+ {
+  "id": "supe-sandwich-poulet-curry-mix-buffet",
+  "enseigne": "supermarche",
+  "nom": "Sandwich poulet curry — Mix Buffet",
+  "categorie": "sandwich",
+  "poids_g": 225.0,
+  "kcal": 513.0,
+  "prot": 20.9,
+  "gluc": 65.2,
+  "lip": 17.1,
+  "niveau": "fabricant",
+  "marque": "Mix Buffet",
+  "code": "3700009278888"
+ },
+ {
+  "id": "supe-le-trio-rosette-cornichons-monique-ranou",
+  "enseigne": "supermarche",
+  "nom": "Le Trio Rosette cornichons — Monique ranou",
+  "categorie": "sandwich",
+  "poids_g": 230.0,
+  "kcal": 677.6,
+  "prot": 27.6,
+  "gluc": 55.2,
+  "lip": 36.8,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "sulfites"
+  ],
+  "niveau": "fabricant",
+  "marque": "Monique ranou",
+  "code": "3250392764920"
+ },
+ {
+  "id": "supe-sweet-pepper-daunat",
+  "enseigne": "supermarche",
+  "nom": "Sweet pepper — Daunat",
+  "categorie": "sandwich",
+  "poids_g": 195.0,
+  "kcal": 575.2,
+  "prot": 23.4,
+  "gluc": 54.6,
+  "lip": 29.2,
+  "niveau": "etiquette",
+  "marque": "Daunat",
+  "code": "3367651007350"
+ },
+ {
+  "id": "supe-grand-burger-bacon-b-uf-charolais-emmental-xl-ma",
+  "enseigne": "supermarche",
+  "nom": "Grand Burger Bacon - Bœuf charolais emmental XL — Marie",
+  "categorie": "sandwich",
+  "poids_g": 220.0,
+  "kcal": 649.0,
+  "prot": 26.4,
+  "gluc": 59.4,
+  "lip": 33.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "Marie",
+  "code": "3248830885184"
+ },
+ {
+  "id": "supe-grand-burger-bbq-marie",
+  "enseigne": "supermarche",
+  "nom": "Grand Burger BBQ — Marie",
+  "categorie": "sandwich",
+  "poids_g": 220.0,
+  "kcal": 649.0,
+  "prot": 26.4,
+  "gluc": 63.8,
+  "lip": 30.8,
+  "niveau": "fabricant",
+  "marque": "Marie",
+  "code": "3248830000921"
+ },
+ {
+  "id": "supe-club-poulet-sauce-mayonnaise-allegee-et-fines-he",
+  "enseigne": "supermarche",
+  "nom": "Club poulet sauce mayonnaise allégée et fines herbes — Réghalal",
+  "categorie": "sandwich",
+  "poids_g": 125.0,
+  "kcal": 275.4,
+  "prot": 11.2,
+  "gluc": 33.1,
+  "lip": 9.9,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "soja"
+  ],
+  "niveau": "etiquette",
+  "marque": "Réghalal",
+  "code": "3283040302595"
+ },
+ {
+  "id": "supe-tout-bon-tout-veggie-burger-picard",
+  "enseigne": "supermarche",
+  "nom": "Tout bon, tout veggie - Burger — Picard",
+  "categorie": "sandwich",
+  "poids_g": 180.0,
+  "kcal": 442.8,
+  "prot": 18.0,
+  "gluc": 54.0,
+  "lip": 15.8,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "sesame"
+  ],
+  "niveau": "etiquette",
+  "marque": "Picard",
+  "code": "3270160890385"
+ },
+ {
+  "id": "supe-salad-pasta-saumon-fume-carrefour",
+  "enseigne": "supermarche",
+  "nom": "Salad Pasta Saumon Fumé — Carrefour",
+  "categorie": "salade",
+  "poids_g": 250.0,
+  "kcal": 332.5,
+  "prot": 13.5,
+  "gluc": 32.5,
+  "lip": 16.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "poisson"
+  ],
+  "niveau": "fabricant",
+  "marque": "Carrefour",
+  "code": "3560071540470"
+ },
+ {
+  "id": "supe-suedois-jambon-chevre-sodebo",
+  "enseigne": "supermarche",
+  "nom": "Suédois jambon chèvre — Sodebo",
+  "categorie": "sandwich",
+  "poids_g": 135.0,
+  "kcal": 367.2,
+  "prot": 14.9,
+  "gluc": 44.6,
+  "lip": 13.0,
+  "niveau": "fabricant",
+  "marque": "Sodebo",
+  "code": "3242272890157"
+ },
+ {
+  "id": "supe-taboule-carrefour",
+  "enseigne": "supermarche",
+  "nom": "Taboulé — Carrefour",
+  "categorie": "salade",
+  "poids_g": 300.0,
+  "kcal": 444.0,
+  "prot": 18.0,
+  "gluc": 60.0,
+  "lip": 13.5,
+  "allergenes": [
+   "gluten"
+  ],
+  "niveau": "fabricant",
+  "marque": "Carrefour",
+  "code": "3245412303890"
+ },
+ {
+  "id": "supe-taboule-au-poulet-roti-marque-repere-menu-fraich",
+  "enseigne": "supermarche",
+  "nom": "Taboulé au poulet rôti — Marque-Repere, Menu Fraîcheur",
+  "categorie": "salade",
+  "poids_g": 300.0,
+  "kcal": 444.0,
+  "prot": 18.0,
+  "gluc": 60.0,
+  "lip": 13.5,
+  "allergenes": [
+   "gluten"
+  ],
+  "niveau": "fabricant",
+  "marque": "Marque-Repere, Menu Fraîcheur",
+  "code": "3564700331033"
+ },
+ {
+  "id": "supe-wrap-thon-mechouia-monoprix",
+  "enseigne": "supermarche",
+  "nom": "Wrap Thon Méchouia — Monoprix",
+  "categorie": "sandwich",
+  "poids_g": 200.0,
+  "kcal": 390.2,
+  "prot": 15.8,
+  "gluc": 44.0,
+  "lip": 15.8,
+  "allergenes": [
+   "gluten",
+   "oeuf",
+   "poisson"
+  ],
+  "niveau": "etiquette",
+  "marque": "Monoprix",
+  "code": "3350033880320"
+ },
+ {
+  "id": "supe-mini-viennois-select-go-thon",
+  "enseigne": "supermarche",
+  "nom": "Mini viennois Select & Go Thon",
+  "categorie": "sandwich",
+  "poids_g": 130.0,
+  "kcal": 353.6,
+  "prot": 14.3,
+  "gluc": 37.7,
+  "lip": 15.6,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "poisson"
+  ],
+  "niveau": "etiquette",
+  "marque": "Select & Go",
+  "code": "4335619017313"
+ },
+ {
+  "id": "supe-salade-parisienne-conchiglie-emmental-jambon-sau",
+  "enseigne": "supermarche",
+  "nom": "Salade parisienne conchiglie emmental jambon sauce vinaigrette",
+  "categorie": "salade",
+  "poids_g": 250.0,
+  "kcal": 470.0,
+  "prot": 19.0,
+  "gluc": 18.2,
+  "lip": 35.0,
+  "niveau": "fabricant",
+  "marque": "U",
+  "code": "3256227549625"
+ },
+ {
+  "id": "supe-la-maxi-thon-mozzarella-fusilli-monoprix",
+  "enseigne": "supermarche",
+  "nom": "LA MAXI - Thon, Mozzarella, Fusilli — Monoprix",
+  "categorie": "salade",
+  "poids_g": 400.0,
+  "kcal": 812.0,
+  "prot": 32.8,
+  "gluc": 68.0,
+  "lip": 44.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "poisson"
+  ],
+  "niveau": "etiquette",
+  "marque": "Monoprix",
+  "code": "3350033981409"
+ },
+ {
+  "id": "supe-bowl-farfalles-scampi-diabolique-foodmaker",
+  "enseigne": "supermarche",
+  "nom": "Bowl farfalles scampi diabolique — Foodmaker",
+  "categorie": "salade",
+  "poids_g": 375.0,
+  "kcal": 510.0,
+  "prot": 20.6,
+  "gluc": 64.9,
+  "lip": 17.6,
+  "allergenes": [
+   "crustaces",
+   "gluten",
+   "lait",
+   "moutarde",
+   "soja",
+   "sulfites"
+  ],
+  "niveau": "etiquette",
+  "marque": "Foodmaker",
+  "code": "5407009901584"
+ },
+ {
+  "id": "supe-quiches-lorraines-x-2-marque-repere-cote-table",
+  "enseigne": "supermarche",
+  "nom": "Quiches lorraines x 2 — Marque-Repere, Côté Table",
+  "categorie": "plat",
+  "poids_g": 300.0,
+  "kcal": 698.4,
+  "prot": 28.2,
+  "gluc": 57.0,
+  "lip": 39.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "Marque-Repere, Côté Table",
+  "code": "3564700528518"
+ },
+ {
+  "id": "supe-sandwich-baguette-poulet-roti-crudites-casino",
+  "enseigne": "supermarche",
+  "nom": "Sandwich Baguette Poulet rôti Crudités — Casino",
+  "categorie": "sandwich",
+  "poids_g": 205.0,
+  "kcal": 426.4,
+  "prot": 17.2,
+  "gluc": 59.4,
+  "lip": 12.1,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "Casino",
+  "code": "3222473613571"
+ },
+ {
+  "id": "supe-sandwich-dinde-thon-stellato-l-italie-des-saveur",
+  "enseigne": "supermarche",
+  "nom": "Sandwich dinde thon Stellato — l'Italie des saveurs",
+  "categorie": "sandwich",
+  "poids_g": 150.0,
+  "kcal": 364.5,
+  "prot": 14.7,
+  "gluc": 37.0,
+  "lip": 16.5,
+  "niveau": "etiquette",
+  "marque": "l'Italie des saveurs",
+  "code": "8059070744095"
+ },
+ {
+  "id": "supe-saumon-fume-citron-bienfait",
+  "enseigne": "supermarche",
+  "nom": "Saumon fumé citron — BienFait",
+  "categorie": "sandwich",
+  "poids_g": 160.0,
+  "kcal": 364.8,
+  "prot": 14.7,
+  "gluc": 33.6,
+  "lip": 17.6,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "poisson",
+   "soja"
+  ],
+  "niveau": "etiquette",
+  "marque": "BienFait",
+  "code": "3367651009378"
+ },
+ {
+  "id": "supe-le-club-francais-chiffonade-de-poulet-fromage-fr",
+  "enseigne": "supermarche",
+  "nom": "Le Club Français Chiffonade de poulet, fromage frais — Lustucru, Panzani",
+  "categorie": "sandwich",
+  "poids_g": 145.0,
+  "kcal": 310.3,
+  "prot": 12.5,
+  "gluc": 36.2,
+  "lip": 12.3,
+  "niveau": "fabricant",
+  "marque": "Lustucru, Panzani",
+  "code": "3323790303760"
+ },
+ {
+  "id": "supe-rosette-cornichons-pain-complet-monoprix",
+  "enseigne": "supermarche",
+  "nom": "Rosette Cornichons Pain Complet — Monoprix",
+  "categorie": "sandwich",
+  "poids_g": 125.0,
+  "kcal": 372.5,
+  "prot": 15.0,
+  "gluc": 31.2,
+  "lip": 20.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
+  "niveau": "etiquette",
+  "marque": "Monoprix",
+  "code": "3350034034463"
+ },
+ {
+  "id": "supe-salade-preparee-nicoise-duo-de-riz-thon-oeuf-sau",
+  "enseigne": "supermarche",
+  "nom": "Salade préparée niçoise duo de riz thon oeuf sauce vinaigre balsamique",
+  "categorie": "salade",
+  "poids_g": 250.0,
+  "kcal": 377.5,
+  "prot": 15.2,
+  "gluc": 25.0,
+  "lip": 23.8,
+  "niveau": "fabricant",
+  "marque": "U",
+  "code": "3256227549618"
  },
  {
   "id": "supe-piemontaise-au-jambon-carrefour",
@@ -85651,18 +91484,74 @@ export const PRODUITS = [
   "code": "3270190207474"
  },
  {
-  "id": "supe-jambon-emmental-daunat",
+  "id": "supe-sandwich-jambon-beurre-pain-de-mie-au-son-de-ble",
   "enseigne": "supermarche",
-  "nom": "Jambon Emmental — Daunat",
+  "nom": "Sandwich Jambon beurre Pain de mie au son de blé — Casino",
   "categorie": "sandwich",
-  "poids_g": 140.0,
-  "kcal": 418.6,
-  "prot": 16.8,
-  "gluc": 33.6,
+  "poids_g": 125.0,
+  "kcal": 311.2,
+  "prot": 12.5,
+  "gluc": 32.5,
+  "lip": 13.8,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ],
+  "niveau": "fabricant",
+  "marque": "Casino",
+  "code": "3222472642329"
+ },
+ {
+  "id": "supe-sandwich-le-mega-jambon-cheddar-x3-sodebo",
+  "enseigne": "supermarche",
+  "nom": "Sandwich le méga jambon cheddar x3 — Sodebo",
+  "categorie": "sandwich",
+  "poids_g": 230.0,
+  "kcal": 572.7,
+  "prot": 23.0,
+  "gluc": 69.0,
+  "lip": 20.9,
+  "niveau": "fabricant",
+  "marque": "Sodebo",
+  "code": "3242272981053"
+ },
+ {
+  "id": "supe-tarte-saumon-fume-et-epinards-hot-good-marque-re",
+  "enseigne": "supermarche",
+  "nom": "Tarte saumon fumé et épinards Hot & Good — Marque-Repere, Côté Snack",
+  "categorie": "plat",
+  "poids_g": 190.0,
+  "kcal": 358.7,
+  "prot": 14.4,
+  "gluc": 22.8,
+  "lip": 22.8,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "poisson"
+  ],
+  "niveau": "fabricant",
+  "marque": "Marque-Repere, Côté Snack",
+  "code": "3564700840757"
+ },
+ {
+  "id": "supe-rosette-pain-de-mie-complet-carrefour",
+  "enseigne": "supermarche",
+  "nom": "rosette pain de mie complet — Carrefour",
+  "categorie": "sandwich",
+  "poids_g": 125.0,
+  "kcal": 403.8,
+  "prot": 16.2,
+  "gluc": 30.0,
   "lip": 23.8,
-  "niveau": "etiquette",
-  "marque": "Daunat",
-  "code": "3367651007701"
+  "allergenes": [
+   "gluten",
+   "lait"
+  ],
+  "niveau": "fabricant",
+  "marque": "Carrefour",
+  "code": "3560071535780"
  },
  {
   "id": "supe-wrap-poulet-roti-sauce-caesar-chef-select-toque-",
@@ -85686,27 +91575,143 @@ export const PRODUITS = [
   "code": "20534004"
  },
  {
-  "id": "supe-jambon-beurre-auchan",
+  "id": "supe-wrap-poulet-roti-duo-de-tomates-sauce-caesar-dau",
   "enseigne": "supermarche",
-  "nom": "Jambon beurre — Auchan",
+  "nom": "Wrap poulet rôti duo de tomates sauce caesar — Daunat",
   "categorie": "sandwich",
-  "poids_g": 125.0,
-  "kcal": 311.2,
-  "prot": 12.4,
-  "gluc": 32.5,
-  "lip": 13.8,
+  "poids_g": 190.0,
+  "kcal": 446.5,
+  "prot": 17.9,
+  "gluc": 53.2,
+  "lip": 17.1,
+  "niveau": "etiquette",
+  "marque": "Daunat",
+  "code": "3367651003574"
+ },
+ {
+  "id": "supe-quiche-lorraine-bio-bio-village",
+  "enseigne": "supermarche",
+  "nom": "Quiche Lorraine bio — Bio Village",
+  "categorie": "plat",
+  "poids_g": 400.0,
+  "kcal": 928.0,
+  "prot": 37.2,
+  "gluc": 76.0,
+  "lip": 52.0,
   "allergenes": [
    "gluten",
-   "lait"
+   "lait",
+   "oeuf"
+  ],
+  "niveau": "etiquette",
+  "marque": "Bio Village",
+  "code": "3564707165112"
+ },
+ {
+  "id": "supe-sandwich-polaire-jambon-cheddar-marque-repere-co",
+  "enseigne": "supermarche",
+  "nom": "Sandwich polaire jambon-cheddar — Marque-Repere, Côté Snack",
+  "categorie": "sandwich",
+  "poids_g": 135.0,
+  "kcal": 372.1,
+  "prot": 14.9,
+  "gluc": 37.8,
+  "lip": 17.6,
+  "niveau": "fabricant",
+  "marque": "Marque-Repere, Côté Snack",
+  "code": "3564700405413"
+ },
+ {
+  "id": "supe-club-sandwich-rosette-cornichons-mayonnaise-alle",
+  "enseigne": "supermarche",
+  "nom": "Club sandwich rosette cornichons mayonnaise allegee — Auchan",
+  "categorie": "sandwich",
+  "poids_g": 125.0,
+  "kcal": 375.0,
+  "prot": 15.0,
+  "gluc": 31.2,
+  "lip": 20.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "sulfites"
   ],
   "niveau": "fabricant",
   "marque": "Auchan",
-  "code": "3596710452538"
+  "code": "3596710551996"
+ },
+ {
+  "id": "supe-be-wrappy-jambon-chevre-noix-daunat",
+  "enseigne": "supermarche",
+  "nom": "Be wrappy jambon chevre noix — Daunat",
+  "categorie": "sandwich",
+  "poids_g": 190.0,
+  "kcal": 465.5,
+  "prot": 18.6,
+  "gluc": 49.8,
+  "lip": 20.1,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "niveau": "etiquette",
+  "marque": "Daunat",
+  "code": "3367651002997"
+ },
+ {
+  "id": "supe-wraps-jambon-fromage-de-brebis-sauce-au-yaourt-c",
+  "enseigne": "supermarche",
+  "nom": "Wraps jambon fromage de brebis sauce au yaourt — Chef Select to Go",
+  "categorie": "sandwich",
+  "poids_g": 190.0,
+  "kcal": 465.5,
+  "prot": 18.6,
+  "gluc": 49.8,
+  "lip": 20.1,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "niveau": "etiquette",
+  "marque": "Chef Select to Go",
+  "code": "20534011"
+ },
+ {
+  "id": "supe-hahnchenbrust-sandwich-fabry-s",
+  "enseigne": "supermarche",
+  "nom": "Hahnchenbrust Sandwich — Fabry's",
+  "categorie": "sandwich",
+  "poids_g": 180.0,
+  "kcal": 415.8,
+  "prot": 16.6,
+  "gluc": 38.5,
+  "lip": 21.2,
+  "niveau": "etiquette",
+  "marque": "Fabry's",
+  "code": "4022447002092"
+ },
+ {
+  "id": "supe-sandwich-le-suedois-vegetal-la-vie",
+  "enseigne": "supermarche",
+  "nom": "Sandwich Le Suédois Végétal — La Vie",
+  "categorie": "sandwich",
+  "poids_g": 145.0,
+  "kcal": 353.8,
+  "prot": 14.1,
+  "gluc": 49.3,
+  "lip": 10.2,
+  "niveau": "etiquette",
+  "marque": "La Vie",
+  "code": "3770018078403"
  },
  {
   "id": "supe-wrap-trip-poulet-avocat-mix-buffet",
   "enseigne": "supermarche",
-  "nom": "Wrap Trip Poulet Avocat — Mix buffet",
+  "nom": "Wrap Trip Poulet Avocat — Mix Buffet",
   "categorie": "sandwich",
   "poids_g": 180.0,
   "kcal": 374.4,
@@ -85720,8 +91725,234 @@ export const PRODUITS = [
    "oeuf"
   ],
   "niveau": "fabricant",
-  "marque": "Mix buffet",
+  "marque": "Mix Buffet",
   "code": "3700009282274"
+ },
+ {
+  "id": "supe-salade-orzo-carrefour",
+  "enseigne": "supermarche",
+  "nom": "Salade orzo — Carrefour",
+  "categorie": "salade",
+  "poids_g": 200.0,
+  "kcal": 488.0,
+  "prot": 19.4,
+  "gluc": 38.0,
+  "lip": 28.0,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "Carrefour",
+  "code": "3560071593780"
+ },
+ {
+  "id": "supe-la-baguette-poulet-crudites-sauce-tandoori-la",
+  "enseigne": "supermarche",
+  "nom": "LA BAGUETTE POULET crudités sauce tandoori — Là",
+  "categorie": "sandwich",
+  "poids_g": 245.0,
+  "kcal": 556.0,
+  "prot": 22.1,
+  "gluc": 71.1,
+  "lip": 18.9,
+  "allergenes": [
+   "gluten",
+   "moutarde",
+   "oeuf"
+  ],
+  "niveau": "etiquette",
+  "marque": "Là",
+  "code": "3350033582255"
+ },
+ {
+  "id": "supe-lustucru-sandwich-thon-marine",
+  "enseigne": "supermarche",
+  "nom": "Lustucru sandwich thon marine",
+  "categorie": "sandwich",
+  "poids_g": 145.0,
+  "kcal": 342.2,
+  "prot": 13.6,
+  "gluc": 37.7,
+  "lip": 14.5,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "poisson"
+  ],
+  "niveau": "fabricant",
+  "marque": "Lustucru",
+  "code": "3323790303777"
+ },
+ {
+  "id": "supe-wrap-thon-concombre-carrefour",
+  "enseigne": "supermarche",
+  "nom": "Wrap thon concombre — Carrefour",
+  "categorie": "sandwich",
+  "poids_g": 190.0,
+  "kcal": 402.8,
+  "prot": 16.0,
+  "gluc": 47.5,
+  "lip": 15.6,
+  "niveau": "fabricant",
+  "marque": "Carrefour",
+  "code": "3560071222185"
+ },
+ {
+  "id": "supe-wrap-poulet-sauce-au-fromage-blanc-et-au-fromage",
+  "enseigne": "supermarche",
+  "nom": "Wrap Poulet Sauce au fromage blanc et au fromage — Casino",
+  "categorie": "sandwich",
+  "poids_g": 180.0,
+  "kcal": 385.2,
+  "prot": 15.3,
+  "gluc": 46.8,
+  "lip": 14.4,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "poisson"
+  ],
+  "niveau": "fabricant",
+  "marque": "Casino",
+  "code": "3222475400643"
+ },
+ {
+  "id": "supe-le-club-jambon-emmental-monoprix",
+  "enseigne": "supermarche",
+  "nom": "Le club Jambon emmental — Monoprix",
+  "categorie": "sandwich",
+  "poids_g": 135.0,
+  "kcal": 409.1,
+  "prot": 16.2,
+  "gluc": 28.4,
+  "lip": 18.9,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ],
+  "niveau": "etiquette",
+  "marque": "Monoprix",
+  "code": "3350033935587"
+ },
+ {
+  "id": "supe-kumoroll-saumon-cream-cheese",
+  "enseigne": "supermarche",
+  "nom": "Kumoroll - Saumon Cream Cheese",
+  "categorie": "sandwich",
+  "poids_g": 300.0,
+  "kcal": 402.0,
+  "prot": 15.9,
+  "gluc": 59.7,
+  "lip": 10.8,
+  "allergenes": [
+   "lait",
+   "poisson"
+  ],
+  "niveau": "etiquette",
+  "marque": "Kumo",
+  "code": "3770014502353"
+ },
+ {
+  "id": "supe-ranch-lover-la-vie",
+  "enseigne": "supermarche",
+  "nom": "Ranch Lover — La Vie",
+  "categorie": "sandwich",
+  "poids_g": 230.0,
+  "kcal": 581.9,
+  "prot": 23.0,
+  "gluc": 59.8,
+  "lip": 25.3,
+  "niveau": "etiquette",
+  "marque": "La Vie",
+  "code": "3770018078557"
+ },
+ {
+  "id": "supe-salade-compagnie-montmartre-sodebo-salade-compag",
+  "enseigne": "supermarche",
+  "nom": "Salade & Compagnie - Montmartre — Sodebo, Salade Compagnie",
+  "categorie": "salade",
+  "poids_g": 320.0,
+  "kcal": 622.7,
+  "prot": 24.6,
+  "gluc": 64.0,
+  "lip": 28.8,
+  "niveau": "fabricant",
+  "marque": "Sodebo, Salade Compagnie",
+  "code": "3242274001056"
+ },
+ {
+  "id": "supe-club-sandwich-jambon-beurre-select-go",
+  "enseigne": "supermarche",
+  "nom": "Club sandwich jambon beurre — Select & Go",
+  "categorie": "sandwich",
+  "poids_g": 125.0,
+  "kcal": 303.8,
+  "prot": 12.0,
+  "gluc": 33.8,
+  "lip": 15.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ],
+  "niveau": "etiquette",
+  "marque": "Select & Go",
+  "code": "4056489040460"
+ },
+ {
+  "id": "supe-le-moelleux-jambon-emmental-daunat",
+  "enseigne": "supermarche",
+  "nom": "Le Moelleux Jambon Emmental — Daunat",
+  "categorie": "sandwich",
+  "poids_g": 230.0,
+  "kcal": 608.0,
+  "prot": 24.0,
+  "gluc": 67.0,
+  "lip": 26.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
+  "niveau": "etiquette",
+  "marque": "Daunat",
+  "code": "3367651004700"
+ },
+ {
+  "id": "supe-salade-de-lentilles-carrefour-bio-carrefour",
+  "enseigne": "supermarche",
+  "nom": "Salade de lentilles — Carrefour-Bio, Carrefour",
+  "categorie": "salade",
+  "poids_g": 200.0,
+  "kcal": 370.0,
+  "prot": 14.6,
+  "gluc": 26.0,
+  "lip": 20.0,
+  "allergenes": [
+   "moutarde"
+  ],
+  "niveau": "fabricant",
+  "marque": "Carrefour-Bio, Carrefour",
+  "code": "3560071263447"
+ },
+ {
+  "id": "supe-pated-eminces-de-poulet-cote-snack",
+  "enseigne": "supermarche",
+  "nom": "Pâted Émincés de poulet — Côté Snack",
+  "categorie": "salade",
+  "poids_g": 250.0,
+  "kcal": 355.0,
+  "prot": 14.0,
+  "gluc": 32.5,
+  "lip": 17.8,
+  "niveau": "fabricant",
+  "marque": "Côté Snack",
+  "code": "3564700443279"
  },
  {
   "id": "supe-sandwich-maxi-veggie-legumes-grilles-mozzarella-",
@@ -85742,24 +91973,55 @@ export const PRODUITS = [
   "code": "3256227755484"
  },
  {
-  "id": "supe-wrap-jambon-tzatziki-monoprix",
+  "id": "supe-onigiri-saumon-teriyaki-sushi-shop",
   "enseigne": "supermarche",
-  "nom": "Wrap jambon tzatziki — Monoprix",
+  "nom": "Onigiri saumon teriyaki — Sushi Shop",
+  "categorie": "plat",
+  "poids_g": 98.0,
+  "kcal": 180.3,
+  "prot": 7.1,
+  "gluc": 26.3,
+  "lip": 5.2,
+  "niveau": "etiquette",
+  "marque": "Sushi Shop",
+  "code": "3701035406252"
+ },
+ {
+  "id": "supe-salade-haricots-azuki-curry-vert-250g-cassegrain",
+  "enseigne": "supermarche",
+  "nom": "Salade haricots azuki curry vert 250g — Cassegrain",
+  "categorie": "salade",
+  "poids_g": 250.0,
+  "kcal": 280.0,
+  "prot": 11.0,
+  "gluc": 27.5,
+  "lip": 11.2,
+  "allergenes": [
+   "moutarde",
+   "soja"
+  ],
+  "niveau": "fabricant",
+  "marque": "Cassegrain",
+  "code": "3083681189391"
+ },
+ {
+  "id": "supe-le-grand-classic-poulet-roti-sodebo-le-grand-cla",
+  "enseigne": "supermarche",
+  "nom": "Le grand classic poulet rôti — Sodebo, Le Grand Classic Baguette",
   "categorie": "sandwich",
-  "poids_g": 180.0,
-  "kcal": 354.6,
-  "prot": 13.9,
-  "gluc": 45.0,
-  "lip": 12.2,
+  "poids_g": 240.0,
+  "kcal": 580.8,
+  "prot": 22.8,
+  "gluc": 64.8,
+  "lip": 24.0,
   "allergenes": [
    "gluten",
-   "lait",
    "moutarde",
    "oeuf"
   ],
-  "niveau": "etiquette",
-  "marque": "Monoprix",
-  "code": "3350033181953"
+  "niveau": "fabricant",
+  "marque": "Sodebo, Le Grand Classic Baguette",
+  "code": "3242272884156"
  },
  {
   "id": "supe-xxl-jambon-beurre-salade-daunat",
@@ -85780,78 +92042,336 @@ export const PRODUITS = [
   "code": "3367651001846"
  },
  {
-  "id": "supe-croq-mie-delice-de-dinde-fromage-isla-delice",
+  "id": "supe-stellato-tramezzino-jambont-cuit-l-italie-des-sa",
   "enseigne": "supermarche",
-  "nom": "Croq'mie - Délice de dinde & fromage — Isla délice",
+  "nom": "Stellato tramezzino jambont cuit — L'Italie des Saveurs, Stellato",
   "categorie": "sandwich",
-  "poids_g": 180.0,
-  "kcal": 493.2,
-  "prot": 19.3,
-  "gluc": 56.2,
-  "lip": 20.5,
+  "poids_g": 150.0,
+  "kcal": 319.5,
+  "prot": 12.5,
+  "gluc": 38.1,
+  "lip": 12.3,
   "allergenes": [
+   "crustaces",
    "gluten",
    "lait",
+   "lupin",
+   "moutarde",
+   "oeuf",
+   "poisson",
+   "sesame",
    "soja"
   ],
   "niveau": "etiquette",
-  "marque": "Isla délice",
-  "code": "3512690003171"
+  "marque": "L'Italie des Saveurs, Stellato",
+  "code": "8059070744101"
  },
  {
-  "id": "supe-sandwich-pain-suedois-jambon-cheddar-135g-moniqu",
+  "id": "supe-burger-espinacas-better-balance",
   "enseigne": "supermarche",
-  "nom": "Sandwich Pain Suédois - Jambon Cheddar - 135g — Monique ranou",
+  "nom": "Burger espinacas — Better Balance",
   "categorie": "sandwich",
-  "poids_g": 135.0,
-  "kcal": 382.9,
-  "prot": 14.9,
-  "gluc": 43.2,
-  "lip": 16.2,
-  "allergenes": [
-   "gluten",
-   "lait"
-  ],
-  "niveau": "fabricant",
-  "marque": "Monique ranou",
-  "code": "3250392764623"
+  "poids_g": 160.0,
+  "kcal": 376.3,
+  "prot": 14.7,
+  "gluc": 32.0,
+  "lip": 19.2,
+  "niveau": "etiquette",
+  "marque": "Better Balance",
+  "code": "8410320394932"
  },
  {
-  "id": "supe-pain-de-mie-completpoulet-rotimayonnaise-auchan",
+  "id": "supe-baguette-poulet-crudites-carrefour",
   "enseigne": "supermarche",
-  "nom": "Pain de mie completPoulet rôtiMayonnaise — Auchan",
+  "nom": "BAGUETTE Poulet Crudités — Carrefour",
   "categorie": "sandwich",
-  "poids_g": 140.0,
-  "kcal": 361.2,
-  "prot": 14.0,
-  "gluc": 33.6,
-  "lip": 18.2,
+  "poids_g": 270.0,
+  "kcal": 615.6,
+  "prot": 24.0,
+  "gluc": 75.6,
+  "lip": 23.0,
   "allergenes": [
    "gluten",
    "moutarde",
    "oeuf"
   ],
   "niveau": "fabricant",
-  "marque": "Auchan",
-  "code": "3596710413720"
+  "marque": "Carrefour",
+  "code": "3560071494483"
  },
  {
-  "id": "supe-croque-monsieur-jambon-fromage-passage-200g-nett",
+  "id": "supe-burger-charolais-emmental-petits-oignons-marie",
   "enseigne": "supermarche",
-  "nom": "CROQUE MONSIEUR JAMBON FROMAGE passage 200g — Netto",
+  "nom": "Burger charolais emmental petits oignons — Marie",
   "categorie": "sandwich",
-  "poids_g": 200.0,
-  "kcal": 568.4,
-  "prot": 22.0,
-  "gluc": 60.0,
-  "lip": 26.0,
+  "poids_g": 180.0,
+  "kcal": 554.4,
+  "prot": 21.6,
+  "gluc": 41.4,
+  "lip": 32.4,
+  "niveau": "etiquette",
+  "marque": "Marie",
+  "code": "3248830001737"
+ },
+ {
+  "id": "supe-mini-viennois-jambon-emmental-mix-buffet",
+  "enseigne": "supermarche",
+  "nom": "Mini Viennois Jambon Emmental — Mix Buffet",
+  "categorie": "sandwich",
+  "poids_g": 80.0,
+  "kcal": 246.4,
+  "prot": 9.6,
+  "gluc": 24.0,
+  "lip": 12.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "soja"
+  ],
+  "niveau": "fabricant",
+  "marque": "Mix Buffet",
+  "code": "3700009281277"
+ },
+ {
+  "id": "supe-l-americain-xxl-poulet-oeuf-daunat",
+  "enseigne": "supermarche",
+  "nom": "L'Americain Xxl Poulet Oeuf — Daunat",
+  "categorie": "sandwich",
+  "poids_g": 230.0,
+  "kcal": 508.3,
+  "prot": 19.8,
+  "gluc": 59.8,
+  "lip": 19.5,
+  "allergenes": [
+   "gluten",
+   "moutarde",
+   "oeuf"
+  ],
+  "niveau": "etiquette",
+  "marque": "Daunat",
+  "code": "3367651005356"
+ },
+ {
+  "id": "supe-sandwich-le-gourmand-poulet-caesar-sodebo",
+  "enseigne": "supermarche",
+  "nom": "Sandwich le gourmand poulet caesar — Sodebo",
+  "categorie": "sandwich",
+  "poids_g": 190.0,
+  "kcal": 473.1,
+  "prot": 18.4,
+  "gluc": 47.5,
+  "lip": 22.8,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "poisson",
+   "soja",
+   "sulfites"
+  ],
+  "niveau": "fabricant",
+  "marque": "Sodebo",
+  "code": "3242272845157"
+ },
+ {
+  "id": "supe-salade-repas-poulet-roti-crudites-bistro-vite",
+  "enseigne": "supermarche",
+  "nom": "Salade repas poulet rôti crudités — Bistro Vite",
+  "categorie": "salade",
+  "poids_g": 320.0,
+  "kcal": 643.2,
+  "prot": 25.0,
+  "gluc": 64.0,
+  "lip": 31.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "niveau": "etiquette",
+  "marque": "Bistro Vite",
+  "code": "26019154"
+ },
+ {
+  "id": "supe-coffret-italienne-mix-buffet",
+  "enseigne": "supermarche",
+  "nom": "Coffret Italienne — Mix Buffet",
+  "categorie": "salade",
+  "poids_g": 320.0,
+  "kcal": 617.6,
+  "prot": 24.0,
+  "gluc": 67.2,
+  "lip": 26.6,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ],
+  "niveau": "fabricant",
+  "marque": "Mix Buffet",
+  "code": "3700009282304"
+ },
+ {
+  "id": "supe-sandwich-a-l-italienne-picard",
+  "enseigne": "supermarche",
+  "nom": "Sandwich à l'italienne — Picard",
+  "categorie": "sandwich",
+  "poids_g": 150.0,
+  "kcal": 345.0,
+  "prot": 13.4,
+  "gluc": 39.0,
+  "lip": 14.5,
   "allergenes": [
    "gluten",
    "lait"
   ],
+  "niveau": "etiquette",
+  "marque": "Picard",
+  "code": "3270160893409"
+ },
+ {
+  "id": "supe-wrappoulet-rotisauce-cesar-auchan",
+  "enseigne": "supermarche",
+  "nom": "WrapPoulet rôtiSauce César — Auchan",
+  "categorie": "sandwich",
+  "poids_g": 190.0,
+  "kcal": 425.6,
+  "prot": 16.5,
+  "gluc": 47.5,
+  "lip": 17.9,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
   "niveau": "fabricant",
-  "marque": "Netto",
-  "code": "3250392653910"
+  "marque": "Auchan",
+  "code": "3596710483907"
+ },
+ {
+  "id": "supe-mini-viennois-thon-concombres-mix-buffet",
+  "enseigne": "supermarche",
+  "nom": "Mini Viennois Thon Concombres — Mix Buffet",
+  "categorie": "sandwich",
+  "poids_g": 80.0,
+  "kcal": 227.2,
+  "prot": 8.8,
+  "gluc": 23.2,
+  "lip": 10.4,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "poisson",
+   "soja"
+  ],
+  "niveau": "fabricant",
+  "marque": "Mix Buffet",
+  "code": "3700009281284"
+ },
+ {
+  "id": "supe-salade-repas-poulet-roti-parmesan-crudites-bistr",
+  "enseigne": "supermarche",
+  "nom": "Salade repas poulet rôti Parmesan Crudités — Bistro Vite",
+  "categorie": "salade",
+  "poids_g": 320.0,
+  "kcal": 563.2,
+  "prot": 21.8,
+  "gluc": 48.0,
+  "lip": 29.8,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "sulfites"
+  ],
+  "niveau": "etiquette",
+  "marque": "Bistro Vite",
+  "code": "26006833"
+ },
+ {
+  "id": "supe-mims-poulet-roti-fromage-frais-sodebo",
+  "enseigne": "supermarche",
+  "nom": "Mims Poulet Roti Fromage Frais — Sodebo",
+  "categorie": "sandwich",
+  "poids_g": 120.0,
+  "kcal": 297.6,
+  "prot": 11.5,
+  "gluc": 33.6,
+  "lip": 12.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "niveau": "etiquette",
+  "marque": "Sodebo",
+  "code": "3242271002056"
+ },
+ {
+  "id": "supe-salade-on-the-go-daunat",
+  "enseigne": "supermarche",
+  "nom": "Salade on the go — Daunat",
+  "categorie": "salade",
+  "poids_g": 270.0,
+  "kcal": 502.2,
+  "prot": 19.4,
+  "gluc": 48.6,
+  "lip": 24.8,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "poisson",
+   "soja"
+  ],
+  "niveau": "etiquette",
+  "marque": "Daunat",
+  "code": "3367651010633"
+ },
+ {
+  "id": "supe-jambon-beurre-bistrot-vite",
+  "enseigne": "supermarche",
+  "nom": "Jambon beurre — Bistrot Vite",
+  "categorie": "sandwich",
+  "poids_g": 125.0,
+  "kcal": 316.2,
+  "prot": 12.2,
+  "gluc": 32.5,
+  "lip": 15.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ],
+  "niveau": "etiquette",
+  "marque": "Bistrot Vite",
+  "code": "2006050023462"
+ },
+ {
+  "id": "supe-tarte-saumon-epinards-carrefour",
+  "enseigne": "supermarche",
+  "nom": "Tarte saumon épinards — Carrefour",
+  "categorie": "plat",
+  "poids_g": 400.0,
+  "kcal": 840.0,
+  "prot": 32.4,
+  "gluc": 76.0,
+  "lip": 44.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "poisson"
+  ],
+  "niveau": "fabricant",
+  "marque": "Carrefour",
+  "code": "3245412413889"
  },
  {
   "id": "supe-salade-de-pates-fusilli-et-3-fromages-sauce-miel",
@@ -85868,40 +92388,92 @@ export const PRODUITS = [
   "code": "3256227549632"
  },
  {
-  "id": "supe-croque-monsieur-maxi-marque-repere-cote-croc",
+  "id": "supe-taboule-aux-eminces-vegetaux-noix-de-cajou-pierr",
   "enseigne": "supermarche",
-  "nom": "Croque monsieur maxi — Marque-Repere, Côté Croc",
-  "categorie": "sandwich",
-  "poids_g": 300.0,
-  "kcal": 860.4,
-  "prot": 33.0,
-  "gluc": 78.0,
-  "lip": 45.0,
-  "allergenes": [
-   "gluten",
-   "lait"
-  ],
-  "niveau": "fabricant",
-  "marque": "Marque-Repere, Côté Croc",
-  "code": "3564700707906"
+  "nom": "Taboule aux émincés végétaux noix de cajou — Pierre Martinet",
+  "categorie": "salade",
+  "poids_g": 250.0,
+  "kcal": 532.5,
+  "prot": 20.5,
+  "gluc": 55.0,
+  "lip": 23.8,
+  "niveau": "etiquette",
+  "marque": "Pierre Martinet",
+  "code": "3281780899191"
  },
  {
-  "id": "supe-sandwich-pave-gourmand-rosette-cornichons-le-cro",
+  "id": "supe-crudites-poulet-fromage-et-oeuf-lidl-select-go",
   "enseigne": "supermarche",
-  "nom": "Sandwich Pavé Gourmand - rosette cornichons — Le Croquet",
+  "nom": "Crudités poulet fromage et oeuf — Lidl, Select & Go",
+  "categorie": "salade",
+  "poids_g": 320.0,
+  "kcal": 665.6,
+  "prot": 25.6,
+  "gluc": 39.7,
+  "lip": 43.5,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "sulfites"
+  ],
+  "niveau": "etiquette",
+  "marque": "Lidl, Select & Go",
+  "code": "4056489969426"
+ },
+ {
+  "id": "supe-mon-club-sandwich-jambon-beurre-asia-green-garde",
+  "enseigne": "supermarche",
+  "nom": "Mon club sandwich jambon beurre — Asia-Green-Garden, Bistro vite",
   "categorie": "sandwich",
-  "poids_g": 135.0,
-  "kcal": 422.6,
-  "prot": 16.2,
-  "gluc": 51.3,
-  "lip": 17.6,
+  "poids_g": 145.0,
+  "kcal": 366.8,
+  "prot": 14.1,
+  "gluc": 39.1,
+  "lip": 15.9,
   "allergenes": [
    "gluten",
    "lait"
   ],
   "niveau": "etiquette",
-  "marque": "Le Croquet",
-  "code": "3505340020109"
+  "marque": "Asia-Green-Garden, Bistro vite",
+  "code": "26084855"
+ },
+ {
+  "id": "supe-le-club-mozzarella-tomate-sucrine-monoprix",
+  "enseigne": "supermarche",
+  "nom": "Le Club Mozzarella Tomate Sucrine — Monoprix",
+  "categorie": "sandwich",
+  "poids_g": 155.0,
+  "kcal": 331.7,
+  "prot": 12.7,
+  "gluc": 40.3,
+  "lip": 12.6,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ],
+  "niveau": "etiquette",
+  "marque": "Monoprix",
+  "code": "3350033935570"
+ },
+ {
+  "id": "supe-croques-100-vegetal-accro",
+  "enseigne": "supermarche",
+  "nom": "Croques 100% végétal — Accro",
+  "categorie": "sandwich",
+  "poids_g": 180.0,
+  "kcal": 448.2,
+  "prot": 17.1,
+  "gluc": 30.6,
+  "lip": 27.0,
+  "allergenes": [
+   "gluten"
+  ],
+  "niveau": "etiquette",
+  "marque": "Accro",
+  "code": "3760367390905"
  },
  {
   "id": "supe-wrap-poulet-roti-tomates-marinees-sauce-pesto-ca",
@@ -85916,6 +92488,40 @@ export const PRODUITS = [
   "niveau": "fabricant",
   "marque": "Carrefour",
   "code": "3560071480967"
+ },
+ {
+  "id": "supe-baguette-viennoise-thon-uf-aldi-bistro-vite",
+  "enseigne": "supermarche",
+  "nom": "Baguette viennoise Thon œuf — Aldi, Bistro Vite !",
+  "categorie": "sandwich",
+  "poids_g": 200.0,
+  "kcal": 494.0,
+  "prot": 18.8,
+  "gluc": 56.0,
+  "lip": 20.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
+  "niveau": "etiquette",
+  "marque": "Aldi, Bistro Vite !",
+  "code": "26066240"
+ },
+ {
+  "id": "supe-tarte-chevre-epinards-thiriet",
+  "enseigne": "supermarche",
+  "nom": "Tarte chevre épinards — Thiriet",
+  "categorie": "plat",
+  "poids_g": 400.0,
+  "kcal": 904.0,
+  "prot": 34.4,
+  "gluc": 80.0,
+  "lip": 48.0,
+  "niveau": "etiquette",
+  "marque": "Thiriet",
+  "code": "3292590822637"
  },
  {
   "id": "supe-burger-savoyard-b-uf-charolais-raclette-marie",
@@ -85938,6 +92544,180 @@ export const PRODUITS = [
   "code": "3248830885177"
  },
  {
+  "id": "supe-la-salade-jambon-sec-mozarella-farfalle-basilic-",
+  "enseigne": "supermarche",
+  "nom": "La Salade Jambon sec Mozarella farfalle basilic — Daily monop, Monoprix",
+  "categorie": "salade",
+  "poids_g": 265.0,
+  "kcal": 503.5,
+  "prot": 19.1,
+  "gluc": 39.8,
+  "lip": 29.1,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "sulfites"
+  ],
+  "niveau": "fabricant",
+  "marque": "Daily monop, Monoprix",
+  "code": "3350033831810"
+ },
+ {
+  "id": "supe-sandwich-simple-bon-rosette-sodebo",
+  "enseigne": "supermarche",
+  "nom": "Sandwich simple & bon! rosette — Sodebo",
+  "categorie": "sandwich",
+  "poids_g": 125.0,
+  "kcal": 363.8,
+  "prot": 13.8,
+  "gluc": 35.0,
+  "lip": 17.5,
+  "niveau": "fabricant",
+  "marque": "Sodebo",
+  "code": "3242272856559"
+ },
+ {
+  "id": "supe-quiche-lorraine-geldelis",
+  "enseigne": "supermarche",
+  "nom": "Quiche Lorraine — Geldelis",
+  "categorie": "plat",
+  "poids_g": 400.0,
+  "kcal": 960.0,
+  "prot": 36.4,
+  "gluc": 82.0,
+  "lip": 55.2,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "niveau": "etiquette",
+  "marque": "Geldelis",
+  "code": "3350808382042"
+ },
+ {
+  "id": "supe-sandwich-le-gourmand-club-saumon-fume-pointe-de-",
+  "enseigne": "supermarche",
+  "nom": "Sandwich Le Gourmand Club - Saumon fumé Pointe de citron — Sodebo",
+  "categorie": "sandwich",
+  "poids_g": 190.0,
+  "kcal": 400.9,
+  "prot": 15.2,
+  "gluc": 43.7,
+  "lip": 17.5,
+  "niveau": "fabricant",
+  "marque": "Sodebo",
+  "code": "3242272845256"
+ },
+ {
+  "id": "supe-quiche-lorraine-400g",
+  "enseigne": "supermarche",
+  "nom": "Quiche Lorraine 400g",
+  "categorie": "plat",
+  "poids_g": 400.0,
+  "kcal": 992.0,
+  "prot": 37.6,
+  "gluc": 92.0,
+  "lip": 52.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "U",
+  "code": "3256224160007"
+ },
+ {
+  "id": "supe-taboule-au-poulet-300g",
+  "enseigne": "supermarche",
+  "nom": "Taboulé au poulet 300g",
+  "categorie": "salade",
+  "poids_g": 300.0,
+  "kcal": 483.0,
+  "prot": 18.3,
+  "gluc": 60.0,
+  "lip": 17.4,
+  "niveau": "fabricant",
+  "marque": "U",
+  "code": "3256226384494"
+ },
+ {
+  "id": "supe-simple-bon-club-poulet-bacon-sodebo",
+  "enseigne": "supermarche",
+  "nom": "Simple & Bon club Poulet bacon — Sodebo",
+  "categorie": "sandwich",
+  "poids_g": 145.0,
+  "kcal": 372.6,
+  "prot": 14.1,
+  "gluc": 36.2,
+  "lip": 17.4,
+  "allergenes": [
+   "gluten",
+   "moutarde",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "Sodebo",
+  "code": "3242272863359"
+ },
+ {
+  "id": "supe-kebab-crudites-cora",
+  "enseigne": "supermarche",
+  "nom": "Kebab Crudités — Cora",
+  "categorie": "sandwich",
+  "poids_g": 140.0,
+  "kcal": 288.4,
+  "prot": 10.9,
+  "gluc": 32.8,
+  "lip": 11.9,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
+  "niveau": "etiquette",
+  "marque": "Cora",
+  "code": "3257981941069"
+ },
+ {
+  "id": "supe-taboule-poulet-auchan",
+  "enseigne": "supermarche",
+  "nom": "Taboule poulet — Auchan",
+  "categorie": "salade",
+  "poids_g": 300.0,
+  "kcal": 516.0,
+  "prot": 19.5,
+  "gluc": 63.0,
+  "lip": 19.2,
+  "allergenes": [
+   "gluten"
+  ],
+  "niveau": "fabricant",
+  "marque": "Auchan",
+  "code": "3596710447114"
+ },
+ {
+  "id": "supe-salade-thai-crevette-3-riz-avec-fourchette",
+  "enseigne": "supermarche",
+  "nom": "Salade thaï crevette 3 riz avec fourchette,",
+  "categorie": "salade",
+  "poids_g": 250.0,
+  "kcal": 357.5,
+  "prot": 13.5,
+  "gluc": 30.0,
+  "lip": 19.8,
+  "allergenes": [
+   "crustaces"
+  ],
+  "niveau": "fabricant",
+  "marque": "U",
+  "code": "3256225743735"
+ },
+ {
   "id": "supe-salade-de-thon-delhaize",
   "enseigne": "supermarche",
   "nom": "Salade De Thon — Delhaize",
@@ -85957,76 +92737,299 @@ export const PRODUITS = [
   "code": "5400112216309"
  },
  {
-  "id": "supe-emmental-crudites-daunat",
+  "id": "supe-club-rosette-chef-select-to-go",
   "enseigne": "supermarche",
-  "nom": "Emmental Crudites — Daunat",
+  "nom": "Club Rosette — Chef Select to Go",
   "categorie": "sandwich",
-  "poids_g": 135.0,
-  "kcal": 286.2,
-  "prot": 10.8,
-  "gluc": 33.8,
-  "lip": 11.3,
-  "niveau": "etiquette",
-  "marque": "Daunat",
-  "code": "3367651004656"
- },
- {
-  "id": "supe-pain-bagnat-poulet-oeuf-daunat",
-  "enseigne": "supermarche",
-  "nom": "Pain bagnat poulet oeuf — Daunat",
-  "categorie": "sandwich",
-  "poids_g": 190.0,
-  "kcal": 454.1,
-  "prot": 17.1,
-  "gluc": 41.8,
-  "lip": 23.8,
-  "allergenes": [
-   "gluten",
-   "moutarde",
-   "oeuf",
-   "sulfites"
-  ],
-  "niveau": "etiquette",
-  "marque": "Daunat",
-  "code": "3367651006339"
- },
- {
-  "id": "supe-club-rosette-cornichons-dia",
-  "enseigne": "supermarche",
-  "nom": "Club rosette cornichons — Dia",
-  "categorie": "sandwich",
-  "poids_g": 130.0,
-  "kcal": 420.4,
-  "prot": 15.7,
-  "gluc": 34.5,
-  "lip": 23.7,
+  "poids_g": 145.0,
+  "kcal": 505.9,
+  "prot": 19.1,
+  "gluc": 33.9,
+  "lip": 32.6,
   "allergenes": [
    "gluten",
    "lait"
   ],
   "niveau": "etiquette",
-  "marque": "Dia",
-  "code": "8480017020352"
+  "marque": "Chef Select to Go",
+  "code": "20146177"
  },
  {
-  "id": "supe-le-moelleux-thon-crudites-daunat",
+  "id": "supe-maxi-poulet-roti-mayonnaise-carrefour",
   "enseigne": "supermarche",
-  "nom": "Le Moelleux Thon Crudités — Daunat",
+  "nom": "MAXI' Poulet Rôti Mayonnaise — Carrefour",
   "categorie": "sandwich",
-  "poids_g": 145.0,
-  "kcal": 327.7,
-  "prot": 12.2,
-  "gluc": 46.4,
-  "lip": 9.7,
+  "poids_g": 230.0,
+  "kcal": 591.1,
+  "prot": 22.3,
+  "gluc": 59.8,
+  "lip": 27.6,
   "allergenes": [
    "gluten",
+   "moutarde",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "Carrefour",
+  "code": "3560071404963"
+ },
+ {
+  "id": "supe-burger-bacon-b-uf-charolais-poivre-marie",
+  "enseigne": "supermarche",
+  "nom": "Burger Bacon - Bœuf Charolais Poivre — Marie",
+  "categorie": "sandwich",
+  "poids_g": 180.0,
+  "kcal": 574.2,
+  "prot": 21.6,
+  "gluc": 43.2,
+  "lip": 34.2,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "Marie",
+  "code": "3248830013426"
+ },
+ {
+  "id": "supe-maxi-club-poulet-curry-salade-monoprix",
+  "enseigne": "supermarche",
+  "nom": "Maxi club Poulet Curry Salade — Monoprix",
+  "categorie": "sandwich",
+  "poids_g": 245.0,
+  "kcal": 717.9,
+  "prot": 27.0,
+  "gluc": 44.1,
+  "lip": 46.6,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "moutarde",
+   "oeuf",
+   "soja"
+  ],
+  "niveau": "etiquette",
+  "marque": "Monoprix",
+  "code": "3350034053464"
+ },
+ {
+  "id": "supe-wrapjambon-emmentalmayonnaise-allegee-moutardee-",
+  "enseigne": "supermarche",
+  "nom": "WrapJambon EmmentalMayonnaise allégée moutardée — Auchan",
+  "categorie": "sandwich",
+  "poids_g": 190.0,
+  "kcal": 450.3,
+  "prot": 16.9,
+  "gluc": 43.7,
+  "lip": 20.9,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "Auchan",
+  "code": "3596710483891"
+ },
+ {
+  "id": "supe-pizz-dwich-charal",
+  "enseigne": "supermarche",
+  "nom": "Pizz’dwich — Charal",
+  "categorie": "sandwich",
+  "poids_g": 310.0,
+  "kcal": 629.3,
+  "prot": 23.6,
+  "gluc": 77.5,
+  "lip": 23.6,
+  "niveau": "etiquette",
+  "marque": "Charal",
+  "code": "3181232535106"
+ },
+ {
+  "id": "supe-sandwich-poulet-emmental-pain-viennois-100-mie-d",
+  "enseigne": "supermarche",
+  "nom": "Sandwich poulet emmental pain viennois 100% mie — Daunat",
+  "categorie": "sandwich",
+  "poids_g": 140.0,
+  "kcal": 264.0,
+  "prot": 9.9,
+  "gluc": 24.0,
+  "lip": 14.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
+  "niveau": "etiquette",
+  "marque": "Daunat",
+  "code": "3367651003895"
+ },
+ {
+  "id": "supe-club-sandwich-rosette-beurre-chef-to-go-select",
+  "enseigne": "supermarche",
+  "nom": "Club sandwich rosette beurre — Chef to go select",
+  "categorie": "sandwich",
+  "poids_g": 125.0,
+  "kcal": 400.0,
+  "prot": 15.0,
+  "gluc": 32.0,
+  "lip": 22.6,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ],
+  "niveau": "etiquette",
+  "marque": "Chef to go select",
+  "code": "20711528"
+ },
+ {
+  "id": "supe-tarte-saumon-poireaux-marie",
+  "enseigne": "supermarche",
+  "nom": "Tarte saumon poireaux — Marie",
+  "categorie": "plat",
+  "poids_g": 400.0,
+  "kcal": 832.0,
+  "prot": 31.2,
+  "gluc": 84.0,
+  "lip": 40.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "poisson"
+  ],
+  "niveau": "fabricant",
+  "marque": "Marie",
+  "code": "3248830000891"
+ },
+ {
+  "id": "supe-spicy-chicken-avocado-coop-betty-bossi",
+  "enseigne": "supermarche",
+  "nom": "Spicy Chicken Avocado — Coop, Betty Bossi",
+  "categorie": "sandwich",
+  "poids_g": 235.0,
+  "kcal": 432.4,
+  "prot": 16.2,
+  "gluc": 51.7,
+  "lip": 16.7,
+  "niveau": "etiquette",
+  "marque": "Coop, Betty Bossi",
+  "code": "7613356329379"
+ },
+ {
+  "id": "supe-xxl-poulet-roti-mayonnaise-daunat",
+  "enseigne": "supermarche",
+  "nom": "XXL Poulet rôti mayonnaise — Daunat",
+  "categorie": "sandwich",
+  "poids_g": 230.0,
+  "kcal": 595.7,
+  "prot": 22.3,
+  "gluc": 59.8,
+  "lip": 27.6,
+  "allergenes": [
+   "gluten",
+   "moutarde",
+   "oeuf"
+  ],
+  "niveau": "etiquette",
+  "marque": "Daunat",
+  "code": "3367651002416"
+ },
+ {
+  "id": "supe-mon-taboule-aux-crevettes-au-jus-de-citron-pierr",
+  "enseigne": "supermarche",
+  "nom": "Mon taboulé aux crevettes au jus de citron — Pierre Martinet",
+  "categorie": "salade",
+  "poids_g": 250.0,
+  "kcal": 427.5,
+  "prot": 16.0,
+  "gluc": 50.0,
+  "lip": 16.8,
+  "allergenes": [
+   "crustaces",
+   "gluten",
+   "soja"
+  ],
+  "niveau": "etiquette",
+  "marque": "Pierre Martinet",
+  "code": "3281780873597"
+ },
+ {
+  "id": "supe-salade-piemontaise-au-jambon-superieur-300g",
+  "enseigne": "supermarche",
+  "nom": "Salade Piémontaise au jambon supérieur - 300g",
+  "categorie": "salade",
+  "poids_g": 300.0,
+  "kcal": 345.0,
+  "prot": 12.9,
+  "gluc": 26.1,
+  "lip": 19.5,
+  "allergenes": [
+   "moutarde",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "U",
+  "code": "3256225718184"
+ },
+ {
+  "id": "supe-onigiri-thon-mayo-shaki-shaki",
+  "enseigne": "supermarche",
+  "nom": "Onigiri thon mayo — Shaki Shaki",
+  "categorie": "plat",
+  "poids_g": 125.0,
+  "kcal": 201.2,
+  "prot": 7.5,
+  "gluc": 28.3,
+  "lip": 5.9,
+  "niveau": "etiquette",
+  "marque": "Shaki Shaki",
+  "code": "3110013958087"
+ },
+ {
+  "id": "supe-j-ai-envie-d-un-italien-jambon-mozzarella-sodebo",
+  "enseigne": "supermarche",
+  "nom": "J'ai envie d'un… Italien Jambon Mozzarella — Sodebo",
+  "categorie": "sandwich",
+  "poids_g": 180.0,
+  "kcal": 510.0,
+  "prot": 19.0,
+  "gluc": 50.0,
+  "lip": 26.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "Sodebo",
+  "code": "3242272915058"
+ },
+ {
+  "id": "supe-sale-noir-monique-ranou",
+  "enseigne": "supermarche",
+  "nom": "Sale noir — Monique ranou",
+  "categorie": "sandwich",
+  "poids_g": 140.0,
+  "kcal": 292.6,
+  "prot": 10.9,
+  "gluc": 35.0,
+  "lip": 11.2,
+  "allergenes": [
+   "gluten",
+   "lait",
    "moutarde",
    "oeuf",
    "poisson"
   ],
-  "niveau": "etiquette",
-  "marque": "Daunat",
-  "code": "3367651004007"
+  "niveau": "fabricant",
+  "marque": "Monique ranou",
+  "code": "3250390821472"
  },
  {
   "id": "supe-wraper-s-poulet-bacon-fume-cheddar-sodebo",
@@ -86051,7 +93054,7 @@ export const PRODUITS = [
  {
   "id": "supe-salade-vegetarienne-la-cuisine-d-oceane-2",
   "enseigne": "supermarche",
-  "nom": "Salade végétarienne — La Cuisine D’océane",
+  "nom": "Salade végétarienne — La Cuisine d’Oceane",
   "categorie": "salade",
   "poids_g": 220.0,
   "kcal": 242.0,
@@ -86059,37 +93062,55 @@ export const PRODUITS = [
   "gluc": 30.8,
   "lip": 7.9,
   "niveau": "etiquette",
-  "marque": "La Cuisine D’océane",
+  "marque": "La Cuisine d’Oceane",
   "code": "3414120000838"
  },
  {
-  "id": "supe-club-jambon-beurre-dia",
+  "id": "supe-riz-a-la-provencale-carrefour",
   "enseigne": "supermarche",
-  "nom": "Club Jambon Beurre — Dia",
-  "categorie": "sandwich",
-  "poids_g": 125.0,
-  "kcal": 309.5,
-  "prot": 11.5,
-  "gluc": 33.2,
-  "lip": 13.8,
+  "nom": "Riz à la provençale — Carrefour",
+  "categorie": "salade",
+  "poids_g": 300.0,
+  "kcal": 363.0,
+  "prot": 13.5,
+  "gluc": 51.0,
+  "lip": 10.5,
   "allergenes": [
-   "gluten",
-   "lait"
+   "moutarde",
+   "poisson"
   ],
-  "niveau": "etiquette",
-  "marque": "Dia",
-  "code": "8480017055255"
+  "niveau": "fabricant",
+  "marque": "Carrefour",
+  "code": "3560071484415"
  },
  {
-  "id": "supe-giga-jambon-emmental-crudites-sur-pain-de-mie-co",
+  "id": "supe-riz-nicois-franprix",
   "enseigne": "supermarche",
-  "nom": "Giga jambon emmental crudités sur pain de mie complet — Monoprix",
+  "nom": "riz nicois — Franprix",
+  "categorie": "salade",
+  "poids_g": 300.0,
+  "kcal": 363.0,
+  "prot": 13.5,
+  "gluc": 51.0,
+  "lip": 10.5,
+  "allergenes": [
+   "moutarde",
+   "poisson"
+  ],
+  "niveau": "etiquette",
+  "marque": "Franprix",
+  "code": "3263856486719"
+ },
+ {
+  "id": "supe-hot-dog-frenchy-madrange",
+  "enseigne": "supermarche",
+  "nom": "Hot Dog Frenchy — Madrange",
   "categorie": "sandwich",
-  "poids_g": 280.0,
-  "kcal": 694.4,
-  "prot": 25.8,
-  "gluc": 67.2,
-  "lip": 33.6,
+  "poids_g": 165.0,
+  "kcal": 443.8,
+  "prot": 16.5,
+  "gluc": 47.8,
+  "lip": 19.8,
   "allergenes": [
    "gluten",
    "lait",
@@ -86097,13 +93118,13 @@ export const PRODUITS = [
    "oeuf"
   ],
   "niveau": "etiquette",
-  "marque": "Monoprix",
-  "code": "3350033020894"
+  "marque": "Madrange",
+  "code": "3180940088997"
  },
  {
-  "id": "supe-wrappy-bacon-grille-ufs-tomates-marinees-sauce-y",
+  "id": "supe-wrap-bacon-grille-ufs-tomates-marinees-sauce-yao",
   "enseigne": "supermarche",
-  "nom": "Wrappy bacon grillé œufs tomates marinées sauce yaourt — Daunat",
+  "nom": "Wrap bacon grillé œufs tomates marinées sauce yaourt — Daunat",
   "categorie": "sandwich",
   "poids_g": 190.0,
   "kcal": 431.0,
@@ -86121,30 +93142,289 @@ export const PRODUITS = [
   "code": "3367651002973"
  },
  {
-  "id": "supe-thon-triangel-sandwich-m-classic",
+  "id": "supe-sandwichs-suedois-chevre-tomates-marinees-sodebo",
   "enseigne": "supermarche",
-  "nom": "Thon Triangel Sandwich — M-Classic",
+  "nom": "Sandwichs suèdois chèvre tomates marinées — Sodebo",
   "categorie": "sandwich",
-  "poids_g": 175.0,
-  "kcal": 472.5,
-  "prot": 17.5,
-  "gluc": 40.2,
-  "lip": 26.2,
+  "poids_g": 135.0,
+  "kcal": 364.5,
+  "prot": 13.5,
+  "gluc": 44.6,
+  "lip": 13.2,
   "allergenes": [
    "gluten",
-   "moutarde",
-   "oeuf",
-   "poisson",
-   "soja"
+   "lait"
   ],
   "niveau": "etiquette",
-  "marque": "M-Classic",
-  "code": "7613269251095"
+  "marque": "Sodebo",
+  "code": "3242272893554"
+ },
+ {
+  "id": "supe-riz-au-saumon-fume-sauce-raifort-et-wasabi-carre",
+  "enseigne": "supermarche",
+  "nom": "RIZ au Saumon fumé sauce raifort et wasabi — Carrefour",
+  "categorie": "salade",
+  "poids_g": 250.0,
+  "kcal": 405.0,
+  "prot": 15.0,
+  "gluc": 42.5,
+  "lip": 18.2,
+  "niveau": "fabricant",
+  "marque": "Carrefour",
+  "code": "3560071165857"
+ },
+ {
+  "id": "supe-le-sandwichs-du-chef-saumon-pointe-de-citron-sod",
+  "enseigne": "supermarche",
+  "nom": "Le sandwichs du Chef - Saumon pointe de citron — Sodebo",
+  "categorie": "sandwich",
+  "poids_g": 210.0,
+  "kcal": 443.1,
+  "prot": 16.4,
+  "gluc": 48.7,
+  "lip": 19.3,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "poisson"
+  ],
+  "niveau": "fabricant",
+  "marque": "Sodebo",
+  "code": "3242272848455"
+ },
+ {
+  "id": "supe-fresh-wrap-duo-de-saumon-concombre-sodebo",
+  "enseigne": "supermarche",
+  "nom": "Fresh wrap - duo de saumon/concombre — Sodebo",
+  "categorie": "sandwich",
+  "poids_g": 190.0,
+  "kcal": 435.1,
+  "prot": 16.1,
+  "gluc": 47.5,
+  "lip": 18.1,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "poisson"
+  ],
+  "niveau": "fabricant",
+  "marque": "Sodebo",
+  "code": "3242272953555"
+ },
+ {
+  "id": "supe-chevre-legumes-carrefour",
+  "enseigne": "supermarche",
+  "nom": "Chevre legumes — Carrefour",
+  "categorie": "sandwich",
+  "poids_g": 145.0,
+  "kcal": 321.9,
+  "prot": 11.9,
+  "gluc": 31.9,
+  "lip": 14.5,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "Carrefour",
+  "code": "3560071540265"
+ },
+ {
+  "id": "supe-sandwich-triangle-thon-tomates-sechees-moutarde-",
+  "enseigne": "supermarche",
+  "nom": "Sandwich triangle thon tomates séchées moutarde — Le Kiosque à Sandwiches",
+  "categorie": "sandwich",
+  "poids_g": 155.0,
+  "kcal": 289.9,
+  "prot": 10.7,
+  "gluc": 41.5,
+  "lip": 7.9,
+  "niveau": "etiquette",
+  "marque": "Le Kiosque à Sandwiches",
+  "code": "3700365097307"
+ },
+ {
+  "id": "supe-quiche-lorraine-a-la-creme-fraiche-auchan",
+  "enseigne": "supermarche",
+  "nom": "Quiche Lorraine à la crème fraîche — Auchan",
+  "categorie": "plat",
+  "poids_g": 400.0,
+  "kcal": 1084.0,
+  "prot": 40.0,
+  "gluc": 76.0,
+  "lip": 68.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "Auchan",
+  "code": "3596710081738"
+ },
+ {
+  "id": "supe-sandwich-le-mega-poulet-roti-sauce-kebab-sodebo",
+  "enseigne": "supermarche",
+  "nom": "Sandwich le méga poulet rôti sauce kébab — Sodebo",
+  "categorie": "sandwich",
+  "poids_g": 270.0,
+  "kcal": 718.2,
+  "prot": 26.5,
+  "gluc": 75.6,
+  "lip": 32.4,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "Sodebo",
+  "code": "3242272923053"
+ },
+ {
+  "id": "supe-pain-viennois-poulet-cheddar-daunat",
+  "enseigne": "supermarche",
+  "nom": "Pain viennois poulet cheddar — Daunat",
+  "categorie": "sandwich",
+  "poids_g": 230.0,
+  "kcal": 556.6,
+  "prot": 20.5,
+  "gluc": 71.3,
+  "lip": 20.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
+  "niveau": "etiquette",
+  "marque": "Daunat",
+  "code": "3367651010206"
+ },
+ {
+  "id": "supe-wrap-duo-de-saumon-carrefour",
+  "enseigne": "supermarche",
+  "nom": "Wrap duo de saumon — Carrefour",
+  "categorie": "sandwich",
+  "poids_g": 190.0,
+  "kcal": 448.4,
+  "prot": 16.5,
+  "gluc": 55.1,
+  "lip": 17.1,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "poisson"
+  ],
+  "niveau": "fabricant",
+  "marque": "Carrefour",
+  "code": "3560071453534"
+ },
+ {
+  "id": "supe-broccoli-spinach-ricotta-quiche-waitrose",
+  "enseigne": "supermarche",
+  "nom": "Broccoli, spinach & ricotta quiche — Waitrose",
+  "categorie": "plat",
+  "poids_g": 400.0,
+  "kcal": 892.0,
+  "prot": 32.8,
+  "gluc": 55.2,
+  "lip": 58.4,
+  "niveau": "etiquette",
+  "marque": "Waitrose",
+  "code": "5000169448588"
+ },
+ {
+  "id": "supe-mega-viennois-thon-uf-sauce-andalouse-sodebo",
+  "enseigne": "supermarche",
+  "nom": "Méga Viennois - Thon Œuf Sauce Andalouse — Sodebo",
+  "categorie": "sandwich",
+  "poids_g": 270.0,
+  "kcal": 742.5,
+  "prot": 27.3,
+  "gluc": 78.3,
+  "lip": 35.1,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "poisson"
+  ],
+  "niveau": "etiquette",
+  "marque": "Sodebo",
+  "code": "3242271000885"
+ },
+ {
+  "id": "supe-hot-dog-ketchup-mix-buffet",
+  "enseigne": "supermarche",
+  "nom": "Hot dog Ketchup — Mix Buffet",
+  "categorie": "sandwich",
+  "poids_g": 120.0,
+  "kcal": 326.4,
+  "prot": 12.0,
+  "gluc": 31.2,
+  "lip": 16.8,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja"
+  ],
+  "niveau": "fabricant",
+  "marque": "Mix Buffet",
+  "code": "3700009284957"
+ },
+ {
+  "id": "supe-mega-jambon-emmental-x3-sodebo",
+  "enseigne": "supermarche",
+  "nom": "Méga jambon emmental x3 — Sodebo",
+  "categorie": "sandwich",
+  "poids_g": 230.0,
+  "kcal": 625.6,
+  "prot": 23.0,
+  "gluc": 62.1,
+  "lip": 29.9,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "Sodebo",
+  "code": "3242272980759"
+ },
+ {
+  "id": "supe-wrap-thon-basilic-legumes-croquants-monop-daily",
+  "enseigne": "supermarche",
+  "nom": "Wrap Thon Basilic Légumes croquants — Monop' daily",
+  "categorie": "sandwich",
+  "poids_g": 210.0,
+  "kcal": 400.1,
+  "prot": 14.7,
+  "gluc": 46.2,
+  "lip": 16.2,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "poisson"
+  ],
+  "niveau": "etiquette",
+  "marque": "Monop' daily",
+  "code": "3350033290365"
  },
  {
   "id": "supe-sandwich-au-poulet-roti-bien-fait",
   "enseigne": "supermarche",
-  "nom": "Sandwich au poulet rôti — Bien Fait",
+  "nom": "Sandwich au poulet rôti — Bien fait",
   "categorie": "sandwich",
   "poids_g": 160.0,
   "kcal": 343.0,
@@ -86157,13 +93437,47 @@ export const PRODUITS = [
    "oeuf"
   ],
   "niveau": "etiquette",
-  "marque": "Bien Fait",
+  "marque": "Bien fait",
   "code": "3367651008494"
+ },
+ {
+  "id": "supe-xxl-jambon-emmental-daunat",
+  "enseigne": "supermarche",
+  "nom": "XXL jambon emmental — Daunat",
+  "categorie": "sandwich",
+  "poids_g": 230.0,
+  "kcal": 607.2,
+  "prot": 22.3,
+  "gluc": 59.8,
+  "lip": 29.9,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
+  "niveau": "etiquette",
+  "marque": "Daunat",
+  "code": "3367651000825"
+ },
+ {
+  "id": "supe-fresh-wrap-sodebo",
+  "enseigne": "supermarche",
+  "nom": "Fresh wrap — Sodebo",
+  "categorie": "sandwich",
+  "poids_g": 190.0,
+  "kcal": 408.5,
+  "prot": 15.0,
+  "gluc": 49.4,
+  "lip": 14.6,
+  "niveau": "fabricant",
+  "marque": "Sodebo",
+  "code": "3242272953852"
  },
  {
   "id": "supe-wrap-chevre-figue-bistro-vite",
   "enseigne": "supermarche",
-  "nom": "Wrap chèvre figue — Bistro vite",
+  "nom": "Wrap chèvre figue — Bistro Vite",
   "categorie": "sandwich",
   "poids_g": 190.0,
   "kcal": 414.2,
@@ -86176,48 +93490,375 @@ export const PRODUITS = [
    "moutarde"
   ],
   "niveau": "etiquette",
-  "marque": "Bistro vite",
+  "marque": "Bistro Vite",
   "code": "2006050041145"
  },
  {
-  "id": "supe-sandwich-jambon-crudite-paim-mie-complet-u-u-bio",
+  "id": "supe-les-petites-tartes-quiches-lorraines-la-vie-clai",
   "enseigne": "supermarche",
-  "nom": "Sandwich jambon crudité paim mie complet — U, U Bio",
-  "categorie": "sandwich",
-  "poids_g": 145.0,
-  "kcal": 400.2,
-  "prot": 14.5,
-  "gluc": 30.4,
-  "lip": 23.2,
+  "nom": "Les Petites Tartes Quiches Lorraines — La Vie Claire",
+  "categorie": "plat",
+  "poids_g": 230.0,
+  "kcal": 690.0,
+  "prot": 25.3,
+  "gluc": 46.0,
+  "lip": 43.7,
   "allergenes": [
    "gluten",
    "lait",
-   "moutarde",
    "oeuf"
   ],
-  "niveau": "fabricant",
-  "marque": "U, U Bio",
-  "code": "3256227106040"
+  "niveau": "etiquette",
+  "marque": "La Vie Claire",
+  "code": "3266191067407"
  },
  {
-  "id": "supe-cheese-burger-pur-boeuf-et-emmental-u-u-bio",
+  "id": "supe-salade-a-la-catalane-bredial-tout-feu-tout-frais",
   "enseigne": "supermarche",
-  "nom": "Cheese burger pur boeuf et emmental — U, U Bio",
-  "categorie": "sandwich",
+  "nom": "Salade à la catalane — Brédial, Tout Feu Tout Frais",
+  "categorie": "salade",
+  "poids_g": 200.0,
+  "kcal": 360.0,
+  "prot": 13.2,
+  "gluc": 22.0,
+  "lip": 24.0,
+  "allergenes": [
+   "lait",
+   "moutarde",
+   "oeuf",
+   "poisson"
+  ],
+  "niveau": "etiquette",
+  "marque": "Brédial, Tout Feu Tout Frais",
+  "code": "3700520502134"
+ },
+ {
+  "id": "supe-penne-au-thon-casino",
+  "enseigne": "supermarche",
+  "nom": "Penne au Thon — Casino",
+  "categorie": "salade",
+  "poids_g": 300.0,
+  "kcal": 499.2,
+  "prot": 18.3,
+  "gluc": 39.0,
+  "lip": 30.0,
+  "allergenes": [
+   "gluten",
+   "moutarde",
+   "poisson"
+  ],
+  "niveau": "fabricant",
+  "marque": "Casino",
+  "code": "3222475738746"
+ },
+ {
+  "id": "supe-salade-de-pois-chiche-feta-et-raisins-secs-monop",
+  "enseigne": "supermarche",
+  "nom": "Salade de Pois Chiche, Feta et Raisins Secs — Monop Daily, Monoprix",
+  "categorie": "salade",
+  "poids_g": 185.0,
+  "kcal": 327.4,
+  "prot": 12.0,
+  "gluc": 31.5,
+  "lip": 15.0,
+  "allergenes": [
+   "lait",
+   "sulfites"
+  ],
+  "niveau": "etiquette",
+  "marque": "Monop Daily, Monoprix",
+  "code": "3350033383241"
+ },
+ {
+  "id": "supe-quiche-saumon-epinards-my-pie",
+  "enseigne": "supermarche",
+  "nom": "Quiche saumon épinards — My pie",
+  "categorie": "plat",
   "poids_g": 180.0,
-  "kcal": 496.8,
+  "kcal": 493.2,
   "prot": 18.0,
-  "gluc": 37.8,
-  "lip": 28.8,
+  "gluc": 27.0,
+  "lip": 34.2,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "poisson"
+  ],
+  "niveau": "etiquette",
+  "marque": "My pie",
+  "code": "3760325840428"
+ },
+ {
+  "id": "supe-le-moelleux-jambon-de-pays-salami-emmental-dauna",
+  "enseigne": "supermarche",
+  "nom": "Le Moelleux Jambon de Pays Salami emmental — Daunat",
+  "categorie": "sandwich",
+  "poids_g": 215.0,
+  "kcal": 647.1,
+  "prot": 23.6,
+  "gluc": 73.1,
+  "lip": 27.9,
   "allergenes": [
    "gluten",
    "lait",
    "moutarde",
    "oeuf"
   ],
+  "niveau": "etiquette",
+  "marque": "Daunat",
+  "code": "3367651900071"
+ },
+ {
+  "id": "supe-maxi-x3-poulet-roti-crudites-bon-app-carrefour",
+  "enseigne": "supermarche",
+  "nom": "Maxi' x3 Poulet Rôti Crudités — Bon App', Carrefour",
+  "categorie": "sandwich",
+  "poids_g": 230.0,
+  "kcal": 510.6,
+  "prot": 18.6,
+  "gluc": 59.8,
+  "lip": 20.2,
+  "allergenes": [
+   "gluten",
+   "moutarde",
+   "oeuf"
+  ],
   "niveau": "fabricant",
-  "marque": "U, U Bio",
-  "code": "3256227106064"
+  "marque": "Bon App', Carrefour",
+  "code": "3560070953028"
+ },
+ {
+  "id": "supe-sandwich-maxi-poulet-roti-crudites-sodebo",
+  "enseigne": "supermarche",
+  "nom": "Sandwich maxi poulet rôti crudités — Sodebo",
+  "categorie": "sandwich",
+  "poids_g": 190.0,
+  "kcal": 448.8,
+  "prot": 16.3,
+  "gluc": 45.6,
+  "lip": 20.9,
+  "niveau": "fabricant",
+  "marque": "Sodebo",
+  "code": "3242272907459"
+ },
+ {
+  "id": "supe-taboule-poulet-roti-180g-bonduelle",
+  "enseigne": "supermarche",
+  "nom": "Taboule poulet roti 180g — Bonduelle",
+  "categorie": "salade",
+  "poids_g": 180.0,
+  "kcal": 322.2,
+  "prot": 11.7,
+  "gluc": 34.2,
+  "lip": 14.4,
+  "niveau": "fabricant",
+  "marque": "Bonduelle",
+  "code": "3083681055306"
+ },
+ {
+  "id": "supe-croquemonsieur-a-poeler-casino",
+  "enseigne": "supermarche",
+  "nom": "Croquemonsieur à poêler — Casino",
+  "categorie": "plat",
+  "poids_g": 200.0,
+  "kcal": 552.0,
+  "prot": 20.0,
+  "gluc": 60.0,
+  "lip": 24.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ],
+  "niveau": "fabricant",
+  "marque": "Casino",
+  "code": "3222475891045"
+ },
+ {
+  "id": "supe-quiche-lentilles-corail-tomates-cerises-carrefou",
+  "enseigne": "supermarche",
+  "nom": "QUICHE Lentilles corail, Tomates cerises — Carrefour, Carrefour Veggie",
+  "categorie": "plat",
+  "poids_g": 350.0,
+  "kcal": 822.5,
+  "prot": 29.8,
+  "gluc": 80.5,
+  "lip": 38.5,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "Carrefour, Carrefour Veggie",
+  "code": "3276557961867"
+ },
+ {
+  "id": "supe-tarte-aux-poireaux-marie",
+  "enseigne": "supermarche",
+  "nom": "Tarte aux Poireaux — Marie",
+  "categorie": "plat",
+  "poids_g": 400.0,
+  "kcal": 852.0,
+  "prot": 30.8,
+  "gluc": 80.0,
+  "lip": 44.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "Marie",
+  "code": "3248830000884"
+ },
+ {
+  "id": "supe-bagel-poulet-parmesan-roquette-picard",
+  "enseigne": "supermarche",
+  "nom": "Bagel Poulet, Parmesan, Roquette — Picard",
+  "categorie": "sandwich",
+  "poids_g": 160.0,
+  "kcal": 451.2,
+  "prot": 16.3,
+  "gluc": 53.6,
+  "lip": 18.1,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "sesame"
+  ],
+  "niveau": "etiquette",
+  "marque": "Picard",
+  "code": "3270160815241"
+ },
+ {
+  "id": "supe-sandwich-oeuf-emmental-daunat",
+  "enseigne": "supermarche",
+  "nom": "Sandwich Oeuf Emmental — Daunat",
+  "categorie": "sandwich",
+  "poids_g": 140.0,
+  "kcal": 368.2,
+  "prot": 13.3,
+  "gluc": 33.6,
+  "lip": 19.6,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
+  "niveau": "etiquette",
+  "marque": "Daunat",
+  "code": "3367651010183"
+ },
+ {
+  "id": "supe-xxl-poulet-roti-crudites-daunat",
+  "enseigne": "supermarche",
+  "nom": "XXL poulet rôti crudités — Daunat",
+  "categorie": "sandwich",
+  "poids_g": 230.0,
+  "kcal": 515.2,
+  "prot": 18.6,
+  "gluc": 64.4,
+  "lip": 20.2,
+  "allergenes": [
+   "gluten",
+   "moutarde",
+   "oeuf"
+  ],
+  "niveau": "etiquette",
+  "marque": "Daunat",
+  "code": "3367651000832"
+ },
+ {
+  "id": "supe-club-poulet-mix-buffet",
+  "enseigne": "supermarche",
+  "nom": "Club poulet — Mix Buffet",
+  "categorie": "sandwich",
+  "poids_g": 180.0,
+  "kcal": 455.4,
+  "prot": 16.4,
+  "gluc": 36.0,
+  "lip": 27.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ],
+  "niveau": "etiquette",
+  "marque": "Mix Buffet",
+  "code": "3700009285756"
+ },
+ {
+  "id": "supe-suedois-poulet-tandoori-sodebo",
+  "enseigne": "supermarche",
+  "nom": "Suédois Poulet tandoori — Sodebo",
+  "categorie": "sandwich",
+  "poids_g": 135.0,
+  "kcal": 375.3,
+  "prot": 13.5,
+  "gluc": 48.6,
+  "lip": 13.1,
+  "allergenes": [
+   "gluten",
+   "moutarde",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "Sodebo",
+  "code": "3242272891352"
+ },
+ {
+  "id": "supe-sandwich-club-trio-rosette-cornichons-x3-230g-ne",
+  "enseigne": "supermarche",
+  "nom": "Sandwich club Trio - Rosette cornichons x3 - 230g — Netto, Snack And Co",
+  "categorie": "sandwich",
+  "poids_g": 230.0,
+  "kcal": 703.8,
+  "prot": 25.3,
+  "gluc": 59.6,
+  "lip": 38.4,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ],
+  "niveau": "fabricant",
+  "marque": "Netto, Snack And Co",
+  "code": "3250392765613"
+ },
+ {
+  "id": "supe-salade-de-riz-noir-bio-edamame-feta-seazon",
+  "enseigne": "supermarche",
+  "nom": "Salade de riz noir bio, edamame & feta — Seazon",
+  "categorie": "salade",
+  "poids_g": 390.0,
+  "kcal": 651.3,
+  "prot": 23.4,
+  "gluc": 46.8,
+  "lip": 39.0,
+  "niveau": "etiquette",
+  "marque": "Seazon",
+  "code": "3701456313641"
+ },
+ {
+  "id": "supe-poulet-roti-mayonnaise-daunat",
+  "enseigne": "supermarche",
+  "nom": "Poulet rôti mayonnaise — Daunat",
+  "categorie": "sandwich",
+  "poids_g": 160.0,
+  "kcal": 437.0,
+  "prot": 15.7,
+  "gluc": 40.0,
+  "lip": 22.4,
+  "allergenes": [
+   "gluten",
+   "moutarde",
+   "oeuf"
+  ],
+  "niveau": "etiquette",
+  "marque": "Daunat",
+  "code": "3367651000054"
  },
  {
   "id": "supe-wraps-jambon-cheddar-lidl-select-go",
@@ -86241,18 +93882,283 @@ export const PRODUITS = [
   "code": "20637835"
  },
  {
-  "id": "supe-fun-roll-flautas-de-bacon-y-quesos-la-broche",
+  "id": "supe-sandwich-simple-bon-club-poulet-roti-oeuf-sodebo",
   "enseigne": "supermarche",
-  "nom": "Fun roll flautas de bacon y quesos — La Broche",
+  "nom": "Sandwich Simple & Bon ! Club - Poulet rôti Oeuf — Sodebo",
   "categorie": "sandwich",
-  "poids_g": 275.0,
-  "kcal": 841.5,
-  "prot": 30.0,
-  "gluc": 87.7,
-  "lip": 41.2,
+  "poids_g": 125.0,
+  "kcal": 340.0,
+  "prot": 12.2,
+  "gluc": 33.8,
+  "lip": 16.2,
+  "niveau": "fabricant",
+  "marque": "Sodebo",
+  "code": "3242272862154"
+ },
+ {
+  "id": "supe-sandwich-wrap-jambon-cuit-crudites-tzatziki",
+  "enseigne": "supermarche",
+  "nom": "Sandwich Wrap jambon cuit crudités tzatziki",
+  "categorie": "sandwich",
+  "poids_g": 180.0,
+  "kcal": 345.6,
+  "prot": 12.4,
+  "gluc": 45.0,
+  "lip": 11.7,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "U",
+  "code": "3256225038350"
+ },
+ {
+  "id": "supe-champetre-poulet-roti-emmental-mimolette-daunat",
+  "enseigne": "supermarche",
+  "nom": "Champêtre Poulet Rôti & Emmental Mimolette — Daunat",
+  "categorie": "salade",
+  "poids_g": 320.0,
+  "kcal": 652.8,
+  "prot": 23.4,
+  "gluc": 64.0,
+  "lip": 32.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "soja"
+  ],
   "niveau": "etiquette",
-  "marque": "La Broche",
-  "code": "8414696013527"
+  "marque": "Daunat",
+  "code": "3367651008456"
+ },
+ {
+  "id": "supe-salade-snacking-bol-xl-4-fromages-330g-mix-mix-m",
+  "enseigne": "supermarche",
+  "nom": "Salade Snacking Bol XL 4 Fromages 330g MIX — Mix, Mix buffet",
+  "categorie": "salade",
+  "poids_g": 330.0,
+  "kcal": 709.5,
+  "prot": 25.4,
+  "gluc": 52.8,
+  "lip": 42.9,
+  "niveau": "fabricant",
+  "marque": "Mix, Mix buffet",
+  "code": "3700009276266"
+ },
+ {
+  "id": "supe-mega-poulet-roti-mayo-legere-x3-sodebo",
+  "enseigne": "supermarche",
+  "nom": "Méga poulet rôti mayo légère x3 — Sodebo",
+  "categorie": "sandwich",
+  "poids_g": 230.0,
+  "kcal": 598.0,
+  "prot": 21.4,
+  "gluc": 62.1,
+  "lip": 27.6,
+  "allergenes": [
+   "gluten",
+   "moutarde",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "Sodebo",
+  "code": "3242272980650"
+ },
+ {
+  "id": "supe-plateau-aperomix-24-pieces-avec-sauce-nuoc-nam-a",
+  "enseigne": "supermarche",
+  "nom": "Plateau apéromix 24 pièces avec sauce nuoc nam & aigre douce — Auchan",
+  "categorie": "plat",
+  "poids_g": 360.0,
+  "kcal": 874.8,
+  "prot": 31.3,
+  "gluc": 64.8,
+  "lip": 54.0,
+  "allergenes": [
+   "crustaces",
+   "gluten",
+   "lait",
+   "mollusques",
+   "moutarde",
+   "oeuf",
+   "poisson",
+   "sesame",
+   "soja",
+   "sulfites"
+  ],
+  "niveau": "fabricant",
+  "marque": "Auchan",
+  "code": "3596710423064"
+ },
+ {
+  "id": "supe-duo-saumon-daunat",
+  "enseigne": "supermarche",
+  "nom": "duo saumon — Daunat",
+  "categorie": "sandwich",
+  "poids_g": 135.0,
+  "kcal": 313.2,
+  "prot": 11.2,
+  "gluc": 43.2,
+  "lip": 10.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "poisson"
+  ],
+  "niveau": "etiquette",
+  "marque": "Daunat",
+  "code": "3367651008555"
+ },
+ {
+  "id": "supe-sandwich-jambon-beurre-franprix",
+  "enseigne": "supermarche",
+  "nom": "Sandwich jambon beurre — Franprix",
+  "categorie": "sandwich",
+  "poids_g": 125.0,
+  "kcal": 330.0,
+  "prot": 11.8,
+  "gluc": 32.5,
+  "lip": 16.2,
+  "niveau": "etiquette",
+  "marque": "Franprix",
+  "code": "3263858768714"
+ },
+ {
+  "id": "supe-salade-snacking-bol-italienne-250g-mix-mix-mix-b",
+  "enseigne": "supermarche",
+  "nom": "Salade Snacking Bol Italienne 250g MIX — Mix, Mix buffet",
+  "categorie": "salade",
+  "poids_g": 250.0,
+  "kcal": 470.0,
+  "prot": 16.8,
+  "gluc": 42.5,
+  "lip": 25.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde"
+  ],
+  "niveau": "fabricant",
+  "marque": "Mix, Mix buffet",
+  "code": "3700009252574"
+ },
+ {
+  "id": "supe-salade-caesar-poulet-oeuf-grana-padano-daunat",
+  "enseigne": "supermarche",
+  "nom": "Salade caesar poulet oeuf & grana padano — Daunat",
+  "categorie": "salade",
+  "poids_g": 320.0,
+  "kcal": 716.8,
+  "prot": 25.6,
+  "gluc": 64.0,
+  "lip": 38.4,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "soja"
+  ],
+  "niveau": "etiquette",
+  "marque": "Daunat",
+  "code": "3367651008470"
+ },
+ {
+  "id": "supe-onigiri-poulet-yakitori-shaki-shaki",
+  "enseigne": "supermarche",
+  "nom": "Onigiri poulet yakitori — Shaki Shaki",
+  "categorie": "plat",
+  "poids_g": 125.0,
+  "kcal": 198.8,
+  "prot": 7.1,
+  "gluc": 35.0,
+  "lip": 3.2,
+  "niveau": "etiquette",
+  "marque": "Shaki Shaki",
+  "code": "3760373401091"
+ },
+ {
+  "id": "supe-wrap-speck-poivron-rouge-roquette-carrefour",
+  "enseigne": "supermarche",
+  "nom": "WRAP SPECK Poivron rouge roquette — Carrefour",
+  "categorie": "sandwich",
+  "poids_g": 190.0,
+  "kcal": 448.4,
+  "prot": 16.0,
+  "gluc": 53.2,
+  "lip": 18.2,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "Carrefour",
+  "code": "3560071017927"
+ },
+ {
+  "id": "supe-mega-thon-oeuf-pain-viennois-sodebo",
+  "enseigne": "supermarche",
+  "nom": "Méga Thon Oeuf pain viennois — Sodebo",
+  "categorie": "sandwich",
+  "poids_g": 230.0,
+  "kcal": 639.4,
+  "prot": 22.8,
+  "gluc": 62.1,
+  "lip": 32.2,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "poisson"
+  ],
+  "niveau": "fabricant",
+  "marque": "Sodebo",
+  "code": "3242272981459"
+ },
+ {
+  "id": "supe-salade-compagnie-olympe-boulgour-crudites-fromag",
+  "enseigne": "supermarche",
+  "nom": "Salade & compagnie Olympe (Boulgour, crudités, fromage de brebis, jambon speck et olives) — Sodebo",
+  "categorie": "salade",
+  "poids_g": 320.0,
+  "kcal": 547.2,
+  "prot": 19.5,
+  "gluc": 61.1,
+  "lip": 25.0,
+  "niveau": "fabricant",
+  "marque": "Sodebo",
+  "code": "3242274005054"
+ },
+ {
+  "id": "supe-pates-salade-poulet-caesar-daunat",
+  "enseigne": "supermarche",
+  "nom": "Pâtes & Salade Poulet Caesar — Daunat",
+  "categorie": "salade",
+  "poids_g": 250.0,
+  "kcal": 387.5,
+  "prot": 13.8,
+  "gluc": 37.5,
+  "lip": 17.5,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "poisson"
+  ],
+  "niveau": "etiquette",
+  "marque": "Daunat",
+  "code": "3367651009958"
  },
  {
   "id": "supe-le-facon-kebab-poulet-pane-daunat",
@@ -86275,6 +94181,99 @@ export const PRODUITS = [
   "code": "3367651009842"
  },
  {
+  "id": "supe-wrap-poulet-cesar-the-bread-bandits",
+  "enseigne": "supermarche",
+  "nom": "Wrap poulet césar — The Bread Bandits",
+  "categorie": "sandwich",
+  "poids_g": 190.0,
+  "kcal": 421.8,
+  "prot": 15.0,
+  "gluc": 38.0,
+  "lip": 22.8,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "poisson"
+  ],
+  "niveau": "etiquette",
+  "marque": "The Bread Bandits",
+  "code": "3760373401046"
+ },
+ {
+  "id": "supe-quiche-lorraine-marque-repere-cote-table",
+  "enseigne": "supermarche",
+  "nom": "Quiche lorraine — Marque-Repere, Côté Table",
+  "categorie": "plat",
+  "poids_g": 400.0,
+  "kcal": 924.0,
+  "prot": 32.8,
+  "gluc": 80.0,
+  "lip": 52.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "niveau": "etiquette",
+  "marque": "Marque-Repere, Côté Table",
+  "code": "3564700006368"
+ },
+ {
+  "id": "supe-bol-gourmand-caesar-mix-buffet",
+  "enseigne": "supermarche",
+  "nom": "Bol gourmand caesar — Mix Buffet",
+  "categorie": "salade",
+  "poids_g": 250.0,
+  "kcal": 480.0,
+  "prot": 17.0,
+  "gluc": 47.5,
+  "lip": 24.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "Mix Buffet",
+  "code": "3700009284834"
+ },
+ {
+  "id": "supe-bol-poulet-avocat-mix-mix-buffet",
+  "enseigne": "supermarche",
+  "nom": "Bol poulet avocat — Mix, Mix buffet",
+  "categorie": "salade",
+  "poids_g": 250.0,
+  "kcal": 457.5,
+  "prot": 16.2,
+  "gluc": 27.5,
+  "lip": 30.0,
+  "niveau": "fabricant",
+  "marque": "Mix, Mix buffet",
+  "code": "3700009269084"
+ },
+ {
+  "id": "supe-quiche-lorraine-my-pie",
+  "enseigne": "supermarche",
+  "nom": "Quiche Lorraine — My pie",
+  "categorie": "plat",
+  "poids_g": 180.0,
+  "kcal": 387.0,
+  "prot": 13.7,
+  "gluc": 19.8,
+  "lip": 27.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "niveau": "etiquette",
+  "marque": "My pie",
+  "code": "3770007763976"
+ },
+ {
   "id": "supe-salade-d-epeautre-au-tofu-naturalia",
   "enseigne": "supermarche",
   "nom": "Salade d'épeautre au tofu — Naturalia",
@@ -86287,6 +94286,87 @@ export const PRODUITS = [
   "niveau": "etiquette",
   "marque": "Naturalia",
   "code": "3700036903203"
+ },
+ {
+  "id": "supe-wrap-jambon-cheddar-bon-appetit-carrefour",
+  "enseigne": "supermarche",
+  "nom": "Wrap Jambon Cheddar — Bon appétit!, Carrefour",
+  "categorie": "sandwich",
+  "poids_g": 190.0,
+  "kcal": 387.6,
+  "prot": 13.7,
+  "gluc": 49.4,
+  "lip": 14.1,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde"
+  ],
+  "niveau": "fabricant",
+  "marque": "Bon appétit!, Carrefour",
+  "code": "3560071477240"
+ },
+ {
+  "id": "supe-tarte-saumon-oseille-leader-price",
+  "enseigne": "supermarche",
+  "nom": "Tarte Saumon Oseille — Leader Price",
+  "categorie": "plat",
+  "poids_g": 400.0,
+  "kcal": 872.0,
+  "prot": 30.8,
+  "gluc": 86.8,
+  "lip": 44.0,
+  "niveau": "etiquette",
+  "marque": "Leader Price",
+  "code": "3263859491819"
+ },
+ {
+  "id": "supe-salade-tokyo-pierre-martinet",
+  "enseigne": "supermarche",
+  "nom": "Salade Tokyo — Pierre Martinet",
+  "categorie": "salade",
+  "poids_g": 250.0,
+  "kcal": 340.0,
+  "prot": 12.0,
+  "gluc": 30.0,
+  "lip": 17.5,
+  "allergenes": [
+   "gluten",
+   "oeuf",
+   "sesame",
+   "soja"
+  ],
+  "niveau": "etiquette",
+  "marque": "Pierre Martinet",
+  "code": "3281780897081"
+ },
+ {
+  "id": "supe-taboule-crevette-300g-bonduelle",
+  "enseigne": "supermarche",
+  "nom": "Taboule crevette 300g — Bonduelle",
+  "categorie": "salade",
+  "poids_g": 300.0,
+  "kcal": 510.0,
+  "prot": 18.0,
+  "gluc": 66.0,
+  "lip": 18.0,
+  "niveau": "fabricant",
+  "marque": "Bonduelle",
+  "code": "3083680498814"
+ },
+ {
+  "id": "supe-salade-francaise-poulet-mix-buffet",
+  "enseigne": "supermarche",
+  "nom": "Salade Française Poulet — Mix Buffet",
+  "categorie": "salade",
+  "poids_g": 300.0,
+  "kcal": 537.0,
+  "prot": 18.9,
+  "gluc": 48.0,
+  "lip": 30.0,
+  "niveau": "etiquette",
+  "marque": "Mix Buffet",
+  "code": "3700009276273"
  },
  {
   "id": "supe-wrap-jambon-chevre-bon-appetit-carrefour",
@@ -86308,26 +94388,128 @@ export const PRODUITS = [
   "code": "3560070711901"
  },
  {
-  "id": "supe-le-sandwich-baguette-thon-basilic-monop-daily-mo",
+  "id": "supe-fresh-wrap-fromage-frais-au-poulet-carottes-conc",
   "enseigne": "supermarche",
-  "nom": "Le Sandwich Baguette Thon Basilic — Monop'daily, Monoprix",
+  "nom": "Fresh wrap - Fromage frais au Poulet, carottes, concombre — Sodebo",
   "categorie": "sandwich",
-  "poids_g": 235.0,
-  "kcal": 651.0,
-  "prot": 22.8,
-  "gluc": 63.5,
-  "lip": 32.9,
+  "poids_g": 190.0,
+  "kcal": 400.9,
+  "prot": 14.1,
+  "gluc": 47.5,
+  "lip": 15.4,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ],
+  "niveau": "fabricant",
+  "marque": "Sodebo",
+  "code": "3242272953654"
+ },
+ {
+  "id": "supe-wrap-poulet-roti-crudites-mayonnaise-mix-buffet",
+  "enseigne": "supermarche",
+  "nom": "Wrap Poulet rôti Crudités Mayonnaise — Mix Buffet",
+  "categorie": "sandwich",
+  "poids_g": 180.0,
+  "kcal": 460.8,
+  "prot": 16.2,
+  "gluc": 36.0,
+  "lip": 27.0,
+  "niveau": "etiquette",
+  "marque": "Mix Buffet",
+  "code": "3700009278918"
+ },
+ {
+  "id": "supe-pasta-bowl-feta-slow-roasted-tomato-with-a-tomat",
+  "enseigne": "supermarche",
+  "nom": "Pasta Bowl Feta & Slow Roasted Tomato with a Tomato & Basil Dressing — M&S Food",
+  "categorie": "salade",
+  "poids_g": 320.0,
+  "kcal": 518.4,
+  "prot": 18.2,
+  "gluc": 65.9,
+  "lip": 20.8,
+  "niveau": "etiquette",
+  "marque": "M&S Food",
+  "code": "00671330"
+ },
+ {
+  "id": "supe-plaisir-gourmandise-rosette-marque-repere-cote-s",
+  "enseigne": "supermarche",
+  "nom": "Plaisir & Gourmandise Rosette — Marque-Repere, Côté Snack",
+  "categorie": "sandwich",
+  "poids_g": 125.0,
+  "kcal": 427.5,
+  "prot": 15.0,
+  "gluc": 33.8,
+  "lip": 25.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ],
+  "niveau": "fabricant",
+  "marque": "Marque-Repere, Côté Snack",
+  "code": "3564700349267"
+ },
+ {
+  "id": "supe-quiche-lorraine-lardons-et-jambon-superieur-fume",
+  "enseigne": "supermarche",
+  "nom": "Quiche Lorraine, Lardons et Jambon supérieur fumés — Marie",
+  "categorie": "plat",
+  "poids_g": 400.0,
+  "kcal": 924.0,
+  "prot": 32.4,
+  "gluc": 80.0,
+  "lip": 52.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "Marie",
+  "code": "3240782040000"
+ },
+ {
+  "id": "supe-sandwich-thon-tomates-mi-sechees-mix",
+  "enseigne": "supermarche",
+  "nom": "Sandwich Thon Tomates Mi-Séchées — Mix",
+  "categorie": "sandwich",
+  "poids_g": 225.0,
+  "kcal": 585.0,
+  "prot": 20.5,
+  "gluc": 63.0,
+  "lip": 27.0,
   "allergenes": [
    "gluten",
    "lait",
    "moutarde",
    "oeuf",
    "poisson",
-   "sesame"
+   "soja"
   ],
-  "niveau": "etiquette",
-  "marque": "Monop'daily, Monoprix",
-  "code": "3350033093119"
+  "niveau": "fabricant",
+  "marque": "Mix",
+  "code": "3700009278406"
+ },
+ {
+  "id": "supe-tarte-chevre-epinard-carrefour-classic-carrefour",
+  "enseigne": "supermarche",
+  "nom": "Tarte chèvre épinard — Carrefour-Classic, Carrefour",
+  "categorie": "plat",
+  "poids_g": 400.0,
+  "kcal": 868.0,
+  "prot": 30.4,
+  "gluc": 76.0,
+  "lip": 48.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "Carrefour-Classic, Carrefour",
+  "code": "3560071444969"
  },
  {
   "id": "supe-salade-bowl-chevre-310gr-cuit-de-fromage-de-chev",
@@ -86352,22 +94534,377 @@ export const PRODUITS = [
   "code": "3256227549656"
  },
  {
-  "id": "supe-piada-jambon-cuit-fromages-corte-del-gusto",
+  "id": "supe-quiche-lorraine-boni-boni-selection",
   "enseigne": "supermarche",
-  "nom": "Piada - Jambon Cuit & Fromages — Corte del Gusto",
+  "nom": "Quiche lorraine — Boni, Boni Selection",
+  "categorie": "plat",
+  "poids_g": 300.0,
+  "kcal": 738.0,
+  "prot": 25.8,
+  "gluc": 54.0,
+  "lip": 45.0,
+  "niveau": "etiquette",
+  "marque": "Boni, Boni Selection",
+  "code": "5400141421019"
+ },
+ {
+  "id": "supe-salade-et-fusilloni-facon-caesar-mix-buffet",
+  "enseigne": "supermarche",
+  "nom": "Salade et fusilloni façon caesar — Mix Buffet",
+  "categorie": "salade",
+  "poids_g": 320.0,
+  "kcal": 678.4,
+  "prot": 23.7,
+  "gluc": 67.2,
+  "lip": 32.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "soja"
+  ],
+  "niveau": "fabricant",
+  "marque": "Mix Buffet",
+  "code": "3700009285732"
+ },
+ {
+  "id": "supe-bol-gourmand-mozzarella-mix-buffet",
+  "enseigne": "supermarche",
+  "nom": "Bol gourmand mozzarella — Mix Buffet",
+  "categorie": "salade",
+  "poids_g": 250.0,
+  "kcal": 492.5,
+  "prot": 17.2,
+  "gluc": 42.5,
+  "lip": 27.5,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "Mix Buffet",
+  "code": "3700009280461"
+ },
+ {
+  "id": "supe-jambon-speck-fume-mozzarella-lidl-select-go",
+  "enseigne": "supermarche",
+  "nom": "Jambon Speck Fumé & Mozzarella — Lidl, Select & Go",
+  "categorie": "salade",
+  "poids_g": 320.0,
+  "kcal": 742.4,
+  "prot": 25.9,
+  "gluc": 65.3,
+  "lip": 40.6,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "soja",
+   "sulfites"
+  ],
+  "niveau": "etiquette",
+  "marque": "Lidl, Select & Go",
+  "code": "4056489969440"
+ },
+ {
+  "id": "supe-salade-mozzarella-jambon-speck-franprix",
+  "enseigne": "supermarche",
+  "nom": "Salade mozzarella, jambon speck — Franprix",
+  "categorie": "salade",
+  "poids_g": 320.0,
+  "kcal": 550.4,
+  "prot": 19.2,
+  "gluc": 58.2,
+  "lip": 25.6,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "sulfites"
+  ],
+  "niveau": "etiquette",
+  "marque": "Franprix",
+  "code": "3263858021215"
+ },
+ {
+  "id": "supe-pain-suedois-poulet-roti-uf-sodebo",
+  "enseigne": "supermarche",
+  "nom": "Pain suédois Poulet rôti œuf — Sodebo",
+  "categorie": "sandwich",
+  "poids_g": 230.0,
+  "kcal": 625.6,
+  "prot": 21.8,
+  "gluc": 69.0,
+  "lip": 27.6,
+  "niveau": "fabricant",
+  "marque": "Sodebo",
+  "code": "3242272981558"
+ },
+ {
+  "id": "supe-les-petites-tartes-poireaux-saumon-la-vie-claire",
+  "enseigne": "supermarche",
+  "nom": "Les petites tartes poireaux saumon — La Vie Claire",
+  "categorie": "plat",
+  "poids_g": 230.0,
+  "kcal": 542.8,
+  "prot": 18.9,
+  "gluc": 43.7,
+  "lip": 32.2,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "poisson"
+  ],
+  "niveau": "etiquette",
+  "marque": "La Vie Claire",
+  "code": "3266191038209"
+ },
+ {
+  "id": "supe-salade-a-l-italienne-chef-select-select-go",
+  "enseigne": "supermarche",
+  "nom": "Salade à l'Italienne — Chef-Select, Select&Go",
+  "categorie": "salade",
+  "poids_g": 250.0,
+  "kcal": 482.5,
+  "prot": 16.8,
+  "gluc": 41.5,
+  "lip": 26.8,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "sulfites"
+  ],
+  "niveau": "etiquette",
+  "marque": "Chef-Select, Select&Go",
+  "code": "20712372"
+ },
+ {
+  "id": "supe-wraps-poulet-roti-crudites-bistro",
+  "enseigne": "supermarche",
+  "nom": "Wraps poulet rôti crudités — Bistro",
   "categorie": "sandwich",
   "poids_g": 180.0,
-  "kcal": 583.2,
-  "prot": 20.3,
+  "kcal": 399.6,
+  "prot": 13.9,
+  "gluc": 45.0,
+  "lip": 17.5,
+  "allergenes": [
+   "gluten",
+   "moutarde",
+   "oeuf"
+  ],
+  "niveau": "etiquette",
+  "marque": "Bistro",
+  "code": "26003498"
+ },
+ {
+  "id": "supe-quiche-lorraine-la-cuisine-des-saveurs",
+  "enseigne": "supermarche",
+  "nom": "Quiche Lorraine — La cuisine des saveurs",
+  "categorie": "plat",
+  "poids_g": 400.0,
+  "kcal": 920.0,
+  "prot": 32.0,
+  "gluc": 80.0,
+  "lip": 52.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "niveau": "etiquette",
+  "marque": "La cuisine des saveurs",
+  "code": "26087283"
+ },
+ {
+  "id": "supe-sandwich-suedois-duo-de-saumon-sauce-au-yaourt-a",
+  "enseigne": "supermarche",
+  "nom": "Sandwich suedois duo de saumon sauce au yaourt — Auchan",
+  "categorie": "sandwich",
+  "poids_g": 135.0,
+  "kcal": 330.8,
+  "prot": 11.5,
+  "gluc": 41.9,
+  "lip": 12.6,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "poisson"
+  ],
+  "niveau": "fabricant",
+  "marque": "Auchan",
+  "code": "3596710510313"
+ },
+ {
+  "id": "supe-quiche-lorraine-lardons-fumes-creme-fraiche-emme",
+  "enseigne": "supermarche",
+  "nom": "QUICHE LORRAINE, lardons fumés, crème fraîche, emmental — Auchan",
+  "categorie": "plat",
+  "poids_g": 400.0,
+  "kcal": 980.0,
+  "prot": 34.0,
+  "gluc": 72.0,
+  "lip": 60.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "Auchan",
+  "code": "3596710444908"
+ },
+ {
+  "id": "supe-mmm-20-canapes-aperitifs-auchan-mmm",
+  "enseigne": "supermarche",
+  "nom": "Mmm ! - 20 canapés apéritifs — Auchan, Mmm !",
+  "categorie": "sandwich",
+  "poids_g": 135.0,
+  "kcal": 357.8,
+  "prot": 12.4,
+  "gluc": 26.5,
+  "lip": 21.6,
+  "allergenes": [
+   "celeri",
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "poisson"
+  ],
+  "niveau": "fabricant",
+  "marque": "Auchan, Mmm !",
+  "code": "3596710415168"
+ },
+ {
+  "id": "supe-club-saumon-fromage-frais-avocat-carrefour",
+  "enseigne": "supermarche",
+  "nom": "Club saumon fromage frais avocat — Carrefour",
+  "categorie": "sandwich",
+  "poids_g": 170.0,
+  "kcal": 363.8,
+  "prot": 12.6,
+  "gluc": 35.7,
+  "lip": 18.7,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "poisson"
+  ],
+  "niveau": "fabricant",
+  "marque": "Carrefour",
+  "code": "3560071593575"
+ },
+ {
+  "id": "supe-tarte-salee-quiche-lorraine-carrefour",
+  "enseigne": "supermarche",
+  "nom": "TARTE SALEE Quiche Lorraine — Carrefour",
+  "categorie": "plat",
+  "poids_g": 180.0,
+  "kcal": 482.4,
+  "prot": 16.7,
+  "gluc": 30.6,
+  "lip": 32.4,
+  "niveau": "fabricant",
+  "marque": "Carrefour",
+  "code": "3560071585495"
+ },
+ {
+  "id": "supe-taboule-poulet-300g-monique-ranou",
+  "enseigne": "supermarche",
+  "nom": "Taboule poulet 300g — Monique ranou",
+  "categorie": "salade",
+  "poids_g": 300.0,
+  "kcal": 451.5,
+  "prot": 15.6,
+  "gluc": 63.0,
+  "lip": 14.1,
+  "allergenes": [
+   "gluten"
+  ],
+  "niveau": "fabricant",
+  "marque": "Monique ranou",
+  "code": "3250390801320"
+ },
+ {
+  "id": "supe-coffret-poulet-roti-mix-buffet",
+  "enseigne": "supermarche",
+  "nom": "Coffret Poulet Rôti — Mix Buffet",
+  "categorie": "salade",
+  "poids_g": 320.0,
+  "kcal": 631.0,
+  "prot": 21.8,
   "gluc": 57.6,
   "lip": 32.0,
   "allergenes": [
    "gluten",
-   "lait"
+   "lait",
+   "oeuf",
+   "soja"
+  ],
+  "niveau": "fabricant",
+  "marque": "Mix Buffet",
+  "code": "3700009265369"
+ },
+ {
+  "id": "supe-quiche-lorraine-thiriet",
+  "enseigne": "supermarche",
+  "nom": "Quiche lorraine — Thiriet",
+  "categorie": "plat",
+  "poids_g": 400.0,
+  "kcal": 1008.0,
+  "prot": 34.8,
+  "gluc": 72.0,
+  "lip": 64.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
   ],
   "niveau": "etiquette",
-  "marque": "Corte del Gusto",
-  "code": "8032484861770"
+  "marque": "Thiriet",
+  "code": "3292590822217"
+ },
+ {
+  "id": "supe-sandwich-rosette-de-lyon-daunat",
+  "enseigne": "supermarche",
+  "nom": "Sandwich Rosette de Lyon — Daunat",
+  "categorie": "sandwich",
+  "poids_g": 135.0,
+  "kcal": 432.0,
+  "prot": 14.9,
+  "gluc": 36.5,
+  "lip": 23.0,
+  "niveau": "etiquette",
+  "marque": "Daunat",
+  "code": "3367651010008"
+ },
+ {
+  "id": "supe-preparation-taboule-menthe-citron-tipiak",
+  "enseigne": "supermarche",
+  "nom": "Préparation Taboulé menthe citron — Tipiak",
+  "categorie": "salade",
+  "poids_g": 350.0,
+  "kcal": 577.5,
+  "prot": 19.9,
+  "gluc": 112.0,
+  "lip": 4.9,
+  "allergenes": [
+   "gluten"
+  ],
+  "niveau": "etiquette",
+  "marque": "Tipiak",
+  "code": "3600900005159"
  },
  {
   "id": "supe-pates-epinards-et-pignons-de-pin-marks-spencer",
@@ -86389,63 +94926,218 @@ export const PRODUITS = [
   "code": "00896023"
  },
  {
-  "id": "supe-le-moelleux-bacon-oeuf-mayonnaise-daunat",
+  "id": "supe-vegetal-pierre-martinet",
   "enseigne": "supermarche",
-  "nom": "Le moelleux bacon oeuf mayonnaise — Daunat",
-  "categorie": "sandwich",
-  "poids_g": 230.0,
-  "kcal": 646.3,
-  "prot": 22.1,
-  "gluc": 66.7,
-  "lip": 32.2,
+  "nom": "Végétal — Pierre Martinet",
+  "categorie": "salade",
+  "poids_g": 250.0,
+  "kcal": 450.0,
+  "prot": 15.5,
+  "gluc": 57.5,
+  "lip": 15.5,
   "allergenes": [
-   "gluten",
-   "moutarde",
-   "oeuf",
-   "sulfites"
+   "fruits-a-coque"
   ],
   "niveau": "etiquette",
-  "marque": "Daunat",
-  "code": "3367651008036"
+  "marque": "Pierre Martinet",
+  "code": "3281780897807"
  },
  {
-  "id": "supe-thon-sauce-facon-mayo-carrefour",
+  "id": "supe-taboule-au-poulet-deli-salades",
   "enseigne": "supermarche",
-  "nom": "Thon sauce façon mayo — Carrefour",
+  "nom": "Taboulé au poulet — Déli' Salades",
   "categorie": "salade",
-  "poids_g": 270.0,
-  "kcal": 696.6,
-  "prot": 23.8,
-  "gluc": 3.2,
-  "lip": 64.8,
+  "poids_g": 300.0,
+  "kcal": 480.0,
+  "prot": 16.5,
+  "gluc": 60.0,
+  "lip": 18.0,
   "allergenes": [
+   "gluten",
+   "moutarde"
+  ],
+  "niveau": "etiquette",
+  "marque": "Déli' Salades",
+  "code": "26014753"
+ },
+ {
+  "id": "supe-hot-dog-au-ketchup-aldi-einkauf-gmbh-compagnie-o",
+  "enseigne": "supermarche",
+  "nom": "Hot dog au Ketchup — Aldi Einkauf GmbH & Compagnie-oHG, Boucherie St Clément",
+  "categorie": "sandwich",
+  "poids_g": 360.0,
+  "kcal": 1047.6,
+  "prot": 36.0,
+  "gluc": 104.4,
+  "lip": 54.0,
+  "allergenes": [
+   "lait"
+  ],
+  "niveau": "etiquette",
+  "marque": "Aldi Einkauf GmbH & Compagnie-oHG, Boucherie St Clément",
+  "code": "26068800"
+ },
+ {
+  "id": "supe-coffret-poulet-oignons-crispy-mix-buffet-st-mich",
+  "enseigne": "supermarche",
+  "nom": "Coffret Poulet Oignons Crispy — Mix buffet, St Michel",
+  "categorie": "salade",
+  "poids_g": 320.0,
+  "kcal": 624.0,
+  "prot": 21.4,
+  "gluc": 73.6,
+  "lip": 26.2,
+  "allergenes": [
+   "gluten",
+   "lait",
    "moutarde",
    "oeuf",
-   "poisson"
+   "soja"
   ],
   "niveau": "fabricant",
-  "marque": "Carrefour",
-  "code": "3560070325979"
+  "marque": "Mix buffet, St Michel",
+  "code": "3700009280522"
  },
  {
-  "id": "supe-le-wrap-chevre-noix-monoprix",
+  "id": "supe-onigiri-poulet-teriyaki-kumo",
   "enseigne": "supermarche",
-  "nom": "Le Wrap - Chèvre Noix — Monoprix",
-  "categorie": "sandwich",
-  "poids_g": 210.0,
-  "kcal": 512.4,
-  "prot": 17.4,
-  "gluc": 46.2,
-  "lip": 27.3,
+  "nom": "Onigiri Poulet Teriyaki — Kumo",
+  "categorie": "plat",
+  "poids_g": 123.0,
+  "kcal": 180.8,
+  "prot": 6.2,
+  "gluc": 32.0,
+  "lip": 2.7,
   "allergenes": [
-   "fruits-a-coque",
+   "gluten",
+   "sesame",
+   "soja"
+  ],
+  "niveau": "etiquette",
+  "marque": "Kumo",
+  "code": "3760350682338"
+ },
+ {
+  "id": "supe-les-idees-en-grains-carotte-en-semoule-boulghour",
+  "enseigne": "supermarche",
+  "nom": "Les idées en grains - Carotte en semoule & Boulghour, butternut et poulet rôti, sauce au thym citron — Bonduelle",
+  "categorie": "salade",
+  "poids_g": 250.0,
+  "kcal": 292.5,
+  "prot": 10.0,
+  "gluc": 32.5,
+  "lip": 12.5,
+  "niveau": "fabricant",
+  "marque": "Bonduelle",
+  "code": "3083681098730"
+ },
+ {
+  "id": "supe-orge-lentilles-corail-sauce-a-la-coriandre-bondu",
+  "enseigne": "supermarche",
+  "nom": "Orge & Lentilles Corail sauce à la coriandre — Bonduelle",
+  "categorie": "salade",
+  "poids_g": 250.0,
+  "kcal": 292.5,
+  "prot": 10.0,
+  "gluc": 32.5,
+  "lip": 12.5,
+  "niveau": "fabricant",
+  "marque": "Bonduelle",
+  "code": "3083681085167"
+ },
+ {
+  "id": "supe-quiche-lorraine-400g-monique-ranou",
+  "enseigne": "supermarche",
+  "nom": "Quiche lorraine 400g — Monique ranou",
+  "categorie": "plat",
+  "poids_g": 400.0,
+  "kcal": 1006.4,
+  "prot": 34.4,
+  "gluc": 80.0,
+  "lip": 60.0,
+  "allergenes": [
    "gluten",
    "lait",
    "oeuf"
   ],
   "niveau": "fabricant",
-  "marque": "Monoprix",
-  "code": "3350033515581"
+  "marque": "Monique ranou",
+  "code": "3250391740864"
+ },
+ {
+  "id": "supe-salad-pasta-caprese-carrefour",
+  "enseigne": "supermarche",
+  "nom": "SALAD' PASTA Caprese — Carrefour",
+  "categorie": "salade",
+  "poids_g": 250.0,
+  "kcal": 357.5,
+  "prot": 12.2,
+  "gluc": 32.5,
+  "lip": 19.0,
+  "niveau": "fabricant",
+  "marque": "Carrefour",
+  "code": "3560071257095"
+ },
+ {
+  "id": "supe-sandwich-club-saumon-fume-mix-buffet",
+  "enseigne": "supermarche",
+  "nom": "Sandwich club saumon fumé — Mix Buffet",
+  "categorie": "sandwich",
+  "poids_g": 160.0,
+  "kcal": 334.4,
+  "prot": 11.4,
+  "gluc": 32.6,
+  "lip": 16.5,
+  "niveau": "fabricant",
+  "marque": "Mix Buffet",
+  "code": "3700009281253"
+ },
+ {
+  "id": "supe-pogne-poireaux-bleu-du-vercors-sassenage-christi",
+  "enseigne": "supermarche",
+  "nom": "Pogne Poireaux bleu du vercors SASSENAGE — Christian Boudes",
+  "categorie": "plat",
+  "poids_g": 200.0,
+  "kcal": 412.0,
+  "prot": 14.0,
+  "gluc": 28.0,
+  "lip": 28.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "niveau": "etiquette",
+  "marque": "Christian Boudes",
+  "code": "3760097784340"
+ },
+ {
+  "id": "supe-gourmet-prosciutto-praga-con-scamorza-affumicata",
+  "enseigne": "supermarche",
+  "nom": "Gourmet prosciutto praga con scamorza affumicata e pomodorini — Ibis",
+  "categorie": "sandwich",
+  "poids_g": 170.0,
+  "kcal": 442.0,
+  "prot": 15.0,
+  "gluc": 32.3,
+  "lip": 27.2,
+  "niveau": "etiquette",
+  "marque": "Ibis",
+  "code": "8002980000676"
+ },
+ {
+  "id": "supe-cheese-onion-quiche-chef-select",
+  "enseigne": "supermarche",
+  "nom": "Cheese & Onion Quiche — Chef Select",
+  "categorie": "plat",
+  "poids_g": 400.0,
+  "kcal": 908.0,
+  "prot": 30.8,
+  "gluc": 63.6,
+  "lip": 59.6,
+  "niveau": "etiquette",
+  "marque": "Chef Select",
+  "code": "20515959"
  },
  {
   "id": "supe-vegan-big-bbq-burger-food-for-future",
@@ -86460,6 +95152,102 @@ export const PRODUITS = [
   "niveau": "etiquette",
   "marque": "Food for Future",
   "code": "20295585"
+ },
+ {
+  "id": "supe-salade-penne-a-l-italienne-jambon-sec-mozzarella",
+  "enseigne": "supermarche",
+  "nom": "Salade & Penne à l'italienne jambon sec & mozzarella — Toque Du Chef Lidl",
+  "categorie": "salade",
+  "poids_g": 250.0,
+  "kcal": 442.5,
+  "prot": 15.0,
+  "gluc": 42.5,
+  "lip": 22.5,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ],
+  "niveau": "etiquette",
+  "marque": "Toque Du Chef Lidl",
+  "code": "4335619342972"
+ },
+ {
+  "id": "supe-maxi-salad-carrefour",
+  "enseigne": "supermarche",
+  "nom": "Maxi Salad' — Carrefour",
+  "categorie": "salade",
+  "poids_g": 400.0,
+  "kcal": 852.0,
+  "prot": 28.8,
+  "gluc": 100.0,
+  "lip": 35.6,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "soja"
+  ],
+  "niveau": "fabricant",
+  "marque": "Carrefour",
+  "code": "3560071584986"
+ },
+ {
+  "id": "supe-quiche-lorraine-carrefour",
+  "enseigne": "supermarche",
+  "nom": "Quiche lorraine — Carrefour",
+  "categorie": "plat",
+  "poids_g": 400.0,
+  "kcal": 972.0,
+  "prot": 32.8,
+  "gluc": 72.0,
+  "lip": 60.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "Carrefour",
+  "code": "3560071263416"
+ },
+ {
+  "id": "supe-tarte-au-saumon-et-au-fromage-marie",
+  "enseigne": "supermarche",
+  "nom": "Tarte au Saumon et au Fromage — Marie",
+  "categorie": "plat",
+  "poids_g": 400.0,
+  "kcal": 984.0,
+  "prot": 33.2,
+  "gluc": 86.4,
+  "lip": 55.6,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "poisson"
+  ],
+  "niveau": "etiquette",
+  "marque": "Marie",
+  "code": "3356532035001"
+ },
+ {
+  "id": "supe-pain-herisson-montagnard-mix-buffet",
+  "enseigne": "supermarche",
+  "nom": "Pain hérisson montagnard — Mix Buffet",
+  "categorie": "sandwich",
+  "poids_g": 300.0,
+  "kcal": 747.0,
+  "prot": 25.2,
+  "gluc": 96.0,
+  "lip": 26.7,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ],
+  "niveau": "etiquette",
+  "marque": "Mix Buffet",
+  "code": "3700009267486"
  },
  {
   "id": "supe-wrap-trip-saumon-fume-mix-mix-buffet",
@@ -86483,6 +95271,70 @@ export const PRODUITS = [
   "code": "3700009282281"
  },
  {
+  "id": "supe-taboule-oriental-tipiak",
+  "enseigne": "supermarche",
+  "nom": "Taboulé oriental — Tipiak",
+  "categorie": "salade",
+  "poids_g": 450.0,
+  "kcal": 679.5,
+  "prot": 22.9,
+  "gluc": 130.5,
+  "lip": 6.3,
+  "niveau": "etiquette",
+  "marque": "Tipiak",
+  "code": "3600900022996"
+ },
+ {
+  "id": "supe-taboule-au-poulet-coop",
+  "enseigne": "supermarche",
+  "nom": "Taboulé au poulet — Coop",
+  "categorie": "salade",
+  "poids_g": 250.0,
+  "kcal": 460.0,
+  "prot": 15.5,
+  "gluc": 57.5,
+  "lip": 18.0,
+  "allergenes": [
+   "gluten"
+  ],
+  "niveau": "etiquette",
+  "marque": "Coop",
+  "code": "7610829517417"
+ },
+ {
+  "id": "supe-taboule-tipiak",
+  "enseigne": "supermarche",
+  "nom": "Taboule — Tipiak",
+  "categorie": "salade",
+  "poids_g": 350.0,
+  "kcal": 528.5,
+  "prot": 17.8,
+  "gluc": 101.5,
+  "lip": 4.9,
+  "niveau": "etiquette",
+  "marque": "Tipiak",
+  "code": "3600900022521"
+ },
+ {
+  "id": "supe-l-americain-frites-charal",
+  "enseigne": "supermarche",
+  "nom": "L’américain frites — Charal",
+  "categorie": "sandwich",
+  "poids_g": 310.0,
+  "kcal": 709.9,
+  "prot": 23.9,
+  "gluc": 102.3,
+  "lip": 26.4,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde"
+  ],
+  "niveau": "etiquette",
+  "marque": "Charal",
+  "code": "3181232534734"
+ },
+ {
   "id": "supe-salade-de-pates-au-poulet-et-au-pesto-coop-betty",
   "enseigne": "supermarche",
   "nom": "Salade de pâtes au poulet et au pesto — Coop, Betty Bossi",
@@ -86500,6 +95352,83 @@ export const PRODUITS = [
   "niveau": "etiquette",
   "marque": "Coop, Betty Bossi",
   "code": "7610848981374"
+ },
+ {
+  "id": "supe-sandwich-le-mega-club-rosette-moutarde-a-l-ancie",
+  "enseigne": "supermarche",
+  "nom": "Sandwich Le Méga - Club - Rosette Moutarde à l'ancienne x3 / pain complet — Sodebo, Le Mega Club",
+  "categorie": "sandwich",
+  "poids_g": 230.0,
+  "kcal": 684.0,
+  "prot": 23.0,
+  "gluc": 62.1,
+  "lip": 36.8,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "Sodebo, Le Mega Club",
+  "code": "3242272981251"
+ },
+ {
+  "id": "supe-quiche-au-bleu-du-vervors-christian-boudes",
+  "enseigne": "supermarche",
+  "nom": "Quiche au bleu du vervors — Christian Boudes",
+  "categorie": "plat",
+  "poids_g": 200.0,
+  "kcal": 476.0,
+  "prot": 16.0,
+  "gluc": 30.0,
+  "lip": 32.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "niveau": "etiquette",
+  "marque": "Christian Boudes",
+  "code": "3760097784357"
+ },
+ {
+  "id": "supe-quiche-lorraine-pur-beurre-marie",
+  "enseigne": "supermarche",
+  "nom": "Quiche Lorraine pur beurre — Marie",
+  "categorie": "plat",
+  "poids_g": 400.0,
+  "kcal": 964.0,
+  "prot": 32.4,
+  "gluc": 72.0,
+  "lip": 60.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "Marie",
+  "code": "3248830000587"
+ },
+ {
+  "id": "supe-tartes-aux-fromages-pate-pur-beurre-casino",
+  "enseigne": "supermarche",
+  "nom": "Tartes aux fromages pâte pur beurre — Casino",
+  "categorie": "plat",
+  "poids_g": 260.0,
+  "kcal": 759.2,
+  "prot": 25.5,
+  "gluc": 57.2,
+  "lip": 46.8,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "Casino",
+  "code": "3222477219076"
  },
  {
   "id": "supe-1-2-3-salade-chevre-lardons-sauce-bulgare-dessai",
@@ -86522,23 +95451,243 @@ export const PRODUITS = [
   "code": "3505700002011"
  },
  {
-  "id": "supe-sandwich-le-moelleux-jambon-oeuf-crudites-mayonn",
+  "id": "supe-poke-bol-saumon-fume-avocat-mix",
   "enseigne": "supermarche",
-  "nom": "Sandwich Le Moelleux Jambon Oeuf Crudités mayonnaise — Daunat",
+  "nom": "Poke Bol Saumon fumé avocat — Mix",
+  "categorie": "salade",
+  "poids_g": 310.0,
+  "kcal": 461.9,
+  "prot": 15.5,
+  "gluc": 37.2,
+  "lip": 26.7,
+  "niveau": "etiquette",
+  "marque": "Mix",
+  "code": "3700009269176"
+ },
+ {
+  "id": "supe-taboule-au-poulet-eminces-de-poulet-roti-et-ment",
+  "enseigne": "supermarche",
+  "nom": "Taboulé AU POULET Emincés de poulet rôti et menthe — le Marché",
+  "categorie": "salade",
+  "poids_g": 200.0,
+  "kcal": 346.0,
+  "prot": 11.6,
+  "gluc": 44.0,
+  "lip": 12.8,
+  "allergenes": [
+   "gluten",
+   "moutarde"
+  ],
+  "niveau": "fabricant",
+  "marque": "le Marché",
+  "code": "3245413476012"
+ },
+ {
+  "id": "supe-taboule-au-poulet-eminces-de-poulet-roti-et-ment-2",
+  "enseigne": "supermarche",
+  "nom": "Taboulé AU POULET Emincés de poulet rôti et menthe — Carrefour, Interdis",
+  "categorie": "salade",
+  "poids_g": 200.0,
+  "kcal": 346.0,
+  "prot": 11.6,
+  "gluc": 44.0,
+  "lip": 12.8,
+  "allergenes": [
+   "gluten",
+   "moutarde"
+  ],
+  "niveau": "fabricant",
+  "marque": "Carrefour, Interdis",
+  "code": "3245413475138"
+ },
+ {
+  "id": "supe-club-bacon-grille-pain-de-mie-au-son-grille-casi",
+  "enseigne": "supermarche",
+  "nom": "Club bacon grillé - pain de mie au son grillé — Casino",
   "categorie": "sandwich",
-  "poids_g": 230.0,
-  "kcal": 570.4,
-  "prot": 19.1,
-  "gluc": 66.7,
-  "lip": 23.0,
+  "poids_g": 145.0,
+  "kcal": 358.1,
+  "prot": 12.0,
+  "gluc": 36.2,
+  "lip": 17.4,
   "allergenes": [
    "gluten",
    "moutarde",
+   "oeuf",
+   "sulfites"
+  ],
+  "niveau": "fabricant",
+  "marque": "Casino",
+  "code": "3222475401671"
+ },
+ {
+  "id": "supe-boulgour-falafels-lentilles-bonapp-carrefour",
+  "enseigne": "supermarche",
+  "nom": "Boulgour falafels lentilles — BonApp’, Carrefour",
+  "categorie": "salade",
+  "poids_g": 310.0,
+  "kcal": 511.5,
+  "prot": 17.1,
+  "gluc": 52.7,
+  "lip": 23.9,
+  "niveau": "fabricant",
+  "marque": "BonApp’, Carrefour",
+  "code": "3560071080389"
+ },
+ {
+  "id": "supe-salade-bowl-au-falafel-picard",
+  "enseigne": "supermarche",
+  "nom": "Salade bowl au falafel — Picard",
+  "categorie": "salade",
+  "poids_g": 350.0,
+  "kcal": 514.5,
+  "prot": 17.2,
+  "gluc": 38.5,
+  "lip": 30.1,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "soja"
+  ],
+  "niveau": "etiquette",
+  "marque": "Picard",
+  "code": "3270160100026"
+ },
+ {
+  "id": "supe-panini-poulet-sauce-curry-micro-ondable-sapresti",
+  "enseigne": "supermarche",
+  "nom": "Panini poulet sauce curry micro ondable SAPRESTI",
+  "categorie": "sandwich",
+  "poids_g": 160.0,
+  "kcal": 440.0,
+  "prot": 14.7,
+  "gluc": 46.4,
+  "lip": 20.8,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "sulfites"
+  ],
+  "niveau": "etiquette",
+  "marque": "Sapresti",
+  "code": "3287390075666"
+ },
+ {
+  "id": "supe-sandwich-mega-viennois-poulet-roti-oeuf-sodebo",
+  "enseigne": "supermarche",
+  "nom": "Sandwich mega viennois poulet rôti oeuf — Sodebo",
+  "categorie": "sandwich",
+  "poids_g": 270.0,
+  "kcal": 793.8,
+  "prot": 26.5,
+  "gluc": 81.0,
+  "lip": 37.8,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "Sodebo",
+  "code": "3242272921059"
+ },
+ {
+  "id": "supe-le-wrap-monique-ranou",
+  "enseigne": "supermarche",
+  "nom": "Le wrap — Monique ranou",
+  "categorie": "sandwich",
+  "poids_g": 190.0,
+  "kcal": 437.4,
+  "prot": 14.6,
+  "gluc": 51.3,
+  "lip": 18.2,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "poisson"
+  ],
+  "niveau": "fabricant",
+  "marque": "Monique ranou",
+  "code": "3250393462771"
+ },
+ {
+  "id": "supe-salade-facon-auvergnate-250g-bonduelle",
+  "enseigne": "supermarche",
+  "nom": "Salade façon Auvergnate 250g — Bonduelle",
+  "categorie": "salade",
+  "poids_g": 250.0,
+  "kcal": 525.0,
+  "prot": 17.5,
+  "gluc": 40.0,
+  "lip": 30.0,
+  "niveau": "fabricant",
+  "marque": "Bonduelle",
+  "code": "3083681167955"
+ },
+ {
+  "id": "supe-quiche-lorraine-lidl",
+  "enseigne": "supermarche",
+  "nom": "Quiche lorraine — Lidl",
+  "categorie": "plat",
+  "poids_g": 400.0,
+  "kcal": 984.0,
+  "prot": 32.8,
+  "gluc": 80.0,
+  "lip": 58.4,
+  "allergenes": [
+   "gluten",
+   "lait",
    "oeuf"
   ],
   "niveau": "etiquette",
-  "marque": "Daunat",
-  "code": "3367651002874"
+  "marque": "Lidl",
+  "code": "4056489514466"
+ },
+ {
+  "id": "supe-quiche-lorraine-lardons-et-emmental-a-la-creme-f",
+  "enseigne": "supermarche",
+  "nom": "Quiche Lorraine Lardons et Emmental à la Crème Fraîche — Auchan",
+  "categorie": "plat",
+  "poids_g": 400.0,
+  "kcal": 900.0,
+  "prot": 30.0,
+  "gluc": 71.2,
+  "lip": 67.2,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "Auchan",
+  "code": "3596710243099"
+ },
+ {
+  "id": "supe-coffret-salade-lidl-select-go",
+  "enseigne": "supermarche",
+  "nom": "Coffret Salade — Lidl, Select & Go",
+  "categorie": "salade",
+  "poids_g": 320.0,
+  "kcal": 643.2,
+  "prot": 21.4,
+  "gluc": 55.4,
+  "lip": 37.8,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "soja",
+   "sulfites"
+  ],
+  "niveau": "etiquette",
+  "marque": "Lidl, Select & Go",
+  "code": "4056489276944"
  },
  {
   "id": "supe-le-chicken-cheddar-wrap-daunat",
@@ -86555,6 +95704,20 @@ export const PRODUITS = [
   "code": "3367651008333"
  },
  {
+  "id": "supe-bol-thon-avocat-mix-mix-buffet",
+  "enseigne": "supermarche",
+  "nom": "Bol thon avocat — Mix, Mix buffet",
+  "categorie": "salade",
+  "poids_g": 250.0,
+  "kcal": 427.5,
+  "prot": 14.2,
+  "gluc": 37.5,
+  "lip": 23.8,
+  "niveau": "fabricant",
+  "marque": "Mix, Mix buffet",
+  "code": "3700009269077"
+ },
+ {
   "id": "supe-lentilles-epeautre-et-feta-auchan",
   "enseigne": "supermarche",
   "nom": "Lentilles, épeautre et fêta — Auchan",
@@ -86569,9 +95732,124 @@ export const PRODUITS = [
   "code": "3596710472314"
  },
  {
+  "id": "supe-salade-de-saumon-riz-boulgour-julienne-de-legume",
+  "enseigne": "supermarche",
+  "nom": "Salade de saumon, riz, boulgour, julienne de legumed — L'Esprit Frais",
+  "categorie": "salade",
+  "poids_g": 300.0,
+  "kcal": 516.0,
+  "prot": 17.1,
+  "gluc": 30.0,
+  "lip": 33.0,
+  "allergenes": [
+   "gluten",
+   "poisson",
+   "sesame",
+   "soja"
+  ],
+  "niveau": "etiquette",
+  "marque": "L'Esprit Frais",
+  "code": "3701138106196"
+ },
+ {
+  "id": "supe-mini-penne-tomate-mozzarella-select-go",
+  "enseigne": "supermarche",
+  "nom": "Mini Penne tomate mozzarella — Select & Go",
+  "categorie": "salade",
+  "poids_g": 200.0,
+  "kcal": 332.0,
+  "prot": 11.0,
+  "gluc": 30.0,
+  "lip": 18.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
+  "niveau": "etiquette",
+  "marque": "Select & Go",
+  "code": "4056489760573"
+ },
+ {
+  "id": "supe-wrap-saumon-saumon-fume-concombres-carottes-carr",
+  "enseigne": "supermarche",
+  "nom": "WRAP SAUMON Saumon fumé concombres carottes — Carrefour",
+  "categorie": "sandwich",
+  "poids_g": 190.0,
+  "kcal": 425.6,
+  "prot": 14.1,
+  "gluc": 51.3,
+  "lip": 17.1,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "poisson"
+  ],
+  "niveau": "fabricant",
+  "marque": "Carrefour",
+  "code": "3560071012212"
+ },
+ {
+  "id": "supe-salade-de-riz-au-thon-marque-repere-menu-fraiche",
+  "enseigne": "supermarche",
+  "nom": "Salade de riz au thon — Marque-Repere, Menu Fraîcheur",
+  "categorie": "salade",
+  "poids_g": 300.0,
+  "kcal": 371.4,
+  "prot": 12.3,
+  "gluc": 50.4,
+  "lip": 12.0,
+  "niveau": "fabricant",
+  "marque": "Marque-Repere, Menu Fraîcheur",
+  "code": "3564700698594"
+ },
+ {
+  "id": "supe-sandwich-simple-bon-club-emmental-crudites-sodeb",
+  "enseigne": "supermarche",
+  "nom": "Sandwich Simple & Bon ! Club - Emmental Crudités — Sodebo",
+  "categorie": "sandwich",
+  "poids_g": 125.0,
+  "kcal": 332.2,
+  "prot": 11.0,
+  "gluc": 33.8,
+  "lip": 16.2,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "Sodebo",
+  "code": "3242272864257"
+ },
+ {
+  "id": "supe-formule-salade-dessert-jambon-des-de-gouda-delic",
+  "enseigne": "supermarche",
+  "nom": "Formule Salade + Dessert Jambon dés de Gouda + Délice à la framboise — Bonduelle",
+  "categorie": "salade",
+  "poids_g": 400.0,
+  "kcal": 604.0,
+  "prot": 20.0,
+  "gluc": 64.0,
+  "lip": 28.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "sulfites"
+  ],
+  "niveau": "fabricant",
+  "marque": "Bonduelle",
+  "code": "3083681037463"
+ },
+ {
   "id": "supe-wrap-trip-poulet-pane-mix-buffet",
   "enseigne": "supermarche",
-  "nom": "Wrap Trip Poulet Pané — Mix buffet",
+  "nom": "Wrap Trip Poulet Pané — Mix Buffet",
   "categorie": "sandwich",
   "poids_g": 180.0,
   "kcal": 424.8,
@@ -86583,7 +95861,7 @@ export const PRODUITS = [
    "lait"
   ],
   "niveau": "fabricant",
-  "marque": "Mix buffet",
+  "marque": "Mix Buffet",
   "code": "3700009280508"
  },
  {
@@ -86608,6 +95886,20 @@ export const PRODUITS = [
   "code": "3367651004014"
  },
  {
+  "id": "supe-king-prawn-tomato-and-basil-pasta-salad-m-s-food",
+  "enseigne": "supermarche",
+  "nom": "King Prawn Tomato and Basil Pasta Salad — M&S Food",
+  "categorie": "salade",
+  "poids_g": 340.0,
+  "kcal": 547.4,
+  "prot": 18.0,
+  "gluc": 65.3,
+  "lip": 22.8,
+  "niveau": "etiquette",
+  "marque": "M&S Food",
+  "code": "00676403"
+ },
+ {
   "id": "supe-quorn-mini-savoury-eggs-quorn-waitrose",
   "enseigne": "supermarche",
   "nom": "Quorn Mini Savoury Eggs — Quorn, Waitrose",
@@ -86626,43 +95918,206 @@ export const PRODUITS = [
   "code": "5019503016604"
  },
  {
-  "id": "supe-sandwich-poulet-curry-poivrons-carrefour",
+  "id": "supe-rouleaux-imperiaux-poulet-curry-prefrit-x-4-wei-",
   "enseigne": "supermarche",
-  "nom": "Sandwich Poulet Curry & Poivrons — Carrefour",
-  "categorie": "sandwich",
-  "poids_g": 150.0,
-  "kcal": 417.0,
-  "prot": 13.6,
-  "gluc": 34.5,
-  "lip": 24.0,
-  "allergenes": [
-   "celeri",
-   "gluten",
-   "moutarde",
-   "oeuf"
-  ],
-  "niveau": "fabricant",
-  "marque": "Carrefour",
-  "code": "5400101055773"
+  "nom": "Rouleaux impériaux poulet curry préfrit x 4 — Wei Ming",
+  "categorie": "plat",
+  "poids_g": 290.0,
+  "kcal": 530.7,
+  "prot": 17.4,
+  "gluc": 58.0,
+  "lip": 23.2,
+  "niveau": "etiquette",
+  "marque": "Wei Ming",
+  "code": "3760269070738"
  },
  {
-  "id": "supe-xxl-rosette-de-lyon-beurre-cornichons-daunat",
+  "id": "supe-quiche-jambon-tomate-cerise-mix-buffet",
   "enseigne": "supermarche",
-  "nom": "XXL Rosette de Lyon beurre cornichons — Daunat",
-  "categorie": "sandwich",
-  "poids_g": 230.0,
-  "kcal": 779.7,
-  "prot": 25.3,
-  "gluc": 52.9,
-  "lip": 50.6,
+  "nom": "Quiche Jambon Tomate cerise — Mix Buffet",
+  "categorie": "plat",
+  "poids_g": 400.0,
+  "kcal": 1196.0,
+  "prot": 39.2,
+  "gluc": 80.0,
+  "lip": 80.0,
   "allergenes": [
    "gluten",
    "lait",
-   "sulfites"
+   "oeuf"
   ],
   "niveau": "etiquette",
-  "marque": "Daunat",
-  "code": "3367651002942"
+  "marque": "Mix Buffet",
+  "code": "3700009258941"
+ },
+ {
+  "id": "supe-rouleaux-printaniers-thai-soto",
+  "enseigne": "supermarche",
+  "nom": "Rouleaux printaniers thai — Soto",
+  "categorie": "plat",
+  "poids_g": 220.0,
+  "kcal": 316.8,
+  "prot": 10.3,
+  "gluc": 48.4,
+  "lip": 7.5,
+  "niveau": "etiquette",
+  "marque": "Soto",
+  "code": "4026584140013"
+ },
+ {
+  "id": "supe-quiche-lorraine-auchan-pouce",
+  "enseigne": "supermarche",
+  "nom": "Quiche lorraine — Auchan, Pouce",
+  "categorie": "plat",
+  "poids_g": 400.0,
+  "kcal": 852.0,
+  "prot": 27.6,
+  "gluc": 76.0,
+  "lip": 48.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "Auchan, Pouce",
+  "code": "3596710444892"
+ },
+ {
+  "id": "supe-italian-pasta-spinach-salad-m-s-food",
+  "enseigne": "supermarche",
+  "nom": "Italian Pasta & Spinach Salad — M&S Food",
+  "categorie": "salade",
+  "poids_g": 400.0,
+  "kcal": 916.0,
+  "prot": 29.6,
+  "gluc": 106.0,
+  "lip": 40.0,
+  "niveau": "etiquette",
+  "marque": "M&S Food",
+  "code": "00427364"
+ },
+ {
+  "id": "supe-cote-snack-plaisir-gourmandise-surimi-crudites-m",
+  "enseigne": "supermarche",
+  "nom": "Côté snack - Plaisir & Gourmandise Surimi Crudités — Marque-Repere, Côté Snack",
+  "categorie": "sandwich",
+  "poids_g": 150.0,
+  "kcal": 288.0,
+  "prot": 9.3,
+  "gluc": 39.6,
+  "lip": 9.3,
+  "allergenes": [
+   "crustaces",
+   "gluten",
+   "moutarde",
+   "oeuf",
+   "poisson"
+  ],
+  "niveau": "etiquette",
+  "marque": "Marque-Repere, Côté Snack",
+  "code": "3564700511428"
+ },
+ {
+  "id": "supe-boulgour-lentilles-et-falafels-tzatziki-250-g-au",
+  "enseigne": "supermarche",
+  "nom": "Boulgour, Lentilles et Falafels - Tzatziki 250 g — Auchan",
+  "categorie": "salade",
+  "poids_g": 250.0,
+  "kcal": 427.5,
+  "prot": 13.8,
+  "gluc": 35.0,
+  "lip": 23.8,
+  "niveau": "fabricant",
+  "marque": "Auchan",
+  "code": "3596710472291"
+ },
+ {
+  "id": "supe-quiches-lorraine",
+  "enseigne": "supermarche",
+  "nom": "Quiches lorraine,",
+  "categorie": "plat",
+  "poids_g": 260.0,
+  "kcal": 766.7,
+  "prot": 24.7,
+  "gluc": 53.6,
+  "lip": 49.7,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "U",
+  "code": "3256222647920"
+ },
+ {
+  "id": "supe-taboule-au-poulet-a-la-ciboulette-pierre-martine",
+  "enseigne": "supermarche",
+  "nom": "Taboulé au poulet à la ciboulette — Pierre Martinet",
+  "categorie": "salade",
+  "poids_g": 300.0,
+  "kcal": 513.0,
+  "prot": 16.5,
+  "gluc": 60.0,
+  "lip": 21.6,
+  "niveau": "etiquette",
+  "marque": "Pierre Martinet",
+  "code": "3281780085105"
+ },
+ {
+  "id": "supe-tarte-au-chevre-et-aux-epinards-marque-repere-co",
+  "enseigne": "supermarche",
+  "nom": "Tarte au chèvre et aux épinards — Marque-Repere, Côté Table",
+  "categorie": "plat",
+  "poids_g": 350.0,
+  "kcal": 836.5,
+  "prot": 26.9,
+  "gluc": 78.0,
+  "lip": 44.8,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "Marque-Repere, Côté Table",
+  "code": "3564700515136"
+ },
+ {
+  "id": "supe-formule-salade-dessert-thon-bonduelle",
+  "enseigne": "supermarche",
+  "nom": "Formule Salade + Dessert Thon — Bonduelle",
+  "categorie": "salade",
+  "poids_g": 400.0,
+  "kcal": 560.0,
+  "prot": 18.0,
+  "gluc": 68.0,
+  "lip": 22.0,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "poisson",
+   "sulfites"
+  ],
+  "niveau": "fabricant",
+  "marque": "Bonduelle",
+  "code": "3083681037524"
+ },
+ {
+  "id": "supe-feta-semi-dried-tomato-pasta-tesco",
+  "enseigne": "supermarche",
+  "nom": "Feta & Semi Dried Tomato Pasta — Tesco",
+  "categorie": "salade",
+  "poids_g": 290.0,
+  "kcal": 495.0,
+  "prot": 15.9,
+  "gluc": 62.1,
+  "lip": 19.4,
+  "niveau": "etiquette",
+  "marque": "Tesco",
+  "code": "03236420"
  },
  {
   "id": "supe-wrap-poulet-roti-crudites-carrefour",
@@ -86684,9 +96139,97 @@ export const PRODUITS = [
   "code": "3560070711871"
  },
  {
-  "id": "supe-wrap-nature-trader-joe-s",
+  "id": "supe-tarte-aux-poireaux-400g-marque-repere-cote-table",
   "enseigne": "supermarche",
-  "nom": "Wrap nature — Trader-Joe-S",
+  "nom": "Tarte aux poireaux 400g — Marque-Repere, Côté Table",
+  "categorie": "plat",
+  "poids_g": 400.0,
+  "kcal": 836.0,
+  "prot": 26.8,
+  "gluc": 80.0,
+  "lip": 44.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "Marque-Repere, Côté Table",
+  "code": "3564700148792"
+ },
+ {
+  "id": "supe-taboule-a-l-avocat-pierre-martinet",
+  "enseigne": "supermarche",
+  "nom": "Taboulé à l’avocat — Pierre Martinet",
+  "categorie": "salade",
+  "poids_g": 220.0,
+  "kcal": 515.0,
+  "prot": 16.5,
+  "gluc": 53.0,
+  "lip": 24.0,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten"
+  ],
+  "niveau": "etiquette",
+  "marque": "Pierre Martinet",
+  "code": "3281780895162"
+ },
+ {
+  "id": "supe-onigiri-au-saumon-cuit-teriyaki-select-go",
+  "enseigne": "supermarche",
+  "nom": "Onigiri au Saumon cuit teriyaki — Select & Go",
+  "categorie": "plat",
+  "poids_g": 100.0,
+  "kcal": 178.0,
+  "prot": 5.7,
+  "gluc": 29.1,
+  "lip": 4.2,
+  "niveau": "etiquette",
+  "marque": "Select & Go",
+  "code": "4335619178335"
+ },
+ {
+  "id": "supe-quiche-lorraine-artisan-gourmet",
+  "enseigne": "supermarche",
+  "nom": "Quiche lorraine — Artisan Gourmet",
+  "categorie": "plat",
+  "poids_g": 300.0,
+  "kcal": 891.0,
+  "prot": 28.5,
+  "gluc": 54.0,
+  "lip": 60.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "niveau": "etiquette",
+  "marque": "Artisan Gourmet",
+  "code": "5425023965016"
+ },
+ {
+  "id": "supe-budha-bowl-crudites-monoprix",
+  "enseigne": "supermarche",
+  "nom": "Budha bowl crudités — Monoprix",
+  "categorie": "salade",
+  "poids_g": 305.0,
+  "kcal": 353.8,
+  "prot": 11.3,
+  "gluc": 25.3,
+  "lip": 21.0,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ],
+  "niveau": "etiquette",
+  "marque": "Monoprix",
+  "code": "3350034053358"
+ },
+ {
+  "id": "supe-tortillas-a-base-de-farine-de-ble-grafschafter-l",
+  "enseigne": "supermarche",
+  "nom": "Tortillas à base de farine de blé — Grafschafter, Lidl",
   "categorie": "sandwich",
   "poids_g": 370.0,
   "kcal": 1147.0,
@@ -86697,31 +96240,173 @@ export const PRODUITS = [
    "gluten"
   ],
   "niveau": "etiquette",
-  "marque": "Trader-Joe-S",
+  "marque": "Grafschafter, Lidl",
+  "code": "20119676"
+ },
+ {
+  "id": "supe-wrap-nature-trader-joe-s",
+  "enseigne": "supermarche",
+  "nom": "Wrap nature — Trader Joe S",
+  "categorie": "sandwich",
+  "poids_g": 370.0,
+  "kcal": 1147.0,
+  "prot": 36.6,
+  "gluc": 192.4,
+  "lip": 24.1,
+  "allergenes": [
+   "gluten"
+  ],
+  "niveau": "etiquette",
+  "marque": "Trader Joe S",
   "code": "26031330"
  },
  {
-  "id": "supe-salut-mon-loup-bergams-on-vous-veut-du-bien",
+  "id": "supe-taboule-de-petit-epeautre-aux-agrumes-et-a-la-fl",
   "enseigne": "supermarche",
-  "nom": "Salut mon loup — Bergams, On Vous veut du Bien",
-  "categorie": "sandwich",
-  "poids_g": 225.0,
-  "kcal": 438.8,
-  "prot": 14.0,
-  "gluc": 56.5,
-  "lip": 16.0,
+  "nom": "Taboulé de petit épeautre aux agrumes et à la fleur d'oranger — Karine & Jeff",
+  "categorie": "salade",
+  "poids_g": 320.0,
+  "kcal": 332.8,
+  "prot": 10.6,
+  "gluc": 57.6,
+  "lip": 4.2,
   "allergenes": [
-   "gluten",
-   "lait"
+   "gluten"
   ],
   "niveau": "etiquette",
-  "marque": "Bergams, On Vous veut du Bien",
-  "code": "3700365095709"
+  "marque": "Karine & Jeff",
+  "code": "3760052230929"
+ },
+ {
+  "id": "supe-duo-quinoa-noisettes-180g-bonduelle",
+  "enseigne": "supermarche",
+  "nom": "Duo quinoa & noisettes 180g — Bonduelle",
+  "categorie": "salade",
+  "poids_g": 180.0,
+  "kcal": 282.6,
+  "prot": 9.0,
+  "gluc": 38.7,
+  "lip": 9.0,
+  "niveau": "fabricant",
+  "marque": "Bonduelle",
+  "code": "3083681116526"
+ },
+ {
+  "id": "supe-quiche-legumes-du-soleil-au-jambon-carrefour",
+  "enseigne": "supermarche",
+  "nom": "Quiche légumes du soleil au jambon — Carrefour",
+  "categorie": "plat",
+  "poids_g": 260.0,
+  "kcal": 572.0,
+  "prot": 18.2,
+  "gluc": 46.8,
+  "lip": 33.8,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "Carrefour",
+  "code": "3245411254568"
+ },
+ {
+  "id": "supe-salade-boulgour-quinoa-graines-de-courge-carrefo",
+  "enseigne": "supermarche",
+  "nom": "SALADE Boulgour, quinoa, graines de courge — Carrefour",
+  "categorie": "salade",
+  "poids_g": 300.0,
+  "kcal": 519.0,
+  "prot": 16.5,
+  "gluc": 51.0,
+  "lip": 26.7,
+  "allergenes": [
+   "gluten",
+   "moutarde"
+  ],
+  "niveau": "fabricant",
+  "marque": "Carrefour",
+  "code": "3560071055578"
+ },
+ {
+  "id": "supe-tarte-aux-poireaux-gratinee-a-l-emmental-marie",
+  "enseigne": "supermarche",
+  "nom": "Tarte aux Poireaux, gratinée à l'emmental — Marie",
+  "categorie": "plat",
+  "poids_g": 400.0,
+  "kcal": 944.0,
+  "prot": 30.0,
+  "gluc": 77.2,
+  "lip": 56.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "Marie",
+  "code": "3248830085041"
+ },
+ {
+  "id": "supe-veggie-burger-picard",
+  "enseigne": "supermarche",
+  "nom": "Veggie Burger Picard",
+  "categorie": "sandwich",
+  "poids_g": 180.0,
+  "kcal": 466.2,
+  "prot": 14.8,
+  "gluc": 54.0,
+  "lip": 19.8,
+  "niveau": "etiquette",
+  "marque": "Picard",
+  "code": "3270160892211"
+ },
+ {
+  "id": "supe-higgidy-spinach-feta-roasted-pepper-quiche-400g",
+  "enseigne": "supermarche",
+  "nom": "Higgidy Spinach,Feta & Roasted Pepper Quiche 400G",
+  "categorie": "plat",
+  "poids_g": 400.0,
+  "kcal": 920.0,
+  "prot": 29.2,
+  "gluc": 84.0,
+  "lip": 52.0,
+  "niveau": "etiquette",
+  "marque": "Higgidy",
+  "code": "5060136250194"
+ },
+ {
+  "id": "supe-coffret-oceane-mix-buffet",
+  "enseigne": "supermarche",
+  "nom": "Coffret Océane — Mix Buffet",
+  "categorie": "salade",
+  "poids_g": 320.0,
+  "kcal": 614.4,
+  "prot": 19.5,
+  "gluc": 57.6,
+  "lip": 32.0,
+  "niveau": "fabricant",
+  "marque": "Mix Buffet",
+  "code": "3700009282311"
+ },
+ {
+  "id": "supe-panini-carrefour",
+  "enseigne": "supermarche",
+  "nom": "Panini — Carrefour",
+  "categorie": "sandwich",
+  "poids_g": 300.0,
+  "kcal": 720.0,
+  "prot": 22.8,
+  "gluc": 147.0,
+  "lip": 2.4,
+  "niveau": "fabricant",
+  "marque": "Carrefour",
+  "code": "3560071177232"
  },
  {
   "id": "supe-chevre-tartare-de-legume-bienfait",
   "enseigne": "supermarche",
-  "nom": "Chèvre tartare de legume — Bienfait",
+  "nom": "Chèvre tartare de legume — BienFait",
   "categorie": "sandwich",
   "poids_g": 160.0,
   "kcal": 363.2,
@@ -86735,47 +96420,307 @@ export const PRODUITS = [
    "oeuf"
   ],
   "niveau": "etiquette",
-  "marque": "Bienfait",
+  "marque": "BienFait",
   "code": "3367651008524"
  },
  {
-  "id": "supe-geant-burger-mad-or",
+  "id": "supe-piemontaise-au-jambon-auchan",
   "enseigne": "supermarche",
-  "nom": "Geant Burger — Mad'Or",
-  "categorie": "sandwich",
+  "nom": "Piemontaise au jambon — Auchan",
+  "categorie": "salade",
   "poids_g": 300.0,
-  "kcal": 864.0,
-  "prot": 27.0,
-  "gluc": 159.0,
-  "lip": 12.0,
+  "kcal": 342.0,
+  "prot": 10.8,
+  "gluc": 25.2,
+  "lip": 21.0,
+  "allergenes": [
+   "moutarde",
+   "oeuf",
+   "sulfites"
+  ],
+  "niveau": "fabricant",
+  "marque": "Auchan",
+  "code": "3596710510788"
+ },
+ {
+  "id": "supe-taboule-menthe-grenade-amande-picard",
+  "enseigne": "supermarche",
+  "nom": "Taboule Menthe Grenade Amande — Picard",
+  "categorie": "salade",
+  "poids_g": 150.0,
+  "kcal": 190.0,
+  "prot": 6.0,
+  "gluc": 24.0,
+  "lip": 7.1,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten"
+  ],
+  "niveau": "etiquette",
+  "marque": "Picard",
+  "code": "3270160894048"
+ },
+ {
+  "id": "supe-tarte-a-la-paysanne-marie",
+  "enseigne": "supermarche",
+  "nom": "Tarte à la Paysanne — Marie",
+  "categorie": "plat",
+  "poids_g": 400.0,
+  "kcal": 976.8,
+  "prot": 30.8,
+  "gluc": 76.0,
+  "lip": 60.0,
   "allergenes": [
    "gluten",
    "lait",
-   "sesame"
+   "moutarde",
+   "oeuf"
   ],
-  "niveau": "etiquette",
-  "marque": "Mad'Or",
-  "code": "3770008962002"
+  "niveau": "fabricant",
+  "marque": "Marie",
+  "code": "3248830085034"
  },
  {
-  "id": "supe-sandwich-au-pain-special-garni-de-mayonnaise-de-",
+  "id": "supe-broccoli-cheese-tomato-quiche-marks-spencers",
   "enseigne": "supermarche",
-  "nom": "Sandwich au pain spécial garni de mayonnaise, de thon listao au naturel, et d’œuf — Daunat",
+  "nom": "Broccoli Cheese Tomato Quiche — Marks Spencers",
+  "categorie": "plat",
+  "poids_g": 400.0,
+  "kcal": 868.0,
+  "prot": 27.2,
+  "gluc": 67.6,
+  "lip": 53.2,
+  "niveau": "etiquette",
+  "marque": "Marks Spencers",
+  "code": "00176378"
+ },
+ {
+  "id": "supe-mini-loempia-delhaize",
+  "enseigne": "supermarche",
+  "nom": "Mini loempia — Delhaize",
+  "categorie": "plat",
+  "poids_g": 140.0,
+  "kcal": 303.8,
+  "prot": 9.5,
+  "gluc": 35.0,
+  "lip": 13.3,
+  "niveau": "etiquette",
+  "marque": "Delhaize",
+  "code": "5400112216101"
+ },
+ {
+  "id": "supe-taboule-au-poulet-roti-casino",
+  "enseigne": "supermarche",
+  "nom": "Taboulé au Poulet Rôti — Casino",
+  "categorie": "salade",
+  "poids_g": 300.0,
+  "kcal": 576.0,
+  "prot": 18.0,
+  "gluc": 66.0,
+  "lip": 24.9,
+  "allergenes": [
+   "gluten"
+  ],
+  "niveau": "etiquette",
+  "marque": "Casino",
+  "code": "3222474995805"
+ },
+ {
+  "id": "supe-maxi-flammekueche-gratinee-stoeffler",
+  "enseigne": "supermarche",
+  "nom": "Maxi Flammekueche gratinée Stoeffler",
+  "categorie": "plat",
+  "poids_g": 180.0,
+  "kcal": 419.4,
+  "prot": 13.1,
+  "gluc": 45.0,
+  "lip": 19.8,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ],
+  "niveau": "etiquette",
+  "marque": "Stoeffler",
+  "code": "3180950007292"
+ },
+ {
+  "id": "supe-pain-dore-et-moelleux-sauce-bq-ranch-poulet-baco",
+  "enseigne": "supermarche",
+  "nom": "Pain doré et moelleux - sauce BQ ranch poulet bacon — Sodebo, Le Mega Bun",
   "categorie": "sandwich",
-  "poids_g": 190.0,
-  "kcal": 537.7,
-  "prot": 16.7,
-  "gluc": 52.6,
-  "lip": 27.7,
+  "poids_g": 200.0,
+  "kcal": 570.0,
+  "prot": 17.8,
+  "gluc": 66.0,
+  "lip": 24.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "sesame"
+  ],
+  "niveau": "fabricant",
+  "marque": "Sodebo, Le Mega Bun",
+  "code": "3242272951056"
+ },
+ {
+  "id": "supe-tarte-au-chevre-tomates-cerises-et-courgettes-gr",
+  "enseigne": "supermarche",
+  "nom": "Tarte au chèvre, Tomates cerises et courgettes grillées — Marie",
+  "categorie": "plat",
+  "poids_g": 400.0,
+  "kcal": 948.0,
+  "prot": 29.6,
+  "gluc": 90.0,
+  "lip": 51.2,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "Marie",
+  "code": "3248830085010"
+ },
+ {
+  "id": "supe-bol-gourmand-chevre-mix-mix-buffet",
+  "enseigne": "supermarche",
+  "nom": "Bol gourmand chèvre — Mix, Mix buffet",
+  "categorie": "salade",
+  "poids_g": 250.0,
+  "kcal": 455.0,
+  "prot": 14.2,
+  "gluc": 37.5,
+  "lip": 25.0,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "moutarde"
+  ],
+  "niveau": "fabricant",
+  "marque": "Mix, Mix buffet",
+  "code": "3700009278444"
+ },
+ {
+  "id": "supe-salade-de-riz-au-thon-boucheries-andre",
+  "enseigne": "supermarche",
+  "nom": "Salade de riz au thon — Boucheries André",
+  "categorie": "salade",
+  "poids_g": 398.0,
+  "kcal": 676.6,
+  "prot": 21.1,
+  "gluc": 64.9,
+  "lip": 35.8,
+  "allergenes": [
+   "moutarde",
+   "oeuf",
+   "poisson",
+   "sulfites"
+  ],
+  "niveau": "etiquette",
+  "marque": "Boucheries André",
+  "code": "0208158031222"
+ },
+ {
+  "id": "supe-poulet-roti-bacon-tomates-pain-aux-cereales-mono",
+  "enseigne": "supermarche",
+  "nom": "Poulet rôti bacon tomates pain aux céréales — Monoprix",
+  "categorie": "sandwich",
+  "poids_g": 170.0,
+  "kcal": 484.5,
+  "prot": 15.1,
+  "gluc": 37.4,
+  "lip": 28.9,
+  "niveau": "etiquette",
+  "marque": "Monoprix",
+  "code": "3350034012843"
+ },
+ {
+  "id": "supe-wrap-bacon-crudites-oeuf-bon-app-carrefour",
+  "enseigne": "supermarche",
+  "nom": "WRAP Bacon, Crudités Oeuf — Bon App', Carrefour",
+  "categorie": "sandwich",
+  "poids_g": 180.0,
+  "kcal": 475.2,
+  "prot": 14.8,
+  "gluc": 54.0,
+  "lip": 21.6,
   "allergenes": [
    "gluten",
    "moutarde",
-   "oeuf",
-   "poisson"
+   "oeuf"
   ],
+  "niveau": "fabricant",
+  "marque": "Bon App', Carrefour",
+  "code": "3560070711840"
+ },
+ {
+  "id": "supe-tarte-chevre-epinard-carrefour-2",
+  "enseigne": "supermarche",
+  "nom": "Tarte chèvre épinard — Carrefour",
+  "categorie": "plat",
+  "poids_g": 350.0,
+  "kcal": 833.0,
+  "prot": 25.9,
+  "gluc": 77.0,
+  "lip": 45.5,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "Carrefour",
+  "code": "3560071012496"
+ },
+ {
+  "id": "supe-paso-6-large-tortillas-whole-wheat-old-el-paso",
+  "enseigne": "supermarche",
+  "nom": "Paso 6 Large Tortillas Whole Wheat — Old El Paso",
+  "categorie": "sandwich",
+  "poids_g": 350.0,
+  "kcal": 1025.5,
+  "prot": 31.8,
+  "gluc": 167.3,
+  "lip": 21.0,
   "niveau": "etiquette",
-  "marque": "Daunat",
-  "code": "3367651007008"
+  "marque": "Old El Paso",
+  "code": "8410076470751"
+ },
+ {
+  "id": "supe-wrap-chevre-figue-sauce-au-fromage-blanc-carrefo",
+  "enseigne": "supermarche",
+  "nom": "WRAP CHEVRE Figue SAUCE AU FROMAGE BLANC — Carrefour",
+  "categorie": "sandwich",
+  "poids_g": 190.0,
+  "kcal": 429.4,
+  "prot": 13.3,
+  "gluc": 57.0,
+  "lip": 15.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde"
+  ],
+  "niveau": "fabricant",
+  "marque": "Carrefour",
+  "code": "3560071222178"
+ },
+ {
+  "id": "supe-tofu-poke-bowl-sushi-mania",
+  "enseigne": "supermarche",
+  "nom": "Tofu poke bowl — Sushi Mania",
+  "categorie": "salade",
+  "poids_g": 305.0,
+  "kcal": 491.0,
+  "prot": 15.2,
+  "gluc": 64.0,
+  "lip": 18.3,
+  "niveau": "etiquette",
+  "marque": "Sushi Mania",
+  "code": "7613269908678"
  },
  {
   "id": "supe-be-wrappy-chevre-tomates-marinees-daunat",
@@ -86795,6 +96740,119 @@ export const PRODUITS = [
   "niveau": "etiquette",
   "marque": "Daunat",
   "code": "3367651007282"
+ },
+ {
+  "id": "supe-wrap-poulet-pousses-d-epinards-sauce-au-curry-bo",
+  "enseigne": "supermarche",
+  "nom": "WRAP POULET Pousses d'épinards SAUCE AU CURRY — Bon App', Carrefour",
+  "categorie": "sandwich",
+  "poids_g": 190.0,
+  "kcal": 450.3,
+  "prot": 13.9,
+  "gluc": 55.1,
+  "lip": 17.9,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "Bon App', Carrefour",
+  "code": "3560071012229"
+ },
+ {
+  "id": "supe-serpentini-legumes-grilles-mozzarella-bonduelle",
+  "enseigne": "supermarche",
+  "nom": "Serpentini Légumes Grillés & Mozzarella — Bonduelle",
+  "categorie": "salade",
+  "poids_g": 220.0,
+  "kcal": 356.4,
+  "prot": 11.0,
+  "gluc": 37.4,
+  "lip": 16.5,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "Bonduelle",
+  "code": "3083681133707"
+ },
+ {
+  "id": "supe-quiche-lorraine-leader-price",
+  "enseigne": "supermarche",
+  "nom": "Quiche Lorraine — Leader Price",
+  "categorie": "plat",
+  "poids_g": 400.0,
+  "kcal": 1024.0,
+  "prot": 31.6,
+  "gluc": 100.8,
+  "lip": 54.4,
+  "niveau": "etiquette",
+  "marque": "Leader Price",
+  "code": "3263859491918"
+ },
+ {
+  "id": "supe-wraps-jambon-brebis-bistro-vite",
+  "enseigne": "supermarche",
+  "nom": "Wraps jambon brebis — Bistro Vite",
+  "categorie": "sandwich",
+  "poids_g": 180.0,
+  "kcal": 489.6,
+  "prot": 15.1,
+  "gluc": 43.2,
+  "lip": 27.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
+  "niveau": "etiquette",
+  "marque": "Bistro Vite",
+  "code": "26014586"
+ },
+ {
+  "id": "supe-le-mega-poulet-roti-sodebo",
+  "enseigne": "supermarche",
+  "nom": "Le mega, poulet roti — Sodebo",
+  "categorie": "sandwich",
+  "poids_g": 270.0,
+  "kcal": 788.4,
+  "prot": 24.3,
+  "gluc": 83.7,
+  "lip": 37.8,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
+  "niveau": "etiquette",
+  "marque": "Sodebo",
+  "code": "3242272922551"
+ },
+ {
+  "id": "supe-quiche-lorrainelardons-fumes-creme-fraiche-emmen",
+  "enseigne": "supermarche",
+  "nom": "Quiche lorraineLardons fumés, crème fraîche, emmental — Auchan",
+  "categorie": "plat",
+  "poids_g": 130.0,
+  "kcal": 370.5,
+  "prot": 11.4,
+  "gluc": 24.7,
+  "lip": 24.7,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "Auchan",
+  "code": "3596710444939"
  },
  {
   "id": "supe-sandwich-jambon-cheddar-daunat",
@@ -86817,6 +96875,166 @@ export const PRODUITS = [
   "code": "13676513"
  },
  {
+  "id": "supe-taboule-aux-crevettes-marque-repere-menu-fraiche",
+  "enseigne": "supermarche",
+  "nom": "Taboulé aux crevettes — Marque-Repere, Menu Fraîcheur",
+  "categorie": "salade",
+  "poids_g": 300.0,
+  "kcal": 509.4,
+  "prot": 15.6,
+  "gluc": 72.0,
+  "lip": 16.2,
+  "allergenes": [
+   "crustaces",
+   "gluten",
+   "poisson"
+  ],
+  "niveau": "fabricant",
+  "marque": "Marque-Repere, Menu Fraîcheur",
+  "code": "3564700356395"
+ },
+ {
+  "id": "supe-mini-penne-tomates-mozza-monoprix",
+  "enseigne": "supermarche",
+  "nom": "Mini penne tomates mozza — Monoprix",
+  "categorie": "salade",
+  "poids_g": 180.0,
+  "kcal": 360.0,
+  "prot": 11.0,
+  "gluc": 41.4,
+  "lip": 16.0,
+  "niveau": "etiquette",
+  "marque": "Monoprix",
+  "code": "3350033454897"
+ },
+ {
+  "id": "supe-ma-salade-bio-pois-chiche-et-riz-de-camargue-bio",
+  "enseigne": "supermarche",
+  "nom": "Ma salade bio pois chiche et riz de camargue bio — Instants Nature",
+  "categorie": "salade",
+  "poids_g": 220.0,
+  "kcal": 288.2,
+  "prot": 8.8,
+  "gluc": 39.6,
+  "lip": 9.7,
+  "niveau": "etiquette",
+  "marque": "Instants Nature",
+  "code": "3760201331002"
+ },
+ {
+  "id": "supe-taboule-courgettes-fromage-sauce-a-la-menthe-bon",
+  "enseigne": "supermarche",
+  "nom": "Taboulé Courgettes & Fromage sauce à la menthe — Bonduelle",
+  "categorie": "salade",
+  "poids_g": 250.0,
+  "kcal": 327.5,
+  "prot": 10.0,
+  "gluc": 32.5,
+  "lip": 16.2,
+  "niveau": "fabricant",
+  "marque": "Bonduelle",
+  "code": "3083681098754"
+ },
+ {
+  "id": "supe-onigiri-shrimps-migros",
+  "enseigne": "supermarche",
+  "nom": "Onigiri Shrimps — Migros",
+  "categorie": "plat",
+  "poids_g": 130.0,
+  "kcal": 213.8,
+  "prot": 6.5,
+  "gluc": 39.0,
+  "lip": 3.2,
+  "niveau": "etiquette",
+  "marque": "Migros",
+  "code": "7613269513681"
+ },
+ {
+  "id": "supe-paninis-nature-x4-jacquet",
+  "enseigne": "supermarche",
+  "nom": "Paninis nature x4 — Jacquet",
+  "categorie": "sandwich",
+  "poids_g": 240.0,
+  "kcal": 648.0,
+  "prot": 19.7,
+  "gluc": 120.0,
+  "lip": 7.7,
+  "allergenes": [
+   "gluten"
+  ],
+  "niveau": "etiquette",
+  "marque": "Jacquet",
+  "code": "3029330003830"
+ },
+ {
+  "id": "supe-paninis-jacquet",
+  "enseigne": "supermarche",
+  "nom": "Paninis — Jacquet",
+  "categorie": "sandwich",
+  "poids_g": 240.0,
+  "kcal": 648.0,
+  "prot": 19.7,
+  "gluc": 120.0,
+  "lip": 7.7,
+  "niveau": "etiquette",
+  "marque": "Jacquet",
+  "code": "8470078375706"
+ },
+ {
+  "id": "supe-wraps-ble-nature-old-el-paso",
+  "enseigne": "supermarche",
+  "nom": "Wraps blé nature — Old El Paso",
+  "categorie": "sandwich",
+  "poids_g": 350.0,
+  "kcal": 1046.5,
+  "prot": 31.8,
+  "gluc": 186.2,
+  "lip": 18.2,
+  "allergenes": [
+   "gluten"
+  ],
+  "niveau": "etiquette",
+  "marque": "Old El Paso",
+  "code": "8410076474148"
+ },
+ {
+  "id": "supe-tarte-epinards-chevre-creme-fraiche-auchan",
+  "enseigne": "supermarche",
+  "nom": "TARTE EPINARDS CHEVRE, crème fraîche — Auchan",
+  "categorie": "plat",
+  "poids_g": 350.0,
+  "kcal": 843.5,
+  "prot": 25.6,
+  "gluc": 70.0,
+  "lip": 52.5,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "Auchan",
+  "code": "3596710450091"
+ },
+ {
+  "id": "supe-onigiri-avocat-grand-frais",
+  "enseigne": "supermarche",
+  "nom": "Onigiri avocat — Grand Frais",
+  "categorie": "plat",
+  "poids_g": 125.0,
+  "kcal": 237.5,
+  "prot": 7.2,
+  "gluc": 32.5,
+  "lip": 8.8,
+  "allergenes": [
+   "lait",
+   "soja"
+  ],
+  "niveau": "etiquette",
+  "marque": "Grand Frais",
+  "code": "3760373403309"
+ },
+ {
   "id": "supe-riz-provencal-bonduelle",
   "enseigne": "supermarche",
   "nom": "Riz provencal — Bonduelle",
@@ -86829,6 +97047,183 @@ export const PRODUITS = [
   "niveau": "fabricant",
   "marque": "Bonduelle",
   "code": "3083681081596"
+ },
+ {
+  "id": "supe-piemontaise-jambon-tomate-fraiche-bonduelle",
+  "enseigne": "supermarche",
+  "nom": "Piémontaise jambon tomate fraîche — Bonduelle",
+  "categorie": "salade",
+  "poids_g": 320.0,
+  "kcal": 422.4,
+  "prot": 12.8,
+  "gluc": 21.8,
+  "lip": 30.7,
+  "niveau": "fabricant",
+  "marque": "Bonduelle",
+  "code": "3083681124668"
+ },
+ {
+  "id": "supe-riz-a-la-provencale-au-thon-et-basilic-bonduelle",
+  "enseigne": "supermarche",
+  "nom": "Riz à la Provençale au Thon et Basilic — Bonduelle",
+  "categorie": "salade",
+  "poids_g": 300.0,
+  "kcal": 396.0,
+  "prot": 12.0,
+  "gluc": 54.0,
+  "lip": 13.5,
+  "allergenes": [
+   "moutarde",
+   "poisson"
+  ],
+  "niveau": "fabricant",
+  "marque": "Bonduelle",
+  "code": "3083680572972"
+ },
+ {
+  "id": "supe-tarte-au-saumon-carrefour",
+  "enseigne": "supermarche",
+  "nom": "Tarte au saumon — Carrefour",
+  "categorie": "plat",
+  "poids_g": 400.0,
+  "kcal": 964.0,
+  "prot": 29.2,
+  "gluc": 80.0,
+  "lip": 60.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "poisson"
+  ],
+  "niveau": "fabricant",
+  "marque": "Carrefour",
+  "code": "3560071426682"
+ },
+ {
+  "id": "supe-piemontaise-monique-ranou",
+  "enseigne": "supermarche",
+  "nom": "Piemontaise — Monique ranou",
+  "categorie": "salade",
+  "poids_g": 300.0,
+  "kcal": 317.1,
+  "prot": 9.6,
+  "gluc": 23.7,
+  "lip": 19.5,
+  "allergenes": [
+   "moutarde",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "Monique ranou",
+  "code": "3250390473336"
+ },
+ {
+  "id": "supe-quiche-lorraine-eco",
+  "enseigne": "supermarche",
+  "nom": "Quiche Lorraine — Eco",
+  "categorie": "plat",
+  "poids_g": 400.0,
+  "kcal": 1044.0,
+  "prot": 31.6,
+  "gluc": 92.0,
+  "lip": 60.0,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "niveau": "etiquette",
+  "marque": "Eco",
+  "code": "3450970060745"
+ },
+ {
+  "id": "supe-rosette-sandwich-a-la-rosette-sur-pain-de-mie-co",
+  "enseigne": "supermarche",
+  "nom": "Rosette - Sandwich à la rosette sur pain de mie complet — Netto",
+  "categorie": "sandwich",
+  "poids_g": 125.0,
+  "kcal": 430.0,
+  "prot": 13.0,
+  "gluc": 33.6,
+  "lip": 27.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "sulfites"
+  ],
+  "niveau": "fabricant",
+  "marque": "Netto",
+  "code": "3250391043590"
+ },
+ {
+  "id": "supe-tarte-epinards-chevre-la-cuisine-des-saveurs",
+  "enseigne": "supermarche",
+  "nom": "Tarte épinards chevre — La cuisine des saveurs",
+  "categorie": "plat",
+  "poids_g": 350.0,
+  "kcal": 778.4,
+  "prot": 23.5,
+  "gluc": 72.4,
+  "lip": 42.2,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "niveau": "etiquette",
+  "marque": "La cuisine des saveurs",
+  "code": "2006050003686"
+ },
+ {
+  "id": "supe-new-orleans-chicken-crispy-onigiri-fresh-asia",
+  "enseigne": "supermarche",
+  "nom": "New Orleans Chicken Crispy Onigiri — Fresh Asia",
+  "categorie": "plat",
+  "poids_g": 100.0,
+  "kcal": 159.0,
+  "prot": 4.8,
+  "gluc": 31.2,
+  "lip": 1.4,
+  "niveau": "etiquette",
+  "marque": "Fresh Asia",
+  "code": "5060198536670"
+ },
+ {
+  "id": "supe-new-orleans-chicken-crispy-onigiri-saigon",
+  "enseigne": "supermarche",
+  "nom": "New Orleans Chicken Crispy Onigiri — Saigon",
+  "categorie": "plat",
+  "poids_g": 100.0,
+  "kcal": 159.0,
+  "prot": 4.8,
+  "gluc": 31.2,
+  "lip": 1.4,
+  "niveau": "etiquette",
+  "marque": "Saigon",
+  "code": "4045198904279"
+ },
+ {
+  "id": "supe-salad-fusilli-speck-fromage-italien-carrefour",
+  "enseigne": "supermarche",
+  "nom": "SALAD' Fusilli, Speck, Fromage italien — Carrefour",
+  "categorie": "salade",
+  "poids_g": 300.0,
+  "kcal": 627.0,
+  "prot": 18.9,
+  "gluc": 60.0,
+  "lip": 33.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "soja"
+  ],
+  "niveau": "fabricant",
+  "marque": "Carrefour",
+  "code": "3560071540562"
  },
  {
   "id": "supe-wrap-ble-nature-general-mills-old-el-paso",
@@ -86848,36 +97243,177 @@ export const PRODUITS = [
   "code": "8410076475268"
  },
  {
-  "id": "supe-wrap-graines-de-lin-crudites-sauce-au-basilic-et",
+  "id": "supe-tortilla-wraps-garlic-el-tequito",
   "enseigne": "supermarche",
-  "nom": "Wrap graines de lin, crudités, sauce au basilic et fromage de chèvre — Casino",
+  "nom": "Tortilla Wraps Garlic — El Tequito",
   "categorie": "sandwich",
-  "poids_g": 210.0,
-  "kcal": 476.7,
-  "prot": 14.3,
-  "gluc": 46.2,
-  "lip": 25.2,
+  "poids_g": 240.0,
+  "kcal": 789.6,
+  "prot": 23.8,
+  "gluc": 124.3,
+  "lip": 21.1,
+  "niveau": "etiquette",
+  "marque": "El Tequito",
+  "code": "20121525"
+ },
+ {
+  "id": "supe-tarte-chevre-epinards-toque-du-chef",
+  "enseigne": "supermarche",
+  "nom": "Tarte chèvre & épinards — Toque du Chef",
+  "categorie": "plat",
+  "poids_g": 350.0,
+  "kcal": 777.0,
+  "prot": 23.4,
+  "gluc": 73.5,
+  "lip": 42.0,
   "allergenes": [
+   "celeri",
    "gluten",
    "lait"
   ],
-  "niveau": "fabricant",
-  "marque": "Casino",
-  "code": "3222477295490"
+  "niveau": "etiquette",
+  "marque": "Toque du Chef",
+  "code": "20291006"
  },
  {
-  "id": "supe-le-club-bio-feta-aop-se-legumes-daunat",
+  "id": "supe-tarte-chevre-epinards-marie",
   "enseigne": "supermarche",
-  "nom": "Le Club Bio Féta AOP & se légumes — Daunat",
-  "categorie": "sandwich",
-  "poids_g": 140.0,
-  "kcal": 362.6,
-  "prot": 10.8,
-  "gluc": 36.4,
-  "lip": 18.2,
+  "nom": "Tarte chèvre épinards — Marie",
+  "categorie": "plat",
+  "poids_g": 350.0,
+  "kcal": 777.7,
+  "prot": 23.4,
+  "gluc": 73.5,
+  "lip": 42.0,
+  "niveau": "fabricant",
+  "marque": "Marie",
+  "code": "3166352920766"
+ },
+ {
+  "id": "supe-salade-duo-de-quinoa-picard",
+  "enseigne": "supermarche",
+  "nom": "Salade duo de quinoa — Picard",
+  "categorie": "salade",
+  "poids_g": 300.0,
+  "kcal": 489.0,
+  "prot": 14.7,
+  "gluc": 45.0,
+  "lip": 25.8,
+  "allergenes": [
+   "fruits-a-coque",
+   "sesame"
+  ],
   "niveau": "etiquette",
-  "marque": "Daunat",
-  "code": "3367651007718"
+  "marque": "Picard",
+  "code": "3270160892327"
+ },
+ {
+  "id": "supe-vegetal-bon-le-british-la-vie",
+  "enseigne": "supermarche",
+  "nom": "Végétal & Bon - Le British — La Vie",
+  "categorie": "sandwich",
+  "poids_g": 135.0,
+  "kcal": 349.7,
+  "prot": 10.5,
+  "gluc": 43.2,
+  "lip": 13.5,
+  "niveau": "etiquette",
+  "marque": "La Vie",
+  "code": "3770018078410"
+ },
+ {
+  "id": "supe-maxi-salad-fromages-carrefour",
+  "enseigne": "supermarche",
+  "nom": "Maxi Salad’ Fromages — Carrefour",
+  "categorie": "salade",
+  "poids_g": 400.0,
+  "kcal": 1000.0,
+  "prot": 30.0,
+  "gluc": 116.0,
+  "lip": 44.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "soja"
+  ],
+  "niveau": "fabricant",
+  "marque": "Carrefour",
+  "code": "3560071585013"
+ },
+ {
+  "id": "supe-fresh-mood-trio-onigiri",
+  "enseigne": "supermarche",
+  "nom": "Fresh mood trio onigiri",
+  "categorie": "plat",
+  "poids_g": 180.0,
+  "kcal": 324.0,
+  "prot": 9.7,
+  "gluc": 54.0,
+  "lip": 7.9,
+  "niveau": "etiquette",
+  "marque": "Fresh Mood",
+  "code": "3760253241342"
+ },
+ {
+  "id": "supe-quiche-lorraine",
+  "enseigne": "supermarche",
+  "nom": "Quiche Lorraine",
+  "categorie": "plat",
+  "poids_g": 400.0,
+  "kcal": 1016.0,
+  "prot": 30.4,
+  "gluc": 80.0,
+  "lip": 64.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "U",
+  "code": "3256222647944"
+ },
+ {
+  "id": "supe-tarte-aux-2-saumons-courgettes-grillees-saumon-r",
+  "enseigne": "supermarche",
+  "nom": "TARTE AUX 2 SAUMONS*, courgettes grillées*saumon rose du Pacifique et saumon fumé — Auchan",
+  "categorie": "plat",
+  "poids_g": 400.0,
+  "kcal": 976.0,
+  "prot": 29.2,
+  "gluc": 80.0,
+  "lip": 60.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf",
+   "poisson"
+  ],
+  "niveau": "fabricant",
+  "marque": "Auchan",
+  "code": "3596710493074"
+ },
+ {
+  "id": "supe-grande-moricette-thon-les-ateliers-gourmands",
+  "enseigne": "supermarche",
+  "nom": "Grande Moricette Thon — Les ateliers gourmands",
+  "categorie": "sandwich",
+  "poids_g": 195.0,
+  "kcal": 503.1,
+  "prot": 15.0,
+  "gluc": 60.4,
+  "lip": 21.4,
+  "allergenes": [
+   "gluten",
+   "moutarde",
+   "oeuf",
+   "poisson"
+  ],
+  "niveau": "etiquette",
+  "marque": "Les ateliers gourmands",
+  "code": "3581082503308"
  },
  {
   "id": "supe-panini-a-garnir-auchan",
@@ -86897,6 +97433,404 @@ export const PRODUITS = [
   "code": "3596710425518"
  },
  {
+  "id": "supe-onigiri-saumon-sauce-teriyaki",
+  "enseigne": "supermarche",
+  "nom": "Onigiri saumon sauce teriyaki",
+  "categorie": "plat",
+  "poids_g": 135.0,
+  "kcal": 205.2,
+  "prot": 6.1,
+  "gluc": 39.2,
+  "lip": 2.4,
+  "allergenes": [
+   "gluten",
+   "poisson",
+   "soja",
+   "sulfites"
+  ],
+  "niveau": "etiquette",
+  "marque": "iGiRi",
+  "code": "3775000099923"
+ },
+ {
+  "id": "supe-toasts-pour-canapes-barilla-harrys",
+  "enseigne": "supermarche",
+  "nom": "Toasts pour canapés — Barilla, Harrys",
+  "categorie": "sandwich",
+  "poids_g": 280.0,
+  "kcal": 812.0,
+  "prot": 24.1,
+  "gluc": 137.2,
+  "lip": 16.8,
+  "allergenes": [
+   "gluten"
+  ],
+  "niveau": "fabricant",
+  "marque": "Barilla, Harrys",
+  "code": "3228850000071"
+ },
+ {
+  "id": "supe-la-quiche-chevre-legumes-mypie",
+  "enseigne": "supermarche",
+  "nom": "La quiche Chèvre Légumes — MyPie",
+  "categorie": "plat",
+  "poids_g": 160.0,
+  "kcal": 404.8,
+  "prot": 12.0,
+  "gluc": 30.4,
+  "lip": 25.6,
+  "niveau": "etiquette",
+  "marque": "MyPie",
+  "code": "3770007763990"
+ },
+ {
+  "id": "supe-tarte-chevre-epinard-carrefour",
+  "enseigne": "supermarche",
+  "nom": "Tarte Chèvre🐐 épinard — Carrefour",
+  "categorie": "plat",
+  "poids_g": 350.0,
+  "kcal": 864.5,
+  "prot": 25.6,
+  "gluc": 70.0,
+  "lip": 52.5,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "Carrefour",
+  "code": "3560071263423"
+ },
+ {
+  "id": "supe-salade-nordique-specialite-laitiere-crackers-et-",
+  "enseigne": "supermarche",
+  "nom": "Salade Nordique, spécialité laitière, crackers et tartelette — Daunat",
+  "categorie": "salade",
+  "poids_g": 320.0,
+  "kcal": 604.8,
+  "prot": 17.9,
+  "gluc": 70.4,
+  "lip": 26.9,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "poisson",
+   "soja"
+  ],
+  "niveau": "etiquette",
+  "marque": "Daunat",
+  "code": "3367651009859"
+ },
+ {
+  "id": "supe-tarte-chevre-et-epinards-u",
+  "enseigne": "supermarche",
+  "nom": "Tarte chèvre et épinards — U",
+  "categorie": "plat",
+  "poids_g": 350.0,
+  "kcal": 791.0,
+  "prot": 23.4,
+  "gluc": 70.0,
+  "lip": 45.5,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "U",
+  "code": "3256222647951"
+ },
+ {
+  "id": "supe-sandwich-wrap-legumes-grilles-et-fromage-de-chev",
+  "enseigne": "supermarche",
+  "nom": "Sandwich Wrap légumes grillés et fromage de chèvre, 180g",
+  "categorie": "sandwich",
+  "poids_g": 180.0,
+  "kcal": 414.0,
+  "prot": 12.2,
+  "gluc": 43.2,
+  "lip": 19.8,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "poisson"
+  ],
+  "niveau": "fabricant",
+  "marque": "U",
+  "code": "3256225431670"
+ },
+ {
+  "id": "supe-salade-serpentini-mix-buffet",
+  "enseigne": "supermarche",
+  "nom": "Salade & Serpentini — Mix Buffet",
+  "categorie": "salade",
+  "poids_g": 250.0,
+  "kcal": 550.0,
+  "prot": 16.2,
+  "gluc": 40.0,
+  "lip": 35.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
+  "niveau": "etiquette",
+  "marque": "Mix Buffet",
+  "code": "17000093"
+ },
+ {
+  "id": "supe-wrap-veggie-carottes-poco-loco",
+  "enseigne": "supermarche",
+  "nom": "Wrap veggie carottes — Poco Loco",
+  "categorie": "sandwich",
+  "poids_g": 370.0,
+  "kcal": 1117.4,
+  "prot": 32.9,
+  "gluc": 196.1,
+  "lip": 22.6,
+  "allergenes": [
+   "gluten"
+  ],
+  "niveau": "etiquette",
+  "marque": "Poco Loco",
+  "code": "5412514936921"
+ },
+ {
+  "id": "supe-sandwich-le-mega-jambon-chorizo-mayo-legere-sode",
+  "enseigne": "supermarche",
+  "nom": "Sandwich le méga jambon chorizo mayo légère — Sodebo",
+  "categorie": "sandwich",
+  "poids_g": 270.0,
+  "kcal": 842.4,
+  "prot": 24.8,
+  "gluc": 72.9,
+  "lip": 48.6,
+  "niveau": "fabricant",
+  "marque": "Sodebo",
+  "code": "3242272920557"
+ },
+ {
+  "id": "supe-sandwich-bbq-vegetal-la-vie",
+  "enseigne": "supermarche",
+  "nom": "Sandwich BBQ végétal — La Vie",
+  "categorie": "sandwich",
+  "poids_g": 220.0,
+  "kcal": 642.4,
+  "prot": 18.9,
+  "gluc": 61.6,
+  "lip": 33.0,
+  "niveau": "etiquette",
+  "marque": "La Vie",
+  "code": "3770018078540"
+ },
+ {
+  "id": "supe-salade-de-betteraves-a-la-moutarde-a-l-ancienne-",
+  "enseigne": "supermarche",
+  "nom": "Salade de Betteraves à la Moutarde à l'Ancienne — Bonduelle",
+  "categorie": "salade",
+  "poids_g": 300.0,
+  "kcal": 153.0,
+  "prot": 4.5,
+  "gluc": 22.5,
+  "lip": 3.0,
+  "niveau": "fabricant",
+  "marque": "Bonduelle",
+  "code": "3083680588324"
+ },
+ {
+  "id": "supe-mini-quiches-picard",
+  "enseigne": "supermarche",
+  "nom": "Mini Quiches — Picard",
+  "categorie": "plat",
+  "poids_g": 270.0,
+  "kcal": 799.2,
+  "prot": 23.5,
+  "gluc": 72.9,
+  "lip": 45.9,
+  "niveau": "etiquette",
+  "marque": "Picard",
+  "code": "3270160897087"
+ },
+ {
+  "id": "supe-salade-mezze-duo-de-riz-crudites-poulet-roti-320",
+  "enseigne": "supermarche",
+  "nom": "Salade Mezze Duo de riz crudités Poulet rôti, 320g — Mix",
+  "categorie": "salade",
+  "poids_g": 320.0,
+  "kcal": 470.4,
+  "prot": 13.8,
+  "gluc": 54.4,
+  "lip": 21.1,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
+  "niveau": "etiquette",
+  "marque": "Mix",
+  "code": "3700009263143"
+ },
+ {
+  "id": "supe-quiche-lorraine-pate-pur-beurre-marque-repere-co",
+  "enseigne": "supermarche",
+  "nom": "Quiche lorraine pâte pur beurre — Marque-Repere, Côté Table",
+  "categorie": "plat",
+  "poids_g": 400.0,
+  "kcal": 1024.0,
+  "prot": 30.0,
+  "gluc": 80.0,
+  "lip": 64.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "Marque-Repere, Côté Table",
+  "code": "3564700851548"
+ },
+ {
+  "id": "supe-torti-concombre-saumon-300g-bonduelle",
+  "enseigne": "supermarche",
+  "nom": "Torti concombre saumon 300g — Bonduelle",
+  "categorie": "salade",
+  "poids_g": 300.0,
+  "kcal": 564.0,
+  "prot": 16.5,
+  "gluc": 42.0,
+  "lip": 36.0,
+  "niveau": "fabricant",
+  "marque": "Bonduelle",
+  "code": "3083680806008"
+ },
+ {
+  "id": "supe-fresh-wrap-concombre-chevre-tomates-marinees-sod",
+  "enseigne": "supermarche",
+  "nom": "Fresh wrap concombre chèvre tomates marinées — Sodebo",
+  "categorie": "sandwich",
+  "poids_g": 190.0,
+  "kcal": 410.4,
+  "prot": 12.0,
+  "gluc": 51.3,
+  "lip": 15.6,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "soja"
+  ],
+  "niveau": "fabricant",
+  "marque": "Sodebo",
+  "code": "3242272953753"
+ },
+ {
+  "id": "supe-wrap-veggie-betterave-poco-loco",
+  "enseigne": "supermarche",
+  "nom": "Wrap veggie betterave — Poco Loco",
+  "categorie": "sandwich",
+  "poids_g": 370.0,
+  "kcal": 1165.5,
+  "prot": 34.0,
+  "gluc": 199.8,
+  "lip": 22.9,
+  "allergenes": [
+   "gluten"
+  ],
+  "niveau": "etiquette",
+  "marque": "Poco Loco",
+  "code": "5412514936914"
+ },
+ {
+  "id": "supe-tacos-burger-kara-tok",
+  "enseigne": "supermarche",
+  "nom": "Tacos Burger — Kara Tok",
+  "categorie": "sandwich",
+  "poids_g": 265.0,
+  "kcal": 673.1,
+  "prot": 19.6,
+  "gluc": 71.5,
+  "lip": 31.8,
+  "niveau": "etiquette",
+  "marque": "Kara Tok",
+  "code": "3283040000736"
+ },
+ {
+  "id": "supe-wraps-6-galettes-casino",
+  "enseigne": "supermarche",
+  "nom": "Wraps - 6 galettes — Casino",
+  "categorie": "sandwich",
+  "poids_g": 370.0,
+  "kcal": 1195.1,
+  "prot": 34.8,
+  "gluc": 203.5,
+  "lip": 27.0,
+  "allergenes": [
+   "gluten"
+  ],
+  "niveau": "fabricant",
+  "marque": "Casino",
+  "code": "3222474368524"
+ },
+ {
+  "id": "supe-tortilla-wraps-it-za",
+  "enseigne": "supermarche",
+  "nom": "Tortilla Wraps — It'Za",
+  "categorie": "sandwich",
+  "poids_g": 320.0,
+  "kcal": 972.8,
+  "prot": 28.2,
+  "gluc": 176.0,
+  "lip": 15.7,
+  "allergenes": [
+   "gluten"
+  ],
+  "niveau": "etiquette",
+  "marque": "It'Za",
+  "code": "5414777000005"
+ },
+ {
+  "id": "supe-taboule-de-ble-et-quinoa-primeal",
+  "enseigne": "supermarche",
+  "nom": "Taboulé de blé et quinoa — Primeal",
+  "categorie": "salade",
+  "poids_g": 400.0,
+  "kcal": 456.0,
+  "prot": 13.2,
+  "gluc": 52.0,
+  "lip": 18.8,
+  "allergenes": [
+   "gluten"
+  ],
+  "niveau": "etiquette",
+  "marque": "Primeal",
+  "code": "3380380095399"
+ },
+ {
+  "id": "supe-salade-snacking-bol-chevre-250g-mix-mix-buffet",
+  "enseigne": "supermarche",
+  "nom": "Salade Snacking Bol Chèvre 250g MIX — Mix Buffet",
+  "categorie": "salade",
+  "poids_g": 250.0,
+  "kcal": 477.5,
+  "prot": 13.8,
+  "gluc": 40.0,
+  "lip": 27.5,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "moutarde",
+   "sesame"
+  ],
+  "niveau": "fabricant",
+  "marque": "Mix Buffet",
+  "code": "3700009252758"
+ },
+ {
   "id": "supe-wraps-de-ble-souples-x6-370g",
   "enseigne": "supermarche",
   "nom": "Wraps de blé souples x6 370g",
@@ -86912,23 +97846,6 @@ export const PRODUITS = [
   "niveau": "fabricant",
   "marque": "U",
   "code": "3256220666510"
- },
- {
-  "id": "supe-tortillas-a-base-de-farine-de-ble-grafschafter-l",
-  "enseigne": "supermarche",
-  "nom": "Tortillas à base de farine de blé — Grafschafter, Lidl",
-  "categorie": "sandwich",
-  "poids_g": 370.0,
-  "kcal": 1206.2,
-  "prot": 34.8,
-  "gluc": 202.0,
-  "lip": 27.0,
-  "allergenes": [
-   "gluten"
-  ],
-  "niveau": "etiquette",
-  "marque": "Grafschafter, Lidl",
-  "code": "20119676"
  },
  {
   "id": "supe-whole-wheat-oat-flour-wraps-terra-sana",
@@ -86948,24 +97865,309 @@ export const PRODUITS = [
   "code": "8713576000610"
  },
  {
-  "id": "supe-sandwiches-bio-delhaize-delhaize-bio",
+  "id": "supe-piemontaise-poulet-320g-bonduelle",
   "enseigne": "supermarche",
-  "nom": "Sandwiches bio delhaize — Delhaize Bio",
-  "categorie": "sandwich",
-  "poids_g": 200.0,
-  "kcal": 582.0,
-  "prot": 16.6,
-  "gluc": 90.0,
-  "lip": 16.2,
+  "nom": "Piemontaise poulet 320g — Bonduelle",
+  "categorie": "salade",
+  "poids_g": 320.0,
+  "kcal": 390.4,
+  "prot": 11.2,
+  "gluc": 25.6,
+  "lip": 25.6,
+  "niveau": "fabricant",
+  "marque": "Bonduelle",
+  "code": "3083681055429"
+ },
+ {
+  "id": "supe-quiche-lorraine-x-2-260g-monique-ranou",
+  "enseigne": "supermarche",
+  "nom": "QUICHE LORRAINE x 2 - 260G — Monique ranou",
+  "categorie": "plat",
+  "poids_g": 260.0,
+  "kcal": 708.2,
+  "prot": 20.3,
+  "gluc": 62.4,
+  "lip": 41.6,
   "allergenes": [
    "gluten",
    "lait",
-   "oeuf",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "Monique ranou",
+  "code": "3250391213825"
+ },
+ {
+  "id": "supe-quiche-lorraine-x-2-260g-netto",
+  "enseigne": "supermarche",
+  "nom": "QUICHE LORRAINE x 2 - 260G — Netto",
+  "categorie": "plat",
+  "poids_g": 260.0,
+  "kcal": 708.2,
+  "prot": 20.3,
+  "gluc": 62.4,
+  "lip": 41.6,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "Netto",
+  "code": "3250392062705"
+ },
+ {
+  "id": "supe-onigiri-au-thon-mayonnaise-select-go",
+  "enseigne": "supermarche",
+  "nom": "ONIGIRI au Thon mayonnaise — Select & Go",
+  "categorie": "plat",
+  "poids_g": 100.0,
+  "kcal": 182.0,
+  "prot": 5.2,
+  "gluc": 29.2,
+  "lip": 4.9,
+  "niveau": "etiquette",
+  "marque": "Select & Go",
+  "code": "4335619178328"
+ },
+ {
+  "id": "supe-taboule-csg-legumes-grilles-250g-cassegrain",
+  "enseigne": "supermarche",
+  "nom": "Taboule csg legumes grilles 250g — Cassegrain",
+  "categorie": "salade",
+  "poids_g": 250.0,
+  "kcal": 437.5,
+  "prot": 12.5,
+  "gluc": 52.5,
+  "lip": 17.5,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "moutarde"
+  ],
+  "niveau": "fabricant",
+  "marque": "Cassegrain",
+  "code": "3083681178609"
+ },
+ {
+  "id": "supe-taboule-libanais-300g-bonduelle",
+  "enseigne": "supermarche",
+  "nom": "Taboule libanais 300g — Bonduelle",
+  "categorie": "salade",
+  "poids_g": 300.0,
+  "kcal": 420.0,
+  "prot": 12.0,
+  "gluc": 57.0,
+  "lip": 15.0,
+  "allergenes": [
+   "gluten",
+   "moutarde"
+  ],
+  "niveau": "fabricant",
+  "marque": "Bonduelle",
+  "code": "3083681055238"
+ },
+ {
+  "id": "supe-onigiri-boeuf-sauce-okonomyaki-so-nigiri",
+  "enseigne": "supermarche",
+  "nom": "Onigiri boeuf sauce okonomyaki — So'Nigiri",
+  "categorie": "plat",
+  "poids_g": 140.0,
+  "kcal": 210.0,
+  "prot": 6.0,
+  "gluc": 38.5,
+  "lip": 2.8,
+  "allergenes": [
+   "gluten",
    "soja"
   ],
   "niveau": "etiquette",
-  "marque": "Delhaize Bio",
-  "code": "5400112727034"
+  "marque": "So'Nigiri",
+  "code": "3775000099916"
+ },
+ {
+  "id": "supe-quiche-poireau-parmesan-my-pie",
+  "enseigne": "supermarche",
+  "nom": "Quiche poireau parmesan — My pie",
+  "categorie": "plat",
+  "poids_g": 160.0,
+  "kcal": 456.0,
+  "prot": 13.0,
+  "gluc": 30.9,
+  "lip": 30.7,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "niveau": "etiquette",
+  "marque": "My pie",
+  "code": "3770007763983"
+ },
+ {
+  "id": "supe-tarte-aux-poireaux-casino",
+  "enseigne": "supermarche",
+  "nom": "Tarte aux Poireaux — Casino",
+  "categorie": "plat",
+  "poids_g": 400.0,
+  "kcal": 788.0,
+  "prot": 22.4,
+  "gluc": 80.0,
+  "lip": 40.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "Casino",
+  "code": "3222472791423"
+ },
+ {
+  "id": "supe-taboule-jean-martin",
+  "enseigne": "supermarche",
+  "nom": "Taboulé — Jean MARTIN",
+  "categorie": "salade",
+  "poids_g": 220.0,
+  "kcal": 334.4,
+  "prot": 9.5,
+  "gluc": 50.6,
+  "lip": 9.5,
+  "niveau": "etiquette",
+  "marque": "Jean MARTIN",
+  "code": "3271510000126"
+ },
+ {
+  "id": "supe-salade-emiette-de-thon-mix",
+  "enseigne": "supermarche",
+  "nom": "Salade Emietté de thon — Mix",
+  "categorie": "salade",
+  "poids_g": 320.0,
+  "kcal": 598.4,
+  "prot": 17.0,
+  "gluc": 57.6,
+  "lip": 32.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "poisson",
+   "soja"
+  ],
+  "niveau": "etiquette",
+  "marque": "Mix",
+  "code": "3700009268186"
+ },
+ {
+  "id": "supe-taboule-oriental-a-la-menthe-monoprix",
+  "enseigne": "supermarche",
+  "nom": "Taboulé oriental à la menthe — Monoprix",
+  "categorie": "salade",
+  "poids_g": 300.0,
+  "kcal": 486.0,
+  "prot": 13.8,
+  "gluc": 81.0,
+  "lip": 10.8,
+  "allergenes": [
+   "gluten"
+  ],
+  "niveau": "fabricant",
+  "marque": "Monoprix",
+  "code": "3350030181055"
+ },
+ {
+  "id": "supe-taboule-oriental-casino",
+  "enseigne": "supermarche",
+  "nom": "Taboulé oriental — Casino",
+  "categorie": "salade",
+  "poids_g": 300.0,
+  "kcal": 486.0,
+  "prot": 13.8,
+  "gluc": 81.0,
+  "lip": 10.8,
+  "allergenes": [
+   "gluten"
+  ],
+  "niveau": "fabricant",
+  "marque": "Casino",
+  "code": "3222477063846"
+ },
+ {
+  "id": "supe-pink-burger-picard",
+  "enseigne": "supermarche",
+  "nom": "Pink Burger — Picard",
+  "categorie": "sandwich",
+  "poids_g": 180.0,
+  "kcal": 515.4,
+  "prot": 14.6,
+  "gluc": 61.2,
+  "lip": 23.4,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "sesame",
+   "soja"
+  ],
+  "niveau": "etiquette",
+  "marque": "Picard",
+  "code": "3270160895199"
+ },
+ {
+  "id": "supe-bol-gourmand-falafels-mix-mix-buffet",
+  "enseigne": "supermarche",
+  "nom": "Bol gourmand falafels — Mix, Mix buffet",
+  "categorie": "salade",
+  "poids_g": 250.0,
+  "kcal": 502.5,
+  "prot": 14.2,
+  "gluc": 40.0,
+  "lip": 30.0,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "moutarde",
+   "sesame"
+  ],
+  "niveau": "fabricant",
+  "marque": "Mix, Mix buffet",
+  "code": "3700009278451"
+ },
+ {
+  "id": "supe-onigiri-thon-cuit-mayonnaise-fresh-mood",
+  "enseigne": "supermarche",
+  "nom": "Onigiri Thon cuit mayonnaise — Fresh Mood",
+  "categorie": "plat",
+  "poids_g": 120.0,
+  "kcal": 212.4,
+  "prot": 6.0,
+  "gluc": 36.0,
+  "lip": 4.8,
+  "allergenes": [
+   "moutarde",
+   "oeuf",
+   "poisson"
+  ],
+  "niveau": "etiquette",
+  "marque": "Fresh Mood",
+  "code": "3760253241762"
+ },
+ {
+  "id": "supe-balsamic-onion-mature-cheddar-quiche-deluxe",
+  "enseigne": "supermarche",
+  "nom": "Balsamic Onion & Mature cheddar quiche — Deluxe",
+  "categorie": "plat",
+  "poids_g": 420.0,
+  "kcal": 1428.0,
+  "prot": 40.3,
+  "gluc": 109.2,
+  "lip": 91.1,
+  "niveau": "etiquette",
+  "marque": "Deluxe",
+  "code": "20844257"
  },
  {
   "id": "supe-salade-pates-surimi-lidl-select-go",
@@ -86990,6 +98192,113 @@ export const PRODUITS = [
   "code": "4056489195214"
  },
  {
+  "id": "supe-taboule-oriental-180g-bonduelle",
+  "enseigne": "supermarche",
+  "nom": "Taboule oriental 180g — Bonduelle",
+  "categorie": "salade",
+  "poids_g": 180.0,
+  "kcal": 320.4,
+  "prot": 9.0,
+  "gluc": 45.0,
+  "lip": 10.8,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "moutarde"
+  ],
+  "niveau": "fabricant",
+  "marque": "Bonduelle",
+  "code": "3083681019308"
+ },
+ {
+  "id": "supe-taboule-oriental-300g-bonduelle",
+  "enseigne": "supermarche",
+  "nom": "Taboule oriental 300g — Bonduelle",
+  "categorie": "salade",
+  "poids_g": 300.0,
+  "kcal": 534.0,
+  "prot": 15.0,
+  "gluc": 75.0,
+  "lip": 18.0,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "moutarde"
+  ],
+  "niveau": "fabricant",
+  "marque": "Bonduelle",
+  "code": "3083680484466"
+ },
+ {
+  "id": "supe-mon-riz-a-la-nicoise-au-thon-pierre-martinet",
+  "enseigne": "supermarche",
+  "nom": "Mon Riz à la Niçoise au Thon — Pierre Martinet",
+  "categorie": "salade",
+  "poids_g": 300.0,
+  "kcal": 375.0,
+  "prot": 10.5,
+  "gluc": 54.0,
+  "lip": 12.6,
+  "niveau": "etiquette",
+  "marque": "Pierre Martinet",
+  "code": "3281780886436"
+ },
+ {
+  "id": "supe-riz-a-la-basquaise-300g-bonduelle",
+  "enseigne": "supermarche",
+  "nom": "Riz à la basquaise 300G — Bonduelle",
+  "categorie": "salade",
+  "poids_g": 300.0,
+  "kcal": 429.0,
+  "prot": 12.0,
+  "gluc": 63.0,
+  "lip": 13.5,
+  "niveau": "fabricant",
+  "marque": "Bonduelle",
+  "code": "3083681149586"
+ },
+ {
+  "id": "supe-onigiri-saumon-cuit-teriyaki-select-go",
+  "enseigne": "supermarche",
+  "nom": "Onigiri saumon cuit teriyaki — Select & Go",
+  "categorie": "plat",
+  "poids_g": 100.0,
+  "kcal": 172.0,
+  "prot": 4.8,
+  "gluc": 27.8,
+  "lip": 4.5,
+  "allergenes": [
+   "gluten",
+   "moutarde",
+   "oeuf",
+   "poisson",
+   "sesame",
+   "soja"
+  ],
+  "niveau": "etiquette",
+  "marque": "Select & Go",
+  "code": "4335619378735"
+ },
+ {
+  "id": "supe-tarte-aux-poireaux-auchan",
+  "enseigne": "supermarche",
+  "nom": "Tarte aux poireaux — Auchan",
+  "categorie": "plat",
+  "poids_g": 400.0,
+  "kcal": 804.0,
+  "prot": 22.4,
+  "gluc": 88.0,
+  "lip": 39.6,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "Auchan",
+  "code": "3596710275007"
+ },
+ {
   "id": "supe-wraps-multigrains-x6-370g",
   "enseigne": "supermarche",
   "nom": "Wraps multigrains - X6 370g",
@@ -87007,31 +98316,273 @@ export const PRODUITS = [
   "code": "3256229991002"
  },
  {
-  "id": "supe-maxi-moelleux-surimi-daunat",
+  "id": "supe-ma-salade-repas-veggie-jean-stalaven",
   "enseigne": "supermarche",
-  "nom": "Maxi moelleux surimi — Daunat",
-  "categorie": "sandwich",
-  "poids_g": 130.0,
-  "kcal": 331.5,
-  "prot": 9.1,
-  "gluc": 41.6,
-  "lip": 14.3,
+  "nom": "Ma salade repas Veggie — Jean Stalaven",
+  "categorie": "salade",
+  "poids_g": 280.0,
+  "kcal": 627.2,
+  "prot": 17.4,
+  "gluc": 47.6,
+  "lip": 39.2,
+  "niveau": "etiquette",
+  "marque": "Jean Stalaven",
+  "code": "3181580278977"
+ },
+ {
+  "id": "supe-taboule-aux-legumes-auchan",
+  "enseigne": "supermarche",
+  "nom": "Taboule aux legumes — Auchan",
+  "categorie": "salade",
+  "poids_g": 300.0,
+  "kcal": 465.0,
+  "prot": 12.9,
+  "gluc": 66.0,
+  "lip": 15.0,
   "allergenes": [
-   "crustaces",
+   "gluten"
+  ],
+  "niveau": "fabricant",
+  "marque": "Auchan",
+  "code": "3596710529315"
+ },
+ {
+  "id": "supe-fusilli-tomates-feta-olives-roquette-monoprix",
+  "enseigne": "supermarche",
+  "nom": "Fusilli, Tomates, Feta, Olives, Roquette — Monoprix",
+  "categorie": "salade",
+  "poids_g": 270.0,
+  "kcal": 623.7,
+  "prot": 17.3,
+  "gluc": 62.1,
+  "lip": 32.4,
+  "allergenes": [
+   "fruits-a-coque",
    "gluten",
    "lait",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "Monoprix",
+  "code": "3350033199606"
+ },
+ {
+  "id": "supe-salade-falafels-quinoa-tomate-chou-poivrons-moni",
+  "enseigne": "supermarche",
+  "nom": "Salade falafels quinoa tomate chou poivrons — Monique ranou",
+  "categorie": "salade",
+  "poids_g": 310.0,
+  "kcal": 389.4,
+  "prot": 10.8,
+  "gluc": 40.3,
+  "lip": 18.6,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "Monique ranou",
+  "code": "3250392933647"
+ },
+ {
+  "id": "supe-riz-igp-de-camargue-a-la-nicoise-300g-monique-ra",
+  "enseigne": "supermarche",
+  "nom": "Riz IGP de camargue à la niçoise - 300g — Monique ranou",
+  "categorie": "salade",
+  "poids_g": 300.0,
+  "kcal": 390.3,
+  "prot": 10.8,
+  "gluc": 57.0,
+  "lip": 12.3,
+  "allergenes": [
    "moutarde",
+   "poisson"
+  ],
+  "niveau": "fabricant",
+  "marque": "Monique ranou",
+  "code": "3250393215292"
+ },
+ {
+  "id": "supe-sala-maya-riz-haricots-rouges-mais-avocat-pierre",
+  "enseigne": "supermarche",
+  "nom": "Sala Maya Riz haricots rouges maïs avocat — Pierre Martinet",
+  "categorie": "salade",
+  "poids_g": 250.0,
+  "kcal": 332.5,
+  "prot": 9.2,
+  "gluc": 45.0,
+  "lip": 10.8,
+  "niveau": "etiquette",
+  "marque": "Pierre Martinet",
+  "code": "3281780897814"
+ },
+ {
+  "id": "supe-la-grecque-bonduelle",
+  "enseigne": "supermarche",
+  "nom": "La Grecque — Bonduelle",
+  "categorie": "salade",
+  "poids_g": 280.0,
+  "kcal": 506.8,
+  "prot": 14.0,
+  "gluc": 47.6,
+  "lip": 28.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde"
+  ],
+  "niveau": "fabricant",
+  "marque": "Bonduelle",
+  "code": "3083681061178"
+ },
+ {
+  "id": "supe-tarte-aux-poireaux-belle-france",
+  "enseigne": "supermarche",
+  "nom": "Tarte Aux Poireaux — Belle France",
+  "categorie": "plat",
+  "poids_g": 400.0,
+  "kcal": 741.2,
+  "prot": 20.4,
+  "gluc": 92.0,
+  "lip": 32.4,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "niveau": "etiquette",
+  "marque": "Belle France",
+  "code": "3258561412191"
+ },
+ {
+  "id": "supe-onigiri-spicy-tuna-coop",
+  "enseigne": "supermarche",
+  "nom": "Onigiri spicy tuna — Coop",
+  "categorie": "plat",
+  "poids_g": 110.0,
+  "kcal": 200.2,
+  "prot": 5.5,
+  "gluc": 35.2,
+  "lip": 3.9,
+  "allergenes": [
+   "moutarde",
+   "oeuf",
+   "poisson",
+   "sesame"
+  ],
+  "niveau": "etiquette",
+  "marque": "Coop",
+  "code": "7613331022578"
+ },
+ {
+  "id": "supe-tarte-poireaux-carrefour",
+  "enseigne": "supermarche",
+  "nom": "Tarte poireaux — Carrefour",
+  "categorie": "plat",
+  "poids_g": 400.0,
+  "kcal": 832.0,
+  "prot": 22.8,
+  "gluc": 80.0,
+  "lip": 44.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "Carrefour",
+  "code": "3270190216049"
+ },
+ {
+  "id": "supe-taboule-aux-noix-de-cajou-et-curry-lidl",
+  "enseigne": "supermarche",
+  "nom": "Taboulé aux noix de cajou et curry — Lidl",
+  "categorie": "salade",
+  "poids_g": 200.0,
+  "kcal": 438.0,
+  "prot": 12.0,
+  "gluc": 50.0,
+  "lip": 20.0,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten"
+  ],
+  "niveau": "etiquette",
+  "marque": "Lidl",
+  "code": "4056489040927"
+ },
+ {
+  "id": "supe-quiche-saumon-courgettes-grillees-mix-buffet-san",
+  "enseigne": "supermarche",
+  "nom": "Quiche Saumon Courgettes grillées — Mix Buffet, Sans marque",
+  "categorie": "plat",
+  "poids_g": 400.0,
+  "kcal": 1084.0,
+  "prot": 29.6,
+  "gluc": 76.0,
+  "lip": 72.0,
+  "allergenes": [
+   "gluten",
+   "lait",
    "oeuf",
    "poisson"
   ],
   "niveau": "etiquette",
-  "marque": "Daunat",
-  "code": "3367651008128"
+  "marque": "Mix Buffet, Sans marque",
+  "code": "3700009258965"
+ },
+ {
+  "id": "supe-taboule-petits-legumes-bonduelle",
+  "enseigne": "supermarche",
+  "nom": "Taboule petits légumes — Bonduelle",
+  "categorie": "salade",
+  "poids_g": 110.0,
+  "kcal": 198.0,
+  "prot": 5.4,
+  "gluc": 24.2,
+  "lip": 8.5,
+  "niveau": "fabricant",
+  "marque": "Bonduelle",
+  "code": "3083681173253"
+ },
+ {
+  "id": "supe-rouleaux-de-printemps-crevettes-papylee",
+  "enseigne": "supermarche",
+  "nom": "Rouleaux de printemps crevettes — Papylee",
+  "categorie": "plat",
+  "poids_g": 300.0,
+  "kcal": 639.0,
+  "prot": 17.4,
+  "gluc": 139.5,
+  "lip": 1.2,
+  "niveau": "etiquette",
+  "marque": "Papylee",
+  "code": "3460873204726"
+ },
+ {
+  "id": "supe-tarte-chevre-epinards-monique-ranou",
+  "enseigne": "supermarche",
+  "nom": "Tarte chèvre épinards — Monique ranou",
+  "categorie": "plat",
+  "poids_g": 400.0,
+  "kcal": 840.0,
+  "prot": 22.8,
+  "gluc": 100.0,
+  "lip": 38.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "Monique ranou",
+  "code": "3250391394265"
  },
  {
   "id": "supe-coffret-thon-avocat-mix-buffet",
   "enseigne": "supermarche",
-  "nom": "Coffret Thon Avocat — Mix buffet",
+  "nom": "Coffret Thon Avocat — Mix Buffet",
   "categorie": "salade",
   "poids_g": 320.0,
   "kcal": 672.0,
@@ -87048,13 +98599,205 @@ export const PRODUITS = [
    "soja"
   ],
   "niveau": "fabricant",
-  "marque": "Mix buffet",
+  "marque": "Mix Buffet",
   "code": "3700009271872"
+ },
+ {
+  "id": "supe-carrefour-sensation-mini-loempia-poulet-aigre-do",
+  "enseigne": "supermarche",
+  "nom": "Carrefour Sensation Mini Loempia Poulet Aigre-Douce 12 Pièces",
+  "categorie": "plat",
+  "poids_g": 340.0,
+  "kcal": 703.8,
+  "prot": 19.0,
+  "gluc": 74.8,
+  "lip": 34.0,
+  "allergenes": [
+   "gluten",
+   "soja"
+  ],
+  "niveau": "fabricant",
+  "marque": "Carrefour",
+  "code": "5400101241640"
+ },
+ {
+  "id": "supe-sandwichs-delipain",
+  "enseigne": "supermarche",
+  "nom": "Sandwichs — Délipain",
+  "categorie": "sandwich",
+  "poids_g": 450.0,
+  "kcal": 1368.0,
+  "prot": 36.9,
+  "gluc": 238.5,
+  "lip": 27.4,
+  "niveau": "etiquette",
+  "marque": "Délipain",
+  "code": "27018156"
+ },
+ {
+  "id": "supe-tarte-aux-poireaux-2x130g",
+  "enseigne": "supermarche",
+  "nom": "Tarte aux poireaux 2x130g",
+  "categorie": "plat",
+  "poids_g": 260.0,
+  "kcal": 626.6,
+  "prot": 16.9,
+  "gluc": 49.4,
+  "lip": 39.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "U",
+  "code": "3256226758394"
+ },
+ {
+  "id": "supe-salade-facon-savoyarde-250g-bonduelle",
+  "enseigne": "supermarche",
+  "nom": "Salade façon Savoyarde 250g — Bonduelle",
+  "categorie": "salade",
+  "poids_g": 250.0,
+  "kcal": 372.5,
+  "prot": 10.0,
+  "gluc": 27.5,
+  "lip": 23.8,
+  "niveau": "fabricant",
+  "marque": "Bonduelle",
+  "code": "3083681167986"
+ },
+ {
+  "id": "supe-quiche-saumon-epinards-pierre-schmidt",
+  "enseigne": "supermarche",
+  "nom": "Quiche saumon epinards — Pierre Schmidt",
+  "categorie": "plat",
+  "poids_g": 280.0,
+  "kcal": 795.2,
+  "prot": 21.3,
+  "gluc": 56.0,
+  "lip": 53.2,
+  "niveau": "etiquette",
+  "marque": "Pierre Schmidt",
+  "code": "3234510012452"
+ },
+ {
+  "id": "supe-taboule-raisins-300-g-a-orientale-monique-ranou",
+  "enseigne": "supermarche",
+  "nom": "Taboule raisins 300 g a orientale — Monique ranou",
+  "categorie": "salade",
+  "poids_g": 300.0,
+  "kcal": 497.4,
+  "prot": 13.2,
+  "gluc": 69.0,
+  "lip": 17.4,
+  "allergenes": [
+   "gluten"
+  ],
+  "niveau": "fabricant",
+  "marque": "Monique ranou",
+  "code": "3250390473398"
+ },
+ {
+  "id": "supe-salade-provencale-sodebo",
+  "enseigne": "supermarche",
+  "nom": "Salade provençale — Sodebo",
+  "categorie": "salade",
+  "poids_g": 320.0,
+  "kcal": 675.2,
+  "prot": 17.9,
+  "gluc": 70.4,
+  "lip": 32.0,
+  "niveau": "fabricant",
+  "marque": "Sodebo",
+  "code": "3242274001759"
+ },
+ {
+  "id": "supe-tarte-epinard-creme-fraiche-pignon-de-pin-parmes",
+  "enseigne": "supermarche",
+  "nom": "Tarte épinard, crème fraiche, pignon de pin, parmesan — Picard",
+  "categorie": "plat",
+  "poids_g": 400.0,
+  "kcal": 996.0,
+  "prot": 26.4,
+  "gluc": 72.0,
+  "lip": 68.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "niveau": "etiquette",
+  "marque": "Picard",
+  "code": "3270160711888"
+ },
+ {
+  "id": "supe-coffret-poulet-avocat-mix-mix-buffet",
+  "enseigne": "supermarche",
+  "nom": "Coffret Poulet Avocat — Mix, Mix buffet",
+  "categorie": "salade",
+  "poids_g": 320.0,
+  "kcal": 652.8,
+  "prot": 17.3,
+  "gluc": 60.8,
+  "lip": 35.2,
+  "niveau": "fabricant",
+  "marque": "Mix, Mix buffet",
+  "code": "3700009269114"
+ },
+ {
+  "id": "supe-toasts-brioches-pour-foie-gras-barilla-harrys",
+  "enseigne": "supermarche",
+  "nom": "Toasts briochés pour foie gras — Barilla, Harrys",
+  "categorie": "sandwich",
+  "poids_g": 280.0,
+  "kcal": 856.8,
+  "prot": 22.7,
+  "gluc": 146.7,
+  "lip": 17.6,
+  "allergenes": [
+   "gluten",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "Barilla, Harrys",
+  "code": "3228850001283"
+ },
+ {
+  "id": "supe-mexican-style-bean-sweet-potato-wrap-marks-spenc",
+  "enseigne": "supermarche",
+  "nom": "Mexican Style Bean & Sweet Potato Wrap — Marks Spencers",
+  "categorie": "sandwich",
+  "poids_g": 236.0,
+  "kcal": 449.9,
+  "prot": 11.9,
+  "gluc": 62.4,
+  "lip": 14.7,
+  "niveau": "etiquette",
+  "marque": "Marks Spencers",
+  "code": "00321433"
+ },
+ {
+  "id": "supe-taboule-oriental-belle-france",
+  "enseigne": "supermarche",
+  "nom": "Taboulé Oriental — Belle France",
+  "categorie": "salade",
+  "poids_g": 300.0,
+  "kcal": 477.0,
+  "prot": 12.6,
+  "gluc": 69.0,
+  "lip": 15.3,
+  "allergenes": [
+   "gluten"
+  ],
+  "niveau": "etiquette",
+  "marque": "Belle France",
+  "code": "3258561469966"
  },
  {
   "id": "supe-salade-de-pois-chiche-mix-buffet",
   "enseigne": "supermarche",
-  "nom": "Salade de pois chiche — Mix buffet",
+  "nom": "Salade de pois chiche — Mix Buffet",
   "categorie": "salade",
   "poids_g": 250.0,
   "kcal": 455.0,
@@ -87066,7 +98809,7 @@ export const PRODUITS = [
    "moutarde"
   ],
   "niveau": "etiquette",
-  "marque": "Mix buffet",
+  "marque": "Mix Buffet",
   "code": "3700009274941"
  },
  {
@@ -87090,7 +98833,7 @@ export const PRODUITS = [
  {
   "id": "supe-salade-veggie-chef-select",
   "enseigne": "supermarche",
-  "nom": "Salade veggie — Chef-Select",
+  "nom": "Salade veggie — Chef Select",
   "categorie": "salade",
   "poids_g": 250.0,
   "kcal": 447.5,
@@ -87102,8 +98845,41 @@ export const PRODUITS = [
    "moutarde"
   ],
   "niveau": "etiquette",
-  "marque": "Chef-Select",
+  "marque": "Chef Select",
   "code": "40882857"
+ },
+ {
+  "id": "supe-taboule-a-l-orientale-tout-feu-tout-frais-2",
+  "enseigne": "supermarche",
+  "nom": "Taboulé a l’orientale — Tout Feu Tout Frais",
+  "categorie": "salade",
+  "poids_g": 400.0,
+  "kcal": 716.0,
+  "prot": 18.8,
+  "gluc": 100.0,
+  "lip": 25.2,
+  "niveau": "etiquette",
+  "marque": "Tout Feu Tout Frais",
+  "code": "3760039501776"
+ },
+ {
+  "id": "supe-tarte-aux-poireaux-emmental-et-creme-fraiche-mar",
+  "enseigne": "supermarche",
+  "nom": "Tarte aux Poireaux, Emmental et crème Fraiche — Marie",
+  "categorie": "plat",
+  "poids_g": 400.0,
+  "kcal": 853.6,
+  "prot": 22.4,
+  "gluc": 88.0,
+  "lip": 44.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "Marie",
+  "code": "3166352920674"
  },
  {
   "id": "supe-poco-loco-wraps-original",
@@ -87119,8 +98895,39 @@ export const PRODUITS = [
    "gluten"
   ],
   "niveau": "etiquette",
-  "marque": "Poco loco",
+  "marque": "Poco Loco",
   "code": "5412514934040"
+ },
+ {
+  "id": "supe-canapes-nature-leader-price",
+  "enseigne": "supermarche",
+  "nom": "Canapés Nature — Leader Price",
+  "categorie": "sandwich",
+  "poids_g": 280.0,
+  "kcal": 800.8,
+  "prot": 21.0,
+  "gluc": 140.0,
+  "lip": 16.0,
+  "allergenes": [
+   "gluten"
+  ],
+  "niveau": "etiquette",
+  "marque": "Leader Price",
+  "code": "3263859761813"
+ },
+ {
+  "id": "supe-wrap-falafel-monoprix",
+  "enseigne": "supermarche",
+  "nom": "Wrap Falafel — Monoprix",
+  "categorie": "sandwich",
+  "poids_g": 180.0,
+  "kcal": 385.2,
+  "prot": 10.1,
+  "gluc": 50.4,
+  "lip": 14.2,
+  "niveau": "etiquette",
+  "marque": "Monoprix",
+  "code": "3350033694712"
  },
  {
   "id": "supe-wraper-s-poulet-pane-cheddar-oignons-sodebo",
@@ -87142,6 +98949,20 @@ export const PRODUITS = [
   "code": "3242273012251"
  },
  {
+  "id": "supe-onigiri-saumon-cru-fromage-fresh-mood",
+  "enseigne": "supermarche",
+  "nom": "Onigiri Saumon Cru fromage — Fresh Mood",
+  "categorie": "plat",
+  "poids_g": 120.0,
+  "kcal": 213.6,
+  "prot": 5.6,
+  "gluc": 36.0,
+  "lip": 5.0,
+  "niveau": "etiquette",
+  "marque": "Fresh Mood",
+  "code": "3760253241748"
+ },
+ {
   "id": "supe-salad-jar-la-californienne-boulgour-quinoa-grain",
   "enseigne": "supermarche",
   "nom": "SALAD JAR - La Californienne - Boulgour quinoa, graines de courge, pois chiches, légumes, sauce blanche — Fleury Michon",
@@ -87158,6 +98979,109 @@ export const PRODUITS = [
   "niveau": "fabricant",
   "marque": "Fleury Michon",
   "code": "3302749671020"
+ },
+ {
+  "id": "supe-taboule-a-l-orientale-duo-de-poivrons-et-menthe-",
+  "enseigne": "supermarche",
+  "nom": "Taboulé A L'ORIENTALE Duo de poivrons et menthe — Carrefour, Carrefour Le Marché",
+  "categorie": "salade",
+  "poids_g": 200.0,
+  "kcal": 336.0,
+  "prot": 8.8,
+  "gluc": 46.0,
+  "lip": 12.0,
+  "allergenes": [
+   "gluten",
+   "moutarde"
+  ],
+  "niveau": "fabricant",
+  "marque": "Carrefour, Carrefour Le Marché",
+  "code": "3245413474988"
+ },
+ {
+  "id": "supe-taboule-a-l-orientale-duo-de-poivrons-et-menthe--2",
+  "enseigne": "supermarche",
+  "nom": "Taboulé A L'ORIENTALE Duo de poivrons et menthe — Carrefour, Groupe Carrefour",
+  "categorie": "salade",
+  "poids_g": 400.0,
+  "kcal": 672.0,
+  "prot": 17.6,
+  "gluc": 92.0,
+  "lip": 24.0,
+  "allergenes": [
+   "gluten",
+   "moutarde"
+  ],
+  "niveau": "fabricant",
+  "marque": "Carrefour, Groupe Carrefour",
+  "code": "3245413475565"
+ },
+ {
+  "id": "supe-penne-au-surimi-deli-salades",
+  "enseigne": "supermarche",
+  "nom": "Penne au surimi — Déli' Salades",
+  "categorie": "salade",
+  "poids_g": 300.0,
+  "kcal": 516.0,
+  "prot": 13.5,
+  "gluc": 45.0,
+  "lip": 30.0,
+  "allergenes": [
+   "crustaces",
+   "gluten",
+   "moutarde",
+   "oeuf",
+   "poisson"
+  ],
+  "niveau": "etiquette",
+  "marque": "Déli' Salades",
+  "code": "26014241"
+ },
+ {
+  "id": "supe-riz-a-la-provencale-auchan",
+  "enseigne": "supermarche",
+  "nom": "Riz a la provencale — Auchan",
+  "categorie": "salade",
+  "poids_g": 300.0,
+  "kcal": 402.0,
+  "prot": 10.5,
+  "gluc": 63.0,
+  "lip": 12.0,
+  "allergenes": [
+   "moutarde",
+   "poisson"
+  ],
+  "niveau": "fabricant",
+  "marque": "Auchan",
+  "code": "3596710529292"
+ },
+ {
+  "id": "supe-onigiri-saumon-wakame-mowi",
+  "enseigne": "supermarche",
+  "nom": "Onigiri saumon wakame — Mowi",
+  "categorie": "plat",
+  "poids_g": 100.0,
+  "kcal": 157.0,
+  "prot": 4.1,
+  "gluc": 25.1,
+  "lip": 4.3,
+  "niveau": "etiquette",
+  "marque": "Mowi",
+  "code": "4069360000033"
+ },
+ {
+  "id": "supe-thon-mayo-spicy-grand-frais",
+  "enseigne": "supermarche",
+  "nom": "Thon mayo spicy — Grand Frais",
+  "categorie": "plat",
+  "poids_g": 125.0,
+  "kcal": 237.5,
+  "prot": 6.2,
+  "gluc": 32.5,
+  "lip": 8.8,
+  "niveau": "etiquette",
+  "marque": "Grand Frais",
+  "code": "3760373401121"
  },
  {
   "id": "supe-betteraves-rouges-mix-buffet",
@@ -87177,6 +99101,154 @@ export const PRODUITS = [
   "code": "3700009260739"
  },
  {
+  "id": "supe-salade-duo-de-riz-emiette-de-thon-mix",
+  "enseigne": "supermarche",
+  "nom": "Salade & Duo de riz émietté de thon — Mix",
+  "categorie": "salade",
+  "poids_g": 410.0,
+  "kcal": 631.4,
+  "prot": 16.4,
+  "gluc": 65.6,
+  "lip": 32.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "poisson",
+   "soja"
+  ],
+  "niveau": "etiquette",
+  "marque": "Mix",
+  "code": "3700009268759"
+ },
+ {
+  "id": "supe-planet-wrap-grec-sodebo",
+  "enseigne": "supermarche",
+  "nom": "Planet wrap grec — Sodebo",
+  "categorie": "sandwich",
+  "poids_g": 220.0,
+  "kcal": 459.8,
+  "prot": 11.9,
+  "gluc": 52.8,
+  "lip": 19.8,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ],
+  "niveau": "fabricant",
+  "marque": "Sodebo",
+  "code": "3242273000159"
+ },
+ {
+  "id": "supe-taboule-aux-5-legumes-pierre-martinet",
+  "enseigne": "supermarche",
+  "nom": "Taboulé aux 5 légumes — Pierre Martinet",
+  "categorie": "salade",
+  "poids_g": 300.0,
+  "kcal": 453.0,
+  "prot": 11.7,
+  "gluc": 60.0,
+  "lip": 16.8,
+  "allergenes": [
+   "gluten"
+  ],
+  "niveau": "etiquette",
+  "marque": "Pierre Martinet",
+  "code": "3281780868814"
+ },
+ {
+  "id": "supe-fettucine-aux-2-saumons-carrefour",
+  "enseigne": "supermarche",
+  "nom": "Fettucine aux 2 saumons — Carrefour",
+  "categorie": "salade",
+  "poids_g": 300.0,
+  "kcal": 642.0,
+  "prot": 16.5,
+  "gluc": 39.0,
+  "lip": 45.0,
+  "allergenes": [
+   "gluten",
+   "moutarde",
+   "oeuf",
+   "poisson"
+  ],
+  "niveau": "fabricant",
+  "marque": "Carrefour",
+  "code": "3245413924384"
+ },
+ {
+  "id": "supe-tarte-aux-poireaux-toupargel",
+  "enseigne": "supermarche",
+  "nom": "Tarte aux poireaux — Toupargel",
+  "categorie": "plat",
+  "poids_g": 400.0,
+  "kcal": 810.0,
+  "prot": 20.8,
+  "gluc": 80.8,
+  "lip": 43.6,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "niveau": "etiquette",
+  "marque": "Toupargel",
+  "code": "3760011177234"
+ },
+ {
+  "id": "supe-scala-pierre-martinet",
+  "enseigne": "supermarche",
+  "nom": "Scala — Pierre Martinet",
+  "categorie": "salade",
+  "poids_g": 250.0,
+  "kcal": 397.5,
+  "prot": 10.2,
+  "gluc": 45.0,
+  "lip": 18.2,
+  "niveau": "etiquette",
+  "marque": "Pierre Martinet",
+  "code": "3281780898699"
+ },
+ {
+  "id": "supe-toast-rond-brioche-250g-chabrior-intermarche",
+  "enseigne": "supermarche",
+  "nom": "Toast Rond Brioché 250g — Chabrior, Intermarché",
+  "categorie": "sandwich",
+  "poids_g": 250.0,
+  "kcal": 772.5,
+  "prot": 19.8,
+  "gluc": 125.0,
+  "lip": 19.2,
+  "allergenes": [
+   "gluten",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "Chabrior, Intermarché",
+  "code": "3250390557142"
+ },
+ {
+  "id": "supe-salade-serpentini-chevre-noix-et-tomates-cerise-",
+  "enseigne": "supermarche",
+  "nom": "Salade Serpentini Chèvre Noix et Tomates Cerise — Bistro Vite",
+  "categorie": "salade",
+  "poids_g": 250.0,
+  "kcal": 515.0,
+  "prot": 13.2,
+  "gluc": 40.0,
+  "lip": 32.5,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "moutarde"
+  ],
+  "niveau": "etiquette",
+  "marque": "Bistro Vite",
+  "code": "2006050031825"
+ },
+ {
   "id": "supe-salade-de-perles-au-quinoa-feta-monoprix",
   "enseigne": "supermarche",
   "nom": "Salade de perles au quinoa feta — Monoprix",
@@ -87189,6 +99261,74 @@ export const PRODUITS = [
   "niveau": "etiquette",
   "marque": "Monoprix",
   "code": "3350033547193"
+ },
+ {
+  "id": "supe-taboule-oriental-deli-salades",
+  "enseigne": "supermarche",
+  "nom": "Taboulé oriental — Déli' Salades",
+  "categorie": "salade",
+  "poids_g": 300.0,
+  "kcal": 528.0,
+  "prot": 13.5,
+  "gluc": 75.0,
+  "lip": 18.0,
+  "allergenes": [
+   "gluten"
+  ],
+  "niveau": "etiquette",
+  "marque": "Déli' Salades",
+  "code": "26008189"
+ },
+ {
+  "id": "supe-salade-riz-avoine-et-legumes-bio-bjorg",
+  "enseigne": "supermarche",
+  "nom": "Salade Riz, avoine et légumes Bio Bjorg",
+  "categorie": "salade",
+  "poids_g": 180.0,
+  "kcal": 266.0,
+  "prot": 6.8,
+  "gluc": 35.5,
+  "lip": 9.7,
+  "allergenes": [
+   "gluten",
+   "moutarde"
+  ],
+  "niveau": "etiquette",
+  "marque": "Bjorg",
+  "code": "3229820786223"
+ },
+ {
+  "id": "supe-mini-rouleaux-printaniers-chine-vegan-soto",
+  "enseigne": "supermarche",
+  "nom": "Mini Rouleaux printaniers Chine vegan — Soto",
+  "categorie": "plat",
+  "poids_g": 200.0,
+  "kcal": 384.0,
+  "prot": 9.8,
+  "gluc": 50.0,
+  "lip": 15.2,
+  "allergenes": [
+   "gluten",
+   "sesame",
+   "soja"
+  ],
+  "niveau": "etiquette",
+  "marque": "Soto",
+  "code": "4026584142208"
+ },
+ {
+  "id": "supe-mini-fruhlingsrollen-china-soto-spezialitaten",
+  "enseigne": "supermarche",
+  "nom": "Mini-Frühlingsrollen China — Soto Spezialitäten",
+  "categorie": "plat",
+  "poids_g": 200.0,
+  "kcal": 384.0,
+  "prot": 9.8,
+  "gluc": 50.0,
+  "lip": 15.2,
+  "niveau": "etiquette",
+  "marque": "Soto Spezialitäten",
+  "code": "4026584132209"
  },
  {
   "id": "supe-buddha-bol-falafel-mix",
@@ -87205,9 +99345,29 @@ export const PRODUITS = [
   "code": "3700009263846"
  },
  {
+  "id": "supe-salade-selection-chevre-lidl-select-go",
+  "enseigne": "supermarche",
+  "nom": "Salade sélection Chèvre — Lidl, Select & Go",
+  "categorie": "salade",
+  "poids_g": 250.0,
+  "kcal": 517.5,
+  "prot": 13.2,
+  "gluc": 39.2,
+  "lip": 33.0,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "moutarde"
+  ],
+  "niveau": "etiquette",
+  "marque": "Lidl, Select & Go",
+  "code": "4056489276975"
+ },
+ {
   "id": "supe-helios-pierre-martinet",
   "enseigne": "supermarche",
-  "nom": "Hélios — Pierre-Martinet",
+  "nom": "Hélios — Pierre Martinet",
   "categorie": "salade",
   "poids_g": 220.0,
   "kcal": 396.0,
@@ -87215,8 +99375,45 @@ export const PRODUITS = [
   "gluc": 44.0,
   "lip": 18.5,
   "niveau": "etiquette",
-  "marque": "Pierre-Martinet",
+  "marque": "Pierre Martinet",
   "code": "3281780894189"
+ },
+ {
+  "id": "supe-tarte-aux-poireaux-400g",
+  "enseigne": "supermarche",
+  "nom": "Tarte aux poireaux 400g",
+  "categorie": "plat",
+  "poids_g": 400.0,
+  "kcal": 800.0,
+  "prot": 20.4,
+  "gluc": 88.0,
+  "lip": 39.2,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "U",
+  "code": "3256224706021"
+ },
+ {
+  "id": "supe-riz-nicois-u",
+  "enseigne": "supermarche",
+  "nom": "Riz niçois — U",
+  "categorie": "salade",
+  "poids_g": 300.0,
+  "kcal": 459.0,
+  "prot": 11.7,
+  "gluc": 54.0,
+  "lip": 20.7,
+  "allergenes": [
+   "moutarde",
+   "poisson"
+  ],
+  "niveau": "etiquette",
+  "marque": "U",
+  "code": "3256224660248"
  },
  {
   "id": "supe-wraps-gruma-netherlands-b-v",
@@ -87253,9 +99450,90 @@ export const PRODUITS = [
   "code": "8437000906742"
  },
  {
+  "id": "supe-dessaint-4-wraps-tortillas-245g",
+  "enseigne": "supermarche",
+  "nom": "Dessaint 4 Wraps Tortillas 245g",
+  "categorie": "sandwich",
+  "poids_g": 245.0,
+  "kcal": 730.1,
+  "prot": 18.6,
+  "gluc": 121.8,
+  "lip": 18.6,
+  "allergenes": [
+   "gluten"
+  ],
+  "niveau": "etiquette",
+  "marque": "Dessaint",
+  "code": "3663219010269"
+ },
+ {
+  "id": "supe-rouleaux-de-printemps-aux-crevettes-picard",
+  "enseigne": "supermarche",
+  "nom": "rouleaux de printemps aux crevettes — Picard",
+  "categorie": "plat",
+  "poids_g": 200.0,
+  "kcal": 228.0,
+  "prot": 5.8,
+  "gluc": 56.0,
+  "lip": 1.2,
+  "niveau": "etiquette",
+  "marque": "Picard",
+  "code": "3270160860081"
+ },
+ {
+  "id": "supe-macedoine-auchan",
+  "enseigne": "supermarche",
+  "nom": "Macédoine — Auchan",
+  "categorie": "salade",
+  "poids_g": 300.0,
+  "kcal": 354.0,
+  "prot": 9.0,
+  "gluc": 15.0,
+  "lip": 26.1,
+  "allergenes": [
+   "moutarde",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "Auchan",
+  "code": "3596710446995"
+ },
+ {
+  "id": "supe-mini-involtini-primavera-di-pollo-con-salsa-agro",
+  "enseigne": "supermarche",
+  "nom": "Mini involtini primavera di pollo con salsa agrodolce — Anna's Best",
+  "categorie": "plat",
+  "poids_g": 320.0,
+  "kcal": 630.4,
+  "prot": 16.0,
+  "gluc": 86.4,
+  "lip": 22.4,
+  "allergenes": [
+   "gluten",
+   "moutarde"
+  ],
+  "niveau": "etiquette",
+  "marque": "Anna's Best",
+  "code": "7610200421869"
+ },
+ {
+  "id": "supe-tarte-aux-poireaux-emmental-et-creme-fraiche-pur",
+  "enseigne": "supermarche",
+  "nom": "Tarte aux Poireaux Emmental et Crème Fraîche Pur Beurre — Marie",
+  "categorie": "plat",
+  "poids_g": 400.0,
+  "kcal": 836.0,
+  "prot": 21.2,
+  "gluc": 76.0,
+  "lip": 48.0,
+  "niveau": "fabricant",
+  "marque": "Marie",
+  "code": "3248830000600"
+ },
+ {
   "id": "supe-mon-cervelas-facon-remoulade-pierre-martinet",
   "enseigne": "supermarche",
-  "nom": "Mon cervelas façon rémoulade — Pierre-Martinet",
+  "nom": "Mon cervelas façon rémoulade — Pierre Martinet",
   "categorie": "salade",
   "poids_g": 300.0,
   "kcal": 795.0,
@@ -87269,13 +99547,84 @@ export const PRODUITS = [
    "soja"
   ],
   "niveau": "etiquette",
-  "marque": "Pierre-Martinet",
+  "marque": "Pierre Martinet",
   "code": "3281780063202"
+ },
+ {
+  "id": "supe-le-vegan-oriental-croquez-bio",
+  "enseigne": "supermarche",
+  "nom": "Le Vegan oriental — Croquez Bio",
+  "categorie": "sandwich",
+  "poids_g": 180.0,
+  "kcal": 376.2,
+  "prot": 9.5,
+  "gluc": 48.4,
+  "lip": 15.8,
+  "allergenes": [
+   "gluten"
+  ],
+  "niveau": "etiquette",
+  "marque": "Croquez Bio",
+  "code": "3760198789015"
+ },
+ {
+  "id": "supe-taboule-oriental-auchan",
+  "enseigne": "supermarche",
+  "nom": "Taboulé oriental — Auchan",
+  "categorie": "salade",
+  "poids_g": 300.0,
+  "kcal": 525.0,
+  "prot": 13.2,
+  "gluc": 78.0,
+  "lip": 16.8,
+  "allergenes": [
+   "gluten"
+  ],
+  "niveau": "fabricant",
+  "marque": "Auchan",
+  "code": "3596710494316"
+ },
+ {
+  "id": "supe-wrap-falafels-avocat-lidl-mix-buffet",
+  "enseigne": "supermarche",
+  "nom": "Wrap Falafels Avocat — Lidl, Mix Buffet",
+  "categorie": "sandwich",
+  "poids_g": 190.0,
+  "kcal": 478.8,
+  "prot": 12.0,
+  "gluc": 57.0,
+  "lip": 20.9,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ],
+  "niveau": "etiquette",
+  "marque": "Lidl, Mix Buffet",
+  "code": "3700009275641"
+ },
+ {
+  "id": "supe-tartes-aux-poireaux-et-a-l-emmental-rape-marque-",
+  "enseigne": "supermarche",
+  "nom": "Tartes aux poireaux et à l'emmental râpé — Marque-Repere, Côté Table",
+  "categorie": "plat",
+  "poids_g": 260.0,
+  "kcal": 655.2,
+  "prot": 16.4,
+  "gluc": 57.2,
+  "lip": 39.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "Marque-Repere, Côté Table",
+  "code": "3564700427521"
  },
  {
   "id": "supe-wraps-fromage-de-chevre-pane-carottes-et-tomates",
   "enseigne": "supermarche",
-  "nom": "Wraps fromage de chèvre pané carottes et tomates — Select&Go",
+  "nom": "Wraps fromage de chèvre pané carottes et tomates — Select & Go",
   "categorie": "sandwich",
   "poids_g": 190.0,
   "kcal": 608.0,
@@ -87289,25 +99638,108 @@ export const PRODUITS = [
    "oeuf"
   ],
   "niveau": "etiquette",
-  "marque": "Select&Go",
+  "marque": "Select & Go",
   "code": "4335619017160"
  },
  {
-  "id": "supe-6-wraps-de-farine-de-ble-entier-deli-sun",
+  "id": "supe-onigiri-uf-bacon-vegetal-shaki-shaki",
   "enseigne": "supermarche",
-  "nom": "6 Wraps de farine de blé entier — Deli Sun",
+  "nom": "Onigiri œuf bacon végétal — Shaki Shaki",
+  "categorie": "plat",
+  "poids_g": 125.0,
+  "kcal": 156.2,
+  "prot": 3.9,
+  "gluc": 23.8,
+  "lip": 5.0,
+  "niveau": "etiquette",
+  "marque": "Shaki Shaki",
+  "code": "3760373400391"
+ },
+ {
+  "id": "supe-toast-rond-froment-280g-36-tranches-chabrior",
+  "enseigne": "supermarche",
+  "nom": "Toast Rond Froment 280g (36 tranches) — Chabrior",
   "categorie": "sandwich",
-  "poids_g": 360.0,
-  "kcal": 1110.0,
-  "prot": 27.6,
-  "gluc": 180.0,
-  "lip": 27.6,
+  "poids_g": 280.0,
+  "kcal": 829.6,
+  "prot": 20.7,
+  "gluc": 145.6,
+  "lip": 16.5,
+  "allergenes": [
+   "gluten"
+  ],
+  "niveau": "fabricant",
+  "marque": "Chabrior",
+  "code": "3250390322931"
+ },
+ {
+  "id": "supe-taboule-libanais-pierre-martinet",
+  "enseigne": "supermarche",
+  "nom": "Taboulé Libanais — Pierre Martinet",
+  "categorie": "salade",
+  "poids_g": 250.0,
+  "kcal": 422.5,
+  "prot": 10.5,
+  "gluc": 55.0,
+  "lip": 16.5,
   "allergenes": [
    "gluten"
   ],
   "niveau": "etiquette",
-  "marque": "Deli Sun",
-  "code": "8437011503077"
+  "marque": "Pierre Martinet",
+  "code": "3281780873818"
+ },
+ {
+  "id": "supe-toast-rond-nature-netto",
+  "enseigne": "supermarche",
+  "nom": "Toast Rond Nature — Netto",
+  "categorie": "sandwich",
+  "poids_g": 280.0,
+  "kcal": 834.4,
+  "prot": 20.7,
+  "gluc": 145.6,
+  "lip": 16.8,
+  "allergenes": [
+   "gluten"
+  ],
+  "niveau": "fabricant",
+  "marque": "Netto",
+  "code": "3250390681335"
+ },
+ {
+  "id": "supe-rouleaux-de-printemps-aux-legumes-pran",
+  "enseigne": "supermarche",
+  "nom": "Rouleaux de printemps aux légumes — Pran",
+  "categorie": "plat",
+  "poids_g": 200.0,
+  "kcal": 412.0,
+  "prot": 10.2,
+  "gluc": 62.4,
+  "lip": 11.6,
+  "allergenes": [
+   "gluten",
+   "moutarde"
+  ],
+  "niveau": "etiquette",
+  "marque": "Pran",
+  "code": "0840205769674"
+ },
+ {
+  "id": "supe-mon-taboule-oriental-pierre-martinet",
+  "enseigne": "supermarche",
+  "nom": "Mon Taboulé Oriental — Pierre Martinet",
+  "categorie": "salade",
+  "poids_g": 310.0,
+  "kcal": 567.3,
+  "prot": 14.0,
+  "gluc": 77.5,
+  "lip": 20.8,
+  "allergenes": [
+   "gluten"
+  ],
+  "niveau": "etiquette",
+  "marque": "Pierre Martinet",
+  "code": "3281780893915"
  },
  {
   "id": "supe-chessy-chevre-pane-oignons-frits-daunat",
@@ -87330,30 +99762,280 @@ export const PRODUITS = [
   "code": "3367651009835"
  },
  {
-  "id": "supe-chevre-legumes-du-soleil-marque-repere-cote-snac",
+  "id": "supe-taboule-a-l-orientale-marque-repere-menu-fraiche",
   "enseigne": "supermarche",
-  "nom": "Chèvre légumes du soleil — Marque-Repere, Côté Snack",
+  "nom": "Taboulé à l'orientale — Marque-Repere, Menu Fraîcheur",
+  "categorie": "salade",
+  "poids_g": 300.0,
+  "kcal": 501.0,
+  "prot": 12.3,
+  "gluc": 81.0,
+  "lip": 16.8,
+  "allergenes": [
+   "gluten"
+  ],
+  "niveau": "fabricant",
+  "marque": "Marque-Repere, Menu Fraîcheur",
+  "code": "3564700330715"
+ },
+ {
+  "id": "supe-tarte-aux-poireaux-a-la-creme-fraiche-casino",
+  "enseigne": "supermarche",
+  "nom": "Tarte aux poireaux A LA CREME FRAÎCHE — Casino",
+  "categorie": "plat",
+  "poids_g": 350.0,
+  "kcal": 829.5,
+  "prot": 20.3,
+  "gluc": 73.5,
+  "lip": 49.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "Casino",
+  "code": "3222475507458"
+ },
+ {
+  "id": "supe-salade-izmir-pierre-martinet",
+  "enseigne": "supermarche",
+  "nom": "Salade Izmir — Pierre Martinet",
+  "categorie": "salade",
+  "poids_g": 250.0,
+  "kcal": 460.0,
+  "prot": 11.2,
+  "gluc": 57.5,
+  "lip": 18.5,
+  "niveau": "etiquette",
+  "marque": "Pierre Martinet",
+  "code": "3281780899207"
+ },
+ {
+  "id": "supe-wrap-chevre-tomates-x-2-marque-repere-nat-vie",
+  "enseigne": "supermarche",
+  "nom": "Wrap chèvre tomates x 2 — Marque Repere, Nat Vie",
   "categorie": "sandwich",
-  "poids_g": 180.0,
-  "kcal": 451.8,
-  "prot": 11.0,
-  "gluc": 51.5,
-  "lip": 21.2,
+  "poids_g": 190.0,
+  "kcal": 505.4,
+  "prot": 12.3,
+  "gluc": 43.7,
+  "lip": 30.4,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "Marque Repere, Nat Vie",
+  "code": "3564706577350"
+ },
+ {
+  "id": "supe-tarte-aux-poireaux-pate-pur-beurre-monoprix",
+  "enseigne": "supermarche",
+  "nom": "Tarte aux poireaux pâte pur beurre — Monoprix",
+  "categorie": "plat",
+  "poids_g": 350.0,
+  "kcal": 777.0,
+  "prot": 18.9,
+  "gluc": 70.0,
+  "lip": 45.5,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "Monoprix",
+  "code": "3350033195547"
+ },
+ {
+  "id": "supe-recette-de-saison-salade-cereales-mix-buffet",
+  "enseigne": "supermarche",
+  "nom": "Recette de Saison SALADE & CÉRÉALES — Mix Buffet",
+  "categorie": "salade",
+  "poids_g": 250.0,
+  "kcal": 535.0,
+  "prot": 13.0,
+  "gluc": 50.0,
+  "lip": 30.0,
+  "niveau": "etiquette",
+  "marque": "Mix Buffet",
+  "code": "3700009270875"
+ },
+ {
+  "id": "supe-onigiri-thon-mayonnaise-wazabi",
+  "enseigne": "supermarche",
+  "nom": "Onigiri thon mayonnaise wazabi",
+  "categorie": "plat",
+  "poids_g": 135.0,
+  "kcal": 239.0,
+  "prot": 5.8,
+  "gluc": 39.2,
+  "lip": 6.6,
+  "niveau": "etiquette",
+  "marque": "iGiRi",
+  "code": "3775000099909"
+ },
+ {
+  "id": "supe-salade-mezze-emiette-de-thon-320g-mix",
+  "enseigne": "supermarche",
+  "nom": "Salade Mezze Emietté de Thon, 320g — Mix",
+  "categorie": "salade",
+  "poids_g": 320.0,
+  "kcal": 611.2,
+  "prot": 14.7,
+  "gluc": 35.2,
+  "lip": 44.8,
   "allergenes": [
    "gluten",
    "lait",
    "moutarde",
    "oeuf",
-   "poisson"
+   "poisson",
+   "soja"
   ],
   "niveau": "etiquette",
-  "marque": "Marque-Repere, Côté Snack",
-  "code": "3564700656020"
+  "marque": "Mix",
+  "code": "3700009267240"
+ },
+ {
+  "id": "supe-taboule-a-l-orientale-300g",
+  "enseigne": "supermarche",
+  "nom": "Taboulé à l'orientale 300g",
+  "categorie": "salade",
+  "poids_g": 300.0,
+  "kcal": 474.0,
+  "prot": 11.4,
+  "gluc": 63.0,
+  "lip": 18.3,
+  "niveau": "fabricant",
+  "marque": "U",
+  "code": "3256226384463"
+ },
+ {
+  "id": "supe-canapes-nature-deluxe-maitre-jean-pierre",
+  "enseigne": "supermarche",
+  "nom": "Canapés Nature — Deluxe, Maître Jean Pierre",
+  "categorie": "sandwich",
+  "poids_g": 250.0,
+  "kcal": 750.0,
+  "prot": 18.0,
+  "gluc": 130.0,
+  "lip": 15.8,
+  "allergenes": [
+   "gluten"
+  ],
+  "niveau": "etiquette",
+  "marque": "Deluxe, Maître Jean Pierre",
+  "code": "20274122"
+ },
+ {
+  "id": "supe-salade-de-taboule-a-la-libanaise-monique-ranou",
+  "enseigne": "supermarche",
+  "nom": "Salade de Taboulé à la libanaise — Monique ranou",
+  "categorie": "salade",
+  "poids_g": 300.0,
+  "kcal": 513.0,
+  "prot": 12.3,
+  "gluc": 57.0,
+  "lip": 23.7,
+  "allergenes": [
+   "gluten",
+   "moutarde"
+  ],
+  "niveau": "fabricant",
+  "marque": "Monique ranou",
+  "code": "3250391461837"
+ },
+ {
+  "id": "supe-tarte-poireaux-lidl",
+  "enseigne": "supermarche",
+  "nom": "Tarte poireaux — Lidl",
+  "categorie": "plat",
+  "poids_g": 400.0,
+  "kcal": 868.0,
+  "prot": 20.8,
+  "gluc": 83.2,
+  "lip": 48.8,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "niveau": "etiquette",
+  "marque": "Lidl",
+  "code": "4056489514473"
+ },
+ {
+  "id": "supe-taboule-a-l-huile-d-olive-4-et-aux-olives-noires",
+  "enseigne": "supermarche",
+  "nom": "Taboulé à l'huile d'olive 4% et aux olives noires — Pierre Martinet",
+  "categorie": "salade",
+  "poids_g": 250.0,
+  "kcal": 440.0,
+  "prot": 10.5,
+  "gluc": 55.0,
+  "lip": 19.0,
+  "allergenes": [
+   "gluten"
+  ],
+  "niveau": "etiquette",
+  "marque": "Pierre Martinet",
+  "code": "3281780888614"
+ },
+ {
+  "id": "supe-quiche-poireaux-emmental-monoprix",
+  "enseigne": "supermarche",
+  "nom": "Quiche Poireaux Emmental — Monoprix",
+  "categorie": "plat",
+  "poids_g": 170.0,
+  "kcal": 487.9,
+  "prot": 11.6,
+  "gluc": 32.3,
+  "lip": 34.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "niveau": "etiquette",
+  "marque": "Monoprix",
+  "code": "3350033676206"
+ },
+ {
+  "id": "supe-buddha-bowl-carrefour",
+  "enseigne": "supermarche",
+  "nom": "Buddha bowl — Carrefour",
+  "categorie": "salade",
+  "poids_g": 310.0,
+  "kcal": 499.1,
+  "prot": 11.8,
+  "gluc": 30.1,
+  "lip": 34.1,
+  "niveau": "fabricant",
+  "marque": "Carrefour",
+  "code": "3560071481117"
+ },
+ {
+  "id": "supe-taboule-franprix",
+  "enseigne": "supermarche",
+  "nom": "Taboulé — Franprix",
+  "categorie": "salade",
+  "poids_g": 200.0,
+  "kcal": 382.0,
+  "prot": 9.0,
+  "gluc": 50.0,
+  "lip": 15.0,
+  "niveau": "etiquette",
+  "marque": "Franprix",
+  "code": "3263853272834"
  },
  {
   "id": "supe-salade-de-betteraves-aux-oignons-eminces-pierre-",
   "enseigne": "supermarche",
-  "nom": "Salade de betteraves aux oignons émincés — Pierre-Martinet",
+  "nom": "Salade de betteraves aux oignons émincés — Pierre Martinet",
   "categorie": "salade",
   "poids_g": 200.0,
   "kcal": 102.0,
@@ -87361,8 +100043,61 @@ export const PRODUITS = [
   "gluc": 9.0,
   "lip": 4.8,
   "niveau": "etiquette",
-  "marque": "Pierre-Martinet",
+  "marque": "Pierre Martinet",
   "code": "3281780895148"
+ },
+ {
+  "id": "supe-tarte-poireaux-x-2-260g-netto",
+  "enseigne": "supermarche",
+  "nom": "TARTE POIREAUX x 2 - 260G — Netto",
+  "categorie": "plat",
+  "poids_g": 260.0,
+  "kcal": 663.0,
+  "prot": 15.6,
+  "gluc": 53.6,
+  "lip": 41.9,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "Netto",
+  "code": "3250392062675"
+ },
+ {
+  "id": "supe-taboule-aux-legumes-300g-bonduelle",
+  "enseigne": "supermarche",
+  "nom": "Taboule aux legumes 300g — Bonduelle",
+  "categorie": "salade",
+  "poids_g": 300.0,
+  "kcal": 447.0,
+  "prot": 10.5,
+  "gluc": 54.0,
+  "lip": 19.5,
+  "niveau": "fabricant",
+  "marque": "Bonduelle",
+  "code": "3083681070491"
+ },
+ {
+  "id": "supe-tarte-chevre-et-epinards-toque-du-chef",
+  "enseigne": "supermarche",
+  "nom": "Tarte Chèvre et Épinards — Toque du Chef",
+  "categorie": "plat",
+  "poids_g": 350.0,
+  "kcal": 819.0,
+  "prot": 19.2,
+  "gluc": 73.5,
+  "lip": 49.0,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "niveau": "etiquette",
+  "marque": "Toque du Chef",
+  "code": "4056489514480"
  },
  {
   "id": "supe-torti-au-surimi-a-la-ciboulette-carrefour",
@@ -87377,6 +100112,20 @@ export const PRODUITS = [
   "niveau": "fabricant",
   "marque": "Carrefour",
   "code": "3560070454044"
+ },
+ {
+  "id": "supe-taboule-au-basilic-marque-repere-menu-fraicheur",
+  "enseigne": "supermarche",
+  "nom": "Taboulé au basilic — Marque-Repere, Menu Fraîcheur",
+  "categorie": "salade",
+  "poids_g": 300.0,
+  "kcal": 513.0,
+  "prot": 12.0,
+  "gluc": 60.0,
+  "lip": 24.0,
+  "niveau": "etiquette",
+  "marque": "Marque-Repere, Menu Fraîcheur",
+  "code": "3564706645356"
  },
  {
   "id": "supe-wrap-houmous-a-la-patate-douce-monoprix",
@@ -87398,6 +100147,196 @@ export const PRODUITS = [
   "code": "3350033720787"
  },
  {
+  "id": "supe-cervelas-sauce-remoulade-aux-oignons-eminces-mix",
+  "enseigne": "supermarche",
+  "nom": "Cervelas sauce rémoulade aux oignons émincés — Mix Buffet, Sans marque",
+  "categorie": "salade",
+  "poids_g": 300.0,
+  "kcal": 888.0,
+  "prot": 20.7,
+  "gluc": 4.8,
+  "lip": 87.0,
+  "allergenes": [
+   "moutarde",
+   "oeuf"
+  ],
+  "niveau": "etiquette",
+  "marque": "Mix Buffet, Sans marque",
+  "code": "3700009201961"
+ },
+ {
+  "id": "supe-haricots-verts-basilic-citron-280g-bonduelle",
+  "enseigne": "supermarche",
+  "nom": "Haricots verts basilic citron 280g — Bonduelle",
+  "categorie": "salade",
+  "poids_g": 280.0,
+  "kcal": 240.8,
+  "prot": 5.6,
+  "gluc": 15.4,
+  "lip": 15.4,
+  "niveau": "fabricant",
+  "marque": "Bonduelle",
+  "code": "3083681160734"
+ },
+ {
+  "id": "supe-tarte-poireaux-x-2-260g-monique-ranou",
+  "enseigne": "supermarche",
+  "nom": "TARTE POIREAUX x 2 - 260G — Monique ranou",
+  "categorie": "plat",
+  "poids_g": 260.0,
+  "kcal": 663.0,
+  "prot": 15.3,
+  "gluc": 54.6,
+  "lip": 36.4,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "Monique ranou",
+  "code": "3250391523238"
+ },
+ {
+  "id": "supe-carrefour-original-sandwiches-au-beurre-4-pieces",
+  "enseigne": "supermarche",
+  "nom": "Carrefour Original Sandwiches au Beurre 4 Pièces",
+  "categorie": "sandwich",
+  "poids_g": 180.0,
+  "kcal": 525.6,
+  "prot": 12.1,
+  "gluc": 91.8,
+  "lip": 11.7,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "Carrefour",
+  "code": "5400101218611"
+ },
+ {
+  "id": "supe-taboule-oriental-carrefour",
+  "enseigne": "supermarche",
+  "nom": "Taboulé oriental — Carrefour",
+  "categorie": "salade",
+  "poids_g": 300.0,
+  "kcal": 561.0,
+  "prot": 12.9,
+  "gluc": 72.0,
+  "lip": 23.4,
+  "allergenes": [
+   "gluten"
+  ],
+  "niveau": "fabricant",
+  "marque": "Carrefour",
+  "code": "3270190207498"
+ },
+ {
+  "id": "supe-taboule-oriental-bio-bonduelle",
+  "enseigne": "supermarche",
+  "nom": "Taboulé Oriental Bio — Bonduelle",
+  "categorie": "salade",
+  "poids_g": 200.0,
+  "kcal": 348.0,
+  "prot": 8.0,
+  "gluc": 50.0,
+  "lip": 12.0,
+  "niveau": "fabricant",
+  "marque": "Bonduelle",
+  "code": "3083681121186"
+ },
+ {
+  "id": "supe-taboule-a-l-orientale-bredial-tout-feu-tout-frai",
+  "enseigne": "supermarche",
+  "nom": "Taboulé à l'orientale — Brédial, Tout Feu Tout Frais",
+  "categorie": "salade",
+  "poids_g": 400.0,
+  "kcal": 820.0,
+  "prot": 18.8,
+  "gluc": 112.0,
+  "lip": 31.2,
+  "allergenes": [
+   "gluten"
+  ],
+  "niveau": "etiquette",
+  "marque": "Brédial, Tout Feu Tout Frais",
+  "code": "3700520500550"
+ },
+ {
+  "id": "supe-taboule-libanais-carrefour",
+  "enseigne": "supermarche",
+  "nom": "Taboulé Libanais — Carrefour",
+  "categorie": "salade",
+  "poids_g": 300.0,
+  "kcal": 459.0,
+  "prot": 10.5,
+  "gluc": 48.0,
+  "lip": 23.4,
+  "allergenes": [
+   "gluten",
+   "moutarde"
+  ],
+  "niveau": "fabricant",
+  "marque": "Carrefour",
+  "code": "3560071055158"
+ },
+ {
+  "id": "supe-quiche-lorraine-carrefour-produits-blancs",
+  "enseigne": "supermarche",
+  "nom": "Quiche lorraine — Carrefour, Produits Blancs",
+  "categorie": "plat",
+  "poids_g": 400.0,
+  "kcal": 892.0,
+  "prot": 20.4,
+  "gluc": 92.0,
+  "lip": 48.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "Carrefour, Produits Blancs",
+  "code": "3560071120450"
+ },
+ {
+  "id": "supe-mini-rouleaux-de-printemps-crevettes-et-poulet-c",
+  "enseigne": "supermarche",
+  "nom": "Mini rouleaux de printemps crevettes et poulet — Collection D'Agis",
+  "categorie": "plat",
+  "poids_g": 280.0,
+  "kcal": 380.8,
+  "prot": 8.7,
+  "gluc": 67.2,
+  "lip": 7.8,
+  "allergenes": [
+   "crustaces",
+   "gluten",
+   "poisson",
+   "sesame",
+   "soja"
+  ],
+  "niveau": "etiquette",
+  "marque": "Collection D'Agis",
+  "code": "3366760043495"
+ },
+ {
+  "id": "supe-buddha-bowl-chef-to-go-select",
+  "enseigne": "supermarche",
+  "nom": "Buddha bowl — Chef to go select",
+  "categorie": "salade",
+  "poids_g": 310.0,
+  "kcal": 530.1,
+  "prot": 12.1,
+  "gluc": 31.0,
+  "lip": 37.2,
+  "niveau": "etiquette",
+  "marque": "Chef to go select",
+  "code": "40882611"
+ },
+ {
   "id": "supe-buddha-bowl-falafels-lidl",
   "enseigne": "supermarche",
   "nom": "Buddha Bowl falafels — Lidl",
@@ -87410,6 +100349,246 @@ export const PRODUITS = [
   "niveau": "etiquette",
   "marque": "Lidl",
   "code": "4056489277057"
+ },
+ {
+  "id": "supe-onigiri-curry-chicken-asropa",
+  "enseigne": "supermarche",
+  "nom": "ONIGIRI curry chicken — Asropa",
+  "categorie": "plat",
+  "poids_g": 100.0,
+  "kcal": 158.0,
+  "prot": 3.6,
+  "gluc": 32.1,
+  "lip": 1.5,
+  "niveau": "etiquette",
+  "marque": "Asropa",
+  "code": "4045198904293"
+ },
+ {
+  "id": "supe-taboule-oriental-monoprix-bio",
+  "enseigne": "supermarche",
+  "nom": "Taboulé oriental — Monoprix Bio",
+  "categorie": "salade",
+  "poids_g": 200.0,
+  "kcal": 300.0,
+  "prot": 6.8,
+  "gluc": 40.0,
+  "lip": 11.6,
+  "allergenes": [
+   "gluten",
+   "moutarde"
+  ],
+  "niveau": "etiquette",
+  "marque": "Monoprix Bio",
+  "code": "3248654098609"
+ },
+ {
+  "id": "supe-duo-ananas-et-carottes-au-surimi-filet-jus-de-ci",
+  "enseigne": "supermarche",
+  "nom": "Duo ananas et carottes au surimi Filet jus de citron — Carrefour",
+  "categorie": "salade",
+  "poids_g": 300.0,
+  "kcal": 573.0,
+  "prot": 12.9,
+  "gluc": 28.2,
+  "lip": 45.0,
+  "allergenes": [
+   "crustaces",
+   "gluten",
+   "moutarde",
+   "oeuf",
+   "poisson"
+  ],
+  "niveau": "fabricant",
+  "marque": "Carrefour",
+  "code": "3276558186542"
+ },
+ {
+  "id": "supe-taboule-raisin-bio-monique-ranou",
+  "enseigne": "supermarche",
+  "nom": "Taboule raisin bio — Monique ranou",
+  "categorie": "salade",
+  "poids_g": 200.0,
+  "kcal": 328.8,
+  "prot": 7.4,
+  "gluc": 48.0,
+  "lip": 10.4,
+  "allergenes": [
+   "gluten",
+   "moutarde"
+  ],
+  "niveau": "fabricant",
+  "marque": "Monique ranou",
+  "code": "3250391469000"
+ },
+ {
+  "id": "supe-coffret-chevre-pane-mix-buffet",
+  "enseigne": "supermarche",
+  "nom": "Coffret Chèvre Pané — Mix Buffet",
+  "categorie": "salade",
+  "poids_g": 320.0,
+  "kcal": 633.6,
+  "prot": 14.1,
+  "gluc": 70.4,
+  "lip": 31.7,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "soja"
+  ],
+  "niveau": "fabricant",
+  "marque": "Mix Buffet",
+  "code": "3700009278420"
+ },
+ {
+  "id": "supe-taboule-aux-legumes-bio-village-marque-repere",
+  "enseigne": "supermarche",
+  "nom": "Taboulé aux légumes — Bio Village, Marque Repere",
+  "categorie": "salade",
+  "poids_g": 200.0,
+  "kcal": 388.0,
+  "prot": 8.6,
+  "gluc": 46.0,
+  "lip": 17.8,
+  "allergenes": [
+   "gluten",
+   "lait"
+  ],
+  "niveau": "fabricant",
+  "marque": "Bio Village, Marque Repere",
+  "code": "3564707082129"
+ },
+ {
+  "id": "supe-taboule-legumes-frais-et-raisins-secs-brindelice",
+  "enseigne": "supermarche",
+  "nom": "Taboulé légumes frais et raisins secs — Brindelices, Raoul Est Dans Le Potager",
+  "categorie": "salade",
+  "poids_g": 200.0,
+  "kcal": 334.0,
+  "prot": 7.4,
+  "gluc": 42.0,
+  "lip": 14.4,
+  "niveau": "etiquette",
+  "marque": "Brindelices, Raoul Est Dans Le Potager",
+  "code": "3399130006035"
+ },
+ {
+  "id": "supe-taboule-a-l-oriental-bio",
+  "enseigne": "supermarche",
+  "nom": "Taboulé à l'oriental bio",
+  "categorie": "salade",
+  "poids_g": 200.0,
+  "kcal": 372.0,
+  "prot": 8.2,
+  "gluc": 44.0,
+  "lip": 16.4,
+  "niveau": "fabricant",
+  "marque": "U",
+  "code": "3256225432370"
+ },
+ {
+  "id": "supe-tarte-aux-poireauxcreme-fraiche-emmental-auchan",
+  "enseigne": "supermarche",
+  "nom": "Tarte aux poireauxcrème fraîche, emmental — Auchan",
+  "categorie": "plat",
+  "poids_g": 130.0,
+  "kcal": 328.9,
+  "prot": 7.2,
+  "gluc": 26.0,
+  "lip": 20.8,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "Auchan",
+  "code": "3596710444946"
+ },
+ {
+  "id": "supe-duo-secable-taboule-oriental-et-carottes-rapees-",
+  "enseigne": "supermarche",
+  "nom": "Duo sécable Taboulé oriental et Carottes râpées — Pierre Martinet",
+  "categorie": "salade",
+  "poids_g": 250.0,
+  "kcal": 320.0,
+  "prot": 7.0,
+  "gluc": 37.5,
+  "lip": 14.5,
+  "allergenes": [
+   "gluten",
+   "moutarde"
+  ],
+  "niveau": "etiquette",
+  "marque": "Pierre Martinet",
+  "code": "3281780096057"
+ },
+ {
+  "id": "supe-taboule-a-l-orientale-qualite-traiteur",
+  "enseigne": "supermarche",
+  "nom": "Taboulé à l'orientale — Qualité Traiteur",
+  "categorie": "salade",
+  "poids_g": 400.0,
+  "kcal": 824.0,
+  "prot": 18.0,
+  "gluc": 100.4,
+  "lip": 37.2,
+  "niveau": "etiquette",
+  "marque": "Qualité Traiteur",
+  "code": "3181580276263"
+ },
+ {
+  "id": "supe-onigiri-avocat-sesame-shaki-shaki",
+  "enseigne": "supermarche",
+  "nom": "Onigiri avocat sésame — Shaki Shaki",
+  "categorie": "plat",
+  "poids_g": 125.0,
+  "kcal": 221.2,
+  "prot": 4.8,
+  "gluc": 35.0,
+  "lip": 6.5,
+  "allergenes": [
+   "lait",
+   "sesame"
+  ],
+  "niveau": "etiquette",
+  "marque": "Shaki Shaki",
+  "code": "3770013958342"
+ },
+ {
+  "id": "supe-fruhlingsrollen-gemuse-satori",
+  "enseigne": "supermarche",
+  "nom": "Frühlingsrollen Gemüse — Satori",
+  "categorie": "plat",
+  "poids_g": 400.0,
+  "kcal": 628.0,
+  "prot": 13.6,
+  "gluc": 78.0,
+  "lip": 26.4,
+  "niveau": "etiquette",
+  "marque": "Satori",
+  "code": "4316268467629"
+ },
+ {
+  "id": "supe-salad-taboule-aux-legumes-bon-app-carrefour",
+  "enseigne": "supermarche",
+  "nom": "SALAD' Taboulé aux légumes — Bon App', Carrefour",
+  "categorie": "salade",
+  "poids_g": 180.0,
+  "kcal": 300.6,
+  "prot": 6.5,
+  "gluc": 30.6,
+  "lip": 16.2,
+  "allergenes": [
+   "gluten",
+   "moutarde"
+  ],
+  "niveau": "fabricant",
+  "marque": "Bon App', Carrefour",
+  "code": "3560070997664"
  },
  {
   "id": "supe-marco-polo-auchan",
@@ -87431,6 +100610,300 @@ export const PRODUITS = [
   "niveau": "fabricant",
   "marque": "Auchan",
   "code": "3596710447145"
+ },
+ {
+  "id": "supe-tarte-aux-poireaux-dia",
+  "enseigne": "supermarche",
+  "nom": "Tarte aux poireaux — Dia",
+  "categorie": "plat",
+  "poids_g": 400.0,
+  "kcal": 952.4,
+  "prot": 20.4,
+  "gluc": 84.4,
+  "lip": 58.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "niveau": "etiquette",
+  "marque": "Dia",
+  "code": "8480017452078"
+ },
+ {
+  "id": "supe-les-onigiris-avocat-edamame-les-onigiris-les-oni",
+  "enseigne": "supermarche",
+  "nom": "Les onigiris avocat edamame - Les Onigiris - Les Onigiris — Monoprix",
+  "categorie": "plat",
+  "poids_g": 130.0,
+  "kcal": 210.6,
+  "prot": 4.5,
+  "gluc": 35.1,
+  "lip": 5.2,
+  "niveau": "etiquette",
+  "marque": "Monoprix",
+  "code": "3350034004411"
+ },
+ {
+  "id": "supe-wraps-bacon-oeuf-mayonnaise-bistro-vite",
+  "enseigne": "supermarche",
+  "nom": "Wraps Bacon Oeuf Mayonnaise — Bistro Vite",
+  "categorie": "sandwich",
+  "poids_g": 180.0,
+  "kcal": 567.0,
+  "prot": 12.1,
+  "gluc": 36.0,
+  "lip": 41.4,
+  "niveau": "etiquette",
+  "marque": "Bistro Vite",
+  "code": "26002972"
+ },
+ {
+  "id": "supe-taboule-a-l-huile-d-olive-monoprix",
+  "enseigne": "supermarche",
+  "nom": "Taboulé à l'huile d'olive — Monoprix",
+  "categorie": "salade",
+  "poids_g": 200.0,
+  "kcal": 366.0,
+  "prot": 7.8,
+  "gluc": 50.0,
+  "lip": 14.2,
+  "allergenes": [
+   "gluten",
+   "moutarde"
+  ],
+  "niveau": "fabricant",
+  "marque": "Monoprix",
+  "code": "3350033038653"
+ },
+ {
+  "id": "supe-taboule-a-l-orientale-tout-feu-tout-frais",
+  "enseigne": "supermarche",
+  "nom": "Taboulé à L'orientale — Tout Feu Tout Frais",
+  "categorie": "salade",
+  "poids_g": 400.0,
+  "kcal": 772.0,
+  "prot": 16.4,
+  "gluc": 112.0,
+  "lip": 27.6,
+  "allergenes": [
+   "gluten"
+  ],
+  "niveau": "etiquette",
+  "marque": "Tout Feu Tout Frais",
+  "code": "3700520500994"
+ },
+ {
+  "id": "supe-taboule-a-l-orientale-mix-buffet",
+  "enseigne": "supermarche",
+  "nom": "Taboulé à l'orientale — Mix Buffet",
+  "categorie": "salade",
+  "poids_g": 200.0,
+  "kcal": 408.0,
+  "prot": 8.6,
+  "gluc": 50.0,
+  "lip": 18.6,
+  "niveau": "etiquette",
+  "marque": "Mix Buffet",
+  "code": "3700009276518"
+ },
+ {
+  "id": "supe-tarte-courgette-citronnee-aux-graines-de-pavot-h",
+  "enseigne": "supermarche",
+  "nom": "Tarte Courgette Citronnée aux Graines de Pavot — Happy Delices",
+  "categorie": "plat",
+  "poids_g": 150.0,
+  "kcal": 289.5,
+  "prot": 6.1,
+  "gluc": 35.5,
+  "lip": 12.5,
+  "allergenes": [
+   "oeuf"
+  ],
+  "niveau": "etiquette",
+  "marque": "Happy Delices",
+  "code": "3760246820233"
+ },
+ {
+  "id": "supe-taboule-vert-mavrommatis",
+  "enseigne": "supermarche",
+  "nom": "Taboulé vert — Mavrommatis",
+  "categorie": "salade",
+  "poids_g": 160.0,
+  "kcal": 166.4,
+  "prot": 3.5,
+  "gluc": 8.6,
+  "lip": 13.0,
+  "allergenes": [
+   "gluten"
+  ],
+  "niveau": "etiquette",
+  "marque": "Mavrommatis",
+  "code": "3700286910327"
+ },
+ {
+  "id": "supe-onigiri-uf-mayo-edamame-igiri-135-g",
+  "enseigne": "supermarche",
+  "nom": "Onigiri œuf mayo edamame – igiri – 135 g",
+  "categorie": "plat",
+  "poids_g": 135.0,
+  "kcal": 225.5,
+  "prot": 4.7,
+  "gluc": 37.8,
+  "lip": 5.8,
+  "niveau": "etiquette",
+  "marque": "iGiRi",
+  "code": "3760297370183"
+ },
+ {
+  "id": "supe-coop-betty-bossi-taboule-salat-oriental",
+  "enseigne": "supermarche",
+  "nom": "Coop Betty Bossi Taboulé salat Oriental",
+  "categorie": "salade",
+  "poids_g": 250.0,
+  "kcal": 485.0,
+  "prot": 10.0,
+  "gluc": 57.5,
+  "lip": 22.5,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten"
+  ],
+  "niveau": "etiquette",
+  "marque": "Coop",
+  "code": "7610829517424"
+ },
+ {
+  "id": "supe-tarte-aux-poireaux-thiriet",
+  "enseigne": "supermarche",
+  "nom": "Tarte Aux Poireaux — Thiriet",
+  "categorie": "plat",
+  "poids_g": 400.0,
+  "kcal": 816.0,
+  "prot": 16.8,
+  "gluc": 68.0,
+  "lip": 52.0,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "oeuf"
+  ],
+  "niveau": "etiquette",
+  "marque": "Thiriet",
+  "code": "3292590822286"
+ },
+ {
+  "id": "supe-onigiri-shaki-shaki",
+  "enseigne": "supermarche",
+  "nom": "Onigiri — Shaki Shaki",
+  "categorie": "plat",
+  "poids_g": 125.0,
+  "kcal": 213.8,
+  "prot": 4.4,
+  "gluc": 35.0,
+  "lip": 5.8,
+  "allergenes": [
+   "lait"
+  ],
+  "niveau": "etiquette",
+  "marque": "Shaki Shaki",
+  "code": "3760373401084"
+ },
+ {
+  "id": "supe-onigiri-potimarron-sesame-et-graines-de-courge-s",
+  "enseigne": "supermarche",
+  "nom": "Onigiri Potimarron, sésame et graines de courge — So'Nigiri",
+  "categorie": "plat",
+  "poids_g": 140.0,
+  "kcal": 224.0,
+  "prot": 4.6,
+  "gluc": 38.2,
+  "lip": 4.9,
+  "niveau": "etiquette",
+  "marque": "So'Nigiri",
+  "code": "3775000099978"
+ },
+ {
+  "id": "supe-taboule-aux-legumes-mix-buffet",
+  "enseigne": "supermarche",
+  "nom": "Taboulé aux légumes — Mix Buffet",
+  "categorie": "salade",
+  "poids_g": 200.0,
+  "kcal": 382.0,
+  "prot": 7.8,
+  "gluc": 44.0,
+  "lip": 18.6,
+  "niveau": "etiquette",
+  "marque": "Mix Buffet",
+  "code": "3700009276532"
+ },
+ {
+  "id": "supe-betteraves-rouge-300g-monique-ranou",
+  "enseigne": "supermarche",
+  "nom": "Betteraves rouge 300g — Monique ranou",
+  "categorie": "salade",
+  "poids_g": 300.0,
+  "kcal": 163.2,
+  "prot": 3.3,
+  "gluc": 19.5,
+  "lip": 6.6,
+  "allergenes": [
+   "moutarde"
+  ],
+  "niveau": "fabricant",
+  "marque": "Monique ranou",
+  "code": "3250390630258"
+ },
+ {
+  "id": "supe-betteraves-rouges-300g-netto",
+  "enseigne": "supermarche",
+  "nom": "Betteraves rouges 300g — Netto",
+  "categorie": "salade",
+  "poids_g": 300.0,
+  "kcal": 163.2,
+  "prot": 3.3,
+  "gluc": 19.5,
+  "lip": 6.6,
+  "allergenes": [
+   "moutarde"
+  ],
+  "niveau": "fabricant",
+  "marque": "Netto",
+  "code": "3250392356590"
+ },
+ {
+  "id": "supe-onigiri-avocat-cream-cheese-monoprix",
+  "enseigne": "supermarche",
+  "nom": "Onigiri Avocat Cream Cheese — Monoprix",
+  "categorie": "plat",
+  "poids_g": 123.0,
+  "kcal": 188.8,
+  "prot": 3.8,
+  "gluc": 31.1,
+  "lip": 4.8,
+  "allergenes": [
+   "gluten",
+   "lait",
+   "sesame",
+   "soja"
+  ],
+  "niveau": "etiquette",
+  "marque": "Monoprix",
+  "code": "3760350682925"
+ },
+ {
+  "id": "supe-salade-alaska-300g-u",
+  "enseigne": "supermarche",
+  "nom": "Salade alaska 300g — U",
+  "categorie": "salade",
+  "poids_g": 300.0,
+  "kcal": 477.0,
+  "prot": 9.6,
+  "gluc": 27.6,
+  "lip": 36.0,
+  "niveau": "fabricant",
+  "marque": "U",
+  "code": "3256225721061"
  },
  {
   "id": "supe-la-salade-bio-quinoa-fruits-secs-monoprix",
@@ -87465,9 +100938,180 @@ export const PRODUITS = [
   "code": "3256226383855"
  },
  {
+  "id": "supe-salade-alaska-saladinettes",
+  "enseigne": "supermarche",
+  "nom": "Salade alaska — Saladinettes",
+  "categorie": "salade",
+  "poids_g": 300.0,
+  "kcal": 558.0,
+  "prot": 11.1,
+  "gluc": 25.2,
+  "lip": 45.0,
+  "allergenes": [
+   "crustaces",
+   "gluten",
+   "moutarde",
+   "oeuf",
+   "poisson"
+  ],
+  "niveau": "etiquette",
+  "marque": "Saladinettes",
+  "code": "4056489614326"
+ },
+ {
+  "id": "supe-torti-surimi-marque-repere-menu-fraicheur",
+  "enseigne": "supermarche",
+  "nom": "Torti surimi — Marque-Repere, Menu Fraîcheur",
+  "categorie": "salade",
+  "poids_g": 300.0,
+  "kcal": 558.0,
+  "prot": 11.1,
+  "gluc": 25.2,
+  "lip": 45.0,
+  "allergenes": [
+   "crustaces",
+   "gluten",
+   "moutarde",
+   "oeuf",
+   "poisson"
+  ],
+  "niveau": "fabricant",
+  "marque": "Marque-Repere, Menu Fraîcheur",
+  "code": "3564700817889"
+ },
+ {
+  "id": "supe-mais-sauge-280g-bonduelle",
+  "enseigne": "supermarche",
+  "nom": "Maïs sauge 280g — Bonduelle",
+  "categorie": "salade",
+  "poids_g": 280.0,
+  "kcal": 282.8,
+  "prot": 5.6,
+  "gluc": 25.2,
+  "lip": 16.8,
+  "niveau": "fabricant",
+  "marque": "Bonduelle",
+  "code": "3083681160673"
+ },
+ {
+  "id": "supe-taboule-a-l-oriental-200g-u-u-bio",
+  "enseigne": "supermarche",
+  "nom": "Taboulé à l'oriental 200g — U, U Bio",
+  "categorie": "salade",
+  "poids_g": 200.0,
+  "kcal": 364.0,
+  "prot": 7.2,
+  "gluc": 46.0,
+  "lip": 16.2,
+  "niveau": "fabricant",
+  "marque": "U, U Bio",
+  "code": "3256229138490"
+ },
+ {
+  "id": "supe-salade-alaska-auchan",
+  "enseigne": "supermarche",
+  "nom": "Salade alaska — Auchan",
+  "categorie": "salade",
+  "poids_g": 300.0,
+  "kcal": 501.0,
+  "prot": 9.9,
+  "gluc": 24.3,
+  "lip": 39.0,
+  "allergenes": [
+   "crustaces",
+   "gluten",
+   "lait",
+   "moutarde",
+   "oeuf",
+   "poisson"
+  ],
+  "niveau": "fabricant",
+  "marque": "Auchan",
+  "code": "3596710447138"
+ },
+ {
+  "id": "supe-taboule-aux-legumes-issu-de-l-agriculture-biolog",
+  "enseigne": "supermarche",
+  "nom": "Taboule aux legumes issu de l'agriculture biologique — Auchan Bio",
+  "categorie": "salade",
+  "poids_g": 200.0,
+  "kcal": 388.0,
+  "prot": 7.6,
+  "gluc": 44.0,
+  "lip": 19.0,
+  "allergenes": [
+   "celeri",
+   "crustaces",
+   "gluten",
+   "lait",
+   "mollusques",
+   "moutarde",
+   "oeuf",
+   "poisson",
+   "sesame",
+   "soja"
+  ],
+  "niveau": "fabricant",
+  "marque": "Auchan Bio",
+  "code": "3596710453757"
+ },
+ {
+  "id": "supe-onigiri-poulet-miel-moutarde-shaki-shaki",
+  "enseigne": "supermarche",
+  "nom": "Onigiri Poulet Miel Moutarde — Shaki Shaki",
+  "categorie": "plat",
+  "poids_g": 125.0,
+  "kcal": 180.0,
+  "prot": 3.5,
+  "gluc": 30.3,
+  "lip": 4.6,
+  "allergenes": [
+   "arachide",
+   "moutarde",
+   "oeuf"
+  ],
+  "niveau": "etiquette",
+  "marque": "Shaki Shaki",
+  "code": "3770013958069"
+ },
+ {
+  "id": "supe-taboule-oriental-a-la-menthe-douce-pierre-martin",
+  "enseigne": "supermarche",
+  "nom": "Taboulé oriental à la menthe douce — Pierre Martinet",
+  "categorie": "salade",
+  "poids_g": 200.0,
+  "kcal": 340.0,
+  "prot": 6.6,
+  "gluc": 44.0,
+  "lip": 13.6,
+  "niveau": "etiquette",
+  "marque": "Pierre Martinet",
+  "code": "3281780888898"
+ },
+ {
+  "id": "supe-j-bank-s-fruhlingsrollen-mit-gemuse-migros",
+  "enseigne": "supermarche",
+  "nom": "J. bank's Frühlingsrollen Mit Gemüse — Migros",
+  "categorie": "plat",
+  "poids_g": 370.0,
+  "kcal": 669.7,
+  "prot": 13.0,
+  "gluc": 81.4,
+  "lip": 29.6,
+  "allergenes": [
+   "celeri",
+   "gluten",
+   "moutarde",
+   "soja"
+  ],
+  "niveau": "etiquette",
+  "marque": "Migros",
+  "code": "7613269301615"
+ },
+ {
   "id": "supe-mes-betteraves-rouges-pierre-martinet",
   "enseigne": "supermarche",
-  "nom": "Mes betteraves rouges — Pierre-Martinet",
+  "nom": "Mes betteraves rouges — Pierre Martinet",
   "categorie": "salade",
   "poids_g": 300.0,
   "kcal": 201.0,
@@ -87475,13 +101119,31 @@ export const PRODUITS = [
   "gluc": 22.8,
   "lip": 8.4,
   "niveau": "etiquette",
-  "marque": "Pierre-Martinet",
+  "marque": "Pierre Martinet",
   "code": "3281780062403"
+ },
+ {
+  "id": "supe-taboule-tomate-courgettes-mix-buffet-fabrique-en",
+  "enseigne": "supermarche",
+  "nom": "Taboulé tomate/courgettes Mix Buffet — Fabriqué En Bretagne, Mix Buffet",
+  "categorie": "salade",
+  "poids_g": 300.0,
+  "kcal": 438.0,
+  "prot": 8.4,
+  "gluc": 42.0,
+  "lip": 24.6,
+  "allergenes": [
+   "gluten",
+   "moutarde"
+  ],
+  "niveau": "etiquette",
+  "marque": "Fabriqué En Bretagne, Mix Buffet",
+  "code": "3700009263198"
  },
  {
   "id": "supe-quinoa-rouge-tomates-poivrons-cranberries-mix-bu",
   "enseigne": "supermarche",
-  "nom": "Quinoa rouge, tomates, poivrons, cranberries — Mix buffet",
+  "nom": "Quinoa rouge, tomates, poivrons, cranberries — Mix Buffet",
   "categorie": "salade",
   "poids_g": 200.0,
   "kcal": 264.0,
@@ -87492,8 +101154,129 @@ export const PRODUITS = [
    "moutarde"
   ],
   "niveau": "etiquette",
-  "marque": "Mix buffet",
+  "marque": "Mix Buffet",
   "code": "3700009271032"
+ },
+ {
+  "id": "supe-mini-loempia-fruhlingsrollen-china-gold",
+  "enseigne": "supermarche",
+  "nom": "Mini Loempia Frühlingsrollen — China Gold",
+  "categorie": "plat",
+  "poids_g": 230.0,
+  "kcal": 354.2,
+  "prot": 6.7,
+  "gluc": 52.2,
+  "lip": 11.3,
+  "niveau": "etiquette",
+  "marque": "China Gold",
+  "code": "4003317750039"
+ },
+ {
+  "id": "supe-boulgour-aux-legumes-bio-village-marque-repere",
+  "enseigne": "supermarche",
+  "nom": "Boulgour aux légumes — Bio Village, Marque Repere",
+  "categorie": "salade",
+  "poids_g": 200.0,
+  "kcal": 244.0,
+  "prot": 4.6,
+  "gluc": 28.0,
+  "lip": 11.4,
+  "allergenes": [
+   "gluten",
+   "moutarde"
+  ],
+  "niveau": "fabricant",
+  "marque": "Bio Village, Marque Repere",
+  "code": "3564707132770"
+ },
+ {
+  "id": "supe-taboule-aux-legumes-a-la-menthe-carrefour",
+  "enseigne": "supermarche",
+  "nom": "Taboulé aux légumes - à la menthe — Carrefour",
+  "categorie": "salade",
+  "poids_g": 250.0,
+  "kcal": 510.0,
+  "prot": 9.5,
+  "gluc": 60.0,
+  "lip": 25.0,
+  "allergenes": [
+   "gluten",
+   "moutarde"
+  ],
+  "niveau": "fabricant",
+  "marque": "Carrefour",
+  "code": "3700009262818"
+ },
+ {
+  "id": "supe-taboule-a-l-orientale-et-menthe-auchan",
+  "enseigne": "supermarche",
+  "nom": "Taboulé à l'orientale et menthe — Auchan",
+  "categorie": "salade",
+  "poids_g": 200.0,
+  "kcal": 408.0,
+  "prot": 7.6,
+  "gluc": 48.0,
+  "lip": 20.0,
+  "niveau": "fabricant",
+  "marque": "Auchan",
+  "code": "3254562796858"
+ },
+ {
+  "id": "supe-taboule-aux-legumes-carrefour-bio-carrefour",
+  "enseigne": "supermarche",
+  "nom": "Taboulé aux Légumes — Carrefour-Bio, Carrefour",
+  "categorie": "salade",
+  "poids_g": 200.0,
+  "kcal": 346.0,
+  "prot": 6.4,
+  "gluc": 40.0,
+  "lip": 16.8,
+  "allergenes": [
+   "gluten",
+   "moutarde"
+  ],
+  "niveau": "fabricant",
+  "marque": "Carrefour-Bio, Carrefour",
+  "code": "3560070370153"
+ },
+ {
+  "id": "supe-mes-torti-au-surimi-pierre-martinet",
+  "enseigne": "supermarche",
+  "nom": "Mes torti au surimi — Pierre Martinet",
+  "categorie": "salade",
+  "poids_g": 300.0,
+  "kcal": 651.0,
+  "prot": 12.0,
+  "gluc": 48.0,
+  "lip": 45.0,
+  "allergenes": [
+   "crustaces",
+   "gluten",
+   "moutarde",
+   "oeuf",
+   "poisson"
+  ],
+  "niveau": "etiquette",
+  "marque": "Pierre Martinet",
+  "code": "3281780066609"
+ },
+ {
+  "id": "supe-taboule-a-l-orientale-leclerc-atelier-traiteur",
+  "enseigne": "supermarche",
+  "nom": "Taboulé à l’Orientale — Leclerc Atelier Traiteur",
+  "categorie": "salade",
+  "poids_g": 300.0,
+  "kcal": 594.0,
+  "prot": 10.8,
+  "gluc": 63.0,
+  "lip": 33.0,
+  "allergenes": [
+   "gluten",
+   "moutarde"
+  ],
+  "niveau": "etiquette",
+  "marque": "Leclerc Atelier Traiteur",
+  "code": "3664335054403"
  },
  {
   "id": "supe-coleslaw-chou-carotte-monoprix",
@@ -87514,9 +101297,498 @@ export const PRODUITS = [
   "code": "3350030181123"
  },
  {
+  "id": "supe-riz-thai-parfume-au-citron-et-a-la-coriandre-car",
+  "enseigne": "supermarche",
+  "nom": "Riz thai parfumé au citron et à la coriandre — Carte nature",
+  "categorie": "salade",
+  "poids_g": 160.0,
+  "kcal": 297.6,
+  "prot": 5.4,
+  "gluc": 27.2,
+  "lip": 17.6,
+  "allergenes": [
+   "moutarde"
+  ],
+  "niveau": "etiquette",
+  "marque": "Carte nature",
+  "code": "3760018883367"
+ },
+ {
+  "id": "supe-taboule-oriental-bio-leader-price",
+  "enseigne": "supermarche",
+  "nom": "Taboulé oriental Bio — Leader Price",
+  "categorie": "salade",
+  "poids_g": 200.0,
+  "kcal": 332.0,
+  "prot": 6.0,
+  "gluc": 40.8,
+  "lip": 15.6,
+  "allergenes": [
+   "gluten"
+  ],
+  "niveau": "etiquette",
+  "marque": "Leader Price",
+  "code": "3263859498023"
+ },
+ {
+  "id": "supe-taboule-oriental-aux-legumes-et-raisins-secs-fra",
+  "enseigne": "supermarche",
+  "nom": "Taboulé oriental aux légumes et raisins secs — Franprix",
+  "categorie": "salade",
+  "poids_g": 400.0,
+  "kcal": 664.0,
+  "prot": 12.0,
+  "gluc": 81.6,
+  "lip": 31.2,
+  "allergenes": [
+   "gluten"
+  ],
+  "niveau": "etiquette",
+  "marque": "Franprix",
+  "code": "3263858873715"
+ },
+ {
+  "id": "supe-springrolls-coop-betty-bossi",
+  "enseigne": "supermarche",
+  "nom": "Springrolls — Coop, Betty Bossi",
+  "categorie": "plat",
+  "poids_g": 240.0,
+  "kcal": 456.0,
+  "prot": 8.2,
+  "gluc": 57.6,
+  "lip": 19.9,
+  "niveau": "etiquette",
+  "marque": "Coop, Betty Bossi",
+  "code": "7613356166622"
+ },
+ {
+  "id": "supe-betteraves-bio-monique-ranou",
+  "enseigne": "supermarche",
+  "nom": "Betteraves bio — Monique ranou",
+  "categorie": "salade",
+  "poids_g": 200.0,
+  "kcal": 134.0,
+  "prot": 2.4,
+  "gluc": 10.0,
+  "lip": 8.4,
+  "allergenes": [
+   "moutarde"
+  ],
+  "niveau": "fabricant",
+  "marque": "Monique ranou",
+  "code": "3250391587377"
+ },
+ {
+  "id": "supe-taboule-aux-legumes-bio-mix-buffet",
+  "enseigne": "supermarche",
+  "nom": "Taboulé aux légumes - BIO — Mix Buffet",
+  "categorie": "salade",
+  "poids_g": 250.0,
+  "kcal": 452.5,
+  "prot": 8.0,
+  "gluc": 57.5,
+  "lip": 20.0,
+  "allergenes": [
+   "gluten",
+   "moutarde"
+  ],
+  "niveau": "etiquette",
+  "marque": "Mix Buffet",
+  "code": "3700009263655"
+ },
+ {
+  "id": "supe-les-saladieres-taboule-saupiquet",
+  "enseigne": "supermarche",
+  "nom": "Les Saladières Taboulé — Saupiquet",
+  "categorie": "salade",
+  "poids_g": 220.0,
+  "kcal": 459.8,
+  "prot": 8.1,
+  "gluc": 41.8,
+  "lip": 26.4,
+  "niveau": "etiquette",
+  "marque": "Saupiquet",
+  "code": "3165950217353"
+ },
+ {
+  "id": "supe-salade-riz-artichauts-releves-a-la-moutarde-de-d",
+  "enseigne": "supermarche",
+  "nom": "Salade riz & artichauts relevés à la moutarde de Dijon — Danival",
+  "categorie": "salade",
+  "poids_g": 200.0,
+  "kcal": 182.0,
+  "prot": 3.2,
+  "gluc": 17.2,
+  "lip": 10.4,
+  "allergenes": [
+   "moutarde"
+  ],
+  "niveau": "etiquette",
+  "marque": "Danival",
+  "code": "3431590004111"
+ },
+ {
+  "id": "supe-wok-legumes-japonais-et-lait-de-coco-so-nigiri",
+  "enseigne": "supermarche",
+  "nom": "Wok - Légumes japonais et lait de coco — So'Nigiri",
+  "categorie": "plat",
+  "poids_g": 135.0,
+  "kcal": 221.4,
+  "prot": 3.8,
+  "gluc": 41.9,
+  "lip": 3.6,
+  "allergenes": [
+   "sesame",
+   "soja"
+  ],
+  "niveau": "etiquette",
+  "marque": "So'Nigiri",
+  "code": "3775000099954"
+ },
+ {
+  "id": "supe-comcombres-au-fromage-blanc-auchan",
+  "enseigne": "supermarche",
+  "nom": "Comcombres au fromage blanc — Auchan",
+  "categorie": "salade",
+  "poids_g": 200.0,
+  "kcal": 152.0,
+  "prot": 2.6,
+  "gluc": 3.2,
+  "lip": 14.0,
+  "allergenes": [
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "Auchan",
+  "code": "3254562799736"
+ },
+ {
+  "id": "supe-salade-trio-carotte-celeri-mais-marque-repere-me",
+  "enseigne": "supermarche",
+  "nom": "Salade trio - carotte céleri maïs — Marque-Repere, Menu Fraîcheur",
+  "categorie": "salade",
+  "poids_g": 300.0,
+  "kcal": 213.0,
+  "prot": 3.6,
+  "gluc": 22.8,
+  "lip": 10.2,
+  "allergenes": [
+   "celeri",
+   "moutarde"
+  ],
+  "niveau": "fabricant",
+  "marque": "Marque-Repere, Menu Fraîcheur",
+  "code": "3564700560716"
+ },
+ {
+  "id": "supe-taboule-legumes-hiver-biocoop",
+  "enseigne": "supermarche",
+  "nom": "Taboulé légumes hiver — Biocoop",
+  "categorie": "salade",
+  "poids_g": 160.0,
+  "kcal": 350.4,
+  "prot": 5.9,
+  "gluc": 33.6,
+  "lip": 20.8,
+  "allergenes": [
+   "gluten",
+   "moutarde"
+  ],
+  "niveau": "fabricant",
+  "marque": "Biocoop",
+  "code": "3760121216052"
+ },
+ {
+  "id": "supe-onigiri-fresh-mood",
+  "enseigne": "supermarche",
+  "nom": "Onigiri — Fresh Mood",
+  "categorie": "plat",
+  "poids_g": 120.0,
+  "kcal": 210.0,
+  "prot": 3.5,
+  "gluc": 36.0,
+  "lip": 5.5,
+  "allergenes": [
+   "lait"
+  ],
+  "niveau": "etiquette",
+  "marque": "Fresh Mood",
+  "code": "3760253241731"
+ },
+ {
+  "id": "supe-ensaladilla-rusa-carretilla",
+  "enseigne": "supermarche",
+  "nom": "Ensaladilla rusa — Carretilla",
+  "categorie": "salade",
+  "poids_g": 240.0,
+  "kcal": 523.2,
+  "prot": 8.6,
+  "gluc": 17.5,
+  "lip": 45.8,
+  "niveau": "etiquette",
+  "marque": "Carretilla",
+  "code": "8410416004400"
+ },
+ {
+  "id": "supe-chef-select",
+  "enseigne": "supermarche",
+  "nom": "Салата с кускус, чушки и стафиди — Chef Select",
+  "categorie": "salade",
+  "poids_g": 200.0,
+  "kcal": 418.0,
+  "prot": 6.8,
+  "gluc": 60.2,
+  "lip": 14.8,
+  "niveau": "etiquette",
+  "marque": "Chef Select",
+  "code": "4056489008651"
+ },
+ {
+  "id": "supe-salade-boulgour-courgette-et-menthe-u-u-bio",
+  "enseigne": "supermarche",
+  "nom": "Salade boulgour courgette et menthe — U, U Bio",
+  "categorie": "salade",
+  "poids_g": 200.0,
+  "kcal": 312.0,
+  "prot": 5.0,
+  "gluc": 44.0,
+  "lip": 11.6,
+  "allergenes": [
+   "gluten",
+   "moutarde"
+  ],
+  "niveau": "fabricant",
+  "marque": "U, U Bio",
+  "code": "3256226400781"
+ },
+ {
+  "id": "supe-taboulet-oriental-a-la-menthe-auchan-auchan-le-t",
+  "enseigne": "supermarche",
+  "nom": "Taboulet Oriental à la Menthe — Auchan, Auchan Le Traiteur",
+  "categorie": "salade",
+  "poids_g": 200.0,
+  "kcal": 490.0,
+  "prot": 7.8,
+  "gluc": 54.0,
+  "lip": 26.0,
+  "niveau": "fabricant",
+  "marque": "Auchan, Auchan Le Traiteur",
+  "code": "3254566710294"
+ },
+ {
+  "id": "supe-mes-concombres-au-skyr-pierre-martinet",
+  "enseigne": "supermarche",
+  "nom": "Mes Concombres au Skyr — Pierre Martinet",
+  "categorie": "salade",
+  "poids_g": 300.0,
+  "kcal": 195.0,
+  "prot": 3.0,
+  "gluc": 6.6,
+  "lip": 16.5,
+  "niveau": "etiquette",
+  "marque": "Pierre Martinet",
+  "code": "3281780898569"
+ },
+ {
+  "id": "supe-salade-de-riz-sesame-et-citron-jardin-bio-etic",
+  "enseigne": "supermarche",
+  "nom": "Salade de riz, sésame et citron — Jardin Bio Etic",
+  "categorie": "salade",
+  "poids_g": 160.0,
+  "kcal": 292.8,
+  "prot": 4.5,
+  "gluc": 33.9,
+  "lip": 14.7,
+  "allergenes": [
+   "sesame"
+  ],
+  "niveau": "etiquette",
+  "marque": "Jardin Bio Etic",
+  "code": "3760018887068"
+ },
+ {
+  "id": "supe-crumble-de-courge-butternut-aux-epices-douces-pi",
+  "enseigne": "supermarche",
+  "nom": "Crumble de courge butternut aux épices douces — Picard",
+  "categorie": "plat",
+  "poids_g": 450.0,
+  "kcal": 607.5,
+  "prot": 9.0,
+  "gluc": 34.2,
+  "lip": 45.9,
+  "allergenes": [
+   "fruits-a-coque",
+   "gluten",
+   "lait"
+  ],
+  "niveau": "etiquette",
+  "marque": "Picard",
+  "code": "3270160871308"
+ },
+ {
+  "id": "supe-nudelsalat-mit-lyoner-karotten-und-erbsen-gustor",
+  "enseigne": "supermarche",
+  "nom": "Nudelsalat mit Lyoner, Karotten und Erbsen — Gustoria Feinkost",
+  "categorie": "salade",
+  "poids_g": 400.0,
+  "kcal": 868.0,
+  "prot": 12.8,
+  "gluc": 66.4,
+  "lip": 60.4,
+  "niveau": "etiquette",
+  "marque": "Gustoria Feinkost",
+  "code": "24766234"
+ },
+ {
+  "id": "supe-onigiri-avocat-jgiri",
+  "enseigne": "supermarche",
+  "nom": "Onigiri avocat — jGIRi",
+  "categorie": "plat",
+  "poids_g": 135.0,
+  "kcal": 217.4,
+  "prot": 3.2,
+  "gluc": 39.2,
+  "lip": 4.7,
+  "niveau": "etiquette",
+  "marque": "jGIRi",
+  "code": "3775000099947"
+ },
+ {
+  "id": "supe-tagliatelles-de-courge-et-carotte-mix-buffet",
+  "enseigne": "supermarche",
+  "nom": "tagliatelles de courge et carotte — Mix Buffet",
+  "categorie": "salade",
+  "poids_g": 200.0,
+  "kcal": 220.0,
+  "prot": 3.2,
+  "gluc": 16.6,
+  "lip": 14.6,
+  "niveau": "etiquette",
+  "marque": "Mix Buffet",
+  "code": "3700009269848"
+ },
+ {
+  "id": "supe-taboule-oriental-carte-nature",
+  "enseigne": "supermarche",
+  "nom": "Taboulé oriental — Carte nature",
+  "categorie": "salade",
+  "poids_g": 160.0,
+  "kcal": 256.0,
+  "prot": 3.7,
+  "gluc": 25.6,
+  "lip": 14.6,
+  "allergenes": [
+   "gluten",
+   "moutarde"
+  ],
+  "niveau": "etiquette",
+  "marque": "Carte nature",
+  "code": "3760018883039"
+ },
+ {
+  "id": "supe-delikatess-fleischsalat-excellent-buffet",
+  "enseigne": "supermarche",
+  "nom": "Delikatess-Fleischsalat — EXCELLENT Buffet",
+  "categorie": "salade",
+  "poids_g": 400.0,
+  "kcal": 1092.0,
+  "prot": 15.6,
+  "gluc": 31.2,
+  "lip": 100.0,
+  "niveau": "etiquette",
+  "marque": "EXCELLENT Buffet",
+  "code": "20239909"
+ },
+ {
+  "id": "supe-beetroot-apple-pink-cabbage-slaw-with-a-yogurt-d",
+  "enseigne": "supermarche",
+  "nom": "Beetroot Apple & Pink Cabbage Slaw with a Yogurt Dressing — M&S Food",
+  "categorie": "salade",
+  "poids_g": 200.0,
+  "kcal": 210.8,
+  "prot": 3.0,
+  "gluc": 21.6,
+  "lip": 10.0,
+  "niveau": "etiquette",
+  "marque": "M&S Food",
+  "code": "00347358"
+ },
+ {
+  "id": "supe-mini-rollitos-crepes-de-primavera-culinea-ffi",
+  "enseigne": "supermarche",
+  "nom": "Mini rollitos/crepes de primavera — Culinea, Ffi",
+  "categorie": "plat",
+  "poids_g": 400.0,
+  "kcal": 936.0,
+  "prot": 13.2,
+  "gluc": 117.6,
+  "lip": 44.0,
+  "niveau": "etiquette",
+  "marque": "Culinea, Ffi",
+  "code": "20138394"
+ },
+ {
+  "id": "supe-celeri-remoulade-au-fromage-blanc-bonduelle",
+  "enseigne": "supermarche",
+  "nom": "Céleri rémoulade au Fromage Blanc — Bonduelle",
+  "categorie": "salade",
+  "poids_g": 300.0,
+  "kcal": 435.0,
+  "prot": 6.0,
+  "gluc": 10.5,
+  "lip": 39.0,
+  "allergenes": [
+   "celeri",
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "Bonduelle",
+  "code": "3083680566117"
+ },
+ {
+  "id": "supe-rouleaux-imperiaux-aux-legumes-prefrits-wei-ming",
+  "enseigne": "supermarche",
+  "nom": "Rouleaux impériaux aux légumes préfrits — Wei Ming",
+  "categorie": "plat",
+  "poids_g": 290.0,
+  "kcal": 696.0,
+  "prot": 9.6,
+  "gluc": 62.1,
+  "lip": 42.3,
+  "allergenes": [
+   "gluten",
+   "sulfites"
+  ],
+  "niveau": "etiquette",
+  "marque": "Wei Ming",
+  "code": "3760269070769"
+ },
+ {
+  "id": "supe-taboule-oriental-aux-raisins-secs-et-menthe-sans",
+  "enseigne": "supermarche",
+  "nom": "Taboulé oriental aux raisins secs et menthe — Sans",
+  "categorie": "salade",
+  "poids_g": 400.0,
+  "kcal": 552.0,
+  "prot": 7.6,
+  "gluc": 56.0,
+  "lip": 30.8,
+  "allergenes": [
+   "gluten",
+   "moutarde"
+  ],
+  "niveau": "etiquette",
+  "marque": "Sans",
+  "code": "3399130021748"
+ },
+ {
   "id": "supe-ensalada-de-cangrejo-chef-select",
   "enseigne": "supermarche",
-  "nom": "Ensalada de cangrejo — Chef-Select",
+  "nom": "Ensalada de cangrejo — Chef Select",
   "categorie": "salade",
   "poids_g": 250.0,
   "kcal": 645.0,
@@ -87524,13 +101796,13 @@ export const PRODUITS = [
   "gluc": 32.5,
   "lip": 52.5,
   "niveau": "etiquette",
-  "marque": "Chef-Select",
+  "marque": "Chef Select",
   "code": "20611361"
  },
  {
   "id": "supe-salade-alaska-aux-surimi-et-ananas-carrefour-cla",
   "enseigne": "supermarche",
-  "nom": "Salade Alaska Aux Surimi et Ananas 🍍 — Carrefour-Classic",
+  "nom": "Salade Alaska Aux Surimi et Ananas 🍍 — Carrefour Classic",
   "categorie": "salade",
   "poids_g": 300.0,
   "kcal": 441.0,
@@ -87538,7 +101810,7 @@ export const PRODUITS = [
   "gluc": 27.6,
   "lip": 33.0,
   "niveau": "fabricant",
-  "marque": "Carrefour-Classic",
+  "marque": "Carrefour Classic",
   "code": "3560070899838"
  },
  {
@@ -87594,9 +101866,139 @@ export const PRODUITS = [
   "code": "3564707168908"
  },
  {
+  "id": "supe-betty-bossi-salade-de-pommes-de-terre-coop-betty",
+  "enseigne": "supermarche",
+  "nom": "Betty Bossi - Salade de pommes de terre — Coop, Betty Bossi",
+  "categorie": "salade",
+  "poids_g": 330.0,
+  "kcal": 521.4,
+  "prot": 6.6,
+  "gluc": 39.6,
+  "lip": 36.3,
+  "allergenes": [
+   "moutarde",
+   "oeuf"
+  ],
+  "niveau": "etiquette",
+  "marque": "Coop, Betty Bossi",
+  "code": "7611654749691"
+ },
+ {
+  "id": "supe-delikatess-fleischsalat-excellent-buffet-2",
+  "enseigne": "supermarche",
+  "nom": "Delikatess Fleischsalat — EXCELLENT Buffet",
+  "categorie": "salade",
+  "poids_g": 400.0,
+  "kcal": 1428.0,
+  "prot": 18.0,
+  "gluc": 24.8,
+  "lip": 138.0,
+  "niveau": "etiquette",
+  "marque": "EXCELLENT Buffet",
+  "code": "20270469"
+ },
+ {
+  "id": "supe-salade-coleslaw-300g-u",
+  "enseigne": "supermarche",
+  "nom": "Salade Coleslaw 300g — U",
+  "categorie": "salade",
+  "poids_g": 300.0,
+  "kcal": 312.0,
+  "prot": 3.9,
+  "gluc": 19.8,
+  "lip": 22.8,
+  "allergenes": [
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "U",
+  "code": "3256221652802"
+ },
+ {
+  "id": "supe-concombres-au-fromage-blanc-deli-salades",
+  "enseigne": "supermarche",
+  "nom": "Concombres au fromage blanc — Déli' Salades",
+  "categorie": "salade",
+  "poids_g": 300.0,
+  "kcal": 267.0,
+  "prot": 3.3,
+  "gluc": 4.8,
+  "lip": 25.2,
+  "allergenes": [
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
+  "niveau": "etiquette",
+  "marque": "Déli' Salades",
+  "code": "26015835"
+ },
+ {
+  "id": "supe-concombre-fromage-blc-320g-bonduelle",
+  "enseigne": "supermarche",
+  "nom": "Concombre fromage blc 320g — Bonduelle",
+  "categorie": "salade",
+  "poids_g": 320.0,
+  "kcal": 275.2,
+  "prot": 3.2,
+  "gluc": 9.6,
+  "lip": 24.0,
+  "niveau": "fabricant",
+  "marque": "Bonduelle",
+  "code": "3083681149975"
+ },
+ {
+  "id": "supe-concombres-au-fromage-blanc-et-ciboulette-bondue",
+  "enseigne": "supermarche",
+  "nom": "Concombres au fromage blanc et ciboulette — Bonduelle",
+  "categorie": "salade",
+  "poids_g": 300.0,
+  "kcal": 258.0,
+  "prot": 3.0,
+  "gluc": 9.0,
+  "lip": 22.5,
+  "niveau": "fabricant",
+  "marque": "Bonduelle",
+  "code": "3083680660075"
+ },
+ {
+  "id": "supe-coleslaw-duo-chou-blanc-et-carottes-carrefour",
+  "enseigne": "supermarche",
+  "nom": "Coleslaw duo chou blanc et carottes — Carrefour",
+  "categorie": "salade",
+  "poids_g": 300.0,
+  "kcal": 336.0,
+  "prot": 3.9,
+  "gluc": 13.5,
+  "lip": 28.2,
+  "allergenes": [
+   "moutarde",
+   "oeuf"
+  ],
+  "niveau": "etiquette",
+  "marque": "Carrefour",
+  "code": "3276558108353"
+ },
+ {
+  "id": "supe-rouleaux-de-printemps-aux-legumes-asia-green-gar",
+  "enseigne": "supermarche",
+  "nom": "Rouleaux de Printemps aux Legumes — Asia Green Garden",
+  "categorie": "plat",
+  "poids_g": 400.0,
+  "kcal": 936.0,
+  "prot": 10.4,
+  "gluc": 104.0,
+  "lip": 52.0,
+  "niveau": "etiquette",
+  "marque": "Asia Green Garden",
+  "code": "29068470"
+ },
+ {
   "id": "supe-salade-pierre-martinet",
   "enseigne": "supermarche",
-  "nom": "Salade — Pierre-Martinet",
+  "nom": "Salade — Pierre Martinet",
   "categorie": "salade",
   "poids_g": 250.0,
   "kcal": 260.0,
@@ -87609,8 +102011,91 @@ export const PRODUITS = [
    "oeuf"
   ],
   "niveau": "etiquette",
-  "marque": "Pierre-Martinet",
+  "marque": "Pierre Martinet",
   "code": "3281780096040"
+ },
+ {
+  "id": "supe-salade-chou-blanc-et-carottes-rapee-coleslaw-200",
+  "enseigne": "supermarche",
+  "nom": "Salade chou blanc et carottes râpée coleslaw 200g — U, U Bio",
+  "categorie": "salade",
+  "poids_g": 200.0,
+  "kcal": 186.0,
+  "prot": 2.0,
+  "gluc": 9.6,
+  "lip": 14.6,
+  "allergenes": [
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
+  "niveau": "fabricant",
+  "marque": "U, U Bio",
+  "code": "3256229138568"
+ },
+ {
+  "id": "supe-mini-springrolls-betty-bossi-coop",
+  "enseigne": "supermarche",
+  "nom": "Mini springrolls — Betty Bossi, Coop",
+  "categorie": "plat",
+  "poids_g": 300.0,
+  "kcal": 522.0,
+  "prot": 4.8,
+  "gluc": 105.0,
+  "lip": 8.7,
+  "niveau": "etiquette",
+  "marque": "Betty Bossi, Coop",
+  "code": "7624841989107"
+ },
+ {
+  "id": "supe-coleslaw-cora",
+  "enseigne": "supermarche",
+  "nom": "Coleslaw — Cora",
+  "categorie": "salade",
+  "poids_g": 300.0,
+  "kcal": 330.0,
+  "prot": 3.0,
+  "gluc": 22.5,
+  "lip": 24.0,
+  "allergenes": [
+   "moutarde",
+   "oeuf"
+  ],
+  "niveau": "etiquette",
+  "marque": "Cora",
+  "code": "3257982261685"
+ },
+ {
+  "id": "supe-coleslaw-110g-bonduelle",
+  "enseigne": "supermarche",
+  "nom": "Coleslaw 110g — Bonduelle",
+  "categorie": "salade",
+  "poids_g": 110.0,
+  "kcal": 127.6,
+  "prot": 1.1,
+  "gluc": 7.2,
+  "lip": 9.9,
+  "niveau": "fabricant",
+  "marque": "Bonduelle",
+  "code": "3083681173222"
+ },
+ {
+  "id": "supe-coleslaw-choux-blancs-et-carottes-belle-france-f",
+  "enseigne": "supermarche",
+  "nom": "Coleslaw (Choux blancs et carottes) — Belle France, Francap Distribution",
+  "categorie": "salade",
+  "poids_g": 300.0,
+  "kcal": 348.0,
+  "prot": 2.7,
+  "gluc": 21.6,
+  "lip": 27.0,
+  "allergenes": [
+   "moutarde",
+   "oeuf"
+  ],
+  "niveau": "etiquette",
+  "marque": "Belle France, Francap Distribution",
+  "code": "3258561470085"
  },
  {
   "id": "supe-coleslaw-marque-repere-menu-fraicheur",
@@ -87631,6 +102116,57 @@ export const PRODUITS = [
   "code": "3564700429167"
  },
  {
+  "id": "supe-coleslaw-sce-douce-320g-bonduelle",
+  "enseigne": "supermarche",
+  "nom": "Coleslaw sce douce 320g — Bonduelle",
+  "categorie": "salade",
+  "poids_g": 320.0,
+  "kcal": 432.0,
+  "prot": 3.2,
+  "gluc": 22.4,
+  "lip": 35.2,
+  "niveau": "fabricant",
+  "marque": "Bonduelle",
+  "code": "3083681081695"
+ },
+ {
+  "id": "supe-coleslaw-sans",
+  "enseigne": "supermarche",
+  "nom": "Coleslaw — Sans",
+  "categorie": "salade",
+  "poids_g": 230.0,
+  "kcal": 322.0,
+  "prot": 2.3,
+  "gluc": 13.8,
+  "lip": 26.9,
+  "allergenes": [
+   "moutarde",
+   "oeuf"
+  ],
+  "niveau": "etiquette",
+  "marque": "Sans",
+  "code": "3760054099241"
+ },
+ {
+  "id": "supe-sauce-caesar-maille",
+  "enseigne": "supermarche",
+  "nom": "Sauce Caesar — Maille",
+  "categorie": "salade",
+  "poids_g": 200.0,
+  "kcal": 602.0,
+  "prot": 4.2,
+  "gluc": 3.6,
+  "lip": 64.0,
+  "allergenes": [
+   "lait",
+   "moutarde",
+   "oeuf"
+  ],
+  "niveau": "etiquette",
+  "marque": "Maille",
+  "code": "3701035103274"
+ },
+ {
   "id": "supe-chou-carotte-aux-raisins-secs-carte-nature",
   "enseigne": "supermarche",
   "nom": "Chou carotte aux raisins secs — Carte nature",
@@ -87646,5 +102182,19 @@ export const PRODUITS = [
   "niveau": "etiquette",
   "marque": "Carte nature",
   "code": "3760018883077"
+ },
+ {
+  "id": "supe-saladbar-bacon-moutarde",
+  "enseigne": "supermarche",
+  "nom": "Saladbar Bacon moutarde",
+  "categorie": "salade",
+  "poids_g": 300.0,
+  "kcal": 447.0,
+  "prot": 2.4,
+  "gluc": 37.2,
+  "lip": 24.6,
+  "niveau": "etiquette",
+  "marque": "Saladbar",
+  "code": "27022825"
  }
 ];

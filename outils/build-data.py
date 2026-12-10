@@ -223,14 +223,19 @@ SOURCES = {
     'supermarche': dict(
         enseigne=u'Supermarché', niveau='etiquette',
         document=u'Open Food Facts : étiquettes des paquets vendus en France,'
-                 u' rayon à emporter (sandwichs, wraps, salades en barquette)',
-        url='https://fr.openfoodfacts.org/', verifie_le=AUJ,
+                 u' rayon à emporter (sandwichs, club-sandwichs, wraps, paninis,'
+                 u' salades en barquette, salades de pâtes et de riz, taboulés,'
+                 u' quiches, onigiri, nems)',
+        url='https://fr.openfoodfacts.org/', verifie_le='2026-12-10',
         controle=u"base ouverte, pas un document d'enseigne : le chiffre d'origine"
                  u" est l'étiquette que le fabricant doit imprimer, mais quelqu'un"
                  u" l'a recopiée. Chaque produit dit lequel des deux. Mêmes"
                  u" garde-fous qu'ailleurs : 4-4-9, macros qui tiennent dans le"
                  u" paquet, densité énergétique et teneur en protéines"
-                 u" vraisemblables, poids publié. Les allergènes sont lus dans la"
+                 u" vraisemblables, poids publié. Un paquet doit se manger tel"
+                 u" quel, en une fois : les lots de deux ou quatre, dont les"
+                 u" chiffres sont ceux du paquet entier, et les plats à cuire ou à"
+                 u" réchauffer sont écartés. Les allergènes sont lus dans la"
                  u" liste d'ingrédients du paquet, recopiée elle aussi, et ne sont"
                  u" publiés que là où deux lectures de cette liste disent la même"
                  u" chose : les allergènes enregistrés par la base, et ceux qu'on"
@@ -722,9 +727,17 @@ CUISINE = {'salade', 'bowl', 'burger', 'poulet', 'poisson', 'plat', 'pizza', 'sa
 # cinquieme le plus leger est encore a 192 kcal aux 100 g. En dessous de 130,
 # ce n'est plus un sandwich leger : c'est un tableau recopie pour autre chose
 # que la portion - l'ingredient seul, ou une piece du plateau.
-PAIN = re.compile(r'sandwich|wrap|burger|pizza|baguette|panini|croque|croque-m'
-                  r'|bagel|foc+acia|hot.?dog|kebab|tacos|bruschetta', re.I)
+PAIN = re.compile(r'sandwich|wrap|burger|pizza|baguette|panini|\bcroque\b|croque-m'
+                  r'|bagel|foc+acia|hot.?dog|kebab|tacos|bruschetta'
+                  r'|\bclub\b|pain de mie|pain polaire|su[eé]dois'
+                  r'|tramezzini|\bpita\b|\bbun\b|pochon', re.I)
 PAIN_MINI_KCAL_100G = 130.0
+# Le pain, c'est de la farine : autour de 50 g de glucides aux 100 g, et il y
+# en a toujours une bonne part dans la portion. Sur les 550 produits au pain
+# de l'app, le vingtieme le plus pauvre en glucides est encore a 18 g aux
+# 100 g. En dessous de 12, le tableau ne parle pas de ce qu'on mange : il lui
+# manque le pain - une colonne recopiee de travers, ou la garniture seule.
+PAIN_MINI_GLUC_100G = 12.0
 impossibles = []
 for p in list(produits):
     w = p.get('poids_g')
@@ -739,7 +752,9 @@ for p in list(produits):
     # de 80 g : noix de cajou, chips, mini-sandwich) ne sont pas concernes.
     sec = (p['categorie'] in CUISINE and w >= 80.0 and matiere > 0.72 * w)
     creux = PAIN.search(p['nom']) and p['kcal'] / w * 100.0 < PAIN_MINI_KCAL_100G
-    if matiere > w or trop_dense or sec or creux:
+    sans_pain = (PAIN.search(p['nom']) and p['gluc'] is not None
+                 and p['gluc'] / w * 100.0 < PAIN_MINI_GLUC_100G)
+    if matiere > w or trop_dense or sec or creux or sans_pain:
         produits.remove(p)
         impossibles.append((p['enseigne'], p['nom'],
                             '%.0f g de macros pour %.0f g de portion' % (matiere, w)
@@ -749,7 +764,9 @@ for p in list(produits):
                             '%.0f %% de matiere seche dans un plat cuisine'
                             % (matiere / w * 100.0) if sec else
                             '%.0f kcal aux 100 g pour quelque chose au pain'
-                            % (p['kcal'] / w * 100.0)))
+                            % (p['kcal'] / w * 100.0) if creux else
+                            '%.1f g de glucides aux 100 g pour quelque chose'
+                            ' au pain' % (p['gluc'] / w * 100.0)))
 
 # doublons d'identifiant
 vus = {}

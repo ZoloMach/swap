@@ -81,7 +81,7 @@ def norme(s):
     s = unicodedata.normalize('NFD', s.lower())
     s = ''.join(c for c in s if unicodedata.category(c) != 'Mn')
     s = s.replace(u'œ', 'oe').replace(u'®', ' ')
-    s = re.sub(r'demi', '1 2', s)
+    s = re.sub(r'\bdemi\b', '1 2', s)
     s = re.sub(r'[^a-z0-9]+', ' ', s).strip()
     mots = []
     for m in s.split():

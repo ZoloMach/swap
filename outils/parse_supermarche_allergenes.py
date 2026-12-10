@@ -61,7 +61,7 @@ TAGS = {
 MOTS = {
     'gluten': [r'bl[ée]s?\b', r'gluten', r'froment', r'seigle', r'orges?\b', r'avoine',
                r'[ée]peautre', r'kamut', r'semoule', r'chapelure', r'malt\b', r'pain\b', r'brioche', r'biscuit',
-               r'crouton', r'panure', r'pita', r'naan', r'bagel'],
+               r'crouton', r'panure', r'pita\b', r'naan\b', r'bagel'],
     'lait': [r'lait', r'beurre\b', r'cr[eè]me\b', r'fromage', r'yaourt', r'yogourt',
              r'lactos', r'lactiqu', r'petit-lait', r'lactoserum', r'caseinat',
              r'cas[ée]ine', r'emmental', r'mozzarella', r'cheddar', r'parmesan',

@@ -179,8 +179,20 @@
     "gluten"
    ]
   },
+  "1/2 Baguette blanche": {
+   "nom": "1/2 Baguette blanche",
+   "allergenes": [
+    "gluten"
+   ]
+  },
   "Pain pochon": {
    "nom": "Pain pochon",
+   "allergenes": [
+    "gluten"
+   ]
+  },
+  "1/2 Pain pochon": {
+   "nom": "1/2 Pain pochon",
    "allergenes": [
     "gluten"
    ]
