@@ -1542,5 +1542,23 @@ if (navigator.geolocation && navigator.permissions && navigator.permissions.quer
 }
 
 if ('serviceWorker' in navigator) {
-  window.addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));
+  // Michel a ouvert l'app apres une mise en ligne et a vu l'ancienne version.
+  // Deux caches se cumulaient : le navigateur gardait sw.js lui-meme pendant
+  // des heures, et meme une fois le nouveau service worker installe, la page
+  // deja ouverte continuait d'afficher les fichiers de l'ancien.
+  // Donc : on redemande sw.js au reseau a chaque ouverture, et quand un
+  // nouveau prend la main sur une page qui en avait deja un, on recharge.
+  // Une seule fois - les deux drapeaux empechent la boucle.
+  const avaitDejaUn = !!navigator.serviceWorker.controller;
+  let rechargeFaite = false;
+  navigator.serviceWorker.addEventListener('controllerchange', () => {
+    if (!avaitDejaUn || rechargeFaite) return;
+    rechargeFaite = true;
+    window.location.reload();
+  });
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' })
+      .then((r) => r.update())
+      .catch(() => {});
+  });
 }
