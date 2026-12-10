@@ -105,7 +105,9 @@ const fmt1 = (n) => (n === null || n === undefined ? '—'
 const echappe = (s) => String(s).replace(/[&<>"]/g, (c) =>
   ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 
-const densite = (p) => (p.prot / p.kcal) * 100;   // g de proteines pour 100 kcal
+// g de proteines pour 100 kcal. Une eau ou un cafe noir pese zero calorie :
+// c'est un vrai chiffre publie, mais on ne divise pas par lui.
+const densite = (p) => (p.kcal > 0 ? (p.prot / p.kcal) * 100 : 0);
 const complet = (p) => p.prot !== null && p.prot !== undefined;
 
 /* ── objectifs et journee ─────────────────────────────────────────────── */

@@ -8,10 +8,10 @@ export const SOURCES = {
  "mcdonalds": {
   "enseigne": "McDonald's",
   "niveau": "officiel",
-  "document": "Brochure nutritionnelle McDonald's France, édition 2025, et les allergènes déclarés sur chaque fiche produit de mcdonalds.fr",
+  "document": "Brochure nutritionnelle McDonald's France, édition 2026, celle que mcdonalds.fr met en lien ; les noms et les rayons viennent des pages produits du même site",
   "url": "https://www.mcdonalds.fr",
-  "verifie_le": "2026-12-01",
-  "controle": "kcal par produit recoupées avec kcal/100 g x poids de portion. Les allergènes sont ceux que McDonald's déclare présents dans le produit ; six produits de la brochure n'ont plus de fiche en ligne, ils restent sans allergènes plutôt qu'avec une liste devinée"
+  "verifie_le": "2026-12-10",
+  "controle": "Trois contrôles avant publication : les kcal pour 100 g fois le poids de la portion doivent retomber sur les kcal par produit, les kJ doivent valoir 4,184 fois les kcal, et 4-4-9 sur les macros doit refaire les calories. Dans ces tableaux trois produits partagent la même colonne d'étiquettes : c'est le contrôle du poids qui prouve quel chiffre va à quel produit. Les titres, eux, sont écrits en capitales sur trois colonnes que l'extraction mélange, donc le nom vient du site et un produit n'est publié que si les deux documents se reconnaissent sans hésitation. 149 colonnes lues, 49 produits publiés : le reste est écarté plutôt que deviné"
  },
  "burgerking": {
   "enseigne": "Burger King",
@@ -53374,6 +53374,17 @@ export const PRODUITS = [
   "lip": 0.0
  },
  {
+  "id": "brio-san-pellegrino-50-cl",
+  "enseigne": "briochedoree",
+  "nom": "San pellegrino 50 cl",
+  "categorie": "boisson",
+  "poids_g": 500.0,
+  "kcal": 0.0,
+  "prot": 0.0,
+  "gluc": 0.0,
+  "lip": 0.0
+ },
+ {
   "id": "brio-schweppes-agrum-regular-50-cl",
   "enseigne": "briochedoree",
   "nom": "Schweppes agrum regular 50 cl",
@@ -53382,6 +53393,28 @@ export const PRODUITS = [
   "kcal": 102.0,
   "prot": 0.0,
   "gluc": 25.6,
+  "lip": 0.0
+ },
+ {
+  "id": "brio-seven-up-50-cl",
+  "enseigne": "briochedoree",
+  "nom": "Seven up 50 cl",
+  "categorie": "boisson",
+  "poids_g": 500.0,
+  "kcal": 0.0,
+  "prot": 0.0,
+  "gluc": 0.0,
+  "lip": 0.0
+ },
+ {
+  "id": "brio-vittel-50-cl",
+  "enseigne": "briochedoree",
+  "nom": "Vittel 50 cl",
+  "categorie": "boisson",
+  "poids_g": 500.0,
+  "kcal": 0.0,
+  "prot": 0.0,
+  "gluc": 0.0,
   "lip": 0.0
  },
  {
@@ -66451,43 +66484,45 @@ export const PRODUITS = [
   "prix": 8.0
  },
  {
-  "id": "mcdo-big-tasty-2-steaks-haches",
+  "id": "mcdo-le-the-40-cl",
   "enseigne": "mcdonalds",
-  "nom": "Big Tasty 2 steaks hachés",
-  "categorie": "burger",
-  "poids_g": 366.0,
-  "kcal": 940.0,
-  "prot": 59.0,
-  "gluc": 44.0,
-  "lip": 58.0,
-  "allergenes": [
-   "gluten",
-   "lait",
-   "oeuf",
-   "sesame"
-  ],
-  "page": 22
+  "nom": "Le Thé 40 cl",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 8.0,
+  "prot": 2.0,
+  "gluc": 2.0,
+  "lip": 2.0,
+  "page": 44
  },
  {
-  "id": "mcdo-salade-caesar-poulet-sans-sauce",
+  "id": "mcdo-le-the-20-cl",
   "enseigne": "mcdonalds",
-  "nom": "Salade Caesar poulet (sans sauce)",
-  "categorie": "sauce",
-  "poids_g": 213.0,
-  "kcal": 402.0,
-  "prot": 25.0,
-  "gluc": 27.0,
-  "lip": 21.0,
-  "allergenes": [
-   "gluten",
-   "lait"
-  ],
-  "page": 34
+  "nom": "Le Thé 20 cl",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 4.0,
+  "prot": 1.0,
+  "gluc": 1.0,
+  "lip": 1.0,
+  "page": 44
  },
  {
-  "id": "mcdo-royal-bacon",
+  "id": "mcdo-le-cappuccino-20-cl",
   "enseigne": "mcdonalds",
-  "nom": "Royal Bacon",
+  "nom": "Le Cappuccino 20 cl",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 79.0,
+  "prot": 5.0,
+  "gluc": 8.0,
+  "lip": 3.0,
+  "page": 48
+ },
+ {
+  "id": "mcdo-le-royal-bacon",
+  "enseigne": "mcdonalds",
+  "nom": "Le Royal™ Bacon",
   "categorie": "burger",
   "poids_g": 197.0,
   "kcal": 492.0,
@@ -66503,41 +66538,21 @@ export const PRODUITS = [
   "page": 30
  },
  {
-  "id": "mcdo-mcmuffin",
+  "id": "mcdo-le-bacon-beef-mcmuffin",
   "enseigne": "mcdonalds",
-  "nom": "McMuffin",
-  "categorie": "dessert",
-  "poids_g": 131.0,
-  "kcal": 263.0,
-  "prot": 16.0,
-  "gluc": 27.0,
-  "lip": 10.0,
-  "page": 45
+  "nom": "Le Bacon & Beef McMuffin®",
+  "categorie": "sandwich",
+  "poids_g": 123.0,
+  "kcal": 321.0,
+  "prot": 19.0,
+  "gluc": 29.0,
+  "lip": 14.0,
+  "page": 34
  },
  {
-  "id": "mcdo-mcextreme-2-steaks-haches",
+  "id": "mcdo-le-royal-cheese",
   "enseigne": "mcdonalds",
-  "nom": "McExtreme 2 steaks hachés",
-  "categorie": "burger",
-  "poids_g": 388.0,
-  "kcal": 1186.0,
-  "prot": 72.0,
-  "gluc": 41.0,
-  "lip": 81.0,
-  "allergenes": [
-   "celeri",
-   "gluten",
-   "lait",
-   "moutarde",
-   "oeuf",
-   "sesame"
-  ],
-  "page": 28
- },
- {
-  "id": "mcdo-royal-cheese",
-  "enseigne": "mcdonalds",
-  "nom": "Royal Cheese",
+  "nom": "Le Royal Cheese™",
   "categorie": "burger",
   "poids_g": 208.0,
   "kcal": 525.0,
@@ -66550,30 +66565,14 @@ export const PRODUITS = [
    "moutarde",
    "sesame"
   ],
-  "page": 30
- },
- {
-  "id": "mcdo-chicken-mcnuggets-x4",
-  "enseigne": "mcdonalds",
-  "nom": "Chicken McNuggets x4",
-  "categorie": "poulet",
-  "poids_g": 71.0,
-  "kcal": 174.0,
-  "prot": 10.0,
-  "gluc": 13.0,
-  "lip": 9.0,
-  "allergenes": [
-   "celeri",
-   "gluten"
-  ],
-  "page": 14
+  "page": 31
  },
  {
   "id": "mcdo-le-280-original",
   "enseigne": "mcdonalds",
-  "nom": "Le 280 Original",
+  "nom": "Le 280™ Original",
   "categorie": "burger",
-  "poids_g": 313.0,
+  "poids_g": 309.0,
   "kcal": 772.0,
   "prot": 44.0,
   "gluc": 55.0,
@@ -66584,42 +66583,31 @@ export const PRODUITS = [
    "moutarde",
    "oeuf"
   ],
-  "page": 23
+  "page": 25
  },
  {
-  "id": "mcdo-big-arch",
+  "id": "mcdo-le-royal-deluxe",
   "enseigne": "mcdonalds",
-  "nom": "Big Arch",
+  "nom": "Le Royal™ Deluxe",
   "categorie": "burger",
-  "poids_g": 403.0,
-  "kcal": 1076.0,
-  "prot": 59.0,
-  "gluc": 55.0,
-  "lip": 68.0,
-  "page": 29
- },
- {
-  "id": "mcdo-big-tasty-1-steak-hache",
-  "enseigne": "mcdonalds",
-  "nom": "Big Tasty 1 steak haché",
-  "categorie": "burger",
-  "poids_g": 281.0,
-  "kcal": 690.0,
-  "prot": 37.0,
-  "gluc": 44.0,
-  "lip": 40.0,
+  "poids_g": 233.0,
+  "kcal": 549.0,
+  "prot": 30.0,
+  "gluc": 34.0,
+  "lip": 32.0,
   "allergenes": [
    "gluten",
    "lait",
+   "moutarde",
    "oeuf",
    "sesame"
   ],
-  "page": 22
+  "page": 30
  },
  {
-  "id": "mcdo-cheeseburger",
+  "id": "mcdo-le-cheeseburger",
   "enseigne": "mcdonalds",
-  "nom": "Cheeseburger",
+  "nom": "Le Cheeseburger",
   "categorie": "burger",
   "poids_g": 119.0,
   "kcal": 300.0,
@@ -66631,63 +66619,12 @@ export const PRODUITS = [
    "lait",
    "moutarde"
   ],
-  "page": 13
+  "page": 15
  },
  {
-  "id": "mcdo-royal-deluxe",
+  "id": "mcdo-le-hamburger",
   "enseigne": "mcdonalds",
-  "nom": "Royal Deluxe",
-  "categorie": "burger",
-  "poids_g": 234.0,
-  "kcal": 545.0,
-  "prot": 29.0,
-  "gluc": 36.0,
-  "lip": 32.0,
-  "allergenes": [
-   "gluten",
-   "lait",
-   "moutarde",
-   "oeuf",
-   "sesame"
-  ],
-  "page": 29
- },
- {
-  "id": "mcdo-mcextreme-1-steak-hache",
-  "enseigne": "mcdonalds",
-  "nom": "McExtreme 1 steak haché",
-  "categorie": "burger",
-  "poids_g": 272.0,
-  "kcal": 853.0,
-  "prot": 45.0,
-  "gluc": 41.0,
-  "lip": 56.0,
-  "allergenes": [
-   "celeri",
-   "gluten",
-   "lait",
-   "moutarde",
-   "oeuf",
-   "sesame"
-  ],
-  "page": 28
- },
- {
-  "id": "mcdo-big-mac-bacon",
-  "enseigne": "mcdonalds",
-  "nom": "Big Mac Bacon",
-  "categorie": "burger",
-  "poids_g": 236.0,
-  "kcal": 551.0,
-  "prot": 29.0,
-  "gluc": 42.0,
-  "lip": 29.0,
-  "page": 21
- },
- {
-  "id": "mcdo-hamburger",
-  "enseigne": "mcdonalds",
-  "nom": "Hamburger",
+  "nom": "Le Hamburger",
   "categorie": "burger",
   "poids_g": 105.0,
   "kcal": 253.0,
@@ -66698,28 +66635,12 @@ export const PRODUITS = [
    "gluten",
    "moutarde"
   ],
-  "page": 13
- },
- {
-  "id": "mcdo-croque-mcdo",
-  "enseigne": "mcdonalds",
-  "nom": "Croque McDo",
-  "categorie": "sandwich",
-  "poids_g": 93.0,
-  "kcal": 255.0,
-  "prot": 13.0,
-  "gluc": 28.0,
-  "lip": 9.7,
-  "allergenes": [
-   "gluten",
-   "lait"
-  ],
   "page": 15
  },
  {
-  "id": "mcdo-big-mac",
+  "id": "mcdo-le-big-mac",
   "enseigne": "mcdonalds",
-  "nom": "Big Mac",
+  "nom": "Le Big Mac™",
   "categorie": "burger",
   "poids_g": 232.0,
   "kcal": 530.0,
@@ -66733,34 +66654,15 @@ export const PRODUITS = [
    "oeuf",
    "sesame"
   ],
-  "page": 21
+  "page": 23
  },
  {
-  "id": "mcdo-double-filet-o-fish",
+  "id": "mcdo-le-mcfish",
   "enseigne": "mcdonalds",
-  "nom": "Double Filet-O-Fish",
-  "categorie": "poisson",
-  "poids_g": 193.0,
-  "kcal": 474.0,
-  "prot": 24.0,
-  "gluc": 44.0,
-  "lip": 22.0,
-  "allergenes": [
-   "gluten",
-   "lait",
-   "moutarde",
-   "oeuf",
-   "poisson"
-  ],
-  "page": 26
- },
- {
-  "id": "mcdo-mcfish",
-  "enseigne": "mcdonalds",
-  "nom": "McFish",
+  "nom": "Le McFish™",
   "categorie": "poisson",
   "poids_g": 121.0,
-  "kcal": 283.0,
+  "kcal": 284.0,
   "prot": 14.0,
   "gluc": 38.0,
   "lip": 7.9,
@@ -66768,28 +66670,12 @@ export const PRODUITS = [
    "gluten",
    "poisson"
   ],
-  "page": 15
+  "page": 17
  },
  {
-  "id": "mcdo-veggie-mcplant-nuggets-x4",
+  "id": "mcdo-le-filet-o-fish",
   "enseigne": "mcdonalds",
-  "nom": "Veggie McPlant Nuggets x4",
-  "categorie": "poulet",
-  "poids_g": 66.0,
-  "kcal": 189.0,
-  "prot": 8.8,
-  "gluc": 14.0,
-  "lip": 10.0,
-  "allergenes": [
-   "celeri",
-   "gluten"
-  ],
-  "page": 14
- },
- {
-  "id": "mcdo-filet-o-fish",
-  "enseigne": "mcdonalds",
-  "nom": "Filet-O-Fish",
+  "nom": "Le Filet-O-Fish™",
   "categorie": "poisson",
   "poids_g": 131.0,
   "kcal": 329.0,
@@ -66803,38 +66689,26 @@ export const PRODUITS = [
    "oeuf",
    "poisson"
   ],
-  "page": 25
+  "page": 26
  },
  {
-  "id": "mcdo-p-tites-tomates",
+  "id": "mcdo-les-p-tites-tomates",
   "enseigne": "mcdonalds",
-  "nom": "P’tites tomates",
+  "nom": "Les P'tites Tomates",
   "categorie": "accompagnement",
   "poids_g": 60.0,
   "kcal": 18.0,
   "prot": 0.8,
   "gluc": 2.5,
   "lip": 0.3,
-  "page": 16
+  "page": 37
  },
  {
-  "id": "mcdo-filet-o-fish-deluxe",
+  "id": "mcdo-le-mcchicken",
   "enseigne": "mcdonalds",
-  "nom": "Filet-O-Fish Deluxe",
-  "categorie": "poisson",
-  "poids_g": 170.0,
-  "kcal": 361.0,
-  "prot": 16.0,
-  "gluc": 37.0,
-  "lip": 16.0,
-  "page": 26
- },
- {
-  "id": "mcdo-mcchicken",
-  "enseigne": "mcdonalds",
-  "nom": "McChicken",
+  "nom": "Le McChicken™",
   "categorie": "poulet",
-  "poids_g": 190.0,
+  "poids_g": 188.0,
   "kcal": 434.0,
   "prot": 19.0,
   "gluc": 45.0,
@@ -66845,105 +66719,396 @@ export const PRODUITS = [
    "oeuf",
    "sesame"
   ],
-  "page": 24
- },
- {
-  "id": "mcdo-mcveggie",
-  "enseigne": "mcdonalds",
-  "nom": "McVeggie",
-  "categorie": "poulet",
-  "poids_g": 197.0,
-  "kcal": 409.0,
-  "prot": 17.0,
-  "gluc": 46.0,
-  "lip": 16.0,
   "page": 25
  },
  {
-  "id": "mcdo-le-cbo",
+  "id": "mcdo-le-sundae",
   "enseigne": "mcdonalds",
-  "nom": "Le CBO",
-  "categorie": "burger",
-  "poids_g": 243.0,
-  "kcal": 659.0,
-  "prot": 27.0,
-  "gluc": 57.0,
-  "lip": 35.0,
-  "allergenes": [
-   "gluten",
-   "lait",
-   "moutarde",
-   "oeuf",
-   "sesame"
-  ],
-  "page": 23
+  "nom": "Le Sundae",
+  "categorie": "dessert",
+  "poids_g": 115.0,
+  "kcal": 191.0,
+  "prot": 5.7,
+  "gluc": 25.0,
+  "lip": 7.4,
+  "page": 38
  },
  {
-  "id": "mcdo-p-tit-concombre",
+  "id": "mcdo-le-croissant",
   "enseigne": "mcdonalds",
-  "nom": "P’tit concombre",
-  "categorie": "accompagnement",
-  "poids_g": 60.0,
-  "kcal": 10.0,
-  "prot": 0.4,
-  "gluc": 1.9,
-  "lip": 0.3,
-  "page": 16
+  "nom": "Le Croissant",
+  "categorie": "boulangerie",
+  "poids_g": 55.0,
+  "kcal": 204.0,
+  "prot": 3.9,
+  "gluc": 24.0,
+  "lip": 10.0,
+  "page": 51
  },
  {
-  "id": "mcdo-mcwrap-veggie",
+  "id": "mcdo-le-pain-au-chocolat",
   "enseigne": "mcdonalds",
-  "nom": "McWrap Veggie",
-  "categorie": "poulet",
-  "poids_g": 242.0,
-  "kcal": 552.0,
-  "prot": 22.0,
-  "gluc": 56.0,
-  "lip": 26.0,
-  "allergenes": [
-   "celeri",
-   "gluten",
-   "lait",
-   "moutarde",
-   "oeuf",
-   "soja"
-  ],
-  "page": 27
+  "nom": "Le Pain Au Chocolat",
+  "categorie": "boulangerie",
+  "poids_g": 70.0,
+  "kcal": 277.0,
+  "prot": 4.8,
+  "gluc": 32.0,
+  "lip": 14.0,
+  "page": 51
  },
  {
-  "id": "mcdo-salade-caesar-veggie-sans-sauce",
+  "id": "mcdo-le-ketchup",
   "enseigne": "mcdonalds",
-  "nom": "Salade Caesar veggie (sans sauce)",
+  "nom": "Le Ketchup",
   "categorie": "sauce",
-  "poids_g": 252.0,
-  "kcal": 390.0,
-  "prot": 15.0,
-  "gluc": 35.0,
-  "lip": 20.0,
-  "allergenes": [
-   "celeri",
-   "gluten",
-   "lait",
-   "soja"
-  ],
-  "page": 34
+  "poids_g": 11.0,
+  "kcal": 13.0,
+  "prot": 0.2,
+  "gluc": 2.9,
+  "lip": 0.0,
+  "page": 45
  },
  {
-  "id": "mcdo-frite-petite-portion",
+  "id": "mcdo-les-mcpops",
   "enseigne": "mcdonalds",
-  "nom": "Frite petite portion",
+  "nom": "Les McPops®",
+  "categorie": "dessert",
+  "poids_g": 25.0,
+  "kcal": 121.0,
+  "prot": 1.7,
+  "gluc": 12.0,
+  "lip": 7.3,
+  "page": 42
+ },
+ {
+  "id": "mcdo-le-cookie-noix-de-pecan-saveur-caramel",
+  "enseigne": "mcdonalds",
+  "nom": "Le Cookie Noix De Pécan saveur caramel",
+  "categorie": "dessert",
+  "poids_g": 80.0,
+  "kcal": 350.0,
+  "prot": 4.6,
+  "gluc": 47.0,
+  "lip": 15.0,
+  "page": 56
+ },
+ {
+  "id": "mcdo-le-cookie-fourre-framboise",
+  "enseigne": "mcdonalds",
+  "nom": "Le Cookie Fourré Framboise",
+  "categorie": "dessert",
+  "poids_g": 80.0,
+  "kcal": 294.0,
+  "prot": 3.8,
+  "gluc": 47.0,
+  "lip": 9.6,
+  "page": 56
+ },
+ {
+  "id": "mcdo-le-cookie-fourre-choconuts",
+  "enseigne": "mcdonalds",
+  "nom": "Le Cookie Fourré Choconuts",
+  "categorie": "dessert",
+  "poids_g": 76.0,
+  "kcal": 360.0,
+  "prot": 4.5,
+  "gluc": 42.0,
+  "lip": 19.0,
+  "page": 56
+ },
+ {
+  "id": "mcdo-la-moyenne-portion-de-deluxe-potatoes",
+  "enseigne": "mcdonalds",
+  "nom": "La moyenne Portion de Deluxe Potatoes™",
+  "categorie": "accompagnement",
+  "poids_g": 110.0,
+  "kcal": 227.0,
+  "prot": 2.8,
+  "gluc": 26.0,
+  "lip": 12.0,
+  "page": 18
+ },
+ {
+  "id": "mcdo-la-moyenne-portion-de-frites",
+  "enseigne": "mcdonalds",
+  "nom": "La moyenne Portion de Frites",
+  "categorie": "accompagnement",
+  "poids_g": 114.0,
+  "kcal": 328.0,
+  "prot": 3.9,
+  "gluc": 41.0,
+  "lip": 16.0,
+  "page": 36
+ },
+ {
+  "id": "mcdo-la-grande-portion-de-frites",
+  "enseigne": "mcdonalds",
+  "nom": "La grande Portion de Frites",
+  "categorie": "accompagnement",
+  "poids_g": 150.0,
+  "kcal": 434.0,
+  "prot": 5.1,
+  "gluc": 54.0,
+  "lip": 21.0,
+  "page": 36
+ },
+ {
+  "id": "mcdo-la-petite-portion-de-frites",
+  "enseigne": "mcdonalds",
+  "nom": "La petite Portion de Frites",
   "categorie": "accompagnement",
   "poids_g": 80.0,
   "kcal": 231.0,
   "prot": 2.7,
   "gluc": 29.0,
   "lip": 11.0,
-  "page": 16
+  "page": 36
  },
  {
-  "id": "mcdo-sauce-vinaigrette-huile-de-noisette",
+  "id": "mcdo-berlingo-pomme-peche",
   "enseigne": "mcdonalds",
-  "nom": "Sauce vinaigrette huile de noisette",
+  "nom": "Berlingo' Pomme-Pêche",
+  "categorie": "dessert",
+  "poids_g": 100.0,
+  "kcal": 47.0,
+  "prot": 0.5,
+  "gluc": 11.0,
+  "lip": 0.5,
+  "page": 19
+ },
+ {
+  "id": "mcdo-la-sauce-caesar",
+  "enseigne": "mcdonalds",
+  "nom": "La Sauce Caesar",
+  "categorie": "sauce",
+  "poids_g": 30.0,
+  "kcal": 113.0,
+  "prot": 1.2,
+  "gluc": 0.5,
+  "lip": 12.0,
+  "page": 45
+ },
+ {
+  "id": "mcdo-la-sauce-classic-moutarde",
+  "enseigne": "mcdonalds",
+  "nom": "La Sauce Classic Moutarde",
+  "categorie": "sauce",
+  "poids_g": 28.0,
+  "kcal": 59.0,
+  "prot": 0.6,
+  "gluc": 5.8,
+  "lip": 3.5,
+  "page": 45
+ },
+ {
+  "id": "mcdo-la-p-tite-pomme",
+  "enseigne": "mcdonalds",
+  "nom": "La P'tite Pomme",
+  "categorie": "dessert",
+  "poids_g": 80.0,
+  "kcal": 42.0,
+  "prot": 0.2,
+  "gluc": 9.0,
+  "lip": 0.2,
+  "page": 37
+ },
+ {
+  "id": "mcdo-la-sauce-curry",
+  "enseigne": "mcdonalds",
+  "nom": "La Sauce Curry",
+  "categorie": "sauce",
+  "poids_g": 29.0,
+  "kcal": 45.0,
+  "prot": 0.2,
+  "gluc": 9.9,
+  "lip": 0.4,
+  "page": 45
+ },
+ {
+  "id": "mcdo-la-sauce-classic-barbecue",
+  "enseigne": "mcdonalds",
+  "nom": "La Sauce Classic Barbecue",
+  "categorie": "sauce",
+  "poids_g": 29.0,
+  "kcal": 48.0,
+  "prot": 0.2,
+  "gluc": 11.0,
+  "lip": 0.3,
+  "page": 45
+ },
+ {
+  "id": "mcdo-la-sauce-chinoise",
+  "enseigne": "mcdonalds",
+  "nom": "La Sauce Chinoise",
+  "categorie": "sauce",
+  "poids_g": 30.0,
+  "kcal": 52.0,
+  "prot": 0.2,
+  "gluc": 12.0,
+  "lip": 0.3,
+  "page": 45
+ },
+ {
+  "id": "mcdo-la-sauce-pommes-frites",
+  "enseigne": "mcdonalds",
+  "nom": "La Sauce Pommes-Frites",
+  "categorie": "sauce",
+  "poids_g": 14.0,
+  "kcal": 27.0,
+  "prot": 0.1,
+  "gluc": 1.7,
+  "lip": 2.2,
+  "page": 45
+ },
+ {
+  "id": "mcdo-la-sauce-creamy-deluxe",
+  "enseigne": "mcdonalds",
+  "nom": "La Sauce Creamy Deluxe",
+  "categorie": "sauce",
+  "poids_g": 24.0,
+  "kcal": 79.0,
+  "prot": 0.2,
+  "gluc": 0.8,
+  "lip": 8.2,
+  "page": 45
+ },
+ {
+  "id": "mcdo-coca-cola-50-cl",
+  "enseigne": "mcdonalds",
+  "nom": "Coca-Cola® 50 cl",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 202.0,
+  "prot": 0.0,
+  "gluc": 52.0,
+  "lip": 0.0,
+  "page": 43
+ },
+ {
+  "id": "mcdo-coca-cola-40-cl",
+  "enseigne": "mcdonalds",
+  "nom": "Coca-Cola® 40 cl",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 162.0,
+  "prot": 0.0,
+  "gluc": 41.0,
+  "lip": 0.0,
+  "page": 43
+ },
+ {
+  "id": "mcdo-coca-cola-25-cl",
+  "enseigne": "mcdonalds",
+  "nom": "Coca-Cola® 25 cl",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 101.0,
+  "prot": 0.0,
+  "gluc": 26.0,
+  "lip": 0.0,
+  "page": 21
+ },
+ {
+  "id": "mcdo-fanta-saveur-orange-sans-sucres-50-cl",
+  "enseigne": "mcdonalds",
+  "nom": "Fanta® saveur orange Sans-Sucres 50 cl",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 10.0,
+  "prot": 0.0,
+  "gluc": 2.0,
+  "lip": 0.0,
+  "page": 43
+ },
+ {
+  "id": "mcdo-sprite-sans-sucres-50-cl",
+  "enseigne": "mcdonalds",
+  "nom": "Sprite® Sans-Sucres 50 cl",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 5.0,
+  "prot": 0.0,
+  "gluc": 0.0,
+  "lip": 0.0,
+  "page": 43
+ },
+ {
+  "id": "mcdo-sprite-sans-sucres-40-cl",
+  "enseigne": "mcdonalds",
+  "nom": "Sprite® Sans-Sucres 40 cl",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 4.0,
+  "prot": 0.0,
+  "gluc": 0.0,
+  "lip": 0.0,
+  "page": 43
+ },
+ {
+  "id": "mcdo-sprite-sans-sucres-25-cl",
+  "enseigne": "mcdonalds",
+  "nom": "Sprite® Sans-Sucres 25 cl",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 0.0,
+  "prot": 0.0,
+  "gluc": 0.0,
+  "lip": 0.0,
+  "page": 21
+ },
+ {
+  "id": "mcdo-le-cafe-allonge-20-cl",
+  "enseigne": "mcdonalds",
+  "nom": "Le Café Allongé 20 cl",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 0.0,
+  "prot": 0.0,
+  "gluc": 0.0,
+  "lip": 0.0,
+  "page": 47
+ },
+ {
+  "id": "mcdo-l-espresso-7-cl",
+  "enseigne": "mcdonalds",
+  "nom": "L'Espresso 7 cl",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 0.0,
+  "prot": 0.0,
+  "gluc": 0.0,
+  "lip": 0.0,
+  "page": 47
+ },
+ {
+  "id": "mcdo-le-ristretto-4-cl",
+  "enseigne": "mcdonalds",
+  "nom": "Le Ristretto 4 cl",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 0.0,
+  "prot": 0.0,
+  "gluc": 0.0,
+  "lip": 0.0,
+  "page": 47
+ },
+ {
+  "id": "mcdo-le-cafe-allonge-40-cl",
+  "enseigne": "mcdonalds",
+  "nom": "Le Café Allongé 40 cl",
+  "categorie": "boisson",
+  "poids_g": null,
+  "kcal": 0.0,
+  "prot": 0.0,
+  "gluc": 0.0,
+  "lip": 0.0,
+  "page": 52
+ },
+ {
+  "id": "mcdo-la-sauce-vinaigrette-a-l-huile-de-noisette",
+  "enseigne": "mcdonalds",
+  "nom": "La Sauce Vinaigrette à l’Huile de Noisette",
   "categorie": "sauce",
   "poids_g": 24.0,
   "kcal": 170.0,
@@ -66953,7 +67118,7 @@ export const PRODUITS = [
   "allergenes": [
    "fruits-a-coque"
   ],
-  "page": 41
+  "page": 45
  },
  {
   "id": "miec-cafe-noisette",

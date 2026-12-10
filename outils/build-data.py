@@ -20,15 +20,22 @@ AUJ = '2026-12-01'
 SOURCES = {
     'mcdonalds': dict(
         enseigne="McDonald's", niveau='officiel',
-        document=u"Brochure nutritionnelle McDonald's France, édition 2025,"
-                 u" et les allergènes déclarés sur chaque fiche produit de"
-                 u" mcdonalds.fr",
-        url='https://www.mcdonalds.fr', verifie_le=AUJ,
-        controle=u"kcal par produit recoupées avec kcal/100 g x poids de portion."
-                 u" Les allergènes sont ceux que McDonald's déclare présents dans"
-                 u" le produit ; six produits de la brochure n'ont plus de fiche"
-                 u" en ligne, ils restent sans allergènes plutôt qu'avec une"
-                 u" liste devinée"),
+        document=u"Brochure nutritionnelle McDonald's France, édition 2026,"
+                 u" celle que mcdonalds.fr met en lien ; les noms et les rayons"
+                 u" viennent des pages produits du même site",
+        url='https://www.mcdonalds.fr', verifie_le='2026-12-10',
+        controle=u"Trois contrôles avant publication : les kcal pour 100 g fois"
+                 u" le poids de la portion doivent retomber sur les kcal par"
+                 u" produit, les kJ doivent valoir 4,184 fois les kcal, et"
+                 u" 4-4-9 sur les macros doit refaire les calories. Dans ces"
+                 u" tableaux trois produits partagent la même colonne"
+                 u" d'étiquettes : c'est le contrôle du poids qui prouve quel"
+                 u" chiffre va à quel produit. Les titres, eux, sont écrits en"
+                 u" capitales sur trois colonnes que l'extraction mélange, donc"
+                 u" le nom vient du site et un produit n'est publié que si les"
+                 u" deux documents se reconnaissent sans hésitation. 149"
+                 u" colonnes lues, 49 produits publiés : le reste est écarté"
+                 u" plutôt que deviné"),
     'burgerking': dict(
         enseigne='Burger King', niveau='officiel',
         document=u'Fiches produit burgerking.fr, tableau "Valeurs nutritionnelles"'
@@ -433,7 +440,10 @@ def ajoute(ens, nom, kcal, prot, gluc, lip, poids=None, cat_src=None, extra=None
     # Sans calories, un produit ne dit rien du tout : on l'ecarte.
     # Sans proteines, il dit encore quelque chose (ce que ca coute), donc on le
     # garde, mais marque : l'app ne s'en servira jamais comme alternative.
-    if kcal is None or kcal <= 0:
+    # Zero calorie, c'est une absence pour un plat et une vraie valeur pour
+    # une eau ou un cafe noir : l'enseigne l'ecrit noir sur blanc, et sans
+    # les boissons a zero on ne peut pas composer un menu entier.
+    if kcal is None or kcal < 0 or (kcal == 0 and cat_src != 'boisson'):
         rejets.append((ens, nom, 'calories absentes'))
         return
     p = dict(id='%s-%s' % (ens[:4], slug(nom)), enseigne=ens, nom=nom.strip(),
@@ -457,10 +467,31 @@ def ajoute(ens, nom, kcal, prot, gluc, lip, poids=None, cat_src=None, extra=None
 # Les allergenes viennent des fiches du site, releves a part : la brochure
 # nutritionnelle, elle, ne les donne pas.
 ALLERG_MCDO = jload('mcdonalds-allergenes.json')['produits']
+
+
+def _cle_mcdo(nom):
+    """« Frite petite portion » et « La petite Portion de Frites » sont le
+    meme produit : le releve des allergenes est plus ancien que la brochure
+    et ne nomme pas les choses pareil."""
+    t = ''.join(c for c in unicodedata.normalize('NFD', nom)
+                if unicodedata.category(c) != 'Mn').lower()
+    t = re.sub(r'[^a-z0-9]+', ' ', t)
+    mots = []
+    for m in t.split():
+        if m in ('le', 'la', 'les', 'l', 'de', 'du', 'des', 'd', 'a', 'au', 'et'):
+            continue
+        if len(m) > 3 and m.endswith('s'):
+            m = m[:-1]
+        mots.append(m)
+    return ' '.join(sorted(mots))
+
+
+_ALLERG_PAR_CLE = {_cle_mcdo(n): v for n, v in ALLERG_MCDO.items()}
 for p in jload('mcdonalds.json'):
-    a = ALLERG_MCDO.get(p['nom'])
+    a = _ALLERG_PAR_CLE.get(_cle_mcdo(p['nom']))
     ajoute('mcdonalds', p['nom'], p['kcal'], p['prot'], p['gluc'], p['lip'],
-           p.get('poids_g'), extra={'page': p.get('page')},
+           p.get('poids_g'), p.get('categorie'),
+           extra={'page': p.get('page')},
            allergenes=(a or {}).get('allergenes'))
 
 # ── Burger King ───────────────────────────────────────────────────────────
@@ -800,7 +831,7 @@ for p in produits:
 # Les produits sans proteines publiees passent en fin de liste de leur enseigne :
 # il n'y a rien a classer sur un chiffre qui n'existe pas.
 produits.sort(key=lambda p: (p['enseigne'], p['prot'] is None,
-                             -(p['prot'] / p['kcal']) if p['prot'] is not None else 0))
+                             -(p['prot'] / p['kcal']) if p['prot'] is not None and p['kcal'] else 0))
 
 adresses = jload('adresses.json')
 

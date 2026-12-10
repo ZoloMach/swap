@@ -5,3 +5,7 @@ outils/sources/brut/adresses-rapport.txt
 __pycache__/
 .DS_Store
 Thumbs.db
+
+# La brochure McDonald's pese 39 Mo : son adresse est en tete de
+# outils/parse_mcdo.py, qui dit comment la reprendre.
+outils/sources/brut/mcdo-nutrition.pdf
