@@ -751,7 +751,17 @@ function menus() {
     // de CHAQUE taille, et la liste repond aux deux questions a la fois.
     duLieu.sort((a, b) => b.note - a.note || a.kcal - b.kcal);
     [2, 3, 4].forEach((taille) => {
-      sortis.push(...duLieu.filter((x) => x.articles.length === taille).slice(0, 2));
+      // Deux menus qui ne different que par la taille du the, ce sont deux
+      // lignes pour une seule idee : un plat ne revient pas deux fois.
+      const platsVus = new Set();
+      const propres = duLieu.filter((x) => {
+        if (x.articles.length !== taille) return false;
+        const f = famille(x.articles[0].nom);
+        if (platsVus.has(f)) return false;
+        platsVus.add(f);
+        return true;
+      });
+      sortis.push(...propres.slice(0, 2));
     });
   });
 
