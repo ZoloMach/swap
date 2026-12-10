@@ -57,6 +57,15 @@ let momentFige = false;
 let budget   = 'auto';          // auto | leger | normal | copieux | reste
 let gout     = 'tout';          // tout | sucre | sale
 let euros    = charger('swap.euros', null);   // plafond en euros, ou null
+// Les trois nombres de la phrase d'accueil. Tant qu'ils valent null,
+// Swap en propose un : la part du repas si « Moi » est rempli, la
+// fourchette du moment sinon. Des que Michel ecrit un chiffre, c'est le
+// sien qui mene, et l'app ne le change plus dans son dos.
+let kcalMax  = charger('swap.kcalmax', null);
+let protMin  = charger('swap.protmin', null);
+let minutesMax = charger('swap.minutes', 15);
+let montres  = 40;             // propositions affichees, « voir plus » augmente
+let montresProduits = 60;
 let choisi   = null;            // le produit qu'on remplace
 let filtre   = 'tout';
 let ou       = charger('swap.ou', 'toutes');
@@ -137,6 +146,18 @@ function budgetKcal() {
   return { max: haut, dit: `moins de ${fmt(haut)} kcal` };
 }
 
+// Le chiffre qui mene : celui qu'il a ecrit, sinon celui qu'on propose.
+function cibleKcal() { return kcalMax || budgetKcal().max; }
+
+function protConseillee() {
+  const r = reste();
+  if (r && r.objectif) {
+    return Math.max(10, Math.round(r.objectif.prot * PART_DU_JOUR[moment] / 5) * 5);
+  }
+  return ['dejeuner', 'diner'].includes(moment) ? 25 : 10;
+}
+function cibleProt() { return protMin === null ? protConseillee() : protMin; }
+
 // Le prix n'est la que quand l'enseigne le publie elle-meme. Aujourd'hui une
 // seule le fait : PAUL, sur sa propre fiche produit. Les autres fixent leurs
 // prix restaurant par restaurant - un Big Mac n'a pas le meme prix gare du
@@ -152,12 +173,12 @@ function euro(v) {
   return v.toFixed(2).replace('.', ',') + ' €';
 }
 
-// Avec un budget en euros, on ne montre que ce dont le prix est publie : le
-// reste, on ne sait pas, et « je ne sais pas » ne rentre dans aucun budget.
-function dansLeBudgetEuros(p) {
-  if (!euros) return true;
-  return aUnPrix(p) && p.prix <= euros;
-}
+// Le prix maxi ne cache plus rien. Sur 3 353 produits, 107 portent un prix
+// publie : en faire un filtre, c'etait eteindre 97 % du catalogue sans le
+// dire, et c'est exactement ce que Michel a vu quand il n'a plus eu que
+// PAUL et Dayz. Maintenant il fait seulement redescendre ce dont le prix
+// publie depasse le budget. Ce dont on ignore le prix n'est pas touche :
+// « je ne sais pas » n'est pas « trop cher ».
 
 /* ── les reperes : leger / moyen / copieux, et le rapport proteines ───── */
 
@@ -341,12 +362,18 @@ const EN_RAYON = (p) => p.enseigne === 'supermarche';
 
 /* ── la carte produit, partout la meme ────────────────────────────────── */
 
-function carteProduit(p, { lieu = null, metres = null } = {}) {
+function carteProduit(p, { lieu = null, metres = null, note = null } = {}) {
   const e = ENSEIGNES[p.enseigne] || {};
   const enseigne = p.enseigne === 'supermarche' && lieu && lieu.marque
     ? lieu.marque                       // « Franprix », pas « Supermarche »
     : (e.nom || p.enseigne);
-  const bouts = [`<span>${echappe(enseigne)}</span>`];
+  const bouts = [];
+  // La note d'abord : c'est la reponse a « est-ce que c'est pour moi ».
+  if (note !== null) {
+    const ton = note >= 80 ? 'badge-bon' : note >= 60 ? '' : 'badge-pale';
+    bouts.push(`<span class="badge badge-match ${ton}">${note} %</span>`);
+  }
+  bouts.push(`<span>${echappe(enseigne)}</span>`);
   if (aUnPrix(p)) {
     bouts.push('<span class="pt">·</span>');
     bouts.push(`<span class="prix">${euro(p.prix)}</span>`);
@@ -502,46 +529,13 @@ function rendreEuros() {
     + ` type="button">${v === null ? 'Peu importe' : 'Jusqu’à ' + v + ' €'}</button>`
   ).join('');
 
-  // Un budget en euros qui ne filtre que PAUL ne doit pas avoir l'air d'un
-  // filtre general : on dit qui publie ses prix, et combien de produits en
-  // ont un, avant que le choix vide l'ecran sans explication.
   const note = $('euros-note');
   if (!note) return;
   const noms = ENSEIGNES_AVEC_PRIX.map((c) => (ENSEIGNES[c] || {}).nom || c).join(', ');
-  // Une fois le budget choisi, la phrase sous les chips le redit deja : on ne
-  // dit pas deux fois la meme chose a deux lignes d'ecart.
-  note.hidden = !!euros;
-  note.innerHTML = `Les prix, personne ne les publie sauf ${echappe(noms)} : `
+  note.innerHTML = `Seuls ${echappe(noms)} publient leurs prix : `
     + `<b>${fmt(NB_AVEC_PRIX)}</b> produits sur ${fmt(PRODUITS.length)} portent le leur. `
-    + `Un budget en euros ne te montrera qu’eux.`;
-}
-
-function rendreBudgets() {
-  const opts = [
-    { cle: 'auto', nom: 'Ce qu’il me reste à ce repas' },
-    { cle: 'leger', nom: 'Léger' },
-    { cle: 'normal', nom: 'Normal' },
-    { cle: 'copieux', nom: 'Copieux' },
-  ];
-  $('budgets').innerHTML = opts.map((o) =>
-    `<button class="chip ${o.cle === budget ? 'actif' : ''}" data-budget="${o.cle}" type="button">${o.nom}</button>`
-  ).join('');
-  const b = budgetKcal();
-  const r = reste();
-  let dit = `Je te propose des choses à <b>${b.dit}</b>.`;
-  if (!profil) dit += ' Remplis tes objectifs dans « Moi » et je calculerai ta part du repas.';
-  else if (r && r.kcal < 0) dit = `Tu as déjà dépassé ton objectif de <b>${fmt(-r.kcal)} kcal</b>. Je te montre ce qui coûte le moins cher.`;
-  // Le budget en euros ne peut pas mentir sur ce qu'il ne sait pas.
-  const noms = ENSEIGNES_AVEC_PRIX.map((c) => (ENSEIGNES[c] || {}).nom || c).join(', ');
-  if (euros) {
-    dit += ` Avec un budget de <b>${euro(euros)}</b>, je ne te montre que ce dont le prix est`
-      + ` publié : <b>${fmt(NB_AVEC_PRIX)} produits</b> sur ${fmt(PRODUITS.length)}`
-      + (noms ? `, chez ${echappe(noms)}.` : '.');
-  } else if (NB_AVEC_PRIX) {
-    dit += ` Seul ${echappe(noms)} publie ses prix pour l'instant : les autres les fixent`
-      + ' restaurant par restaurant, et Swap n’invente pas un prix.';
-  }
-  $('budget-dit').innerHTML = dit;
+    + `Le prix maxi ne cache rien : il fait seulement redescendre ce qu’on `
+    + `sait trop cher.`;
 }
 
 // Ce qu'on propose ici, c'est un repas pour CE moment de la journee. Une sauce
@@ -558,7 +552,6 @@ function candidatsDuMoment() {
   let base = PRODUITS.filter(mangeable).filter(commandable).filter(aimé)
     .filter((p) => m.cats.includes(p.categorie))
     .filter((p) => p.kcal >= m.plancher || vraiRepas(p));
-  base = base.filter(dansLeBudgetEuros);
   if (gout === 'sucre') base = base.filter((p) => SUCRE.includes(p.categorie));
   if (gout === 'sale')  base = base.filter((p) => !SUCRE.includes(p.categorie));
   return base;
@@ -573,81 +566,144 @@ function famille(nom) {
     .trim();
 }
 
-function propositions(combien = 12) {
-  const b = budgetKcal();
+/* ── la correspondance : une note sur 100, jamais un couperet ─────── */
+
+// Avant, un seul critere decidait - les proteines par calorie - et le meilleur
+// McDo de la liste arrivait 107e : il n'etait pas exclu, il etait enterre.
+// Maintenant chaque produit recoit une note qui dit a quel point il repond a
+// CE QU'ON A DEMANDE, sur trois criteres : les calories ecrites, les proteines
+// ecrites, la distance a pied. Rien ne disparait, tout se classe.
+function noteCorrespondance(p, lieu, metres) {
+  const kc = cibleKcal();
+  const pr = cibleProt();
+
+  // Les calories. Ce qui rentre vaut plein tarif ; ce qui est trop petit pour
+  // etre un repas redescend ; ce qui depasse tombe vite.
+  let nK;
+  if (p.kcal <= kc) nK = 100 * Math.max(0.4, Math.min(1, p.kcal / (kc * 0.55)));
+  else nK = Math.max(0, 100 - ((p.kcal - kc) / kc) * 200);
+
+  // Les proteines. Non publiees, on ne punit pas : on ne sait pas.
+  let nP;
+  if (!complet(p)) nP = 45;
+  else if (pr <= 0) nP = Math.min(100, densite(p) * 10);
+  else nP = p.prot >= pr ? 100 : Math.max(0, 100 * Math.pow(p.prot / pr, 1.4));
+
+  // La distance. Sans position, tout le monde est a egalite.
+  let nD = 65;
+  if (metres !== null && metres !== undefined) {
+    const mn = minutesAPied(metres);
+    nD = mn <= minutesMax ? 100 : Math.max(0, 100 - (mn - minutesMax) * 10);
+  }
+
+  // Et a demande egale, ce qui en donne le plus pour le prix calorique passe
+  // devant : sans ca, tout ce qui rentre dans la demande afficherait la meme
+  // note, et la liste ne departagerait plus rien.
+  const nQ = complet(p) ? Math.min(100, densite(p) * 9) : 40;
+
+  let n = 0.36 * nK + 0.30 * nP + 0.18 * nD + 0.16 * nQ;
+  if (lieu && ouvertMaintenant(lieu) === false) n -= 12;
+  if (etatAllergenes(p) === 'inconnu') n -= 3;
+  if (euros && aUnPrix(p) && p.prix > euros) n -= 15;
+  return Math.max(0, Math.min(100, Math.round(n)));
+}
+
+function propositions() {
   const lieux = {};
   if (position) {
     Object.keys(ADRESSES).forEach((cle) => { lieux[cle] = plusProche(cle); });
   }
-  const dedans = [];
-  const dehors = [];
+
+  const tous = [];
   candidatsDuMoment().forEach((p) => {
     const pr = lieux[p.enseigne];
-    if (position && !pr) return;          // enseigne sans adresse connue pres d'ici
-    const al = etatAllergenes(p);
-    if (al === 'dedans') return;          // il a dit qu'il ne peut pas : on ne propose pas
-    const item = { p, lieu: pr ? pr.ad : null, m: pr ? pr.m : null, incertain: al === 'inconnu' };
-    (p.kcal <= b.max ? dedans : dehors).push(item);
+    if (position && !pr) return;          // enseigne sans adresse connue
+    if (etatAllergenes(p) === 'dedans') return;   // il a dit qu'il ne peut pas
+    const lieu = pr ? pr.ad : null;
+    const m = pr ? pr.m : null;
+    tous.push({ p, lieu, m, note: noteCorrespondance(p, lieu, m) });
   });
+  tous.sort((a, b) => b.note - a.note || a.p.kcal - b.p.kcal);
 
-  const note = (x) => {
-    let n = complet(x.p) ? densite(x.p) : 0;
-    if (x.lieu && ouvertMaintenant(x.lieu) === false) n -= 3;
-    if (x.incertain) n -= 2;
-    if (x.m !== null) n -= Math.min(4, x.m / 400);   // le plus pres gagne, un peu
-    return n;
-  };
-  dedans.sort((a, b2) => note(b2) - note(a));
-  dehors.sort((a, b2) => a.p.kcal - b2.p.kcal);
-
-  // Douze fois le meme comptoir, ce n'est pas « autour de moi », c'est un menu.
-  // Trois produits par enseigne au maximum : la liste garde les meilleurs de
-  // chacun, et ce qui est a deux pas sans etre un fast-food a sa place dedans.
-  // S'il n'y a pas douze enseignes autour, on complete avec le reste du
-  // classement plutot que de rendre une liste a moitie vide.
-  const PAR_ENSEIGNE = 3;
+  // Une meme recette vendue en trois tailles ne prend pas trois lignes.
   const vus = new Set();
-  const retenus = [], restes = [];
-  const compte = {};
-  [...dedans, ...dehors].forEach((x) => {
+  const propres = tous.filter((x) => {
     const f = `${x.p.enseigne}|${famille(x.p.nom)}`;
-    if (vus.has(f)) return;
+    if (vus.has(f)) return false;
     vus.add(f);
-    const n = (compte[x.p.enseigne] || 0);
-    if (n < PAR_ENSEIGNE) { compte[x.p.enseigne] = n + 1; retenus.push(x); }
-    else restes.push(x);
+    return true;
   });
-  return [...retenus, ...restes].slice(0, combien);
+
+  // Douze fois le meme comptoir, ce n'est pas « autour de moi ». On ne coupe
+  // plus personne a trois produits : chaque produit suivant d'une enseigne
+  // deja servie redescend un peu, et jamais de plus de quinze points. Un tres
+  // bon deuxieme choix chez la meme enseigne reste donc devant un mauvais
+  // premier choix d'ailleurs.
+  const compte = {};
+  const classees = propres.map((x) => {
+    const n = compte[x.p.enseigne] || 0;
+    compte[x.p.enseigne] = n + 1;
+    return Object.assign({}, x, { rang: x.note - Math.min(12, n * 4) });
+  });
+  classees.sort((a, b) => b.rang - a.rang || a.p.kcal - b.p.kcal);
+  return classees;
+}
+
+function rendreDemande() {
+  const k = $('in-kcal'), p = $('in-prot'), m = $('in-min');
+  if (document.activeElement !== k) k.value = cibleKcal();
+  if (document.activeElement !== p) p.value = cibleProt();
+  if (document.activeElement !== m) m.value = minutesMax;
+
+  const r = reste();
+  let aide;
+  if (kcalMax === null && r) {
+    aide = `Pré-rempli avec ta part du ${M(moment).nom.toLowerCase()} :`
+      + ` il te reste <b>${fmt(Math.max(0, r.kcal))} kcal</b> aujourd'hui.`
+      + ` Écris tes chiffres, ils prennent le dessus.`;
+  } else if (kcalMax === null) {
+    aide = `Chiffres proposés pour un ${M(moment).nom.toLowerCase()}.`
+      + ` Écris les tiens, ou remplis tes objectifs dans « Moi »`
+      + ` et ils viendront de ta journée.`;
+  } else {
+    aide = 'Tes chiffres.';
+  }
+  if (!position) aide += ' Autorise ta position pour que la distance compte.';
+  $('demande-aide').innerHTML = aide;
+  $('btn-raz').hidden = (kcalMax === null && protMin === null);
 }
 
 function rendreAutour() {
   rendreMoments();
   rendreGout();
   rendreEuros();
-  rendreBudgets();
+  rendreDemande();
   blocGeo();
   const liste = propositions();
-  const b = budgetKcal();
 
   if (!liste.length) {
-    const noms = ENSEIGNES_AVEC_PRIX.map((c) => (ENSEIGNES[c] || {}).nom || c).join(', ');
-    $('autour-sous').textContent = !position
-      ? 'Dis-moi où tu es et je te montre ce qui est à côté.'
-      : euros
-        ? `Rien à ${euro(euros)} dans ce qui est autour. Seul ${noms} publie ses prix, `
-          + 'les autres enseignes n’en publient aucun : enlève le budget en euros et tu reverras tout.'
-        : 'Rien ne te convient dans ce qui est autour. Élargis le budget, ou remets des catégories dans « Moi ».';
+    $('autour-sous').textContent = 'Rien ne correspond. Monte les calories, ou'
+      + ' remets des catégories et des enseignes dans « Moi ».';
     $('autour').innerHTML = '';
+    $('autour-plus').innerHTML = '';
     rendreCarte([]);
     return;
   }
-  const n = liste.filter((x) => x.p.kcal <= b.max).length;
-  $('autour-sous').innerHTML = position
-    ? `<b>${n}</b> ${n > 1 ? 'propositions tiennent' : 'proposition tient'} dans ${b.dit}, classées au rapport protéines.`
-    : `Classé au rapport protéines. Autorise ta position pour n'avoir que ce qui est à côté.`;
-  $('autour').innerHTML = liste.map((x) =>
-    carteProduit(x.p, { lieu: x.lieu, metres: x.m })).join('');
-  rendreCarte(liste);
+
+  const vus = liste.slice(0, montres);
+  const bons = liste.filter((x) => x.rang >= 80).length;
+  $('autour-sous').innerHTML = `<b>${fmt(liste.length)}</b> choses `
+    + (position ? 'à côté de toi' : 'dans le catalogue')
+    + `, classées par correspondance avec ce que tu demandes. `
+    + `<b>${fmt(bons)}</b> collent vraiment.`;
+  $('autour').innerHTML = vus.map((x) =>
+    carteProduit(x.p, { lieu: x.lieu, metres: x.m, note: x.rang })).join('');
+  const reste_ = liste.length - vus.length;
+  $('autour-plus').innerHTML = reste_ > 0
+    ? `<button class="plus-btn" id="btn-plus" type="button">Voir plus`
+      + ` <span>${fmt(reste_)} restent</span></button>`
+    : '';
+  rendreCarte(vus);
 }
 
 /* ── carte et geolocalisation ─────────────────────────────────────────── */
@@ -853,15 +909,13 @@ function scoreSwap(depart, cible) {
 }
 
 function alternatives(p, { memeEnseigne, combien = 3 }) {
-  const b = budgetKcal();
   return PRODUITS
     .filter(mangeable).filter(commandable).filter(complet).filter(aimé)
     .filter((x) => x.id !== p.id)
     .filter((x) => (memeEnseigne ? x.enseigne === p.enseigne : x.enseigne !== p.enseigne))
     .filter((x) => etatAllergenes(x) !== 'dedans')
-    .filter(dansLeBudgetEuros)
     .filter((x) => x.categorie === p.categorie || densite(x) >= densite(p) * 1.15)
-    .filter((x) => x.kcal <= Math.max(p.kcal, b.max))
+    .filter((x) => x.kcal <= Math.max(p.kcal, cibleKcal()))
     .sort((a, c) => scoreSwap(p, c) - scoreSwap(p, a))
     .filter((x, i, arr) => arr.findIndex((y) =>
       `${y.enseigne}|${famille(y.nom)}` === `${x.enseigne}|${famille(x.nom)}`) === i)
@@ -1038,8 +1092,25 @@ function rendreEnseignes() {
   const compte = {};
   PRODUITS.forEach((p) => { compte[p.enseigne] = (compte[p.enseigne] || 0) + 1; });
   const cles = Object.keys(ENSEIGNES).sort((a, b) => (compte[b] || 0) - (compte[a] || 0));
-  $('enseignes').innerHTML =
-    `<button class="chip ${ou === 'toutes' ? 'actif' : ''}" data-ens="toutes" type="button">Toutes</button>`
+
+  // Une enseigne choisie : on montre les chips pour en changer d'un doigt.
+  // Aucune enseigne choisie : on montre la vitrine, parce que « je veux voir
+  // la carte de McDo » est une question en soi, pas un filtre.
+  const grille = $('enseignes-grille');
+  const chips = $('enseignes');
+  const vitrine = (ou === 'toutes' && qProduits.length < 2);
+  grille.hidden = !vitrine;
+  chips.hidden = vitrine;
+
+  grille.innerHTML = !vitrine ? '' : cles.map((c) => `<button class="tuile-ens"
+      data-ens="${c}" type="button">
+      ${logo(c, 30)}
+      <span class="tuile-nom">${echappe(ENSEIGNES[c].nom)}</span>
+      <span class="tuile-n">${fmt(compte[c] || 0)} produits</span>
+    </button>`).join('');
+
+  chips.innerHTML = vitrine ? '' :
+    `<button class="chip" data-ens="toutes" type="button">← Toutes</button>`
     + cles.map((c) => `<button class="chip ${ou === c ? 'actif' : ''}" data-ens="${c}" type="button">`
       + (ENSEIGNES[c].logo ? `<img class="chip-logo" src="${ENSEIGNES[c].logo}" alt="" loading="lazy">` : '')
       + `${echappe(ENSEIGNES[c].nom)}</button>`).join('');
@@ -1061,15 +1132,29 @@ function rendreClassement() {
   }
   const avec = liste.filter(complet).sort((a, b) => densite(b) - densite(a));
   const sans = liste.filter((p) => !complet(p)).sort((a, b) => a.kcal - b.kcal);
-  const tout = [...avec, ...sans].slice(0, 80);
+  const tout = [...avec, ...sans];
+  const vus = tout.slice(0, montresProduits);
 
-  $('produits-sous').innerHTML = `<b>${fmt(PRODUITS.length)}</b> produits, `
-    + `<b>${Object.keys(ENSEIGNES).length}</b> enseignes, classés au rapport protéines. `
-    + (liste.length > 80 ? `${fmt(liste.length)} correspondent, voici les 80 premiers.` : '');
-  $('classement').innerHTML = tout.length
-    ? tout.map((p) => carteProduit(p, position ? (plusProche(p.enseigne)
+  const e = ENSEIGNES[ou];
+  $('produits-titre').textContent = e ? `La carte de ${e.nom}` : 'Les enseignes';
+  $('produits-sous').innerHTML = e
+    ? `<b>${fmt(liste.length)}</b> produits publiés par ${echappe(e.nom)}, `
+      + `du meilleur rapport protéines au moins bon.`
+    : (qProduits.length >= 2 || filtre !== 'tout'
+      ? `<b>${fmt(liste.length)}</b> produits trouvés sur ${fmt(PRODUITS.length)}.`
+      : `<b>${fmt(PRODUITS.length)}</b> produits, <b>${Object.keys(ENSEIGNES).length}</b> enseignes. `
+        + `Touche une enseigne pour voir sa carte entière.`);
+
+  $('classement').innerHTML = vus.length
+    ? vus.map((p) => carteProduit(p, position ? (plusProche(p.enseigne)
       ? { lieu: plusProche(p.enseigne).ad, metres: plusProche(p.enseigne).m } : {}) : {})).join('')
     : '<p class="vide">Rien ne correspond. Enlève un filtre.</p>';
+
+  const reste_ = tout.length - vus.length;
+  $('classement-plus').innerHTML = reste_ > 0
+    ? `<button class="plus-btn" id="btn-plus-produits" type="button">Voir plus`
+      + ` <span>${fmt(reste_)} restent</span></button>`
+    : '';
 }
 
 /* ══════════════ ONGLET 4 : MOI ══════════════ */
@@ -1317,9 +1402,6 @@ document.addEventListener('click', (ev) => {
   const go = t.closest('[data-gout]');
   if (go) { gout = go.dataset.gout; rendreAutour(); return; }
 
-  const bu = t.closest('[data-budget]');
-  if (bu) { budget = bu.dataset.budget; rendreAutour(); return; }
-
   const eu = t.closest('[data-euros]');
   if (eu) {
     euros = eu.dataset.euros ? Number(eu.dataset.euros) : null;
@@ -1330,10 +1412,22 @@ document.addEventListener('click', (ev) => {
   }
 
   const en = t.closest('[data-ens]');
-  if (en) { ou = en.dataset.ens; sauver('swap.ou', ou); rendreEnseignes(); rendreClassement(); return; }
+  if (en) {
+    ou = en.dataset.ens; sauver('swap.ou', ou); montresProduits = 60;
+    rendreEnseignes(); rendreClassement();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+    return;
+  }
 
   const fi = t.closest('[data-filtre]');
-  if (fi) { filtre = fi.dataset.filtre; rendreFiltres(); rendreClassement(); return; }
+  if (fi) {
+    filtre = fi.dataset.filtre; montresProduits = 60;
+    rendreFiltres(); rendreEnseignes(); rendreClassement();
+    return;
+  }
+
+  if (t.closest('#btn-plus')) { montres += 40; rendreAutour(); return; }
+  if (t.closest('#btn-plus-produits')) { montresProduits += 60; rendreClassement(); return; }
 
   const gc = t.closest('[data-gout-cat]');
   if (gc) { bascule(gouts.cats, gc.dataset.goutCat); return; }
@@ -1355,10 +1449,44 @@ function bascule(liste, cle) {
   rendreGouts();
 }
 
+/* ── les trois nombres de la phrase d'accueil ─────────────────── */
+
+// Un champ vide ne vaut pas zero : il veut dire « reprends ton chiffre ».
+function litChamp(el, mini, maxi) {
+  const v = el.value.trim();
+  if (v === '') return null;
+  const n = Number(v);
+  if (!isFinite(n)) return null;
+  return Math.max(mini, Math.min(maxi, Math.round(n)));
+}
+
+$('in-kcal').addEventListener('input', (e) => {
+  kcalMax = litChamp(e.target, 50, 2500);
+  sauver('swap.kcalmax', kcalMax); montres = 40; rendreAutour();
+});
+$('in-prot').addEventListener('input', (e) => {
+  protMin = litChamp(e.target, 0, 150);
+  sauver('swap.protmin', protMin); montres = 40; rendreAutour();
+});
+$('in-min').addEventListener('input', (e) => {
+  minutesMax = litChamp(e.target, 1, 90) || 15;
+  sauver('swap.minutes', minutesMax); montres = 40; rendreAutour();
+});
+$('btn-montre').addEventListener('click', () => {
+  const l = $('autour-sous');
+  if (l) window.scrollTo({ top: l.offsetTop - 70, behavior: 'smooth' });
+});
+$('btn-raz').addEventListener('click', () => {
+  kcalMax = null; protMin = null;
+  sauver('swap.kcalmax', null); sauver('swap.protmin', null);
+  montres = 40; rendreAutour();
+});
+
 $('recherche').addEventListener('input', rendreTrouves);
 $('recherche').addEventListener('focus', rendreTrouves);
 $('recherche-produits').addEventListener('input', (e) => {
-  qProduits = e.target.value; rendreClassement();
+  qProduits = e.target.value; montresProduits = 60;
+  rendreEnseignes(); rendreClassement();
 });
 document.addEventListener('click', (ev) => {
   if (!ev.target.closest('.recherche-enveloppe')) $('trouves').hidden = true;

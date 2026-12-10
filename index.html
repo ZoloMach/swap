@@ -49,37 +49,59 @@
 <!-- ═══════════════ 1. AUTOUR ═══════════════ -->
 <section class="vue" id="vue-autour">
 
-  <div class="bloc">
-    <div class="moment-ligne">
-      <div class="chips chips-moment" id="moments"></div>
+  <!-- La demande : trois nombres que tu écris toi-même, et c'est tout. -->
+  <div class="bloc bloc-demande">
+    <h2 class="demande-titre">Je mange quoi&nbsp;?</h2>
+    <p class="demande-phrase">
+      Je veux manger jusqu'à
+      <span class="trou"><input id="in-kcal" type="number" inputmode="numeric" min="50" max="2500" step="10" aria-label="Calories maximum"><i>kcal</i></span>,
+      avec au moins
+      <span class="trou"><input id="in-prot" type="number" inputmode="numeric" min="0" max="150" step="5" aria-label="Protéines minimum"><i>g de protéines</i></span>,
+      à moins de
+      <span class="trou"><input id="in-min" type="number" inputmode="numeric" min="1" max="90" step="1" aria-label="Minutes à pied"><i>min à pied</i></span>.
+    </p>
+    <p class="demande-aide" id="demande-aide"></p>
+    <div class="demande-actions">
+      <button class="demande-btn" id="btn-montre" type="button">Montre-moi</button>
+      <button class="demande-raz" id="btn-raz" type="button" hidden>Repartir de ce qu'il me reste</button>
     </div>
-    <div class="budget-ligne">
-      <span class="budget-lab">J'ai envie de</span>
-      <div class="chips" id="gouts-ligne"></div>
-    </div>
-    <div class="budget-ligne">
-      <span class="budget-lab">Pour ce repas</span>
-      <div class="chips chips-budget" id="budgets"></div>
-    </div>
-    <div class="budget-ligne">
-      <span class="budget-lab">Mon budget</span>
-      <div class="chips chips-budget" id="euros"></div>
-    </div>
-    <p class="note" id="euros-note" hidden></p>
-    <p class="budget-dit" id="budget-dit"></p>
+    <details class="reglages" id="reglages">
+      <summary>Affiner</summary>
+      <div class="budget-ligne">
+        <span class="budget-lab">Moment</span>
+        <div class="chips chips-moment" id="moments"></div>
+      </div>
+      <div class="budget-ligne">
+        <span class="budget-lab">J'ai envie de</span>
+        <div class="chips" id="gouts-ligne"></div>
+      </div>
+      <div class="budget-ligne">
+        <span class="budget-lab">Prix maxi</span>
+        <div class="chips chips-budget" id="euros"></div>
+      </div>
+      <p class="note" id="euros-note"></p>
+    </details>
   </div>
 
+  <!-- La position reste au-dessus : sans elle, la distance ne compte pas.
+       La carte, elle, passe sous la liste : on repond d'abord, on montre ou
+       c'est ensuite. -->
   <div class="bloc">
     <div id="geo"></div>
     <div id="horsligne" class="horsligne" hidden></div>
-    <div id="carte" class="carte"></div>
-    <p class="carte-note" id="carte-note" hidden></p>
   </div>
 
   <div class="bloc">
     <h2 class="bloc-titre">À côté de toi</h2>
     <p class="bloc-sous" id="autour-sous">—</p>
     <div id="autour" class="liste"></div>
+    <div id="autour-plus" class="plus"></div>
+  </div>
+
+  <div class="bloc">
+    <h2 class="bloc-titre">Sur la carte</h2>
+    <div id="carte" class="carte"></div>
+    <p class="carte-note" id="carte-note" hidden></p>
   </div>
 
 </section>
@@ -105,15 +127,17 @@
 <section class="vue" id="vue-produits" hidden>
 
   <div class="bloc">
-    <h2 class="bloc-titre">Tous les produits</h2>
+    <h2 class="bloc-titre" id="produits-titre">Les enseignes</h2>
     <p class="bloc-sous" id="produits-sous">—</p>
     <input type="search" id="recherche-produits" placeholder="Chercher un produit…" autocomplete="off" />
-    <div class="chips chips-enseignes" id="enseignes"></div>
+    <div id="enseignes-grille" class="grille-ens"></div>
+    <div class="chips chips-enseignes" id="enseignes" hidden></div>
     <div class="chips" id="filtres"></div>
   </div>
 
   <div class="bloc">
     <div id="classement" class="liste"></div>
+    <div id="classement-plus" class="plus"></div>
   </div>
 
 </section>

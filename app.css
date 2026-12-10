@@ -494,3 +494,101 @@ input[type="search"]:focus, input[type="number"]:focus, select:focus {
 
 /* Le prix, quand l'enseigne le publie. */
 .prix { font-family: var(--font-display); font-weight: 700; color: var(--text); }
+
+/* ── La demande : la phrase à trous de l'écran d'accueil ──────────────────
+   Michel l'a dit : « il n'a aucun moyen de chiffrer et de mettre en place un
+   budget calorique ». Les mots (Léger, Normal, Copieux) sont remplacés par
+   trois nombres qu'il écrit lui-même, dans une phrase qui se lit à voix
+   haute. C'est le premier écran : il ne doit rien y avoir d'autre à
+   comprendre. ─────────────────────────────────────────────────────────── */
+
+.bloc-demande { padding-bottom: 14px; }
+
+.demande-titre {
+  font-family: var(--font-display);
+  font-size: 23px; font-weight: 700; letter-spacing: -0.03em;
+}
+
+.demande-phrase {
+  margin-top: 12px;
+  font-size: 16px; line-height: 2.05; color: var(--text-soft);
+}
+
+.trou { white-space: nowrap; }
+.trou input {
+  width: 4.1em; text-align: center;
+  font-family: var(--font-display);
+  font-size: 17px; font-weight: 700; color: var(--text);
+  background: var(--card); border: 1.5px solid var(--border-strong);
+  border-radius: var(--radius-md); padding: 4px 6px;
+  -moz-appearance: textfield;
+}
+.trou input::-webkit-outer-spin-button,
+.trou input::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
+.trou input:focus {
+  outline: none; border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-soft);
+}
+.trou i { font-style: normal; font-size: 14px; color: var(--muted); margin-left: 4px; }
+
+.demande-aide { margin-top: 10px; font-size: 12px; line-height: 1.55; color: var(--muted); }
+.demande-aide b { color: var(--text-soft); }
+
+.demande-actions { display: flex; flex-wrap: wrap; gap: 9px; align-items: center; margin-top: 14px; }
+.demande-btn {
+  background: var(--accent); color: #fff;
+  font-weight: 700; font-size: 14px;
+  padding: 11px 20px; border-radius: var(--radius-lg);
+  box-shadow: var(--shadow);
+}
+.demande-btn:active { transform: scale(0.97); }
+.demande-raz {
+  font-size: 12.5px; color: var(--muted);
+  padding: 9px 2px; text-decoration: underline; text-underline-offset: 3px;
+}
+
+.reglages { margin-top: 16px; border-top: 1px solid var(--border); padding-top: 4px; }
+.reglages > summary {
+  list-style: none; cursor: pointer;
+  font-size: 12.5px; font-weight: 700; color: var(--muted);
+  padding: 10px 0;
+}
+.reglages > summary::-webkit-details-marker { display: none; }
+.reglages > summary::after { content: ' ▾'; }
+.reglages[open] > summary::after { content: ' ▴'; }
+
+/* La note de correspondance : la réponse à « est-ce que c'est pour moi ». */
+.badge-match { font-variant-numeric: tabular-nums; letter-spacing: 0; }
+.badge-pale  { opacity: 0.55; }
+
+/* « Voir plus » : plus rien n'est coupé en silence, on dit ce qui reste. */
+.plus { margin-top: 12px; }
+.plus-btn {
+  width: 100%; padding: 13px;
+  background: var(--card); border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  font-size: 13.5px; font-weight: 700; color: var(--text-soft);
+}
+.plus-btn span { font-weight: 500; color: var(--muted); }
+.plus-btn:active { transform: scale(0.99); }
+
+/* La vitrine des enseignes : « montre-moi la carte de McDo » est une
+   question en soi, pas un filtre perdu dans une barre de chips. */
+.grille-ens {
+  margin-top: 14px;
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(104px, 1fr));
+  gap: 9px;
+}
+.tuile-ens {
+  display: flex; flex-direction: column; align-items: center; gap: 6px;
+  padding: 14px 8px;
+  background: var(--card); border: 1px solid var(--border);
+  border-radius: var(--radius-lg); text-align: center;
+}
+.tuile-ens:active { transform: scale(0.97); }
+.tuile-ens img, .tuile-ens .logo-vide { border-radius: 8px; }
+.tuile-nom {
+  font-size: 12.5px; font-weight: 700; color: var(--text);
+  line-height: 1.25; overflow-wrap: anywhere;
+}
+.tuile-n { font-size: 11px; color: var(--muted); }
