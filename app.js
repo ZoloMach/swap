@@ -68,7 +68,10 @@ let montres  = 40;             // propositions affichees, « voir plus » augmen
 let montresProduits = 60;
 let choisi   = null;            // le produit qu'on remplace
 let filtre   = 'tout';
-let ou       = charger('swap.ou', 'toutes');
+// L'onglet s'ouvre toujours sur la vitrine des enseignes : avoir touche
+// « Dayz » une fois la semaine derniere ne doit pas condamner Michel a
+// rouvrir l'app sur la carte de Dayz.
+let ou       = 'toutes';
 let qProduits = '';
 
 let position = null;
@@ -1413,7 +1416,7 @@ document.addEventListener('click', (ev) => {
 
   const en = t.closest('[data-ens]');
   if (en) {
-    ou = en.dataset.ens; sauver('swap.ou', ou); montresProduits = 60;
+    ou = en.dataset.ens; montresProduits = 60;
     rendreEnseignes(); rendreClassement();
     window.scrollTo({ top: 0, behavior: 'smooth' });
     return;
