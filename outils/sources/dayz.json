@@ -1,0 +1,236 @@
+[
+ {
+  "nom": "Chicken 02",
+  "cat": "plat",
+  "kcal": 642.0,
+  "prot": 30.0,
+  "gluc": 55.0,
+  "lip": 30.0,
+  "prix": 13.5
+ },
+ {
+  "nom": "Chicken 03",
+  "cat": "plat",
+  "kcal": 481.0,
+  "prot": 32.0,
+  "gluc": 55.0,
+  "lip": 17.0,
+  "prix": 13.5
+ },
+ {
+  "nom": "Halloumi",
+  "cat": "plat",
+  "kcal": 565.0,
+  "prot": 28.0,
+  "gluc": 21.0,
+  "lip": 40.0,
+  "prix": 14.0
+ },
+ {
+  "nom": "Fish",
+  "cat": "plat",
+  "kcal": 343.0,
+  "prot": 26.0,
+  "gluc": 19.0,
+  "lip": 16.0,
+  "prix": 14.5
+ },
+ {
+  "nom": "Chicken 06",
+  "cat": "plat",
+  "kcal": 462.0,
+  "prot": 28.0,
+  "gluc": 56.0,
+  "lip": 16.0,
+  "prix": 14.0
+ },
+ {
+  "nom": "Olive oil banana bread",
+  "cat": "dessert",
+  "kcal": 355.0,
+  "prot": 4.5,
+  "gluc": 37.0,
+  "lip": 19.0,
+  "prix": 3.5
+ },
+ {
+  "nom": "Protein carrot cake",
+  "cat": "dessert",
+  "kcal": 322.0,
+  "prot": 5.0,
+  "gluc": 43.0,
+  "lip": 13.0,
+  "prix": 5.0
+ },
+ {
+  "nom": "Granola cookie chocolat coco",
+  "cat": "dessert",
+  "kcal": 284.0,
+  "prot": 7.0,
+  "gluc": 26.0,
+  "lip": 15.0,
+  "prix": 4.0
+ },
+ {
+  "nom": "Blueberry yogurt",
+  "cat": "dessert",
+  "kcal": 158.0,
+  "prot": 6.0,
+  "gluc": 11.0,
+  "lip": 12.0,
+  "prix": 4.0
+ },
+ {
+  "nom": "Black sesame chia pudding",
+  "cat": "dessert",
+  "kcal": 305.0,
+  "prot": 6.0,
+  "gluc": 6.0,
+  "lip": 28.0,
+  "prix": 4.5
+ },
+ {
+  "nom": "Poulet cacahuètes",
+  "cat": "accompagnement",
+  "kcal": 318.0,
+  "prot": 32.0,
+  "gluc": 4.0,
+  "lip": 18.0,
+  "prix": 7.5
+ },
+ {
+  "nom": "Julienne miso citron",
+  "cat": "accompagnement",
+  "kcal": 159.0,
+  "prot": 29.0,
+  "gluc": 2.0,
+  "lip": 4.0,
+  "prix": 9.0
+ },
+ {
+  "nom": "Riz complet coco citronnelle",
+  "cat": "accompagnement",
+  "kcal": 248.0,
+  "prot": 4.0,
+  "gluc": 33.0,
+  "lip": 11.0,
+  "prix": 4.5
+ },
+ {
+  "nom": "Halloumi grillé sumac menthe",
+  "cat": "accompagnement",
+  "kcal": 491.0,
+  "prot": 32.0,
+  "gluc": 4.0,
+  "lip": 39.0,
+  "prix": 8.0
+ },
+ {
+  "nom": "Carottes rôties zaatar miel",
+  "cat": "accompagnement",
+  "kcal": 83.0,
+  "prot": 1.0,
+  "gluc": 12.0,
+  "lip": 3.0,
+  "prix": 5.5
+ },
+ {
+  "nom": "Nouilles soba citron vinaigre de riz",
+  "cat": "accompagnement",
+  "kcal": 183.0,
+  "prot": 7.0,
+  "gluc": 24.0,
+  "lip": 6.0,
+  "prix": 4.5
+ },
+ {
+  "nom": "Brocolis ponzu",
+  "cat": "accompagnement",
+  "kcal": 100.0,
+  "prot": 5.0,
+  "gluc": 4.0,
+  "lip": 6.0,
+  "prix": 5.5
+ },
+ {
+  "nom": "Patates douces rôties zaatar citron vert",
+  "cat": "accompagnement",
+  "kcal": 174.0,
+  "prot": 2.0,
+  "gluc": 25.0,
+  "lip": 5.0,
+  "prix": 5.5
+ },
+ {
+  "nom": "Riz rouge laurier",
+  "cat": "accompagnement",
+  "kcal": 199.0,
+  "prot": 4.0,
+  "gluc": 42.0,
+  "lip": 6.0,
+  "prix": 4.5
+ },
+ {
+  "nom": "Chou blanc sésame",
+  "cat": "accompagnement",
+  "kcal": 116.0,
+  "prot": 3.0,
+  "gluc": 7.0,
+  "lip": 8.0,
+  "prix": 5.5
+ },
+ {
+  "nom": "Poulet tahini",
+  "cat": "accompagnement",
+  "kcal": 310.0,
+  "prot": 37.0,
+  "gluc": 3.0,
+  "lip": 15.0,
+  "prix": 7.5
+ },
+ {
+  "nom": "Poulet M&D",
+  "cat": "accompagnement",
+  "kcal": 273.0,
+  "prot": 39.0,
+  "gluc": 0.5,
+  "lip": 12.0,
+  "prix": 7.5
+ },
+ {
+  "nom": "Potimarron rôti: Romarin & érable",
+  "cat": "accompagnement",
+  "kcal": 66.0,
+  "prot": 1.5,
+  "gluc": 7.5,
+  "lip": 3.0,
+  "prix": 5.5
+ },
+ {
+  "nom": "Mayak Tofu",
+  "cat": "accompagnement",
+  "kcal": 217.0,
+  "prot": 19.0,
+  "gluc": 6.0,
+  "lip": 12.0,
+  "prix": 8.0
+ },
+ {
+  "nom": "Chou de bruxelles sirop d'érable",
+  "cat": "accompagnement",
+  "kcal": 71.0,
+  "prot": 4.0,
+  "gluc": 6.0,
+  "lip": 2.0,
+  "prix": 5.5
+ },
+ {
+  "nom": "Poulet miso sésame",
+  "cat": "accompagnement",
+  "kcal": 242.0,
+  "prot": 32.0,
+  "gluc": 3.0,
+  "lip": 11.0,
+  "prix": 7.5
+ }
+]

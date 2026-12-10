@@ -12189,5 +12189,16 @@
    "source": "site officiel",
    "horaires": "Mo-Su 00:00-00:00"
   }
+ ],
+ "dayz": [
+  {
+   "nom": "Dayz",
+   "adresse": "43 Rue La Fayette",
+   "cp": "75009",
+   "ville": "Paris",
+   "lat": 48.8749014,
+   "lng": 2.3397626,
+   "horaires": "Mo-Fr 08:00-18:00"
+  }
  ]
 }

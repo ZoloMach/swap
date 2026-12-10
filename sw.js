@@ -14,7 +14,7 @@
    resteront servis depuis le cache.
 */
 
-const VERSION = 'swap-2026-12-10-1';
+const VERSION = 'swap-2026-12-10-2';
 const COQUILLE = `${VERSION}-coquille`;
 const TUILES = `${VERSION}-tuiles`;
 const MAX_TUILES = 400;
@@ -42,6 +42,7 @@ const FICHIERS = [
   './logos/burgerking.ico',
   './logos/classcroute.ico',
   './logos/cojean.ico',
+  './logos/dayz.png',
   './logos/dominos.svg',
   './logos/exki.ico',
   './logos/fiveguys.svg',

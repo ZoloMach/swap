@@ -23,6 +23,7 @@ SITES = {
     'kfc': 'https://www.kfc.fr/',
     'cojean': 'https://www.cojean.fr/',
     'briochedoree': 'https://www.briochedoree.fr/',
+    'dayz': 'https://www.dayzfood.com/',
     'exki': 'https://www.exki.com/fr',
     'pokawa': 'https://pokawa.com/',
     'fiveguys': 'https://www.fiveguys.fr/',

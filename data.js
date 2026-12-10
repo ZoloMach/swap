@@ -93,6 +93,14 @@ export const SOURCES = {
   "verifie_le": "2026-12-01",
   "controle": "énergie recoupée avec les macros (4-4-9). Pokawa ne publie pas le poids de la portion, mais il dit sur quoi il calcule : taille MED, base riz vinaigré avec mangue. Une autre base, une autre taille, et ces chiffres-là ne sont plus les bons. Côté allergènes, seules les croix du tableau sont publiées : la phrase de traces en tête du document vaut pour tout le menu et ne dit pas ce que contient une recette"
  },
+ "dayz": {
+  "enseigne": "Dayz",
+  "niveau": "officiel",
+  "document": "Carte du site de commande order.dayzfood.com : kcal, protéines, glucides, lipides et fibres écrits par Dayz dans la description de chaque plat",
+  "url": "https://order.dayzfood.com/",
+  "verifie_le": "2026-12-10",
+  "controle": "les macros sont celles de la portion vendue, recoupées en 4-4-9 ; un plat qui n'y passe pas n'entre pas. Dayz ne publie pas le poids des portions, donc Swap n'en affiche pas. Les boissons de marque qu'ils revendent et l'assiette composée par le client restent dehors : leurs chiffres ne sont pas sur cette carte. Un seul comptoir, rue La Fayette ; son adresse et ses horaires viennent d'OpenStreetMap, pas de Dayz"
+ },
  "liife": {
   "enseigne": "Liife",
   "niveau": "officiel",
@@ -244,6 +252,11 @@ export const ENSEIGNES = {
   "nom": "Liife",
   "couleur": "#1F8A70",
   "logo": "logos/liife.png"
+ },
+ "dayz": {
+  "nom": "Dayz",
+  "couleur": "#7A8450",
+  "logo": "logos/dayz.png"
  },
  "miecaline": {
   "nom": "La Mie Câline",
@@ -51196,6 +51209,50 @@ export const ADRESSES = {
    },
    "h_txt": "Mo-Su 00:00-00:00"
   }
+ ],
+ "dayz": [
+  {
+   "nom": "Dayz",
+   "adresse": "43 Rue La Fayette",
+   "cp": "75009",
+   "ville": "Paris",
+   "lat": 48.8749014,
+   "lng": 2.3397626,
+   "horaires": "Mo-Fr 08:00-18:00",
+   "h": {
+    "Mo": [
+     [
+      480,
+      1080
+     ]
+    ],
+    "Tu": [
+     [
+      480,
+      1080
+     ]
+    ],
+    "We": [
+     [
+      480,
+      1080
+     ]
+    ],
+    "Th": [
+     [
+      480,
+      1080
+     ]
+    ],
+    "Fr": [
+     [
+      480,
+      1080
+     ]
+    ]
+   },
+   "h_txt": "Mo-Fr 08:00-18:00"
+  }
  ]
 };
 
@@ -58705,6 +58762,318 @@ export const PRODUITS = [
   "prot": 0.0,
   "gluc": 39.0,
   "lip": 0.0
+ },
+ {
+  "id": "dayz-julienne-miso-citron",
+  "enseigne": "dayz",
+  "nom": "Julienne miso citron",
+  "categorie": "accompagnement",
+  "poids_g": null,
+  "kcal": 159.0,
+  "prot": 29.0,
+  "gluc": 2.0,
+  "lip": 4.0,
+  "prix": 9.0
+ },
+ {
+  "id": "dayz-poulet-m-d",
+  "enseigne": "dayz",
+  "nom": "Poulet M&D",
+  "categorie": "accompagnement",
+  "poids_g": null,
+  "kcal": 273.0,
+  "prot": 39.0,
+  "gluc": 0.5,
+  "lip": 12.0,
+  "prix": 7.5
+ },
+ {
+  "id": "dayz-poulet-miso-sesame",
+  "enseigne": "dayz",
+  "nom": "Poulet miso sésame",
+  "categorie": "accompagnement",
+  "poids_g": null,
+  "kcal": 242.0,
+  "prot": 32.0,
+  "gluc": 3.0,
+  "lip": 11.0,
+  "prix": 7.5
+ },
+ {
+  "id": "dayz-poulet-tahini",
+  "enseigne": "dayz",
+  "nom": "Poulet tahini",
+  "categorie": "accompagnement",
+  "poids_g": null,
+  "kcal": 310.0,
+  "prot": 37.0,
+  "gluc": 3.0,
+  "lip": 15.0,
+  "prix": 7.5
+ },
+ {
+  "id": "dayz-poulet-cacahuetes",
+  "enseigne": "dayz",
+  "nom": "Poulet cacahuètes",
+  "categorie": "accompagnement",
+  "poids_g": null,
+  "kcal": 318.0,
+  "prot": 32.0,
+  "gluc": 4.0,
+  "lip": 18.0,
+  "prix": 7.5
+ },
+ {
+  "id": "dayz-mayak-tofu",
+  "enseigne": "dayz",
+  "nom": "Mayak Tofu",
+  "categorie": "accompagnement",
+  "poids_g": null,
+  "kcal": 217.0,
+  "prot": 19.0,
+  "gluc": 6.0,
+  "lip": 12.0,
+  "prix": 8.0
+ },
+ {
+  "id": "dayz-fish",
+  "enseigne": "dayz",
+  "nom": "Fish",
+  "categorie": "plat",
+  "poids_g": null,
+  "kcal": 343.0,
+  "prot": 26.0,
+  "gluc": 19.0,
+  "lip": 16.0,
+  "prix": 14.5
+ },
+ {
+  "id": "dayz-chicken-03",
+  "enseigne": "dayz",
+  "nom": "Chicken 03",
+  "categorie": "plat",
+  "poids_g": null,
+  "kcal": 481.0,
+  "prot": 32.0,
+  "gluc": 55.0,
+  "lip": 17.0,
+  "prix": 13.5
+ },
+ {
+  "id": "dayz-halloumi-grille-sumac-menthe",
+  "enseigne": "dayz",
+  "nom": "Halloumi grillé sumac menthe",
+  "categorie": "accompagnement",
+  "poids_g": null,
+  "kcal": 491.0,
+  "prot": 32.0,
+  "gluc": 4.0,
+  "lip": 39.0,
+  "prix": 8.0
+ },
+ {
+  "id": "dayz-chicken-06",
+  "enseigne": "dayz",
+  "nom": "Chicken 06",
+  "categorie": "plat",
+  "poids_g": null,
+  "kcal": 462.0,
+  "prot": 28.0,
+  "gluc": 56.0,
+  "lip": 16.0,
+  "prix": 14.0
+ },
+ {
+  "id": "dayz-chou-de-bruxelles-sirop-d-erable",
+  "enseigne": "dayz",
+  "nom": "Chou de bruxelles sirop d'érable",
+  "categorie": "accompagnement",
+  "poids_g": null,
+  "kcal": 71.0,
+  "prot": 4.0,
+  "gluc": 6.0,
+  "lip": 2.0,
+  "prix": 5.5
+ },
+ {
+  "id": "dayz-brocolis-ponzu",
+  "enseigne": "dayz",
+  "nom": "Brocolis ponzu",
+  "categorie": "accompagnement",
+  "poids_g": null,
+  "kcal": 100.0,
+  "prot": 5.0,
+  "gluc": 4.0,
+  "lip": 6.0,
+  "prix": 5.5
+ },
+ {
+  "id": "dayz-halloumi",
+  "enseigne": "dayz",
+  "nom": "Halloumi",
+  "categorie": "plat",
+  "poids_g": null,
+  "kcal": 565.0,
+  "prot": 28.0,
+  "gluc": 21.0,
+  "lip": 40.0,
+  "prix": 14.0
+ },
+ {
+  "id": "dayz-chicken-02",
+  "enseigne": "dayz",
+  "nom": "Chicken 02",
+  "categorie": "plat",
+  "poids_g": null,
+  "kcal": 642.0,
+  "prot": 30.0,
+  "gluc": 55.0,
+  "lip": 30.0,
+  "prix": 13.5
+ },
+ {
+  "id": "dayz-nouilles-soba-citron-vinaigre-de-riz",
+  "enseigne": "dayz",
+  "nom": "Nouilles soba citron vinaigre de riz",
+  "categorie": "accompagnement",
+  "poids_g": null,
+  "kcal": 183.0,
+  "prot": 7.0,
+  "gluc": 24.0,
+  "lip": 6.0,
+  "prix": 4.5
+ },
+ {
+  "id": "dayz-blueberry-yogurt",
+  "enseigne": "dayz",
+  "nom": "Blueberry yogurt",
+  "categorie": "dessert",
+  "poids_g": null,
+  "kcal": 158.0,
+  "prot": 6.0,
+  "gluc": 11.0,
+  "lip": 12.0,
+  "prix": 4.0
+ },
+ {
+  "id": "dayz-chou-blanc-sesame",
+  "enseigne": "dayz",
+  "nom": "Chou blanc sésame",
+  "categorie": "accompagnement",
+  "poids_g": null,
+  "kcal": 116.0,
+  "prot": 3.0,
+  "gluc": 7.0,
+  "lip": 8.0,
+  "prix": 5.5
+ },
+ {
+  "id": "dayz-granola-cookie-chocolat-coco",
+  "enseigne": "dayz",
+  "nom": "Granola cookie chocolat coco",
+  "categorie": "dessert",
+  "poids_g": null,
+  "kcal": 284.0,
+  "prot": 7.0,
+  "gluc": 26.0,
+  "lip": 15.0,
+  "prix": 4.0
+ },
+ {
+  "id": "dayz-potimarron-roti-romarin-erable",
+  "enseigne": "dayz",
+  "nom": "Potimarron rôti: Romarin & érable",
+  "categorie": "accompagnement",
+  "poids_g": null,
+  "kcal": 66.0,
+  "prot": 1.5,
+  "gluc": 7.5,
+  "lip": 3.0,
+  "prix": 5.5
+ },
+ {
+  "id": "dayz-riz-rouge-laurier",
+  "enseigne": "dayz",
+  "nom": "Riz rouge laurier",
+  "categorie": "accompagnement",
+  "poids_g": null,
+  "kcal": 199.0,
+  "prot": 4.0,
+  "gluc": 42.0,
+  "lip": 6.0,
+  "prix": 4.5
+ },
+ {
+  "id": "dayz-black-sesame-chia-pudding",
+  "enseigne": "dayz",
+  "nom": "Black sesame chia pudding",
+  "categorie": "dessert",
+  "poids_g": null,
+  "kcal": 305.0,
+  "prot": 6.0,
+  "gluc": 6.0,
+  "lip": 28.0,
+  "prix": 4.5
+ },
+ {
+  "id": "dayz-riz-complet-coco-citronnelle",
+  "enseigne": "dayz",
+  "nom": "Riz complet coco citronnelle",
+  "categorie": "accompagnement",
+  "poids_g": null,
+  "kcal": 248.0,
+  "prot": 4.0,
+  "gluc": 33.0,
+  "lip": 11.0,
+  "prix": 4.5
+ },
+ {
+  "id": "dayz-protein-carrot-cake",
+  "enseigne": "dayz",
+  "nom": "Protein carrot cake",
+  "categorie": "dessert",
+  "poids_g": null,
+  "kcal": 322.0,
+  "prot": 5.0,
+  "gluc": 43.0,
+  "lip": 13.0,
+  "prix": 5.0
+ },
+ {
+  "id": "dayz-olive-oil-banana-bread",
+  "enseigne": "dayz",
+  "nom": "Olive oil banana bread",
+  "categorie": "dessert",
+  "poids_g": null,
+  "kcal": 355.0,
+  "prot": 4.5,
+  "gluc": 37.0,
+  "lip": 19.0,
+  "prix": 3.5
+ },
+ {
+  "id": "dayz-carottes-roties-zaatar-miel",
+  "enseigne": "dayz",
+  "nom": "Carottes rôties zaatar miel",
+  "categorie": "accompagnement",
+  "poids_g": null,
+  "kcal": 83.0,
+  "prot": 1.0,
+  "gluc": 12.0,
+  "lip": 3.0,
+  "prix": 5.5
+ },
+ {
+  "id": "dayz-patates-douces-roties-zaatar-citron-vert",
+  "enseigne": "dayz",
+  "nom": "Patates douces rôties zaatar citron vert",
+  "categorie": "accompagnement",
+  "poids_g": null,
+  "kcal": 174.0,
+  "prot": 2.0,
+  "gluc": 25.0,
+  "lip": 5.0,
+  "prix": 5.5
  },
  {
   "id": "domi-buffalo-wings-8-pieces",

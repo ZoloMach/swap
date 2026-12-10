@@ -143,6 +143,20 @@ SOURCES = {
                  u" chiffres-là ne sont plus les bons. Côté allergènes, seules les croix"
                  u" du tableau sont publiées : la phrase de traces en tête du document"
                  u" vaut pour tout le menu et ne dit pas ce que contient une recette"),
+    'dayz': dict(
+        enseigne='Dayz', niveau='officiel',
+        document=u'Carte du site de commande order.dayzfood.com : kcal,'
+                 u' protéines, glucides, lipides et fibres écrits par Dayz dans'
+                 u' la description de chaque plat',
+        url='https://order.dayzfood.com/', verifie_le='2026-12-10',
+        controle=u"les macros sont celles de la portion vendue, recoupées en"
+                 u" 4-4-9 ; un plat qui n'y passe pas n'entre pas. Dayz ne"
+                 u" publie pas le poids des portions, donc Swap n'en affiche"
+                 u" pas. Les boissons de marque qu'ils revendent et l'assiette"
+                 u" composée par le client restent dehors : leurs chiffres ne"
+                 u" sont pas sur cette carte. Un seul comptoir, rue La Fayette ;"
+                 u" son adresse et ses horaires viennent d'OpenStreetMap, pas"
+                 u" de Dayz"),
     'liife': dict(
         enseigne='Liife', niveau='officiel',
         document=u'Carte liife.fr/menu, calories et macros plat par plat,'
@@ -263,6 +277,7 @@ ENSEIGNES = {
     'pommedepain': dict(nom='Pomme de Pain', couleur='#B3122B'),
     'paul':       dict(nom='PAUL',         couleur='#1B3668'),
     'liife':      dict(nom='Liife',        couleur='#1F8A70'),
+    'dayz':       dict(nom='Dayz',         couleur='#7A8450'),
     'miecaline':  dict(nom=u'La Mie Câline', couleur='#E2001A'),
     'supermarche': dict(nom='Supermarché', couleur='#5B6CFF'),
 }
@@ -622,6 +637,12 @@ for r in jload('liife.json'):
     ajoute('liife', r['nom'], r['kcal'], r['prot'], r['gluc'], r['lip'], None,
            extra=extra)
 
+# ── Dayz (pas de poids publie non plus, le prix l'est) ───────────────
+for r in jload('dayz.json'):
+    extra = {'prix': r['prix']} if r.get('prix') is not None else None
+    ajoute('dayz', r['nom'], r['kcal'], r['prot'], r['gluc'], r['lip'], None,
+           r['cat'], extra=extra)
+
 # ── La Mie Câline (portion calculee du tableau 100 g et du poids net) ─────
 # Le rayon de leur propre carte tranche avant les regles de nom : sans ca, un
 # « MASTER COOKIZ » tombe dans la regle des burgers de Burger King, ou le mot
@@ -665,7 +686,8 @@ for p in list(garde):
 # fiche mal rangee, et elle entrerait en concurrence avec nos propres chiffres.
 MARQUES_ENSEIGNES = re.compile(
     r"^(kfc|mcdonald|burger king|starbucks|subway|domino|quick|five guys|exki"
-    r"|cojean|pokawa|paul|pret a manger|class.croute|pomme de pain|brioche doree|brioche dor)\b", re.I)
+    r"|cojean|pokawa|paul|pret a manger|class.croute|pomme de pain|brioche doree|brioche dor"
+    r"|dayz)\b", re.I)
 
 
 def marque_propre(m):
