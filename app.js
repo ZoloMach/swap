@@ -65,6 +65,7 @@ let kcalMax  = charger('swap.kcalmax', null);
 let protMin  = charger('swap.protmin', null);
 let minutesMax = charger('swap.minutes', 15);
 let montres  = 40;             // propositions affichees, « voir plus » augmente
+let forme    = charger('swap.forme', 'plat');   // plat | menu
 let montresProduits = 60;
 let choisi   = null;            // le produit qu'on remplace
 let filtre   = 'tout';
@@ -652,6 +653,225 @@ function propositions() {
   return classees;
 }
 
+/* ── composer un menu ────────────────────────────────── */
+
+// Michel : « il faut aussi avoir un systeme intelligent, le mec va prendre un
+// menu ». Personne ne commande un burger tout seul au comptoir : il y a ce
+// qu'on mange, ce qu'on prend a cote, ce qu'on boit. Swap ne proposait que des
+// articles isoles, donc il ne repondait pas a la vraie question.
+// Ici on assemble, chez UNE enseigne, jusqu'a quatre articles - un plat, un
+// accompagnement, une boisson, un dessert - et on note le total exactement
+// comme on note un article seul. Aucun chiffre n'est invente : on additionne
+// des chiffres publies, et chaque ligne du menu reste lisible separement.
+// Pas de prix total : un menu au comptoir coute rarement la somme des articles
+// a la carte, et un prix calcule serait un prix faux.
+
+function roleDe(p) {
+  if (p.categorie === 'boisson') return 'boire';
+  if (p.categorie === 'accompagnement') return 'cote';
+  if (p.categorie === 'dessert') return 'finir';
+  return 'principal';
+}
+
+function menus() {
+  const cats = M(moment).cats;
+  const lieux = {};
+  if (position) Object.keys(ADRESSES).forEach((c) => { lieux[c] = plusProche(c); });
+
+  const parEnseigne = {};
+  PRODUITS.filter(mangeable).filter(commandable).filter(aimé).forEach((p) => {
+    if (etatAllergenes(p) === 'dedans') return;
+    if (position && !lieux[p.enseigne]) return;
+    const e = (parEnseigne[p.enseigne] = parEnseigne[p.enseigne]
+      || { principal: [], cote: [], boire: [], finir: [] });
+    e[roleDe(p)].push(p);
+  });
+
+  // On ne teste pas tout : les quinze plats qui collent le mieux seuls, et
+  // pour le reste ce qui pese le moins plus le plus proteine du rayon - c'est
+  // la que se jouent les menus qui tiennent dans un budget.
+  const garde = (liste, combien) => {
+    const legers = [...liste].sort((a, b) => a.kcal - b.kcal).slice(0, combien);
+    const proteines = liste.filter(complet)
+      .sort((a, b) => densite(b) - densite(a)).slice(0, 2);
+    return [...new Set([...legers, ...proteines])];
+  };
+
+  const sortis = [];
+  Object.keys(parEnseigne).forEach((cle) => {
+    const e = parEnseigne[cle];
+    const pr = lieux[cle];
+    const lieu = pr ? pr.ad : null;
+    const metres = pr ? pr.m : null;
+
+    const plats = e.principal
+      .map((p) => ({ p, n: noteCorrespondance(p, lieu, metres) }))
+      .sort((a, b) => b.n - a.n).slice(0, 15).map((x) => x.p);
+    if (!plats.length) return;
+    const cotes  = [null, ...garde(e.cote, 8)];
+    const boires = [null, ...garde(e.boire, 6)];
+    const finirs = [null, ...garde(e.finir, 6)];
+
+    const vus = new Set();
+    const duLieu = [];
+    plats.forEach((plat) => {
+      cotes.forEach((cote) => boires.forEach((boire) => finirs.forEach((finir) => {
+        const articles = [plat, cote, boire, finir].filter(Boolean);
+        if (articles.length < 2) return;
+        // Un menu doit contenir quelque chose qui se mange a ce moment-la :
+        // des frites et un soda ne sont pas un diner.
+        if (!articles.some((a) => cats.includes(a.categorie))) return;
+
+        const kcal = articles.reduce((t, a) => t + a.kcal, 0);
+        const tout = articles.every(complet);
+        const prot = tout ? articles.reduce((t, a) => t + a.prot, 0) : null;
+        // Les allergenes du menu ne sont connus que si CHAQUE article les
+        // publie : un seul silence et le total est un « on ne sait pas ».
+        const tousAl = articles.every((a) => a.allergenes);
+        const faux = {
+          enseigne: cle, kcal, prot, categorie: plat.categorie,
+          allergenes: tousAl ? [...new Set(articles.flatMap((a) => a.allergenes))] : null,
+        };
+        const note = noteCorrespondance(faux, lieu, metres);
+        if (note < 45) return;
+
+        const signature = articles.map((a) => famille(a.nom)).sort().join('|');
+        if (vus.has(signature)) return;
+        vus.add(signature);
+        duLieu.push({ enseigne: cle, articles, kcal, prot, lieu, m: metres, note,
+                      allergenes: faux.allergenes });
+      })));
+    });
+    // Un menu a deux articles note presque toujours mieux qu'un menu a
+    // quatre : chaque article en plus coute des calories. Si on gardait les
+    // six meilleurs, on ne montrerait jamais le menu entier, qui est pourtant
+    // ce qu'on prend vraiment au comptoir. On garde donc les deux meilleurs
+    // de CHAQUE taille, et la liste repond aux deux questions a la fois.
+    duLieu.sort((a, b) => b.note - a.note || a.kcal - b.kcal);
+    [2, 3, 4].forEach((taille) => {
+      sortis.push(...duLieu.filter((x) => x.articles.length === taille).slice(0, 2));
+    });
+  });
+
+  sortis.sort((a, b) => b.note - a.note || a.kcal - b.kcal);
+  const compte = {};
+  const classes = sortis.map((x) => {
+    const n = compte[x.enseigne] || 0;
+    compte[x.enseigne] = n + 1;
+    return Object.assign({}, x, { rang: x.note - Math.min(12, n * 6) });
+  });
+  classes.sort((a, b) => b.rang - a.rang || a.kcal - b.kcal);
+  return classes;
+}
+
+// « 3 articles » ne dit rien. « Plat + a cote + boisson », si : c'est la
+// forme du menu, et c'est ce qu'on va poser sur le plateau.
+const MOT_ROLE = { principal: 'Plat', cote: '\u00e0 c\u00f4t\u00e9', boire: 'boisson',
+                   finir: 'dessert' };
+
+function carteMenu(x) {
+  const e = ENSEIGNES[x.enseigne] || {};
+  const nom = x.lieu && x.lieu.marque ? x.lieu.marque : (e.nom || x.enseigne);
+  const note = x.rang;
+  const ton = note >= 80 ? 'badge-bon' : note >= 60 ? '' : 'badge-pale';
+
+  const bouts = [`<span class="badge badge-match ${ton}">${note} %</span>`,
+                 `<span>${echappe(nom)}</span>`];
+  if (x.m !== null && x.m !== undefined) {
+    bouts.push('<span class="pt">·</span>');
+    bouts.push(`<span>${distanceCourte(x.m)}, ${minutesAPied(x.m)} min à pied</span>`);
+  }
+  if (x.lieu) {
+    const o = ouvertMaintenant(x.lieu);
+    if (o === true) {
+      const f = ferme_a(x.lieu);
+      bouts.push(`<span class="badge badge-ouvert">ouvert${f ? ` jusqu'à ${f}` : ''}</span>`);
+    } else if (o === false) bouts.push('<span class="badge badge-ferme">fermé</span>');
+  }
+  if (gouts.allerg.length && !x.allergenes) {
+    bouts.push('<span class="badge badge-alerte">allèrgenes non publiés</span>');
+  }
+
+  const lignes = x.articles.map((a) => `<button class="menu-ligne" data-id="${a.id}" type="button">
+      <span class="menu-ligne-nom">${echappe(a.nom)}</span>
+      <span class="menu-ligne-n"><b>${fmt(a.kcal)}</b> kcal${
+        complet(a) ? ` · <b class="n-prot">${fmt1(a.prot)} g</b>` : ''}</span>
+    </button>`).join('');
+
+  return `<div class="prod prod-menu">
+    ${logo(x.enseigne)}
+    <span class="prod-corps">
+      <span class="prod-nom">${x.articles.map((a) => MOT_ROLE[roleDe(a)]).join(' + ')}
+        chez ${echappe(nom)}</span>
+      <span class="prod-meta">${bouts.join('')}</span>
+    </span>
+    <span class="ajout" data-menu="${x.articles.map((a) => a.id).join(',')}"
+          role="button" tabindex="0" aria-label="J'ai pris ce menu">+</span>
+    <div class="menu-lignes">${lignes}</div>
+    <span class="prod-pied">
+      <span class="prod-chiffres">
+        <b class="n-kcal">${fmt(x.kcal)}</b> kcal
+        ${x.prot !== null
+          ? `<b class="n-prot">${fmt1(x.prot)} g</b> prot.`
+          : '<span class="n-vide">prot. non publiées pour tout</span>'}
+      </span>
+      <span class="prod-fiche">en tout</span>
+    </span>
+  </div>`;
+}
+
+function rendreMenus() {
+  const liste = menus();
+  if (!liste.length) {
+    $('autour-sous').textContent = 'Aucune enseigne autour ne publie de quoi'
+      + ' composer un menu entier à ces chiffres. Monte les calories, ou reviens'
+      + ' à un plat seul.';
+    $('autour').innerHTML = '';
+    $('autour-plus').innerHTML = '';
+    rendreCarte([]);
+    return;
+  }
+  const vus = liste.slice(0, montres);
+  $('autour-sous').innerHTML = `<b>${fmt(liste.length)}</b> façons de composer`
+    + ` un menu entier qui tient dans ce que tu demandes. Chaque ligne est un`
+    + ` article publié par l'enseigne ; le total est leur somme, rien de plus.`;
+  $('autour').innerHTML = vus.map(carteMenu).join('');
+  const restent = liste.length - vus.length;
+  $('autour-plus').innerHTML = restent > 0
+    ? `<button class="plus-btn" id="btn-plus" type="button">Voir plus`
+      + ` <span>${fmt(restent)} restent</span></button>`
+    : '';
+  rendreCarte(vus.map((x) => ({ p: x.articles[0], lieu: x.lieu })));
+}
+
+// Prendre un menu, c'est une seule action : on inscrit les articles d'un coup
+// et on ne redessine qu'une fois.
+function jAiPrisLeMenu(ids, depuis) {
+  let kcal = 0;
+  ids.forEach((id) => {
+    const p = parId(id);
+    if (!p) return;
+    kcal += p.kcal;
+    jour.kcal += p.kcal;
+    jour.prot += complet(p) ? p.prot : 0;
+    jour.repas.push({ id: p.id, nom: p.nom, enseigne: p.enseigne,
+                      kcal: p.kcal, prot: complet(p) ? p.prot : null,
+                      h: new Date().toTimeString().slice(0, 5) });
+  });
+  sauver(LS_JOUR, jour);
+  envol(`+${fmt(kcal)} kcal`, depuis);
+  rendreReste();
+  if (vue === 'autour') rendreAutour();
+}
+
+function rendreBascule() {
+  const b = $('bascule');
+  if (!b) return;
+  b.innerHTML = [['plat', 'Un plat'], ['menu', 'Un menu entier']].map(([c, n]) =>
+    `<button class="bascule-b ${forme === c ? 'actif' : ''}" data-forme="${c}"`
+    + ` type="button">${n}</button>`).join('');
+}
+
 function rendreDemande() {
   const k = $('in-kcal'), p = $('in-prot'), m = $('in-min');
   if (document.activeElement !== k) k.value = cibleKcal();
@@ -681,7 +901,9 @@ function rendreAutour() {
   rendreGout();
   rendreEuros();
   rendreDemande();
+  rendreBascule();
   blocGeo();
+  if (forme === 'menu') { rendreMenus(); return; }
   const liste = propositions();
 
   if (!liste.length) {
@@ -1357,6 +1579,13 @@ document.addEventListener('click', (ev) => {
   const onglet = t.closest('.onglet');
   if (onglet) { allerA(onglet.dataset.vue); return; }
 
+  const menu = t.closest('[data-menu]');
+  if (menu) {
+    ev.stopPropagation();
+    jAiPrisLeMenu(menu.dataset.menu.split(','), menu);
+    return;
+  }
+
   const ajout = t.closest('[data-ajout]');
   if (ajout) {
     ev.stopPropagation();
@@ -1429,6 +1658,13 @@ document.addEventListener('click', (ev) => {
     return;
   }
 
+  const fo = t.closest('[data-forme]');
+  if (fo) {
+    forme = fo.dataset.forme; sauver('swap.forme', forme);
+    montres = 40; rendreAutour();
+    return;
+  }
+
   if (t.closest('#btn-plus')) { montres += 40; rendreAutour(); return; }
   if (t.closest('#btn-plus-produits')) { montresProduits += 60; rendreClassement(); return; }
 
@@ -1463,17 +1699,26 @@ function litChamp(el, mini, maxi) {
   return Math.max(mini, Math.min(maxi, Math.round(n)));
 }
 
+// Composer les menus de vingt enseignes prend deux dixiemes de seconde : on
+// ne le refait pas a chaque touche tapee, on attend qu'il ait fini d'ecrire.
+let minuteur = null;
+function repondre() {
+  montres = 40;
+  clearTimeout(minuteur);
+  minuteur = setTimeout(rendreAutour, 160);
+}
+
 $('in-kcal').addEventListener('input', (e) => {
   kcalMax = litChamp(e.target, 50, 2500);
-  sauver('swap.kcalmax', kcalMax); montres = 40; rendreAutour();
+  sauver('swap.kcalmax', kcalMax); repondre();
 });
 $('in-prot').addEventListener('input', (e) => {
   protMin = litChamp(e.target, 0, 150);
-  sauver('swap.protmin', protMin); montres = 40; rendreAutour();
+  sauver('swap.protmin', protMin); repondre();
 });
 $('in-min').addEventListener('input', (e) => {
   minutesMax = litChamp(e.target, 1, 90) || 15;
-  sauver('swap.minutes', minutesMax); montres = 40; rendreAutour();
+  sauver('swap.minutes', minutesMax); repondre();
 });
 $('btn-montre').addEventListener('click', () => {
   const l = $('autour-sous');
