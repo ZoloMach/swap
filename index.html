@@ -49,33 +49,62 @@
 <!-- ═══════════════ 1. AUTOUR ═══════════════ -->
 <section class="vue" id="vue-autour">
 
-  <!-- Rien a remplir. On ouvre l'app, on voit ce qu'il y a autour, on tape
-       l'enseigne ou on va manger, et Swap compose le plateau. Avant, il
-       fallait repondre a trois questions avant de voir quoi que ce soit. -->
-  <div class="bloc" id="bloc-geo">
+  <!-- 1. La seule question que Swap pose, et il connait deja la reponse :
+       ce qu'il te reste aujourd'hui. Les deux chiffres sont modifiables,
+       parce que personne ne note tout. -->
+  <div class="bloc bloc-reste" id="bloc-reste">
+    <h2 class="reste-titre">T'as mangé aujourd'hui&nbsp;?</h2>
+    <p class="reste-phrase">
+      Il te reste
+      <span class="trou"><input id="in-reste-kcal" type="number" inputmode="numeric" min="100" max="6000" step="10" aria-label="Calories qui te restent aujourd'hui"><i>kcal</i></span>
+      et
+      <span class="trou"><input id="in-reste-prot" type="number" inputmode="numeric" min="0" max="400" step="5" aria-label="Protéines qui te restent aujourd'hui"><i>g de protéines</i></span>.
+    </p>
+    <p class="reste-note" id="reste-note"></p>
+  </div>
+
+  <!-- 2. Deux portes. Celle de gauche, c'est le gars deja au comptoir. -->
+  <div class="bloc bloc-portes" id="bloc-portes">
+    <div class="portes">
+      <button class="porte" id="porte-ici" type="button">
+        <span class="porte-emo">🍽️</span>
+        <span class="porte-nom">Je suis déjà quelque part</span>
+        <span class="porte-sous">Dis-moi où, je compose</span>
+      </button>
+      <button class="porte" id="porte-autour" type="button">
+        <span class="porte-emo">🚶</span>
+        <span class="porte-nom">Montre-moi ce qu'il y a autour</span>
+        <span class="porte-sous">Les enseignes à pied de toi</span>
+      </button>
+    </div>
+  </div>
+
+  <div class="bloc" id="bloc-geo" hidden>
     <div id="geo"></div>
     <div id="horsligne" class="horsligne" hidden></div>
   </div>
 
-  <div class="bloc" id="bloc-tour">
+  <div class="bloc" id="bloc-tour" hidden>
+    <button class="retour" id="btn-retour-portes" type="button">← Retour</button>
     <h2 class="bloc-titre" id="tour-titre">Autour de toi</h2>
     <p class="bloc-sous" id="tour-sous">—</p>
+    <input type="search" id="recherche-ens" placeholder="Chercher une enseigne…" autocomplete="off" hidden />
     <div id="tour" class="liste"></div>
     <div id="tour-plus" class="plus"></div>
   </div>
 
-  <!-- Une enseigne choisie : le plateau. -->
+  <!-- 3. Une enseigne choisie : la meilleure composition pour CE qu'il reste. -->
   <div class="bloc" id="bloc-plateaux" hidden>
-    <button class="retour" id="btn-retour" type="button">← Autour de toi</button>
+    <button class="retour" id="btn-retour" type="button">← Retour</button>
     <div class="plateau-tete" id="plateau-tete"></div>
-    <p class="plateau-q">Tu manges combien&nbsp;?</p>
+    <p class="plateau-q" id="plateau-q">—</p>
     <div class="formats" id="formats"></div>
     <p class="bloc-sous" id="plateau-sous">—</p>
     <div id="plateaux" class="liste"></div>
     <div class="plus" id="plateaux-plus"></div>
   </div>
 
-  <div class="bloc" id="bloc-carte">
+  <div class="bloc" id="bloc-carte" hidden>
     <h2 class="bloc-titre">Sur la carte</h2>
     <div id="carte" class="carte"></div>
     <p class="carte-note" id="carte-note" hidden></p>

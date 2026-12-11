@@ -739,3 +739,56 @@ input[type="search"]:focus, input[type="number"]:focus, select:focus {
 .envies-filtre .envie { padding: 10px 5px 8px; }
 .envies-filtre .envie-emo { font-size: 20px; }
 .envies-filtre .envie-nom { font-size: 11.5px; }
+
+/* ── T'as mangé aujourd'hui ? ─────────────────────────────────────────────
+   La seule question que Swap pose, et il connaît déjà la réponse : son
+   objectif moins ce qu'il a noté. Les deux chiffres restent modifiables,
+   parce que personne ne note tout, et lui le premier.
+   ──────────────────────────────────────────────────────────────────── */
+
+.bloc-reste { padding-bottom: 18px; }
+.reste-titre {
+  font-family: var(--font-display);
+  font-size: 25px; font-weight: 700; letter-spacing: -0.02em;
+  color: var(--text); margin: 0 0 14px;
+}
+.reste-phrase {
+  font-size: 17px; line-height: 2.1; color: var(--text-soft);
+  margin: 0 0 10px;
+}
+.reste-note { font-size: 12.5px; line-height: 1.45; color: var(--muted); margin: 0; }
+.reste-note b { color: var(--text-soft); }
+
+/* Deux portes. Celle de gauche, c'est le gars déjà au comptoir : il ne veut
+   pas qu'on lui montre une carte, il veut savoir quoi prendre ICI. */
+.bloc-portes { padding-top: 4px; }
+.portes { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.porte {
+  display: flex; flex-direction: column; align-items: flex-start; gap: 5px;
+  padding: 16px 13px 14px; text-align: left; cursor: pointer;
+  background: var(--card); border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  transition: transform .12s ease, border-color .12s ease;
+}
+.porte:active { transform: scale(0.97); }
+.porte:first-child { background: var(--accent-soft); border-color: var(--accent); }
+.porte-emo { font-size: 24px; line-height: 1.1; }
+.porte-nom {
+  font-size: 14px; font-weight: 700; color: var(--text); line-height: 1.25;
+}
+.porte:first-child .porte-nom { color: var(--accent-deep); }
+.porte-sous { font-size: 11.5px; color: var(--muted); line-height: 1.3; }
+
+/* Trois modes, trois mots. Pas un réglage : une intention. */
+.formats { grid-template-columns: repeat(3, 1fr); }
+.format-nom { text-align: center; }
+
+/* La phrase qui dit pourquoi. Sans elle, une note n'est qu'un chiffre. */
+.pourquoi {
+  display: block; font-size: 12.5px; line-height: 1.4;
+  color: var(--muted); margin-top: 3px;
+}
+.pourquoi b { color: var(--text-soft); }
+.pourquoi-trop b { color: var(--warning); }
+
+#recherche-ens { margin-bottom: 12px; }
