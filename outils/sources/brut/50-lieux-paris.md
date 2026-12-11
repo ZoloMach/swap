@@ -140,3 +140,63 @@ lieu colle à Swap et les sources :
 `lieux-paris-centre-est.md` (32 lieux), `lieux-paris-nord-ouest.md` (36),
 `lieux-paris-sud.md` (32). Les enseignes qui publient leurs chiffres, avec
 chaque URL : `petites-enseignes.md`.
+
+---
+
+# Verdict du 11 décembre 2026 : qui publie vraiment ?
+
+Les 59 lieux de cette liste ont été ouverts un par un — fiche Deliveroo,
+fiche Uber Eats, puis site de la marque. Détail dans `verdict-centre-est.md`
+et `verdict-nord-ouest-sud.md`.
+
+| | Centre-est (30) | Nord-ouest + sud (29) |
+|---|---|---|
+| Chiffres | 3 | **0** |
+| Allergènes seulement | 3 | 7 |
+| Rien | 20 | 18 |
+| Introuvable | 3 | 3 |
+| Bloqué | 1 | 1 |
+
+**Trois sur cinquante-neuf.** Et sur ces trois, aucune n'est exploitable en
+l'état :
+
+- **Wild & The Moon** (Uber Eats, 27 produits avec kcal ET protéines) publie
+  **pour 100 g**, sans le poids des produits. Même mur que Pause Déjeuner :
+  avec les poids, l'enseigne entre d'un coup ; sans, on ne peut rien calculer.
+  C'est la meilleure des trois, et de loin.
+- **Açaï & You** : un seul article avec « 15g de protéines ». Une enseigne
+  pour un produit, ça ne vaut pas le travail d'intégration.
+- **Season** : des macros complètes dans les descriptions Uber Eats, mais la
+  ligne « 602 Kcal P 11,9/G 58,9/L 38,1 » est recopiée à l'identique sur
+  plusieurs plats différents. Un copier-coller, pas une mesure. **À ne pas
+  publier** tant que l'enseigne n'a pas confirmé.
+
+## Ce que ce verdict apprend
+
+Chercher des **noms** ne donne pas de **chiffres**. Les deux méthodes ne se
+recouvrent pas du tout : les 6 enseignes exploitables trouvées plus tôt
+venaient d'un balayage des fiches Deliveroo par catégorie, pas d'une liste de
+lieux repérés dans la presse. Les lieux dont la presse parle sont choisis pour
+leur cuisine, pas pour leur transparence.
+
+La conclusion pratique : **le balayage Deliveroo est la seule méthode qui
+produit**, et l'autre vrai levier, c'est d'écrire aux marques. Deux attendent
+un mail, et le même : *pouvez-vous nous donner le poids de vos produits ?*
+Pause Déjeuner et Wild & The Moon publient déjà tout le reste.
+
+## Corrections à apporter à la liste ci-dessus
+
+Vérifications faites en chemin, le tableau du haut n'en tient pas compte :
+
+- **Rôtisserie Sauvage** est dans le 5e, pas le 11e ni le 18e.
+- **Yoummah** est dans le 2e, pas le 11e. Son site renvoie un 403.
+- **Vert Midi** n'existe que dans le 17e, pas le 2e.
+- **Bob's Juice Bar** est devenu **Bob's Bagel Shop**.
+- **La Cantine Merci** : fiche fermée depuis 2020, probablement disparue.
+- **Mamiche** a arrêté la livraison.
+- **Interfabric** est un coffee shop à sandwichs, pas du banh mi.
+- **Poké Bar** n'a aucun restaurant parisien sur son propre site.
+- **Alfi** est dans le 4e.
+- Introuvables en ligne : Wanna Juice, Utopie, Café 52, La Main Noire,
+  Khai Tri. Citées dans la presse, rien d'actif.
+- **Como Kitchen** : son site renvoie une erreur de certificat.
