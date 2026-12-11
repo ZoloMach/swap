@@ -55,10 +55,10 @@
   <div class="bloc bloc-reste" id="bloc-reste">
     <h2 class="reste-titre">T'as mangé aujourd'hui&nbsp;?</h2>
     <p class="reste-phrase">
-      Il te reste
+      <span class="mot">Il te reste</span>
       <span class="trou"><input id="in-reste-kcal" type="number" inputmode="numeric" min="100" max="6000" step="10" aria-label="Calories qui te restent aujourd'hui"><i>kcal</i></span>
-      et
-      <span class="trou"><input id="in-reste-prot" type="number" inputmode="numeric" min="0" max="400" step="5" aria-label="Protéines qui te restent aujourd'hui"><i>g de protéines</i></span>.
+      <span class="mot">et</span>
+      <span class="trou"><input id="in-reste-prot" type="number" inputmode="numeric" min="0" max="400" step="5" aria-label="Protéines qui te restent aujourd'hui"><i id="mot-prot">g de protéines</i></span><span class="mot">.</span>
     </p>
     <p class="reste-note" id="reste-note"></p>
   </div>

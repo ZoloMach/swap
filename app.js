@@ -108,10 +108,12 @@ function devantToi() {
 // ce n'est pas seulement depenser les calories, c'est le plateau entier :
 // sans ce bonus, les frites perdaient contre une barquette de tomates.
 const MODES = [
-  { cle: 'prot',  nom: 'Le plus de protéines', lam: 0.50, plus: 0.03 },
-  { cle: 'leger', nom: 'Le plus léger',        lam: 1.50, plus: 0.00 },
-  { cle: 'lache', nom: 'Je me lâche',          lam: 0.12, plus: 0.10 },
+  { cle: 'prot',  nom: 'Max protéines', sous: 'le plus de g',     lam: 0.50, plus: 0.03 },
+  { cle: 'leger', nom: 'Le plus léger', sous: 'le moins de kcal',  lam: 1.50, plus: 0.00 },
+  { cle: 'lache', nom: 'Je me lâche',   sous: 'le plateau entier', lam: 0.12, plus: 0.10 },
 ];
+// Swap ne propose pas une bière de lui-même ; elle reste au catalogue.
+const ALCOOL = /\b(desperados|heineken|kronenbourg|1664|leffe|corona|grimbergen|budweiser|bi[eè]re|pils|lager|cidre|vin rouge|vin blanc|mojito|spritz)\b/i;
 const leMode = () => MODES.find((m) => m.cle === mode) || MODES[0];
 // Les trois nombres de la phrase d'accueil. Tant qu'ils valent null,
 // Swap en propose un : la part du repas si « Moi » est rempli, la
@@ -164,6 +166,13 @@ const fmt = (n) => (n === null || n === undefined ? '—'
   : Math.round(n).toLocaleString('fr-FR'));
 const fmt1 = (n) => (n === null || n === undefined ? '—'
   : n.toLocaleString('fr-FR', { maximumFractionDigits: 1 }));
+// Les accents perdus a la lecture des sources : « pate fine » chez Domino's.
+// On ne repare que la typographie, jamais un chiffre.
+const ACCENTS = [[/\bpate (fine|pan|classique)\b/gi, 'pâte $1'],
+                 [/\bcafe\b/gi, 'café'], [/\bcreme\b/gi, 'crème'],
+                 [/\bpoulet roti\b/gi, 'poulet rôti']];
+const joliNom = (n) => ACCENTS.reduce((t, [re, par]) => t.replace(re, par), String(n));
+
 const echappe = (s) => String(s).replace(/[&<>"]/g, (c) =>
   ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 
@@ -629,6 +638,7 @@ function roleDe(p) {
   if (p.categorie === 'boisson') return 'boire';
   if (p.categorie === 'accompagnement') return 'cote';
   if (p.categorie === 'dessert') return 'finir';
+  if (p.categorie === 'sauce') return 'sauce';   // un condiment, pas un plat
   return 'principal';
 }
 
@@ -662,7 +672,7 @@ function carteMenu(x, chezSoi, pourquoi) {
   }
 
   const lignes = x.articles.map((a) => `<button class="menu-ligne" data-id="${a.id}" type="button">
-      <span class="menu-ligne-nom">${echappe(a.nom)}</span>
+      <span class="menu-ligne-nom">${echappe(joliNom(a.nom))}</span>
       <span class="menu-ligne-n"><b>${fmt(a.kcal)}</b> kcal${
         complet(a) ? ` · <b class="n-prot">${fmt1(a.prot)} g</b>` : ''}</span>
     </button>`).join('');
@@ -726,8 +736,12 @@ PRODUITS.filter(mangeable).forEach((p) => {
 function rendreAutour() {
   rendreBudget();
   blocGeo();
+  // Le pavé « donne-moi ta position » n'a rien à faire sur l'écran de
+  // quelqu'un qui est déjà debout dans le magasin.
   const g = $('geo').innerHTML || !$('horsligne').hidden;
-  $('bloc-geo').hidden = !g || etape === 'portes';
+  $('bloc-geo').hidden = !g || etape === 'portes' || iciSeulement;
+  // Et la question de l'arrivée se replie en une ligne dès qu'on avance.
+  $('bloc-reste').classList.toggle('compact', etape !== 'portes');
   $('bloc-portes').hidden = etape !== 'portes';
   $('bloc-tour').hidden = etape !== 'tour';
   $('bloc-plateaux').hidden = ouQuoi === null;
@@ -743,6 +757,8 @@ function rendreBudget() {
   const k = $('in-reste-kcal'), p = $('in-reste-prot');
   if (document.activeElement !== k) k.value = b.kcal;
   if (document.activeElement !== p) p.value = b.prot;
+  // Repliee, la phrase doit tenir sur une ligne de telephone.
+  $('mot-prot').textContent = etape === 'portes' ? 'g de protéines' : 'g prot.';
   const o = objectifs(profil);
   if (b.d === 'dit') {
     $('reste-note').innerHTML = 'C’est toi qui l’as dit. Swap s’en sert pour'
@@ -870,7 +886,8 @@ function rendrePlateaux() {
     + ` <b>${fmt(b.prot)} g</b> de protéines devant toi, tu veux quoi&nbsp;?`;
   $('formats').innerHTML = MODES.map((m) =>
     `<button class="format ${m.cle === mode ? 'actif' : ''}" data-mode="${m.cle}" type="button">`
-    + `<span class="format-nom">${m.nom}</span></button>`).join('');
+    + `<span class="format-nom">${m.nom}</span>`
+    + `<span class="format-n">${m.sous}</span></button>`).join('');
 
   const { liste, deborde } = plateauxDe(ouQuoi, b);
   if (!liste.length) {
@@ -891,9 +908,54 @@ function rendrePlateaux() {
       : `<b>${liste.length}</b> compositions, du meilleur au moins bon pour ce`
         + ` que tu demandes. Chaque ligne est un article publié par l’enseigne,`
         + ` le total est leur somme.`;
-  $('plateaux').innerHTML = liste.map((x) =>
-    carteMenu(x, true, phrasePlateau(x, b))).join('');
+  $('plateaux').innerHTML = liste.map((x, i) => cartePlateau(x, b, i + 1)).join('');
   $('plateaux-plus').innerHTML = boutonCarte(nom);
+}
+
+// « Plat + à côté + boisson + dessert » ne dit pas ce qu'on mange. Le titre,
+// c'est le plat ; le reste vient dessous, et les chiffres — la raison d'être
+// de la carte — passent devant la liste des articles.
+function cartePlateau(x, b, rang) {
+  const plat = x.articles[0];
+  const avec = x.articles.slice(1);
+  const lignes = x.articles.map((a) => `<button class="menu-ligne" data-id="${a.id}" type="button">
+      <span class="menu-ligne-nom">${echappe(joliNom(a.nom))}</span>
+      <span class="menu-ligne-n"><b>${fmt(a.kcal)}</b> kcal${
+        complet(a) ? ` · <b class="n-prot">${fmt1(a.prot)} g</b>` : ''}</span>
+    </button>`).join('');
+  const alerte = gouts.allerg.length && !x.allergenes
+    ? '<span class="badge badge-alerte">allergènes non publiés</span>' : '';
+  return `<article class="plateau${rang === 1 ? ' plateau-1' : ''}">
+    <header class="plateau-haut">
+      <span class="plateau-rang">${rang}</span>
+      <span class="plateau-titres">
+        <span class="plateau-plat">${echappe(joliNom(plat.nom))}</span>
+        ${avec.length ? `<span class="plateau-avec">avec ${
+          avec.map((a) => echappe(joliNom(a.nom))).join(', ')}</span>` : ''}
+      </span>
+      <span class="ajout" data-menu="${x.articles.map((a) => a.id).join(',')}"
+            role="button" tabindex="0" aria-label="J'ai pris ce plateau">+</span>
+    </header>
+    <div class="chiffres">
+      <span class="chiffre ${x.prot === null ? 'chiffre-vide' : 'chiffre-prot'}"><b>${
+        x.prot === null ? '—' : fmt1(x.prot)}</b><i>g de protéines</i></span>
+      <span class="chiffre${x.trop ? ' chiffre-trop' : ''}"><b>${fmt(x.kcal)}</b><i>kcal sur tes ${
+        fmt(b.kcal)}</i></span>
+    </div>
+    ${jauge(x, b)}
+    ${phrasePlateau(x, b)}
+    ${alerte}
+    <details class="plateau-detail"><summary>Le détail, article par article</summary>
+      <div class="menu-lignes">${lignes}</div></details>
+  </article>`;
+}
+
+// Une barre dit mieux qu'un pourcentage la place que le plateau prend dans
+// la journée.
+function jauge(x, b) {
+  const part = Math.max(2, Math.min(100, Math.round((x.kcal / b.kcal) * 100)));
+  return `<div class="jauge" aria-hidden="true"><span class="jauge-pleine${
+    x.trop ? ' jauge-trop' : ''}" style="width:${part}%"></span></div>`;
 }
 
 function phrasePlateau(x, b) {
@@ -906,10 +968,12 @@ function phrasePlateau(x, b) {
       + ` <b>${fmt(b.kcal)} kcal</b>. Protéines non publiées pour tout le plateau.</span>`;
   }
   const part = b.prot > 0 ? Math.round((x.prot / b.prot) * 100) : null;
+  // « 114 % de ce qu'il te reste à faire » ne veut rien dire.
+  const dit = part === null ? ''
+    : part >= 100 ? ` — <b>tout</b> ce qu’il te reste à faire en protéines`
+    : ` — <b>${part} %</b> de ce qu’il te reste à faire`;
   return `<span class="pourquoi"><b>${fmt1(x.prot)} g</b> de protéines pour`
-    + ` <b>${fmt(x.kcal)}</b> de tes <b>${fmt(b.kcal)} kcal</b>`
-    + (part !== null ? ` — <b>${part} %</b> de ce qu’il te reste à faire` : '')
-    + `.</span>`;
+    + ` <b>${fmt(x.kcal)}</b> de tes <b>${fmt(b.kcal)} kcal</b>${dit}.</span>`;
 }
 
 // Un plat, et ce qu'on pose a cote. La regle : ca doit rentrer dans ce qui
@@ -924,11 +988,12 @@ function plateauxDe(cle, b) {
   const R = b.kcal, P = Math.max(1, b.prot);
   const plancher = Math.min(R * 0.35, 350);
 
-  const parRole = { principal: [], cote: [], boire: [], finir: [] };
+  const parRole = { principal: [], cote: [], boire: [], finir: [], sauce: [] };
   PRODUITS.filter((p) => p.enseigne === cle)
     .filter(mangeable).filter(commandable).filter(aimé)
     .forEach((p) => {
       if (etatAllergenes(p) === 'dedans') return;
+      if (ALCOOL.test(p.nom)) return;
       parRole[roleDe(p)].push(p);
     });
 
@@ -940,9 +1005,15 @@ function plateauxDe(cle, b) {
   };
   // Les plats qui comptent : les plus proteines, et les plus legers pour
   // ceux qui n'ont presque plus rien devant eux.
-  const platsForts = parRole.principal.filter(complet)
+  // Si vraiment aucun plat ne tient dans le budget, on garde les plus
+  // legers quand meme : la passe « ca deborde » a besoin de candidats.
+  let tiennent = parRole.principal.filter((p) => p.kcal <= R);
+  if (!tiennent.length) {
+    tiennent = [...parRole.principal].sort((a, b2) => a.kcal - b2.kcal).slice(0, 12);
+  }
+  const platsForts = tiennent.filter(complet)
     .sort((a, b2) => (b2.prot || 0) - (a.prot || 0)).slice(0, 18);
-  const platsLegers = [...parRole.principal]
+  const platsLegers = [...tiennent]
     .sort((a, b2) => a.kcal - b2.kcal).slice(0, 10);
   const plats = [...new Set([...platsForts, ...platsLegers])];
   if (!plats.length) return { liste: [], deborde: false };
@@ -987,6 +1058,8 @@ function plateauxDe(cle, b) {
     if (!out.length) {
       const seuls = [...parRole.principal, ...parRole.cote,
                      ...parRole.boire, ...parRole.finir];
+      // si plus aucun plat ne tient dans le budget, `tiennent` est vide et
+      // le repechage reste le seul chemin : il regarde toute la carte.
       seuls.forEach((a) => {
         if (a.kcal > plafond || a.kcal < Math.min(plancher, 40)) return;
         const prot = complet(a) ? a.prot : null;
@@ -1657,6 +1730,10 @@ function allerA(nom) {
   document.querySelectorAll('.onglet').forEach((b) => {
     b.classList.toggle('actif', b.dataset.vue === nom);
   });
+  // Sur « Autour », le bandeau du haut repetait les memes calories que le
+  // bloc « T'as mange aujourd'hui ? », en plus serre et sans pouvoir les
+  // corriger. Deux compteurs pour la meme chose, c'est un de trop.
+  $('reste').hidden = nom === 'autour';
   if (nom === 'autour') rendreAutour();
   if (nom === 'remplacer') rendreSwap();
   if (nom === 'produits') { rendreEnvies(); rendreEnseignes(); rendreFiltres(); rendreClassement(); }

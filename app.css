@@ -792,3 +792,123 @@ input[type="search"]:focus, input[type="number"]:focus, select:focus {
 .pourquoi-trop b { color: var(--warning); }
 
 #recherche-ens { margin-bottom: 12px; }
+
+/* ── L'écran du plateau, repris de zéro ───────────────────────────────────
+   Trois reproches, trois corrections : le retour était un filet de texte
+   gris, les boutons de mode débordaient, et chaque carte s'annonçait
+   « Plat + à côté + boisson + dessert » — ce qui ne dit pas ce qu'on mange.
+   ──────────────────────────────────────────────────────────────────── */
+
+/* La question de l'arrivée se replie dès qu'on avance : elle reste lisible
+   et modifiable, mais elle ne mange plus un tiers de l'écran. */
+.bloc-reste.compact { padding: 12px 16px; }
+.bloc-reste.compact .reste-titre { display: none; }
+.bloc-reste.compact .reste-note  { display: none; }
+.bloc-reste.compact .reste-phrase {
+  font-size: 14px; line-height: 1.9; margin: 0;
+}
+.bloc-reste.compact .trou input {
+  font-size: 15px; padding: 3px 8px; min-width: 64px;
+}
+
+/* Un vrai bouton : on doit le voir sans le chercher. */
+.retour {
+  display: inline-flex; align-items: center; gap: 6px;
+  font-family: var(--font-sans);
+  font-size: 13.5px; font-weight: 700; color: var(--text-soft);
+  background: var(--card2); border: 1px solid var(--border);
+  border-radius: 999px; padding: 9px 16px 9px 13px; margin-bottom: 16px;
+  cursor: pointer; transition: transform .12s ease, background .12s ease;
+}
+.retour:active { transform: scale(0.96); background: var(--surface); }
+
+/* Trois modes, trois colonnes, et les mots tiennent dedans. */
+.formats {
+  display: grid; grid-template-columns: repeat(3, 1fr);
+  gap: 8px; margin-bottom: 20px;
+}
+.format {
+  display: flex; flex-direction: column; align-items: center;
+  justify-content: center; gap: 3px; min-height: 60px; padding: 10px 6px;
+  text-align: center;
+}
+.format-nom { font-size: 13px; line-height: 1.15; }
+.format-n   { font-size: 10px; line-height: 1.2; }
+
+/* ── La carte d'un plateau ─────────────────────────────────────────────── */
+
+.plateau {
+  background: var(--card); border: 1px solid var(--border);
+  border-radius: var(--radius-card); padding: 16px 16px 12px;
+  margin-bottom: 12px; box-shadow: var(--shadow-sm);
+}
+.plateau-1 { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent), var(--shadow); }
+
+.plateau-haut { display: flex; align-items: flex-start; gap: 11px; }
+.plateau-rang {
+  flex: 0 0 24px; height: 24px; display: grid; place-items: center;
+  font-family: var(--font-display); font-size: 12.5px; font-weight: 700;
+  color: var(--muted); background: var(--card2);
+  border-radius: 999px; margin-top: 2px;
+}
+.plateau-1 .plateau-rang { color: #fff; background: var(--accent); }
+.plateau-titres { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 3px; }
+.plateau-plat {
+  font-family: var(--font-display);
+  font-size: 17px; font-weight: 700; letter-spacing: -0.015em;
+  color: var(--text); line-height: 1.25;
+}
+.plateau-avec { font-size: 13px; color: var(--muted); line-height: 1.35; }
+
+/* Les chiffres sont la raison d'être de la carte : ils passent devant. */
+.chiffres { display: flex; gap: 8px; margin: 14px 0 10px; }
+.chiffre {
+  flex: 1; display: flex; flex-direction: column; gap: 1px;
+  padding: 10px 12px; background: var(--card2); border-radius: var(--radius-md);
+}
+.chiffre b {
+  font-family: var(--font-display); font-size: 21px; font-weight: 700;
+  letter-spacing: -0.02em; color: var(--text); line-height: 1.1;
+  font-variant-numeric: tabular-nums;
+}
+.chiffre i { font-style: normal; font-size: 11px; color: var(--muted); line-height: 1.2; }
+.chiffre-prot b { color: var(--protein); }
+.chiffre-prot   { background: var(--success-soft); }
+.chiffre-vide b { color: var(--muted); }
+.chiffre-trop   { background: var(--warning-soft); }
+.chiffre-trop b { color: var(--warning); }
+
+/* La place que ça prend dans la journée, d'un seul coup d'œil. */
+.jauge {
+  height: 5px; background: var(--surface); border-radius: 999px;
+  overflow: hidden; margin-bottom: 9px;
+}
+.jauge-pleine {
+  display: block; height: 100%; background: var(--accent); border-radius: 999px;
+}
+.jauge-trop { background: var(--warning); }
+
+.plateau-detail { margin-top: 10px; }
+.plateau-detail summary {
+  font-size: 12px; font-weight: 700; color: var(--muted);
+  cursor: pointer; list-style: none; padding: 4px 0;
+}
+.plateau-detail summary::-webkit-details-marker { display: none; }
+.plateau-detail summary::before { content: '▸ '; }
+.plateau-detail[open] summary::before { content: '▾ '; }
+.plateau-detail .menu-lignes { margin-top: 4px; }
+.plateau .badge { margin-top: 2px; }
+
+/* Le « + » de la carte : assez grand pour le pouce. */
+.plateau .ajout {
+  flex: 0 0 34px; width: 34px; height: 34px; font-size: 20px;
+}
+
+/* Repliée, la phrase tient sur une ligne : on retire les mots de liaison. */
+.bloc-reste.compact .mot { display: none; }
+.bloc-reste.compact .reste-phrase { display: flex; align-items: center; gap: 10px; }
+.bloc-reste.compact .trou input { min-width: 58px; }
+
+/* Le bandeau du jour manquait de hauteur : la ligne des chiffres se faisait
+   rogner. Il lui faut la place de ses deux lignes. */
+.reste-jauges { min-height: 38px; }
