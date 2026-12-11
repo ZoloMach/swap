@@ -57011,7 +57011,7 @@ export const PRODUITS = [
  {
   "id": "clas-le-flan",
   "enseigne": "classcroute",
-  "nom": "LE FLAN",
+  "nom": "Le flan",
   "categorie": "dessert",
   "poids_g": 1940.0,
   "kcal": 1710.0,
@@ -57089,7 +57089,7 @@ export const PRODUITS = [
  {
   "id": "clas-le-moelleux-chocolat-bio",
   "enseigne": "classcroute",
-  "nom": "LE MOELLEUX CHOCOLAT BIO",
+  "nom": "Le moelleux chocolat BIO",
   "categorie": "dessert",
   "poids_g": 873.0,
   "kcal": 3710.0,
@@ -57391,7 +57391,7 @@ export const PRODUITS = [
  {
   "id": "clas-la-tarte-pomme-bio",
   "enseigne": "classcroute",
-  "nom": "LA TARTE POMME BIO",
+  "nom": "La tarte pomme BIO",
   "categorie": "dessert",
   "poids_g": 825.0,
   "kcal": 2150.0,
@@ -57857,7 +57857,7 @@ export const PRODUITS = [
  {
   "id": "clas-la-tarte-pomme-rhubarbe",
   "enseigne": "classcroute",
-  "nom": "LA TARTE POMME RHUBARBE",
+  "nom": "La tarte pomme rhubarbe",
   "categorie": "dessert",
   "poids_g": 698.0,
   "kcal": 2750.0,
@@ -62358,7 +62358,7 @@ export const PRODUITS = [
  {
   "id": "exki-energy-juice",
   "enseigne": "exki",
-  "nom": "ENERGY JUICE",
+  "nom": "Energy juice",
   "categorie": "boisson",
   "poids_g": 250.0,
   "kcal": 79.2,
@@ -62512,7 +62512,7 @@ export const PRODUITS = [
  {
   "id": "exki-vitamin-juice",
   "enseigne": "exki",
-  "nom": "VITAMIN JUICE",
+  "nom": "Vitamin juice",
   "categorie": "boisson",
   "poids_g": 250.0,
   "kcal": 86.8,
@@ -62523,7 +62523,7 @@ export const PRODUITS = [
  {
   "id": "exki-sunny-juice",
   "enseigne": "exki",
-  "nom": "SUNNY JUICE",
+  "nom": "Sunny juice",
   "categorie": "boisson",
   "poids_g": 250.0,
   "kcal": 137.5,
@@ -62534,7 +62534,7 @@ export const PRODUITS = [
  {
   "id": "exki-lovely-juice",
   "enseigne": "exki",
-  "nom": "LOVELY JUICE",
+  "nom": "Lovely juice",
   "categorie": "boisson",
   "poids_g": 250.0,
   "kcal": 92.5,
@@ -66263,7 +66263,7 @@ export const PRODUITS = [
  {
   "id": "liif-low-carb",
   "enseigne": "liife",
-  "nom": "LOW CARB",
+  "nom": "Low carb",
   "categorie": "autre",
   "poids_g": null,
   "kcal": 197.0,
@@ -66275,7 +66275,7 @@ export const PRODUITS = [
  {
   "id": "liif-green-iron",
   "enseigne": "liife",
-  "nom": "GREEN IRON",
+  "nom": "Green iron",
   "categorie": "autre",
   "poids_g": null,
   "kcal": 268.0,
@@ -66287,7 +66287,7 @@ export const PRODUITS = [
  {
   "id": "liif-chicken-waffle",
   "enseigne": "liife",
-  "nom": "CHICKEN WAFFLE",
+  "nom": "Chicken waffle",
   "categorie": "poulet",
   "poids_g": null,
   "kcal": 543.0,
@@ -66299,7 +66299,7 @@ export const PRODUITS = [
  {
   "id": "liif-muscle-up",
   "enseigne": "liife",
-  "nom": "MUSCLE UP",
+  "nom": "Muscle up",
   "categorie": "autre",
   "poids_g": null,
   "kcal": 431.0,
@@ -66311,7 +66311,7 @@ export const PRODUITS = [
  {
   "id": "liif-salade-hyper-proteinee",
   "enseigne": "liife",
-  "nom": "SALADE HYPER PROTÉINÉE",
+  "nom": "Salade hyper protéinée",
   "categorie": "salade",
   "poids_g": null,
   "kcal": 745.0,
@@ -66323,7 +66323,7 @@ export const PRODUITS = [
  {
   "id": "liif-badass",
   "enseigne": "liife",
-  "nom": "BADASS",
+  "nom": "Badass",
   "categorie": "autre",
   "poids_g": null,
   "kcal": 342.0,
@@ -66334,7 +66334,7 @@ export const PRODUITS = [
  {
   "id": "liif-salmon-waffle",
   "enseigne": "liife",
-  "nom": "SALMON WAFFLE",
+  "nom": "Salmon waffle",
   "categorie": "autre",
   "poids_g": null,
   "kcal": 593.0,
@@ -66346,7 +66346,7 @@ export const PRODUITS = [
  {
   "id": "liif-grilled-cheese-sandwich",
   "enseigne": "liife",
-  "nom": "GRILLED CHEESE SANDWICH",
+  "nom": "Grilled cheese sandwich",
   "categorie": "sandwich",
   "poids_g": null,
   "kcal": 778.0,
@@ -66358,7 +66358,7 @@ export const PRODUITS = [
  {
   "id": "liif-scrambled-eggs-mouillettes",
   "enseigne": "liife",
-  "nom": "SCRAMBLED EGGS \"MOUILLETTES\"",
+  "nom": "Scrambled eggs \"mouillettes\"",
   "categorie": "autre",
   "poids_g": null,
   "kcal": 479.0,
@@ -66370,7 +66370,7 @@ export const PRODUITS = [
  {
   "id": "liif-protein-peanut-butter-bowl",
   "enseigne": "liife",
-  "nom": "PROTEIN PEANUT BUTTER BOWL",
+  "nom": "Protein peanut butter bowl",
   "categorie": "bowl",
   "poids_g": null,
   "kcal": 608.0,
@@ -66382,7 +66382,7 @@ export const PRODUITS = [
  {
   "id": "liif-huevos-rancheros",
   "enseigne": "liife",
-  "nom": "HUEVOS RANCHEROS",
+  "nom": "Huevos rancheros",
   "categorie": "autre",
   "poids_g": null,
   "kcal": 573.0,
@@ -66394,7 +66394,7 @@ export const PRODUITS = [
  {
   "id": "liif-turkish-eggs",
   "enseigne": "liife",
-  "nom": "TURKISH EGGS",
+  "nom": "Turkish eggs",
   "categorie": "autre",
   "poids_g": null,
   "kcal": 529.0,
@@ -66406,7 +66406,7 @@ export const PRODUITS = [
  {
   "id": "liif-vegan-pancakes-proteines",
   "enseigne": "liife",
-  "nom": "VEGAN PANCAKES PROTÉINÉS",
+  "nom": "Vegan pancakes protéinés",
   "categorie": "dessert",
   "poids_g": null,
   "kcal": 668.0,
@@ -66418,7 +66418,7 @@ export const PRODUITS = [
  {
   "id": "liif-salad-bowl-bio-de-saison",
   "enseigne": "liife",
-  "nom": "SALAD BOWL BIO DE SAISON",
+  "nom": "Salad bowl BIO de saison",
   "categorie": "salade",
   "poids_g": null,
   "kcal": 763.0,
@@ -66430,7 +66430,7 @@ export const PRODUITS = [
  {
   "id": "liif-anti-mojito",
   "enseigne": "liife",
-  "nom": "ANTI-MOJITO",
+  "nom": "Anti-mojito",
   "categorie": "autre",
   "poids_g": null,
   "kcal": 140.0,
@@ -66442,7 +66442,7 @@ export const PRODUITS = [
  {
   "id": "liif-avocado-toast",
   "enseigne": "liife",
-  "nom": "AVOCADO TOAST",
+  "nom": "Avocado toast",
   "categorie": "sandwich",
   "poids_g": null,
   "kcal": 444.0,
@@ -66454,7 +66454,7 @@ export const PRODUITS = [
  {
   "id": "liif-acai-bowl",
   "enseigne": "liife",
-  "nom": "ACAÏ BOWL",
+  "nom": "Acaï bowl",
   "categorie": "bowl",
   "poids_g": null,
   "kcal": 445.0,
@@ -66466,7 +66466,7 @@ export const PRODUITS = [
  {
   "id": "liif-r-eve",
   "enseigne": "liife",
-  "nom": "R.EVE",
+  "nom": "R.eve",
   "categorie": "autre",
   "poids_g": null,
   "kcal": 181.0,
@@ -66478,7 +66478,7 @@ export const PRODUITS = [
  {
   "id": "liif-fluffy-pancakes",
   "enseigne": "liife",
-  "nom": "FLUFFY PANCAKES",
+  "nom": "Fluffy pancakes",
   "categorie": "dessert",
   "poids_g": null,
   "kcal": 603.0,
@@ -66490,7 +66490,7 @@ export const PRODUITS = [
  {
   "id": "liif-basic-beach",
   "enseigne": "liife",
-  "nom": "BASIC BEACH",
+  "nom": "Basic beach",
   "categorie": "autre",
   "poids_g": null,
   "kcal": 175.0,
@@ -66502,7 +66502,7 @@ export const PRODUITS = [
  {
   "id": "liif-bloody-berry",
   "enseigne": "liife",
-  "nom": "BLOODY BERRY",
+  "nom": "Bloody berry",
   "categorie": "autre",
   "poids_g": null,
   "kcal": 209.0,
@@ -66514,7 +66514,7 @@ export const PRODUITS = [
  {
   "id": "liif-verite-si-je-mangue",
   "enseigne": "liife",
-  "nom": "VÉRITÉ SI JE MANGUE",
+  "nom": "Vérité si je mangue",
   "categorie": "autre",
   "poids_g": null,
   "kcal": 255.0,
@@ -67163,7 +67163,7 @@ export const PRODUITS = [
  {
   "id": "miec-cafe-noisette",
   "enseigne": "miecaline",
-  "nom": "CAFE NOISETTE",
+  "nom": "Café noisette",
   "categorie": "boisson",
   "poids_g": 34.0,
   "kcal": 144.8,
@@ -67177,7 +67177,7 @@ export const PRODUITS = [
  {
   "id": "miec-cafe-latte",
   "enseigne": "miecaline",
-  "nom": "CAFE LATTE",
+  "nom": "Café latte",
   "categorie": "boisson",
   "poids_g": 160.0,
   "kcal": 681.6,
@@ -67191,7 +67191,7 @@ export const PRODUITS = [
  {
   "id": "miec-cappuccino-noisette-s",
   "enseigne": "miecaline",
-  "nom": "CAPPUCCINO NOISETTE S",
+  "nom": "Cappuccino noisette S",
   "categorie": "boisson",
   "poids_g": 139.0,
   "kcal": 592.1,
@@ -67205,7 +67205,7 @@ export const PRODUITS = [
  {
   "id": "miec-salad-rsquo-chic-ave-cesar",
   "enseigne": "miecaline",
-  "nom": "SALAD&rsquo; CHIC AVE CESAR",
+  "nom": "Salad’ chic ave césar",
   "categorie": "salade",
   "poids_g": 295.0,
   "kcal": 413.0,
@@ -67222,7 +67222,7 @@ export const PRODUITS = [
  {
   "id": "miec-sandwich-p-rsquo-tit-moelleux-jambon-emmental",
   "enseigne": "miecaline",
-  "nom": "SANDWICH P&rsquo;TIT MOELLEUX JAMBON EMMENTAL",
+  "nom": "Sandwich p’tit moelleux jambon emmental",
   "categorie": "sandwich",
   "poids_g": 158.0,
   "kcal": 382.4,
@@ -67238,7 +67238,7 @@ export const PRODUITS = [
  {
   "id": "miec-croque-poulet",
   "enseigne": "miecaline",
-  "nom": "CROQUE POULET",
+  "nom": "Croque poulet",
   "categorie": "plat",
   "poids_g": 198.0,
   "kcal": 437.6,
@@ -67253,7 +67253,7 @@ export const PRODUITS = [
  {
   "id": "miec-ptit-moelleux-pastrami-cheddar",
   "enseigne": "miecaline",
-  "nom": "PTIT MOELLEUX PASTRAMI CHEDDAR",
+  "nom": "Ptit moelleux pastrami cheddar",
   "categorie": "sandwich",
   "poids_g": 152.0,
   "kcal": 342.0,
@@ -67271,7 +67271,7 @@ export const PRODUITS = [
  {
   "id": "miec-sandwich-malin-ciabatta-jambon-fromage",
   "enseigne": "miecaline",
-  "nom": "SANDWICH MALIN CIABATTA JAMBON FROMAGE",
+  "nom": "Sandwich malin ciabatta jambon fromage",
   "categorie": "sandwich",
   "poids_g": 239.0,
   "kcal": 533.0,
@@ -67286,7 +67286,7 @@ export const PRODUITS = [
  {
   "id": "miec-sandwich-extra-complet-jambon",
   "enseigne": "miecaline",
-  "nom": "SANDWICH EXTRA COMPLET JAMBON",
+  "nom": "Sandwich extra complet jambon",
   "categorie": "sandwich",
   "poids_g": 346.0,
   "kcal": 664.3,
@@ -67304,7 +67304,7 @@ export const PRODUITS = [
  {
   "id": "miec-croque-monsieur",
   "enseigne": "miecaline",
-  "nom": "CROQUE MONSIEUR",
+  "nom": "Croque monsieur",
   "categorie": "plat",
   "poids_g": 193.0,
   "kcal": 432.3,
@@ -67319,7 +67319,7 @@ export const PRODUITS = [
  {
   "id": "miec-sandwich-malin-jambon-emmental",
   "enseigne": "miecaline",
-  "nom": "SANDWICH MALIN JAMBON EMMENTAL",
+  "nom": "Sandwich malin jambon emmental",
   "categorie": "sandwich",
   "poids_g": 254.0,
   "kcal": 541.0,
@@ -67334,7 +67334,7 @@ export const PRODUITS = [
  {
   "id": "miec-sandwich-extra-complet-poulet",
   "enseigne": "miecaline",
-  "nom": "SANDWICH EXTRA COMPLET POULET",
+  "nom": "Sandwich extra complet poulet",
   "categorie": "sandwich",
   "poids_g": 299.0,
   "kcal": 580.1,
@@ -67352,7 +67352,7 @@ export const PRODUITS = [
  {
   "id": "miec-sandwich-extra-complet-thon",
   "enseigne": "miecaline",
-  "nom": "SANDWICH EXTRA COMPLET THON",
+  "nom": "Sandwich extra complet thon",
   "categorie": "sandwich",
   "poids_g": 327.0,
   "kcal": 565.7,
@@ -67370,7 +67370,7 @@ export const PRODUITS = [
  {
   "id": "miec-chocolat-s",
   "enseigne": "miecaline",
-  "nom": "CHOCOLAT S",
+  "nom": "Chocolat S",
   "categorie": "boisson",
   "poids_g": 75.0,
   "kcal": 132.8,
@@ -67384,7 +67384,7 @@ export const PRODUITS = [
  {
   "id": "miec-calini-extra-steak-house",
   "enseigne": "miecaline",
-  "nom": "CALINI EXTRA STEAK HOUSE",
+  "nom": "Calini extra steak house",
   "categorie": "plat",
   "poids_g": 241.0,
   "kcal": 650.7,
@@ -67401,7 +67401,7 @@ export const PRODUITS = [
  {
   "id": "miec-sandwich-p-rsquo-tit-moelleux-saumon",
   "enseigne": "miecaline",
-  "nom": "SANDWICH P&rsquo;TIT MOELLEUX SAUMON",
+  "nom": "Sandwich p’tit moelleux saumon",
   "categorie": "sandwich",
   "poids_g": 148.0,
   "kcal": 344.8,
@@ -67418,7 +67418,7 @@ export const PRODUITS = [
  {
   "id": "miec-sandwich-moelleux-pastrami-cheddar",
   "enseigne": "miecaline",
-  "nom": "SANDWICH MOELLEUX PASTRAMI CHEDDAR",
+  "nom": "Sandwich moelleux pastrami cheddar",
   "categorie": "sandwich",
   "poids_g": 180.0,
   "kcal": 426.6,
@@ -67436,7 +67436,7 @@ export const PRODUITS = [
  {
   "id": "miec-sandwich-extra-serrano-tomme-de-brebis",
   "enseigne": "miecaline",
-  "nom": "SANDWICH EXTRA SERRANO TOMME DE BREBIS",
+  "nom": "Sandwich extra serrano tomme de brebis",
   "categorie": "sandwich",
   "poids_g": 259.0,
   "kcal": 650.1,
@@ -67451,7 +67451,7 @@ export const PRODUITS = [
  {
   "id": "miec-ficelle-lardons-emmental",
   "enseigne": "miecaline",
-  "nom": "FICELLE LARDONS EMMENTAL",
+  "nom": "Ficelle lardons emmental",
   "categorie": "boulangerie",
   "poids_g": 155.0,
   "kcal": 434.0,
@@ -67466,7 +67466,7 @@ export const PRODUITS = [
  {
   "id": "miec-calini-extra-fromager",
   "enseigne": "miecaline",
-  "nom": "CALINI EXTRA FROMAGER",
+  "nom": "Calini extra fromager",
   "categorie": "plat",
   "poids_g": 210.0,
   "kcal": 539.7,
@@ -67481,7 +67481,7 @@ export const PRODUITS = [
  {
   "id": "miec-croque-chevre",
   "enseigne": "miecaline",
-  "nom": "CROQUE CHEVRE",
+  "nom": "Croque chevre",
   "categorie": "plat",
   "poids_g": 180.0,
   "kcal": 412.2,
@@ -67496,7 +67496,7 @@ export const PRODUITS = [
  {
   "id": "miec-sandwich-malin-jambon",
   "enseigne": "miecaline",
-  "nom": "SANDWICH MALIN JAMBON",
+  "nom": "Sandwich malin jambon",
   "categorie": "sandwich",
   "poids_g": 230.0,
   "kcal": 455.4,
@@ -67511,7 +67511,7 @@ export const PRODUITS = [
  {
   "id": "miec-sandwich-malin-jambon-sec",
   "enseigne": "miecaline",
-  "nom": "SANDWICH MALIN JAMBON SEC",
+  "nom": "Sandwich malin jambon sec",
   "categorie": "sandwich",
   "poids_g": 218.0,
   "kcal": 477.4,
@@ -67526,7 +67526,7 @@ export const PRODUITS = [
  {
   "id": "miec-sandwich-malin-poulet-moutarde",
   "enseigne": "miecaline",
-  "nom": "SANDWICH MALIN POULET MOUTARDE",
+  "nom": "Sandwich malin poulet moutarde",
   "categorie": "sandwich",
   "poids_g": 205.0,
   "kcal": 397.7,
@@ -67543,7 +67543,7 @@ export const PRODUITS = [
  {
   "id": "miec-pain-multigraines-bio",
   "enseigne": "miecaline",
-  "nom": "PAIN MULTIGRAINES BIO",
+  "nom": "Pain multigraines BIO",
   "categorie": "boulangerie",
   "poids_g": 370.0,
   "kcal": 1076.7,
@@ -67559,7 +67559,7 @@ export const PRODUITS = [
  {
   "id": "miec-sandwich-malin-thon",
   "enseigne": "miecaline",
-  "nom": "SANDWICH MALIN THON",
+  "nom": "Sandwich malin thon",
   "categorie": "sandwich",
   "poids_g": 253.0,
   "kcal": 521.2,
@@ -67577,7 +67577,7 @@ export const PRODUITS = [
  {
   "id": "miec-sandwich-malin-ciabatta-poulet-curry",
   "enseigne": "miecaline",
-  "nom": "SANDWICH MALIN CIABATTA POULET CURRY",
+  "nom": "Sandwich malin ciabatta poulet curry",
   "categorie": "sandwich",
   "poids_g": 209.0,
   "kcal": 464.0,
@@ -67594,7 +67594,7 @@ export const PRODUITS = [
  {
   "id": "miec-sandwich-malin-rosette",
   "enseigne": "miecaline",
-  "nom": "SANDWICH MALIN  ROSETTE",
+  "nom": "Sandwich malin  rosette",
   "categorie": "sandwich",
   "poids_g": 250.0,
   "kcal": 537.5,
@@ -67610,7 +67610,7 @@ export const PRODUITS = [
  {
   "id": "miec-quiche-saumon-poireaux-nv",
   "enseigne": "miecaline",
-  "nom": "QUICHE SAUMON POIREAUX NV",
+  "nom": "Quiche saumon poireaux nv",
   "categorie": "plat",
   "poids_g": 244.0,
   "kcal": 505.1,
@@ -67627,7 +67627,7 @@ export const PRODUITS = [
  {
   "id": "miec-pain-complet-bio",
   "enseigne": "miecaline",
-  "nom": "PAIN COMPLET BIO",
+  "nom": "Pain complet BIO",
   "categorie": "boulangerie",
   "poids_g": 380.0,
   "kcal": 912.0,
@@ -67641,7 +67641,7 @@ export const PRODUITS = [
  {
   "id": "miec-sandwich-extra-tomate-mozza",
   "enseigne": "miecaline",
-  "nom": "SANDWICH EXTRA TOMATE MOZZA",
+  "nom": "Sandwich extra tomate mozza",
   "categorie": "sandwich",
   "poids_g": 324.0,
   "kcal": 742.0,
@@ -67656,7 +67656,7 @@ export const PRODUITS = [
  {
   "id": "miec-pain-epeautre-bio",
   "enseigne": "miecaline",
-  "nom": "PAIN EPEAUTRE BIO",
+  "nom": "Pain epeautre BIO",
   "categorie": "boulangerie",
   "poids_g": 330.0,
   "kcal": 831.6,
@@ -67670,7 +67670,7 @@ export const PRODUITS = [
  {
   "id": "miec-deli-croissant-pistaches",
   "enseigne": "miecaline",
-  "nom": "DELI CROISSANT PISTACHES",
+  "nom": "Deli croissant pistaches",
   "categorie": "dessert",
   "poids_g": 95.0,
   "kcal": 564.3,
@@ -67688,7 +67688,7 @@ export const PRODUITS = [
  {
   "id": "miec-la-mie-caline-graines",
   "enseigne": "miecaline",
-  "nom": "LA MIE CALINE GRAINES",
+  "nom": "La mie caline graines",
   "categorie": "boulangerie",
   "poids_g": 240.0,
   "kcal": 768.0,
@@ -67703,7 +67703,7 @@ export const PRODUITS = [
  {
   "id": "miec-pain-muesli",
   "enseigne": "miecaline",
-  "nom": "PAIN MUESLI",
+  "nom": "Pain muesli",
   "categorie": "boulangerie",
   "poids_g": 350.0,
   "kcal": 966.0,
@@ -67720,7 +67720,7 @@ export const PRODUITS = [
  {
   "id": "miec-salad-rsquo-chic-poke-te-vas",
   "enseigne": "miecaline",
-  "nom": "SALAD&rsquo; CHIC POKE TE VAS",
+  "nom": "Salad’ chic poke te vas",
   "categorie": "salade",
   "poids_g": 292.0,
   "kcal": 525.6,
@@ -67736,7 +67736,7 @@ export const PRODUITS = [
  {
   "id": "miec-baguette-graines-de-lin",
   "enseigne": "miecaline",
-  "nom": "BAGUETTE GRAINES DE LIN",
+  "nom": "Baguette graines de lin",
   "categorie": "boulangerie",
   "poids_g": 230.0,
   "kcal": 618.7,
@@ -67750,7 +67750,7 @@ export const PRODUITS = [
  {
   "id": "miec-mini-ptit-brioche",
   "enseigne": "miecaline",
-  "nom": "MINI PTIT BRIOCHE",
+  "nom": "Mini ptit brioche",
   "categorie": "petit-dejeuner",
   "poids_g": 93.0,
   "kcal": 373.9,
@@ -67766,7 +67766,7 @@ export const PRODUITS = [
  {
   "id": "miec-sandwich-extra-moelleux-poulet-curry-poivrons",
   "enseigne": "miecaline",
-  "nom": "SANDWICH EXTRA MOELLEUX POULET CURRY POIVRONS",
+  "nom": "Sandwich extra moelleux poulet curry poivrons",
   "categorie": "sandwich",
   "poids_g": 230.0,
   "kcal": 538.2,
@@ -67782,7 +67782,7 @@ export const PRODUITS = [
  {
   "id": "miec-pain-au-mais",
   "enseigne": "miecaline",
-  "nom": "PAIN AU MAIS",
+  "nom": "Pain au mais",
   "categorie": "boulangerie",
   "poids_g": 220.0,
   "kcal": 602.8,
@@ -67796,7 +67796,7 @@ export const PRODUITS = [
  {
   "id": "miec-pain-bles-anciens",
   "enseigne": "miecaline",
-  "nom": "PAIN BLES ANCIENS",
+  "nom": "Pain bles anciens",
   "categorie": "boulangerie",
   "poids_g": 420.0,
   "kcal": 1054.2,
@@ -67810,7 +67810,7 @@ export const PRODUITS = [
  {
   "id": "miec-pain-nordique",
   "enseigne": "miecaline",
-  "nom": "PAIN NORDIQUE",
+  "nom": "Pain nordique",
   "categorie": "boulangerie",
   "poids_g": 400.0,
   "kcal": 1232.0,
@@ -67825,7 +67825,7 @@ export const PRODUITS = [
  {
   "id": "miec-pain-le-gaulois",
   "enseigne": "miecaline",
-  "nom": "PAIN LE GAULOIS",
+  "nom": "Pain le gaulois",
   "categorie": "boulangerie",
   "poids_g": 400.0,
   "kcal": 984.0,
@@ -67839,7 +67839,7 @@ export const PRODUITS = [
  {
   "id": "miec-baguette-blanche",
   "enseigne": "miecaline",
-  "nom": "BAGUETTE BLANCHE",
+  "nom": "Baguette blanche",
   "categorie": "boulangerie",
   "poids_g": 220.0,
   "kcal": 605.0,
@@ -67853,7 +67853,7 @@ export const PRODUITS = [
  {
   "id": "miec-p-rsquo-tit-brioche",
   "enseigne": "miecaline",
-  "nom": "P&rsquo;TIT BRIOCHE",
+  "nom": "P’tit brioche",
   "categorie": "dessert",
   "poids_g": 95.0,
   "kcal": 360.1,
@@ -67869,7 +67869,7 @@ export const PRODUITS = [
  {
   "id": "miec-baguette-la-veritable",
   "enseigne": "miecaline",
-  "nom": "BAGUETTE LA VERITABLE",
+  "nom": "Baguette la veritable",
   "categorie": "boulangerie",
   "poids_g": 250.0,
   "kcal": 690.0,
@@ -67883,7 +67883,7 @@ export const PRODUITS = [
  {
   "id": "miec-pain-chataigne-noix",
   "enseigne": "miecaline",
-  "nom": "PAIN CHATAIGNE NOIX",
+  "nom": "Pain chataigne noix",
   "categorie": "boulangerie",
   "poids_g": 270.0,
   "kcal": 896.4,
@@ -67898,7 +67898,7 @@ export const PRODUITS = [
  {
   "id": "miec-baguette-la-mie-caline",
   "enseigne": "miecaline",
-  "nom": "BAGUETTE LA MIE CALINE",
+  "nom": "Baguette la mie caline",
   "categorie": "boulangerie",
   "poids_g": 260.0,
   "kcal": 717.6,
@@ -67912,7 +67912,7 @@ export const PRODUITS = [
  {
   "id": "miec-pain-boule",
   "enseigne": "miecaline",
-  "nom": "PAIN BOULE",
+  "nom": "Pain boule",
   "categorie": "boulangerie",
   "poids_g": 400.0,
   "kcal": 1044.0,
@@ -67926,7 +67926,7 @@ export const PRODUITS = [
  {
   "id": "miec-petit-pain-boule",
   "enseigne": "miecaline",
-  "nom": "PETIT PAIN BOULE",
+  "nom": "Petit pain boule",
   "categorie": "boulangerie",
   "poids_g": 200.0,
   "kcal": 558.0,
@@ -67940,7 +67940,7 @@ export const PRODUITS = [
  {
   "id": "miec-pain-bretzel",
   "enseigne": "miecaline",
-  "nom": "PAIN BRETZEL",
+  "nom": "Pain bretzel",
   "categorie": "boulangerie",
   "poids_g": 90.0,
   "kcal": 249.3,
@@ -67954,7 +67954,7 @@ export const PRODUITS = [
  {
   "id": "miec-pain",
   "enseigne": "miecaline",
-  "nom": "PAIN",
+  "nom": "Pain",
   "categorie": "boulangerie",
   "poids_g": 400.0,
   "kcal": 1188.0,
@@ -67968,7 +67968,7 @@ export const PRODUITS = [
  {
   "id": "miec-brioche-350-gr",
   "enseigne": "miecaline",
-  "nom": "BRIOCHE 350 GR",
+  "nom": "Brioche 350 gr",
   "categorie": "dessert",
   "poids_g": 350.0,
   "kcal": 1242.5,
@@ -67984,7 +67984,7 @@ export const PRODUITS = [
  {
   "id": "miec-pain-de-mie",
   "enseigne": "miecaline",
-  "nom": "PAIN DE MIE",
+  "nom": "Pain de mie",
   "categorie": "boulangerie",
   "poids_g": 260.0,
   "kcal": 699.4,
@@ -68000,7 +68000,7 @@ export const PRODUITS = [
  {
   "id": "miec-eclair-caramel",
   "enseigne": "miecaline",
-  "nom": "ECLAIR CARAMEL",
+  "nom": "Eclair caramel",
   "categorie": "dessert",
   "poids_g": 92.0,
   "kcal": 364.3,
@@ -68017,7 +68017,7 @@ export const PRODUITS = [
  {
   "id": "miec-galette-briochee-nature-6p",
   "enseigne": "miecaline",
-  "nom": "GALETTE BRIOCHEE NATURE 6P",
+  "nom": "Galette briochee nature 6p",
   "categorie": "dessert",
   "poids_g": 475.0,
   "kcal": 1572.2,
@@ -68035,7 +68035,7 @@ export const PRODUITS = [
  {
   "id": "miec-galette-briochee-nature-4p",
   "enseigne": "miecaline",
-  "nom": "GALETTE BRIOCHEE NATURE 4P",
+  "nom": "Galette briochee nature 4p",
   "categorie": "dessert",
   "poids_g": 315.0,
   "kcal": 1083.6,
@@ -68053,7 +68053,7 @@ export const PRODUITS = [
  {
   "id": "miec-pain-figues-raisins",
   "enseigne": "miecaline",
-  "nom": "PAIN FIGUES RAISINS",
+  "nom": "Pain figues raisins",
   "categorie": "boulangerie",
   "poids_g": 265.0,
   "kcal": 805.6,
@@ -68067,7 +68067,7 @@ export const PRODUITS = [
  {
   "id": "miec-eclair-cremeux-noisette",
   "enseigne": "miecaline",
-  "nom": "ECLAIR CREMEUX NOISETTE",
+  "nom": "Eclair crémeux noisette",
   "categorie": "dessert",
   "poids_g": 96.0,
   "kcal": 392.6,
@@ -68085,7 +68085,7 @@ export const PRODUITS = [
  {
   "id": "miec-donut-white-038-berry",
   "enseigne": "miecaline",
-  "nom": "DONUT WHITE &#038; BERRY",
+  "nom": "Donut white & berry",
   "categorie": "dessert",
   "poids_g": 61.0,
   "kcal": 220.8,
@@ -68101,7 +68101,7 @@ export const PRODUITS = [
  {
   "id": "miec-donut-choconuts",
   "enseigne": "miecaline",
-  "nom": "DONUT CHOCONUTS",
+  "nom": "Donut choconuts",
   "categorie": "dessert",
   "poids_g": 61.0,
   "kcal": 220.8,
@@ -68118,7 +68118,7 @@ export const PRODUITS = [
  {
   "id": "miec-galette-briochee-chocolat-6p",
   "enseigne": "miecaline",
-  "nom": "GALETTE BRIOCHEE CHOCOLAT 6P",
+  "nom": "Galette briochee chocolat 6p",
   "categorie": "dessert",
   "poids_g": 475.0,
   "kcal": 1657.8,
@@ -68136,7 +68136,7 @@ export const PRODUITS = [
  {
   "id": "miec-baguette-viennoise",
   "enseigne": "miecaline",
-  "nom": "BAGUETTE VIENNOISE",
+  "nom": "Baguette viennoise",
   "categorie": "boulangerie",
   "poids_g": 230.0,
   "kcal": 655.5,
@@ -68153,7 +68153,7 @@ export const PRODUITS = [
  {
   "id": "miec-donut",
   "enseigne": "miecaline",
-  "nom": "DONUT",
+  "nom": "Donut",
   "categorie": "dessert",
   "poids_g": 1.0,
   "kcal": 4.4,
@@ -68169,7 +68169,7 @@ export const PRODUITS = [
  {
   "id": "miec-cannele",
   "enseigne": "miecaline",
-  "nom": "CANNELE",
+  "nom": "Cannele",
   "categorie": "dessert",
   "poids_g": 50.0,
   "kcal": 137.5,
@@ -68185,7 +68185,7 @@ export const PRODUITS = [
  {
   "id": "miec-pistolle",
   "enseigne": "miecaline",
-  "nom": "PISTOLLE",
+  "nom": "Pistolle",
   "categorie": "dessert",
   "poids_g": 139.0,
   "kcal": 453.1,
@@ -68201,7 +68201,7 @@ export const PRODUITS = [
  {
   "id": "miec-mini-croissant-beurre",
   "enseigne": "miecaline",
-  "nom": "MINI CROISSANT BEURRE",
+  "nom": "Mini croissant beurre",
   "categorie": "petit-dejeuner",
   "poids_g": 28.0,
   "kcal": 125.7,
@@ -68217,7 +68217,7 @@ export const PRODUITS = [
  {
   "id": "miec-croissant-beurre",
   "enseigne": "miecaline",
-  "nom": "CROISSANT BEURRE",
+  "nom": "Croissant beurre",
   "categorie": "dessert",
   "poids_g": 72.0,
   "kcal": 303.8,
@@ -68233,7 +68233,7 @@ export const PRODUITS = [
  {
   "id": "miec-biscuit-aperitif",
   "enseigne": "miecaline",
-  "nom": "BISCUIT APERITIF",
+  "nom": "Biscuit aperitif",
   "categorie": "autre",
   "poids_g": 19.0,
   "kcal": 57.4,
@@ -68252,7 +68252,7 @@ export const PRODUITS = [
  {
   "id": "miec-gateau-basque",
   "enseigne": "miecaline",
-  "nom": "GATEAU BASQUE",
+  "nom": "Gateau basque",
   "categorie": "dessert",
   "poids_g": 176.0,
   "kcal": 554.4,
@@ -68269,7 +68269,7 @@ export const PRODUITS = [
  {
   "id": "miec-croissant-aux-amandes",
   "enseigne": "miecaline",
-  "nom": "CROISSANT AUX AMANDES",
+  "nom": "Croissant aux amandes",
   "categorie": "dessert",
   "poids_g": 126.0,
   "kcal": 507.8,
@@ -68286,7 +68286,7 @@ export const PRODUITS = [
  {
   "id": "miec-maxi-pain-au-chocolat",
   "enseigne": "miecaline",
-  "nom": "MAXI PAIN AU CHOCOLAT",
+  "nom": "Maxi pain au chocolat",
   "categorie": "dessert",
   "poids_g": 144.0,
   "kcal": 617.8,
@@ -68303,7 +68303,7 @@ export const PRODUITS = [
  {
   "id": "miec-pain-au-chocolat",
   "enseigne": "miecaline",
-  "nom": "PAIN AU CHOCOLAT",
+  "nom": "Pain au chocolat",
   "categorie": "dessert",
   "poids_g": 87.0,
   "kcal": 403.7,
@@ -68320,7 +68320,7 @@ export const PRODUITS = [
  {
   "id": "miec-cinnamon-roll",
   "enseigne": "miecaline",
-  "nom": "CINNAMON ROLL",
+  "nom": "Cinnamon roll",
   "categorie": "dessert",
   "poids_g": 110.0,
   "kcal": 466.4,
@@ -68338,7 +68338,7 @@ export const PRODUITS = [
  {
   "id": "miec-mini-pain-choc",
   "enseigne": "miecaline",
-  "nom": "MINI PAIN CHOC",
+  "nom": "Mini pain choc",
   "categorie": "autre",
   "poids_g": 27.0,
   "kcal": 119.3,
@@ -68355,7 +68355,7 @@ export const PRODUITS = [
  {
   "id": "miec-mini-pistolle",
   "enseigne": "miecaline",
-  "nom": "MINI PISTOLLE",
+  "nom": "Mini pistolle",
   "categorie": "autre",
   "poids_g": 36.0,
   "kcal": 126.4,
@@ -68371,7 +68371,7 @@ export const PRODUITS = [
  {
   "id": "miec-beignet-pomme",
   "enseigne": "miecaline",
-  "nom": "BEIGNET POMME",
+  "nom": "Beignet pomme",
   "categorie": "dessert",
   "poids_g": 142.0,
   "kcal": 451.6,
@@ -68387,7 +68387,7 @@ export const PRODUITS = [
  {
   "id": "miec-p-rsquo-tit-viennois-choconoisettes",
   "enseigne": "miecaline",
-  "nom": "P&rsquo;TIT VIENNOIS CHOCONOISETTES",
+  "nom": "P’tit viennois choconoisettes",
   "categorie": "dessert",
   "poids_g": 81.0,
   "kcal": 281.9,
@@ -68405,7 +68405,7 @@ export const PRODUITS = [
  {
   "id": "miec-crookiz",
   "enseigne": "miecaline",
-  "nom": "CROOKIZ",
+  "nom": "Crookiz",
   "categorie": "dessert",
   "poids_g": 209.0,
   "kcal": 865.3,
@@ -68423,7 +68423,7 @@ export const PRODUITS = [
  {
   "id": "miec-beignet-framboise",
   "enseigne": "miecaline",
-  "nom": "BEIGNET FRAMBOISE",
+  "nom": "Beignet framboise",
   "categorie": "dessert",
   "poids_g": 142.0,
   "kcal": 472.9,
@@ -68439,7 +68439,7 @@ export const PRODUITS = [
  {
   "id": "miec-mini-pain-raisin",
   "enseigne": "miecaline",
-  "nom": "MINI PAIN RAISIN",
+  "nom": "Mini pain raisin",
   "categorie": "autre",
   "poids_g": 32.0,
   "kcal": 135.0,
@@ -68455,7 +68455,7 @@ export const PRODUITS = [
  {
   "id": "miec-pain-aux-raisins",
   "enseigne": "miecaline",
-  "nom": "PAIN AUX RAISINS",
+  "nom": "Pain aux raisins",
   "categorie": "dessert",
   "poids_g": 147.0,
   "kcal": 623.3,
@@ -68471,7 +68471,7 @@ export const PRODUITS = [
  {
   "id": "miec-mini-cookiz-chocolat-blanc",
   "enseigne": "miecaline",
-  "nom": "MINI COOKIZ CHOCOLAT BLANC",
+  "nom": "Mini cookiz chocolat blanc",
   "categorie": "dessert",
   "poids_g": 17.0,
   "kcal": 70.9,
@@ -68488,7 +68488,7 @@ export const PRODUITS = [
  {
   "id": "miec-beignet-chocolat-noisette",
   "enseigne": "miecaline",
-  "nom": "BEIGNET CHOCOLAT NOISETTE",
+  "nom": "Beignet chocolat noisette",
   "categorie": "dessert",
   "poids_g": 142.0,
   "kcal": 600.7,
@@ -68506,7 +68506,7 @@ export const PRODUITS = [
  {
   "id": "miec-master-cookiz-framboise",
   "enseigne": "miecaline",
-  "nom": "MASTER COOKIZ FRAMBOISE",
+  "nom": "Master cookiz framboise",
   "categorie": "dessert",
   "poids_g": 117.0,
   "kcal": 498.4,
@@ -68524,7 +68524,7 @@ export const PRODUITS = [
  {
   "id": "miec-flan-vanille-6-parts",
   "enseigne": "miecaline",
-  "nom": "FLAN VANILLE 6 PARTS",
+  "nom": "Flan vanille 6 parts",
   "categorie": "dessert",
   "poids_g": 1250.0,
   "kcal": 2325.0,
@@ -68541,7 +68541,7 @@ export const PRODUITS = [
  {
   "id": "miec-mini-cookiz-pepites",
   "enseigne": "miecaline",
-  "nom": "MINI COOKIZ PEPITES",
+  "nom": "Mini cookiz pepites",
   "categorie": "autre",
   "poids_g": 17.0,
   "kcal": 77.2,
@@ -68558,7 +68558,7 @@ export const PRODUITS = [
  {
   "id": "miec-super-cookiz-chocolat-blanc",
   "enseigne": "miecaline",
-  "nom": "SUPER COOKIZ CHOCOLAT BLANC",
+  "nom": "Super cookiz chocolat blanc",
   "categorie": "dessert",
   "poids_g": 152.0,
   "kcal": 643.0,
@@ -68575,7 +68575,7 @@ export const PRODUITS = [
  {
   "id": "miec-super-cookiz-pop-corn",
   "enseigne": "miecaline",
-  "nom": "SUPER COOKIZ POP CORN",
+  "nom": "Super cookiz pop corn",
   "categorie": "dessert",
   "poids_g": 137.0,
   "kcal": 583.6,
@@ -68591,7 +68591,7 @@ export const PRODUITS = [
  {
   "id": "miec-flan-vanille-1p",
   "enseigne": "miecaline",
-  "nom": "FLAN VANILLE 1P",
+  "nom": "Flan vanille 1p",
   "categorie": "dessert",
   "poids_g": 209.0,
   "kcal": 480.7,
@@ -68608,7 +68608,7 @@ export const PRODUITS = [
  {
   "id": "miec-master-cookiz-tout-choc",
   "enseigne": "miecaline",
-  "nom": "MASTER COOKIZ TOUT CHOC",
+  "nom": "Master cookiz tout choc",
   "categorie": "dessert",
   "poids_g": 132.0,
   "kcal": 624.4,
@@ -68626,7 +68626,7 @@ export const PRODUITS = [
  {
   "id": "miec-cookiz-pepites",
   "enseigne": "miecaline",
-  "nom": "COOKIZ PEPITES",
+  "nom": "Cookiz pepites",
   "categorie": "dessert",
   "poids_g": 61.0,
   "kcal": 259.9,
@@ -68643,7 +68643,7 @@ export const PRODUITS = [
  {
   "id": "miec-cookiz-mi-cuit-chocolat-noisette",
   "enseigne": "miecaline",
-  "nom": "COOKIZ MI- CUIT CHOCOLAT NOISETTE",
+  "nom": "Cookiz mi- cuit chocolat noisette",
   "categorie": "dessert",
   "poids_g": 110.0,
   "kcal": 493.9,
@@ -68661,7 +68661,7 @@ export const PRODUITS = [
  {
   "id": "miec-super-cookiz",
   "enseigne": "miecaline",
-  "nom": "SUPER COOKIZ",
+  "nom": "Super cookiz",
   "categorie": "dessert",
   "poids_g": 142.0,
   "kcal": 617.7,
@@ -68678,7 +68678,7 @@ export const PRODUITS = [
  {
   "id": "miec-original-cookiz-2-choc",
   "enseigne": "miecaline",
-  "nom": "ORIGINAL COOKIZ 2 CHOC",
+  "nom": "Original cookiz 2 choc",
   "categorie": "dessert",
   "poids_g": 61.0,
   "kcal": 256.8,
@@ -68696,7 +68696,7 @@ export const PRODUITS = [
  {
   "id": "miec-cookiz-mi-cuit-cremeux-noisette",
   "enseigne": "miecaline",
-  "nom": "COOKIZ MI-CUIT CREMEUX NOISETTE",
+  "nom": "Cookiz mi-cuit crémeux noisette",
   "categorie": "dessert",
   "poids_g": 120.0,
   "kcal": 556.8,
@@ -68714,7 +68714,7 @@ export const PRODUITS = [
  {
   "id": "miec-coeur-cheesecake-cookiz-2p-finition-standard",
   "enseigne": "miecaline",
-  "nom": "COEUR CHEESECAKE COOKIZ 2P FINITION STANDARD",
+  "nom": "Coeur cheesecake cookiz 2p finition standard",
   "categorie": "dessert",
   "poids_g": 402.0,
   "kcal": 1583.9,
@@ -68733,7 +68733,7 @@ export const PRODUITS = [
  {
   "id": "miec-super-cookiz-3-chocolats",
   "enseigne": "miecaline",
-  "nom": "SUPER COOKIZ 3 CHOCOLATS",
+  "nom": "Super cookiz 3 chocolats",
   "categorie": "dessert",
   "poids_g": 142.0,
   "kcal": 626.2,
@@ -68750,7 +68750,7 @@ export const PRODUITS = [
  {
   "id": "miec-tarte-feuilletee-aux-pommes",
   "enseigne": "miecaline",
-  "nom": "TARTE FEUILLETEE AUX POMMES",
+  "nom": "Tarte feuilletee aux pommes",
   "categorie": "dessert",
   "poids_g": 886.0,
   "kcal": 1949.2,
@@ -68768,7 +68768,7 @@ export const PRODUITS = [
  {
   "id": "miec-master-cookiz-choc-noir-pecan",
   "enseigne": "miecaline",
-  "nom": "MASTER COOKIZ CHOC NOIR PECAN",
+  "nom": "Master cookiz choc noir pecan",
   "categorie": "dessert",
   "poids_g": 117.0,
   "kcal": 556.9,
@@ -68785,7 +68785,7 @@ export const PRODUITS = [
  {
   "id": "miec-galette-frangipane-8p",
   "enseigne": "miecaline",
-  "nom": "GALETTE FRANGIPANE 8P",
+  "nom": "Galette frangipane 8p",
   "categorie": "dessert",
   "poids_g": 900.0,
   "kcal": 4149.0,
@@ -68803,7 +68803,7 @@ export const PRODUITS = [
  {
   "id": "miec-galette-frangipane-4p",
   "enseigne": "miecaline",
-  "nom": "GALETTE FRANGIPANE 4P",
+  "nom": "Galette frangipane 4p",
   "categorie": "dessert",
   "poids_g": 470.0,
   "kcal": 1941.1,
@@ -68821,7 +68821,7 @@ export const PRODUITS = [
  {
   "id": "miec-galette-frangipane-6p",
   "enseigne": "miecaline",
-  "nom": "GALETTE FRANGIPANE 6P",
+  "nom": "Galette frangipane 6p",
   "categorie": "dessert",
   "poids_g": 662.0,
   "kcal": 3058.4,
@@ -68839,7 +68839,7 @@ export const PRODUITS = [
  {
   "id": "miec-galette-frangipane-individuelle",
   "enseigne": "miecaline",
-  "nom": "GALETTE FRANGIPANE INDIVIDUELLE",
+  "nom": "Galette frangipane individuelle",
   "categorie": "dessert",
   "poids_g": 134.0,
   "kcal": 612.4,
@@ -68856,7 +68856,7 @@ export const PRODUITS = [
  {
   "id": "miec-tartelette-citron-meringuee",
   "enseigne": "miecaline",
-  "nom": "TARTELETTE CITRON MERINGUEE",
+  "nom": "Tartelette citron meringuee",
   "categorie": "dessert",
   "poids_g": 115.0,
   "kcal": 414.0,
@@ -68873,7 +68873,7 @@ export const PRODUITS = [
  {
   "id": "miec-tarte-citron-meringuee",
   "enseigne": "miecaline",
-  "nom": "TARTE CITRON MERINGUEE",
+  "nom": "Tarte citron meringuee",
   "categorie": "dessert",
   "poids_g": 902.0,
   "kcal": 3184.1,
@@ -68891,7 +68891,7 @@ export const PRODUITS = [
  {
   "id": "miec-bulle-panacotta-fruits-rouges",
   "enseigne": "miecaline",
-  "nom": "BULLE PANACOTTA FRUITS ROUGES",
+  "nom": "Bulle panacotta fruits rouges",
   "categorie": "dessert",
   "poids_g": 180.0,
   "kcal": 336.6,
@@ -68908,7 +68908,7 @@ export const PRODUITS = [
  {
   "id": "miec-muffin-pistache",
   "enseigne": "miecaline",
-  "nom": "MUFFIN PISTACHE",
+  "nom": "Muffin pistache",
   "categorie": "dessert",
   "poids_g": 125.0,
   "kcal": 540.0,
@@ -68926,7 +68926,7 @@ export const PRODUITS = [
  {
   "id": "miec-flan-caramel-au-beurre-sale-6p",
   "enseigne": "miecaline",
-  "nom": "FLAN CARAMEL AU BEURRE SALE 6P",
+  "nom": "Flan caramel au beurre salé 6p",
   "categorie": "dessert",
   "poids_g": 1280.0,
   "kcal": 3507.2,
@@ -68942,7 +68942,7 @@ export const PRODUITS = [
  {
   "id": "miec-bulle-panacotta-fruits-exotiques",
   "enseigne": "miecaline",
-  "nom": "BULLE PANACOTTA FRUITS EXOTIQUES",
+  "nom": "Bulle panacotta fruits exotiques",
   "categorie": "dessert",
   "poids_g": 180.0,
   "kcal": 347.4,
@@ -68959,7 +68959,7 @@ export const PRODUITS = [
  {
   "id": "miec-tartelette-chocolat",
   "enseigne": "miecaline",
-  "nom": "TARTELETTE CHOCOLAT",
+  "nom": "Tartelette chocolat",
   "categorie": "dessert",
   "poids_g": 123.0,
   "kcal": 515.4,
@@ -68978,7 +68978,7 @@ export const PRODUITS = [
  {
   "id": "miec-galette-poire-chocolat-6p",
   "enseigne": "miecaline",
-  "nom": "GALETTE POIRE CHOCOLAT 6P",
+  "nom": "Galette poire chocolat 6p",
   "categorie": "dessert",
   "poids_g": 697.0,
   "kcal": 2725.3,
@@ -68997,7 +68997,7 @@ export const PRODUITS = [
  {
   "id": "miec-tartelette-citron",
   "enseigne": "miecaline",
-  "nom": "TARTELETTE CITRON",
+  "nom": "Tartelette citron",
   "categorie": "dessert",
   "poids_g": 100.0,
   "kcal": 362.0,
@@ -69014,7 +69014,7 @@ export const PRODUITS = [
  {
   "id": "miec-galette-chocaline-6p",
   "enseigne": "miecaline",
-  "nom": "GALETTE CHOCALINE 6P",
+  "nom": "Galette chocaline 6p",
   "categorie": "dessert",
   "poids_g": 654.0,
   "kcal": 2491.7,
@@ -69033,7 +69033,7 @@ export const PRODUITS = [
  {
   "id": "miec-cookiz-caramel-chocolat",
   "enseigne": "miecaline",
-  "nom": "COOKIZ CARAMEL CHOCOLAT",
+  "nom": "Cookiz caramel chocolat",
   "categorie": "dessert",
   "poids_g": 61.0,
   "kcal": 259.2,
@@ -69050,7 +69050,7 @@ export const PRODUITS = [
  {
   "id": "miec-galette-chocaline-individuelle",
   "enseigne": "miecaline",
-  "nom": "GALETTE CHOCALINE INDIVIDUELLE",
+  "nom": "Galette chocaline individuelle",
   "categorie": "dessert",
   "poids_g": 126.0,
   "kcal": 543.1,
@@ -69068,7 +69068,7 @@ export const PRODUITS = [
  {
   "id": "miec-master-cookiz-au-daim",
   "enseigne": "miecaline",
-  "nom": "MASTER COOKIZ AU DAIM",
+  "nom": "Master cookiz au daim",
   "categorie": "dessert",
   "poids_g": 117.0,
   "kcal": 552.2,
@@ -69086,7 +69086,7 @@ export const PRODUITS = [
  {
   "id": "miec-muffin-cremeux-noisette",
   "enseigne": "miecaline",
-  "nom": "MUFFIN CREMEUX NOISETTE",
+  "nom": "Muffin crémeux noisette",
   "categorie": "dessert",
   "poids_g": 138.0,
   "kcal": 654.1,
@@ -69104,7 +69104,7 @@ export const PRODUITS = [
  {
   "id": "miec-tartelette-fraise",
   "enseigne": "miecaline",
-  "nom": "TARTELETTE FRAISE",
+  "nom": "Tartelette fraise",
   "categorie": "dessert",
   "poids_g": 120.0,
   "kcal": 290.4,
@@ -69120,7 +69120,7 @@ export const PRODUITS = [
  {
   "id": "miec-flan-caramel-au-beurre-sale-1p",
   "enseigne": "miecaline",
-  "nom": "FLAN CARAMEL AU BEURRE SALE 1P",
+  "nom": "Flan caramel au beurre salé 1p",
   "categorie": "dessert",
   "poids_g": 219.0,
   "kcal": 643.9,
@@ -69136,7 +69136,7 @@ export const PRODUITS = [
  {
   "id": "miec-muffin-coeur-choconoisette",
   "enseigne": "miecaline",
-  "nom": "MUFFIN COEUR CHOCONOISETTE",
+  "nom": "Muffin coeur choconoisette",
   "categorie": "dessert",
   "poids_g": 134.0,
   "kcal": 615.1,
@@ -69153,7 +69153,7 @@ export const PRODUITS = [
  {
   "id": "miec-galette-framboise-6p",
   "enseigne": "miecaline",
-  "nom": "GALETTE FRAMBOISE 6P",
+  "nom": "Galette framboise 6p",
   "categorie": "dessert",
   "poids_g": 662.0,
   "kcal": 2118.4,
@@ -69170,7 +69170,7 @@ export const PRODUITS = [
  {
   "id": "miec-brownie",
   "enseigne": "miecaline",
-  "nom": "BROWNIE",
+  "nom": "Brownie",
   "categorie": "dessert",
   "poids_g": 99.0,
   "kcal": 427.7,
@@ -69188,7 +69188,7 @@ export const PRODUITS = [
  {
   "id": "miec-chausson-aux-pommes",
   "enseigne": "miecaline",
-  "nom": "CHAUSSON AUX POMMES",
+  "nom": "Chausson aux pommes",
   "categorie": "dessert",
   "poids_g": 150.0,
   "kcal": 517.5,
@@ -69204,7 +69204,7 @@ export const PRODUITS = [
  {
   "id": "miec-rocher-vanille-caramel-1p",
   "enseigne": "miecaline",
-  "nom": "ROCHER VANILLE CARAMEL 1P",
+  "nom": "Rocher vanille caramel 1p",
   "categorie": "dessert",
   "poids_g": 100.0,
   "kcal": 376.0,
@@ -69224,7 +69224,7 @@ export const PRODUITS = [
  {
   "id": "miec-galette-pommes-4p",
   "enseigne": "miecaline",
-  "nom": "GALETTE POMMES 4P",
+  "nom": "Galette pommes 4p",
   "categorie": "dessert",
   "poids_g": 520.0,
   "kcal": 1632.8,
@@ -69241,7 +69241,7 @@ export const PRODUITS = [
  {
   "id": "miec-bulle-cheesecake-framboise",
   "enseigne": "miecaline",
-  "nom": "BULLE CHEESECAKE FRAMBOISE",
+  "nom": "Bulle cheesecake framboise",
   "categorie": "dessert",
   "poids_g": 120.0,
   "kcal": 237.6,
@@ -69257,7 +69257,7 @@ export const PRODUITS = [
  {
   "id": "miec-galette-pommes-6p",
   "enseigne": "miecaline",
-  "nom": "GALETTE POMMES 6P",
+  "nom": "Galette pommes 6p",
   "categorie": "dessert",
   "poids_g": 760.0,
   "kcal": 2401.6,
@@ -69274,7 +69274,7 @@ export const PRODUITS = [
  {
   "id": "miec-cheesecake-speculoos-6-8-parts",
   "enseigne": "miecaline",
-  "nom": "CHEESECAKE SPECULOOS 6/8 PARTS",
+  "nom": "Cheesecake speculoos 6/8 parts",
   "categorie": "dessert",
   "poids_g": 675.0,
   "kcal": 2490.8,
@@ -69292,7 +69292,7 @@ export const PRODUITS = [
  {
   "id": "miec-cheesecake-speculoos-ind",
   "enseigne": "miecaline",
-  "nom": "CHEESECAKE SPECULOOS IND",
+  "nom": "Cheesecake speculoos ind",
   "categorie": "dessert",
   "poids_g": 62.0,
   "kcal": 225.7,
@@ -69309,7 +69309,7 @@ export const PRODUITS = [
  {
   "id": "miec-bulle-chocolat-caramel",
   "enseigne": "miecaline",
-  "nom": "BULLE CHOCOLAT CARAMEL",
+  "nom": "Bulle chocolat caramel",
   "categorie": "dessert",
   "poids_g": 124.0,
   "kcal": 441.4,
@@ -69326,7 +69326,7 @@ export const PRODUITS = [
  {
   "id": "miec-eclair-chocolat",
   "enseigne": "miecaline",
-  "nom": "ECLAIR CHOCOLAT",
+  "nom": "Eclair chocolat",
   "categorie": "dessert",
   "poids_g": 92.0,
   "kcal": 249.3,
@@ -69343,7 +69343,7 @@ export const PRODUITS = [
  {
   "id": "miec-eclair-cafe",
   "enseigne": "miecaline",
-  "nom": "ECLAIR CAFE",
+  "nom": "Eclair café",
   "categorie": "dessert",
   "poids_g": 90.0,
   "kcal": 179.1,
@@ -69359,7 +69359,7 @@ export const PRODUITS = [
  {
   "id": "miec-bulle-banoffee",
   "enseigne": "miecaline",
-  "nom": "BULLE BANOFFEE",
+  "nom": "Bulle banoffee",
   "categorie": "dessert",
   "poids_g": 123.0,
   "kcal": 360.4,
@@ -69376,7 +69376,7 @@ export const PRODUITS = [
  {
   "id": "miec-buche-divine-chocolat-praline",
   "enseigne": "miecaline",
-  "nom": "BUCHE DIVINE CHOCOLAT PRALINE",
+  "nom": "Bûche divine chocolat praline",
   "categorie": "dessert",
   "poids_g": 626.0,
   "kcal": 3167.6,
@@ -69395,7 +69395,7 @@ export const PRODUITS = [
  {
   "id": "miec-latte-caramel-cookiz",
   "enseigne": "miecaline",
-  "nom": "LATTE CARAMEL COOKIZ",
+  "nom": "Latte caramel cookiz",
   "categorie": "boisson",
   "poids_g": 99.0,
   "kcal": 342.5,
@@ -69411,7 +69411,7 @@ export const PRODUITS = [
  {
   "id": "miec-eclair-vanille",
   "enseigne": "miecaline",
-  "nom": "ECLAIR VANILLE",
+  "nom": "Eclair vanille",
   "categorie": "dessert",
   "poids_g": 91.0,
   "kcal": 173.8,
@@ -75453,7 +75453,7 @@ export const PRODUITS = [
  {
   "id": "poka-poke-hyper-proteine-saumon",
   "enseigne": "pokawa",
-  "nom": "POKÉ HYPER PROTÉINÉ SAUMON",
+  "nom": "Poké hyper protéiné saumon",
   "categorie": "bowl",
   "poids_g": null,
   "kcal": 718.0,
@@ -80261,7 +80261,7 @@ export const PRODUITS = [
  {
   "id": "quic-mix-mania",
   "enseigne": "quick",
-  "nom": "MIX MANIA",
+  "nom": "Mix mania",
   "categorie": "dessert",
   "poids_g": 163.0,
   "kcal": 297.0,
@@ -80413,7 +80413,7 @@ export const PRODUITS = [
  {
   "id": "quic-mix-mania-skittles",
   "enseigne": "quick",
-  "nom": "MIX MANIA SKITTLES",
+  "nom": "Mix mania skittles",
   "categorie": "burger",
   "poids_g": 160.0,
   "kcal": 337.0,
@@ -80543,7 +80543,7 @@ export const PRODUITS = [
  {
   "id": "quic-mix-mania-doritos",
   "enseigne": "quick",
-  "nom": "MIX MANIA DORITOS",
+  "nom": "Mix mania doritos",
   "categorie": "dessert",
   "poids_g": 176.0,
   "kcal": 360.0,
@@ -84812,7 +84812,7 @@ export const PRODUITS = [
  {
   "id": "supe-protein-wraps-aldi-trader-joe-amp-039-s",
   "enseigne": "supermarche",
-  "nom": "Protein wraps — Aldi, Trader Joe&amp;#039;s",
+  "nom": "Protein wraps — Aldi, Trader Joe's",
   "categorie": "sandwich",
   "poids_g": 320.0,
   "kcal": 886.4,

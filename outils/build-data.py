@@ -9,7 +9,7 @@ Ici on fait la derniere passe commune :
   - le rejet de tout produit sans kcal ou sans proteines.
 Rien n'est estime : un produit qui ne passe pas est ecarte, jamais corrige.
 """
-import io, json, os, re, sys, unicodedata
+import html, io, json, os, re, sys, unicodedata
 from datetime import date
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -350,6 +350,52 @@ CATEGORIES = ('sandwich', 'salade', 'bowl', 'burger', 'poulet', 'poisson', 'plat
               'accompagnement')
 
 
+# ── les noms tels qu'on les lit ───────────────────────────────────────────
+# Deux saletes qui viennent des sources et qui se voient a l'ecran :
+# « SANDWICH P&rsquo;TIT MOELLEUX JAMBON EMMENTAL » — une apostrophe restee
+# encodee, et 161 noms hurles en capitales (129 chez La Mie Caline). On
+# corrige la typographie, jamais un chiffre, et jamais l'identifiant du
+# produit : il est calcule sur le nom d'origine pour que le journal de
+# quelqu'un ne perde pas ce qu'il y a note.
+
+# Ce qui reste en capitales meme dans un nom remis en bas de casse.
+GARDE_CAPS = {'xl', 'xxl', 'bbq', 'blt', 'cbo', 'cbk', 'bbk', 'pb', 'bio'}
+
+# La source de La Mie Caline est ecrite sans aucun accent. On ne devine pas
+# le francais a sa place : on ne repare que des mots dont l'orthographe ne
+# fait aucun doute, et seulement quand ils sont le mot entier.
+ACCENTS = [(r'\bcafe\b', 'café'), (r'\bcreme\b', 'crème'),
+           (r'\bcremeux\b', 'crémeux'), (r'\bproteine(s?)\b', 'protéine\\1'),
+           (r'\bproteine(e?s?)\b', 'protéiné\\1'), (r'\bcesar\b', 'césar'),
+           (r'\bpate (fine|pan|classique)\b', 'pâte \\1'),
+           (r'\bthe (vert|noir)\b', 'thé \\1'), (r'\bgalette(s?) bretonne', 'galette\\1 bretonne'),
+           (r'\bpoulet roti\b', 'poulet rôti'), (r'\broti\b', 'rôti'),
+           (r'\bdejeuner\b', 'déjeuner'), (r'\bbuche\b', 'bûche'),
+           (r'\bete\b', 'été'), (r'\bsale(e?s?)\b', 'salé\\1')]
+
+def joli(nom):
+    t = html.unescape(html.unescape(nom)).strip()
+    lettres = [c for c in t if c.isalpha()]
+    if lettres and all(c.isupper() for c in lettres):
+        mots = []
+        for m in t.lower().split(' '):
+            n = m.strip('.,()')
+            if n in GARDE_CAPS:
+                mots.append(m.replace(n, n.upper()))
+            elif len(n) == 1 and n in 'smlx':
+                mots.append(m.upper())   # une taille en fin de nom
+            else:
+                mots.append(m)
+        t = ' '.join(mots)
+        t = t[:1].upper() + t[1:]
+        # on ne retouche les accents que sur les noms qu'on vient de remettre
+        # en bas de casse : ailleurs, la source les ecrit deja correctement
+        for motif, par in ACCENTS:
+            t = re.sub(motif, par, t, flags=re.I)
+        t = t[:1].upper() + t[1:]
+    return t
+
+
 # ── le garde-fou des categories ───────────────────────────────────────────
 # Une categorie fausse ne se voit pas dans le fichier : elle se voit dans
 # l'app. Les regles ci-dessus s'appliquent dans l'ordre et la premiere qui
@@ -567,8 +613,8 @@ def ajoute(ens, nom, kcal, prot, gluc, lip, poids=None, cat_src=None, extra=None
         rejets.append((ens, nom, 'calories absentes'))
         return
     cat = verifier_categorie(ens, nom, categorie(nom, cat_src), nb(kcal))
-    p = dict(id='%s-%s' % (ens[:4], slug(nom)), enseigne=ens, nom=nom.strip(),
-             categorie=cat, poids_g=nb(poids),
+    p = dict(id='%s-%s' % (ens[:4], slug(nom)), enseigne=ens, nom=joli(nom),
+             categorie=cat, poids_g=nb(poids),   # nom joli, id sur l'original
              kcal=nb(kcal), prot=nb(prot), gluc=nb(gluc), lip=nb(lip))
     # Un plateau de vingt pains au chocolat reste au catalogue avec ses
     # chiffres, mais l'app ne le compose plus jamais dans un repas.
