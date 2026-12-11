@@ -49,9 +49,16 @@
 <!-- ═══════════════ 1. AUTOUR ═══════════════ -->
 <section class="vue" id="vue-autour">
 
-  <!-- La demande : trois nombres que tu écris toi-même, et c'est tout. -->
-  <div class="bloc bloc-demande">
-    <h2 class="demande-titre">Je mange quoi&nbsp;?</h2>
+  <!-- Quand on a faim, la premiere chose qu'on sait c'est l'envie. Elle
+       passe donc avant les chiffres, et elle est la seule chose a l'ecran
+       tant qu'on n'a pas repondu. -->
+  <div class="bloc bloc-envie">
+    <h2 class="envie-titre">T'as envie de quoi&nbsp;?</h2>
+    <div class="envies" id="envies"></div>
+  </div>
+
+  <!-- Les chiffres ensuite, une fois l'envie dite. -->
+  <div class="bloc bloc-demande" id="bloc-demande" hidden>
     <p class="demande-phrase">
       Je veux manger jusqu'à
       <span class="trou"><input id="in-kcal" type="number" inputmode="numeric" min="50" max="2500" step="10" aria-label="Calories maximum"><i>kcal</i></span>,
@@ -63,7 +70,6 @@
     <div class="bascule" id="bascule"></div>
     <p class="demande-aide" id="demande-aide"></p>
     <div class="demande-actions">
-      <button class="demande-btn" id="btn-montre" type="button">Montre-moi</button>
       <button class="demande-raz" id="btn-raz" type="button" hidden>Repartir de ce qu'il me reste</button>
     </div>
     <details class="reglages" id="reglages">
@@ -72,34 +78,25 @@
         <span class="budget-lab">Moment</span>
         <div class="chips chips-moment" id="moments"></div>
       </div>
-      <div class="budget-ligne">
-        <span class="budget-lab">J'ai envie de</span>
-        <div class="chips" id="gouts-ligne"></div>
-      </div>
-      <div class="budget-ligne">
-        <span class="budget-lab">Prix maxi</span>
-        <div class="chips chips-budget" id="euros"></div>
-      </div>
-      <p class="note" id="euros-note"></p>
     </details>
   </div>
 
   <!-- La position reste au-dessus : sans elle, la distance ne compte pas.
        La carte, elle, passe sous la liste : on repond d'abord, on montre ou
        c'est ensuite. -->
-  <div class="bloc">
+  <div class="bloc" id="bloc-geo" hidden>
     <div id="geo"></div>
     <div id="horsligne" class="horsligne" hidden></div>
   </div>
 
-  <div class="bloc">
-    <h2 class="bloc-titre">À côté de toi</h2>
+  <div class="bloc" id="bloc-resultats" hidden>
+    <h2 class="bloc-titre" id="autour-titre">À côté de toi</h2>
     <p class="bloc-sous" id="autour-sous">—</p>
     <div id="autour" class="liste"></div>
     <div id="autour-plus" class="plus"></div>
   </div>
 
-  <div class="bloc">
+  <div class="bloc" id="bloc-carte" hidden>
     <h2 class="bloc-titre">Sur la carte</h2>
     <div id="carte" class="carte"></div>
     <p class="carte-note" id="carte-note" hidden></p>

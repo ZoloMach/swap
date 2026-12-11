@@ -629,3 +629,54 @@ input[type="search"]:focus, input[type="number"]:focus, select:focus {
 }
 .menu-ligne-n b { color: var(--text-soft); font-weight: 700; }
 .menu-ligne-n b.n-prot { color: var(--protein); }
+
+/* ── T'as envie de quoi ? ─────────────────────────────────────────────────
+   La première question, et la seule chose à l'écran tant qu'on n'y a pas
+   répondu. Avant, l'app s'ouvrait sur trois cases de chiffres : personne
+   n'arrive avec faim en pensant « 700 kcal, 25 g ». On arrive en pensant
+   « un burger ». ────────────────────────────────────────────────────── */
+
+.bloc-envie { padding-bottom: 18px; }
+
+.envie-titre {
+  font-family: var(--font-display);
+  font-size: 25px; font-weight: 700; letter-spacing: -0.02em;
+  color: var(--text); margin: 0 0 14px;
+}
+
+.envies {
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 9px;
+}
+
+.envie {
+  display: flex; flex-direction: column; align-items: center; gap: 4px;
+  padding: 14px 6px 11px;
+  background: var(--card); border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  text-align: center; cursor: pointer;
+  transition: transform .12s ease, border-color .12s ease, background .12s ease;
+}
+.envie:active { transform: scale(0.96); }
+.envie.actif {
+  background: var(--accent-soft); border-color: var(--accent);
+  box-shadow: inset 0 0 0 1px var(--accent);
+}
+.envie-emo { font-size: 26px; line-height: 1.1; }
+.envie-nom {
+  font-size: 12.5px; font-weight: 700; color: var(--text);
+  line-height: 1.2; overflow-wrap: anywhere;
+}
+.envie.actif .envie-nom { color: var(--accent-deep); }
+.envie-n { font-size: 10.5px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.envie.actif .envie-n { color: var(--accent-deep); opacity: .8; }
+
+/* L'enseigne et la marche d'abord, l'adresse juste en dessous : c'est la
+   réponse à « où je vais », qui vient avant « combien ça pèse ». */
+.prod-ens { font-weight: 700; color: var(--text-soft); }
+.prod-marche { font-weight: 600; color: var(--accent-deep); }
+.prod-dist { color: var(--muted); }
+.prod-adresse {
+  display: block; font-size: 12px; color: var(--muted);
+  line-height: 1.3; margin-top: 1px;
+  overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+}
