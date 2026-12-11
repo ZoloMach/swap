@@ -634,12 +634,23 @@ function famille(nom) {
 // Pas de prix total : un menu au comptoir coute rarement la somme des articles
 // a la carte, et un prix calcule serait un prix faux.
 
+// Le bug Domino's venait de la derniere ligne de cette fonction : tout ce
+// qu'elle ne reconnaissait pas devenait un plat principal, et Sauce Ketchup
+// se retrouvait a 25 kcal en tete des plats les plus legers de la carte.
+// Maintenant la liste des plats est ecrite noir sur blanc : une categorie
+// inconnue — celle qu'on ajoutera dans six mois — ne peut plus devenir un
+// plat sans qu'on l'ait decide ici.
+// « autre », c'est la categorie de ce qu'on n'a pas su ranger : chez La Mie
+// Caline ce sont des mini-viennoiseries, chez Liife des bols et des jus. On
+// ne met pas en titre d'un repas quelque chose qu'on ne sait pas nommer.
+const PLATS = new Set(['sandwich', 'salade', 'bowl', 'burger', 'poulet', 'poisson',
+                       'plat', 'pizza', 'petit-dejeuner', 'boulangerie']);
 function roleDe(p) {
   if (p.categorie === 'boisson') return 'boire';
   if (p.categorie === 'accompagnement') return 'cote';
   if (p.categorie === 'dessert') return 'finir';
-  if (p.categorie === 'sauce') return 'sauce';   // un condiment, pas un plat
-  return 'principal';
+  if (PLATS.has(p.categorie)) return 'principal';
+  return 'extra';   // sauce, condiment, et tout ce qu'on ne connait pas
 }
 
 
@@ -988,12 +999,16 @@ function plateauxDe(cle, b) {
   const R = b.kcal, P = Math.max(1, b.prot);
   const plancher = Math.min(R * 0.35, 350);
 
-  const parRole = { principal: [], cote: [], boire: [], finir: [], sauce: [] };
+  const parRole = { principal: [], cote: [], boire: [], finir: [], extra: [] };
   PRODUITS.filter((p) => p.enseigne === cle)
     .filter(mangeable).filter(commandable).filter(aimé)
     .forEach((p) => {
       if (etatAllergenes(p) === 'dedans') return;
       if (ALCOOL.test(p.nom)) return;
+      // Un « Plateau de pains au chocolat » a 3 470 kcal n'est pas une
+      // portion : c'est vingt portions. Il reste au catalogue, jamais dans
+      // un repas.
+      if (p.lot) return;
       parRole[roleDe(p)].push(p);
     });
 

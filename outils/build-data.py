@@ -350,6 +350,126 @@ CATEGORIES = ('sandwich', 'salade', 'bowl', 'burger', 'poulet', 'poisson', 'plat
               'accompagnement')
 
 
+# ── le garde-fou des categories ───────────────────────────────────────────
+# Une categorie fausse ne se voit pas dans le fichier : elle se voit dans
+# l'app. Les regles ci-dessus s'appliquent dans l'ordre et la premiere qui
+# touche gagne — « Croissant aux noisettes » devenait donc une boisson par le
+# mot « noisette », et « Sandwich poulet moutarde » une sauce par le mot
+# « moutarde ». Un Wrapper de 981 kcal servi comme boisson a cote du plat, un
+# sandwich classe sauce et donc absent des plateaux : les deux sont invisibles
+# a la lecture, et faux a l'usage. Cette passe repasse derriere et refuse
+# l'invraisemblable, pour toutes les enseignes, celles d'apres comprises.
+
+MANGER = re.compile(
+    r'sandwich|wrap|burger|poulet|chicken|nugget|wings|salade|pizza|croissant'
+    r'|tarte|sundae|muffin|cookie|brownie|donut|bagel|panini|croque|quiche'
+    r'|lasagne|bowl|pok|frite|potatoes|steak|boeuf|jambon|fromage|pasta|risotto'
+    r'|soupe|gaufre|crepe|cr\u00eape|galette|brioche|baguette|viennoiserie'
+    r'|oeuf|\u0153uf|saumon|thon|crevette|kebab|tacos|hot.?dog|pastel|flan'
+    r'|moelleux|mcflurry|wafer|wrapper|box\b|menu\b|tenders?\b|salad\b', re.I)
+
+BOIRE = re.compile(
+    r'\d+\s*cl\b|coca|pepsi|fanta|sprite|orangina|oasis|lipton|vittel|perrier'
+    r'|badoit|evian|volvic|\bjus\b|smoothie|citronnade|kombucha|milk\s?shake'
+    r'|\bshake\b|caf[e\u00e9]|latte|cappuccino|capuccino|espresso|expresso'
+    r'|americano|moccachino|flat white|\bth[e\u00e9]\b|infusion|chocolat chaud'
+    r'|boisson|tropicana|fuze|red bull|monster|\beau\b|limonade|frappuccino'
+    r'|\bsoda\b|nectar|vitamin well|\bshot\b|cacao|mocha|moka|viennois'
+    # chez Starbucks, la taille entre parentheses est la marque d'un verre
+    r'|\((?:tall|grande|venti|court|grand)\)|\bsignature \(', re.I)
+
+# Une barquette de sauce ne depasse pas ca ; un verre non plus, sauf s'il est
+# a base de lait ou de glace, et la l'enseigne l'ecrit dans le nom.
+PLAFOND_SAUCE = 150
+PLAFOND_BOISSON = 400
+LIQUIDE_RICHE = re.compile(r'milk\s?shake|\bshake\b|frappuccino|smoothie|latte'
+                           r'|chocolat chaud|mcflurry|kream|freeze|frapp[e\u00e9]', re.I)
+
+vetos = []
+doutes = []
+
+# Un produit dont le nom DIT qu'il est une sauce en est une, meme a 170 kcal
+# (une vinaigrette a l'huile, ca monte vite). Le piege, c'etait l'inverse :
+# « Sandwich poulet moutarde » devenu sauce par le mot « moutarde ».
+SAUCE_DITE = re.compile(r'^\s*(la |le |les )?sauce\b|\bsauce cup\b|vinaigrette'
+                        r'|\bketchup\b|\bmayonnaise\b|\bdip\b', re.I)
+
+def _sans(nom, interdite):
+    """Rejoue les regles en sautant la categorie qui vient d'etre refusee."""
+    n = nom.lower()
+    for cat, pat in REGLES:
+        if cat == interdite:
+            continue
+        if re.search(pat, n):
+            return cat
+    return None
+
+def verifier_categorie(ens, nom, cat, kcal):
+    """Refuse une categorie que le nom contredit.
+
+    Le principe : on ne juge QUE sur le nom, jamais sur les calories seules.
+    Des calories invraisemblables sont un probleme de chiffre, pas de rayon —
+    elles partent dans `doutes`, et la categorie, elle, ne bouge pas.
+    """
+    k = kcal or 0
+    boit = bool(BOIRE.search(nom))
+    m = MANGER.search(nom)
+    mange = bool(m)
+    # « Sundae Oasis Tropical » porte les deux signaux : un dessert, et une
+    # marque de soda. Celui qui ouvre le nom gagne — on achete un sundae
+    # parfum Oasis, pas un Oasis en forme de sundae.
+    mange_dabord = bool(m) and m.start() <= 12
+    pourquoi = None
+
+    if cat == 'sauce' and not SAUCE_DITE.search(nom):
+        # son nom ne dit nulle part que c'est une sauce
+        pourquoi = 'ne dit pas sauce'
+    elif cat == 'boisson' and mange and not boit:
+        pourquoi = 'ca se mange'
+    elif cat == 'boisson' and mange_dabord and boit:
+        pourquoi = 'le nom commence par ce qui se mange'
+    elif cat == 'boisson' and not boit and k > PLAFOND_BOISSON:
+        pourquoi = 'boisson de %d kcal dont le nom ne boit pas' % k
+    elif cat in ('burger', 'sandwich', 'plat') and LIQUIDE_RICHE.search(nom) and not mange:
+        pourquoi = 'ca se boit'
+
+    if not pourquoi:
+        # la categorie tient ; on note quand meme ce qui etonne
+        if cat == 'sauce' and k > PLAFOND_SAUCE:
+            doutes.append((ens, nom, cat, '%d kcal pour une sauce' % k))
+        elif cat == 'boisson' and k > PLAFOND_BOISSON and not LIQUIDE_RICHE.search(nom):
+            doutes.append((ens, nom, cat, '%d kcal pour une boisson' % k))
+        return cat
+
+    if pourquoi == 'ca se boit':
+        neuve = 'boisson'
+    else:
+        neuve = _sans(nom, cat) or ('plat' if mange else 'accompagnement')
+        if neuve == cat:
+            neuve = 'plat'
+    vetos.append((ens, nom, cat, neuve, pourquoi))
+    return neuve
+
+# ── lots, plateaux et produits entiers ────────────────────────────────────
+# « Plateau de pains au chocolat », 3 470 kcal, n'est pas une portion : c'est
+# vingt portions. Propose tel quel dans un plateau, il mange la journee
+# entiere de quelqu'un. On ne le jette pas — il reste au catalogue, avec ses
+# chiffres — mais l'app ne le compose plus jamais dans un repas.
+LOT = re.compile(
+    r'plateau|^lot de|\blot de \d|assortiment|coffret|douzaine|\bbucket\b'
+    r'|\bparty\b|[a\u00e0] partager|\b\d{1,2}\s*(pi[e\u00e8]ces?|parts?|personnes)\b'
+    r'|\b\d{1,2}\s*P\b|\bx\s?\d{2}\b|^les \d{2}|\bfamily\b|\bsharing\b'
+    r'|\bmaxi box\b|\b(?:box|bucket)\s*\d{2}', re.I)
+# Au-dela de ce seuil, une portion individuelle n'existe pas — sauf une pizza
+# entiere, que Domino's publie ainsi et que l'app nomme par sa taille.
+PLAFOND_PORTION = 1500
+
+def est_un_lot(nom, cat, kcal):
+    if LOT.search(nom):
+        return True
+    return (kcal or 0) >= PLAFOND_PORTION and cat != 'pizza'
+
+
 def categorie(nom, cat_src=None):
     # Quand la source donne le rayon exact de sa propre carte, il gagne : un
     # « Muffin oeuf bacon » rangé par Starbucks dans ses sandwichs n'est pas un
@@ -446,9 +566,14 @@ def ajoute(ens, nom, kcal, prot, gluc, lip, poids=None, cat_src=None, extra=None
     if kcal is None or kcal < 0 or (kcal == 0 and cat_src != 'boisson'):
         rejets.append((ens, nom, 'calories absentes'))
         return
+    cat = verifier_categorie(ens, nom, categorie(nom, cat_src), nb(kcal))
     p = dict(id='%s-%s' % (ens[:4], slug(nom)), enseigne=ens, nom=nom.strip(),
-             categorie=categorie(nom, cat_src), poids_g=nb(poids),
+             categorie=cat, poids_g=nb(poids),
              kcal=nb(kcal), prot=nb(prot), gluc=nb(gluc), lip=nb(lip))
+    # Un plateau de vingt pains au chocolat reste au catalogue avec ses
+    # chiffres, mais l'app ne le compose plus jamais dans un repas.
+    if est_un_lot(nom, cat, nb(kcal)):
+        p['lot'] = True
     # Les allergenes ne sont publies que la ou l'enseigne les declare dans un
     # format lisible. Ailleurs, le champ est absent, et l'app dit « non
     # publies » plutot que « aucun » : la difference peut compter beaucoup.
@@ -906,6 +1031,15 @@ import collections
 for e, n in collections.Counter(p['enseigne'] for p in produits).most_common():
     print('   %-12s %3d' % (e, n))
 print('categories :', dict(collections.Counter(p['categorie'] for p in produits)))
+print('lots ecartes des plateaux :', sum(1 for p in produits if p.get('lot')))
+print('categories refusees par le garde-fou :', len(vetos))
+for ens, nom, avant, apres, pourquoi in sorted(vetos)[:40]:
+    print('   %-12s %-46s %s -> %s  (%s)' % (ens, nom[:46], avant, apres, pourquoi))
+if len(vetos) > 40:
+    print('   ... et %d autres' % (len(vetos) - 40))
+print('chiffres qui etonnent (categorie gardee) :', len(doutes))
+for ens, nom, cat, pourquoi in sorted(doutes)[:15]:
+    print('   %-12s %-46s %s' % (ens, nom[:46], pourquoi))
 print('composants (jamais proposes comme repas) :',
       len([p for p in produits if p.get('composant')]))
 print('adresses :', sum(len(v) for v in adresses.values()),

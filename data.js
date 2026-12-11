@@ -52246,7 +52246,8 @@ export const PRODUITS = [
   "kcal": 1659.0,
   "prot": 48.7,
   "gluc": 217.0,
-  "lip": 64.0
+  "lip": 64.0,
+  "lot": true
  },
  {
   "id": "brio-briochette-au-sucre",
@@ -53442,6 +53443,7 @@ export const PRODUITS = [
   "prot": 81.0,
   "gluc": 71.0,
   "lip": 56.0,
+  "lot": true,
   "allergenes": [
    "gluten"
   ]
@@ -54684,7 +54686,7 @@ export const PRODUITS = [
   "id": "burg-donut-chocolat-noisette",
   "enseigne": "burgerking",
   "nom": "Donut Chocolat Noisette",
-  "categorie": "boisson",
+  "categorie": "dessert",
   "poids_g": 72.0,
   "kcal": 313.0,
   "prot": 4.8,
@@ -54795,7 +54797,7 @@ export const PRODUITS = [
   "id": "burg-muffin-chocolat-noisette",
   "enseigne": "burgerking",
   "nom": "Muffin Chocolat Noisette",
-  "categorie": "boisson",
+  "categorie": "dessert",
   "poids_g": 85.0,
   "kcal": 391.0,
   "prot": 3.7,
@@ -54856,7 +54858,7 @@ export const PRODUITS = [
   "id": "burg-spicy-andalouse",
   "enseigne": "burgerking",
   "nom": "Spicy Andalouse",
-  "categorie": "sauce",
+  "categorie": "accompagnement",
   "poids_g": 25.0,
   "kcal": 157.0,
   "prot": 0.3,
@@ -54972,7 +54974,7 @@ export const PRODUITS = [
   "id": "burg-red-bull-wings-cup-25cl",
   "enseigne": "burgerking",
   "nom": "Red Bull Wings Cup (25cl)",
-  "categorie": "boisson",
+  "categorie": "poulet",
   "poids_g": 250.0,
   "kcal": 115.0,
   "prot": 0.0,
@@ -56484,7 +56486,8 @@ export const PRODUITS = [
   "kcal": 3450.0,
   "prot": 102.9,
   "gluc": 419.9,
-  "lip": 150.3
+  "lip": 150.3,
+  "lot": true
  },
  {
   "id": "clas-mini-coucourge",
@@ -56803,7 +56806,8 @@ export const PRODUITS = [
   "kcal": 2406.0,
   "prot": 55.4,
   "gluc": 286.3,
-  "lip": 113.2
+  "lip": 113.2,
+  "lot": true
  },
  {
   "id": "clas-wrap-fall-in-love",
@@ -56880,7 +56884,8 @@ export const PRODUITS = [
   "kcal": 3920.0,
   "prot": 86.0,
   "gluc": 267.0,
-  "lip": 272.0
+  "lip": 272.0,
+  "lot": true
  },
  {
   "id": "clas-mousse-au-chocolat",
@@ -57012,7 +57017,8 @@ export const PRODUITS = [
   "kcal": 1710.0,
   "prot": 33.0,
   "gluc": 250.0,
-  "lip": 64.0
+  "lip": 64.0,
+  "lot": true
  },
  {
   "id": "clas-wrap-verde",
@@ -57089,7 +57095,8 @@ export const PRODUITS = [
   "kcal": 3710.0,
   "prot": 67.0,
   "gluc": 410.0,
-  "lip": 200.0
+  "lip": 200.0,
+  "lot": true
  },
  {
   "id": "clas-pasteque-en-des",
@@ -57232,7 +57239,8 @@ export const PRODUITS = [
   "kcal": 2859.0,
   "prot": 44.1,
   "gluc": 278.3,
-  "lip": 172.2
+  "lip": 172.2,
+  "lot": true
  },
  {
   "id": "clas-chia-coco-groseille",
@@ -57276,7 +57284,8 @@ export const PRODUITS = [
   "kcal": 2980.0,
   "prot": 45.0,
   "gluc": 390.0,
-  "lip": 130.0
+  "lip": 130.0,
+  "lot": true
  },
  {
   "id": "clas-pimp-ta-fraise",
@@ -57331,7 +57340,8 @@ export const PRODUITS = [
   "kcal": 4456.0,
   "prot": 64.1,
   "gluc": 580.8,
-  "lip": 206.4
+  "lip": 206.4,
+  "lot": true
  },
  {
   "id": "clas-mini-acai-bowl",
@@ -57364,7 +57374,8 @@ export const PRODUITS = [
   "kcal": 1917.0,
   "prot": 27.0,
   "gluc": 272.2,
-  "lip": 77.4
+  "lip": 77.4,
+  "lot": true
  },
  {
   "id": "clas-part-de-tarte-aux-pommes-bio",
@@ -57386,7 +57397,8 @@ export const PRODUITS = [
   "kcal": 2150.0,
   "prot": 30.0,
   "gluc": 360.0,
-  "lip": 66.0
+  "lip": 66.0,
+  "lot": true
  },
  {
   "id": "clas-mini-artichaut",
@@ -57441,7 +57453,8 @@ export const PRODUITS = [
   "kcal": 4139.0,
   "prot": 55.6,
   "gluc": 450.7,
-  "lip": 231.9
+  "lip": 231.9,
+  "lot": true
  },
  {
   "id": "clas-les-douceurs-d-enfance-muffin-marbre-cake-cookie",
@@ -57452,7 +57465,8 @@ export const PRODUITS = [
   "kcal": 3680.0,
   "prot": 49.0,
   "gluc": 444.7,
-  "lip": 187.3
+  "lip": 187.3,
+  "lot": true
  },
  {
   "id": "clas-super-vege",
@@ -57573,7 +57587,8 @@ export const PRODUITS = [
   "kcal": 2840.0,
   "prot": 35.0,
   "gluc": 360.0,
-  "lip": 140.0
+  "lip": 140.0,
+  "lot": true
  },
  {
   "id": "clas-brownie",
@@ -57848,7 +57863,8 @@ export const PRODUITS = [
   "kcal": 2750.0,
   "prot": 2.5,
   "gluc": 340.0,
-  "lip": 140.0
+  "lip": 140.0,
+  "lot": true
  },
  {
   "id": "clas-part-tarte-pommes-rhubarbe",
@@ -57997,7 +58013,7 @@ export const PRODUITS = [
   "id": "coje-poulet-creme-champignon-polenta-noisette",
   "enseigne": "cojean",
   "nom": "Poulet, crème champignon, polenta & noisette",
-  "categorie": "boisson",
+  "categorie": "poulet",
   "poids_g": 500.0,
   "kcal": 620.0,
   "prot": 28.0,
@@ -58392,7 +58408,7 @@ export const PRODUITS = [
   "id": "coje-mini-champignons-grilles-et-sauce-thai-a-la-caca",
   "enseigne": "cojean",
   "nom": "Mini champignons grillés et sauce thaï à la cacahuète",
-  "categorie": "sauce",
+  "categorie": "accompagnement",
   "poids_g": 125.0,
   "kcal": 416.2,
   "prot": 7.5,
@@ -58496,7 +58512,7 @@ export const PRODUITS = [
   "id": "coje-brownie-noix-noisette",
   "enseigne": "cojean",
   "nom": "Brownie noix noisette*",
-  "categorie": "boisson",
+  "categorie": "dessert",
   "poids_g": 75.0,
   "kcal": 340.5,
   "prot": 4.6,
@@ -58531,7 +58547,7 @@ export const PRODUITS = [
   "id": "coje-cookie-noir-noisette",
   "enseigne": "cojean",
   "nom": "Cookie Noir noisette",
-  "categorie": "boisson",
+  "categorie": "dessert",
   "poids_g": 90.0,
   "kcal": 419.4,
   "prot": 5.5,
@@ -59118,6 +59134,7 @@ export const PRODUITS = [
   "prot": 50.0,
   "gluc": 11.0,
   "lip": 34.0,
+  "lot": true,
   "allergenes": [
    "celeri",
    "lait"
@@ -59526,6 +59543,7 @@ export const PRODUITS = [
   "prot": 125.0,
   "gluc": 219.0,
   "lip": 138.0,
+  "lot": true,
   "allergenes": [
    "gluten",
    "lait"
@@ -59586,6 +59604,7 @@ export const PRODUITS = [
   "prot": 86.0,
   "gluc": 160.0,
   "lip": 94.0,
+  "lot": true,
   "allergenes": [
    "gluten",
    "lait"
@@ -59887,6 +59906,7 @@ export const PRODUITS = [
   "prot": 62.0,
   "gluc": 128.0,
   "lip": 67.0,
+  "lot": true,
   "allergenes": [
    "gluten",
    "lait"
@@ -60085,6 +60105,7 @@ export const PRODUITS = [
   "prot": 93.0,
   "gluc": 210.0,
   "lip": 98.0,
+  "lot": true,
   "allergenes": [
    "gluten",
    "lait"
@@ -60161,6 +60182,7 @@ export const PRODUITS = [
   "prot": 94.0,
   "gluc": 208.0,
   "lip": 103.0,
+  "lot": true,
   "allergenes": [
    "gluten",
    "lait"
@@ -60192,6 +60214,7 @@ export const PRODUITS = [
   "prot": 66.0,
   "gluc": 156.0,
   "lip": 68.0,
+  "lot": true,
   "allergenes": [
    "gluten",
    "lait"
@@ -61940,7 +61963,7 @@ export const PRODUITS = [
   "id": "exki-sandwich-poulet-moutarde",
   "enseigne": "exki",
   "nom": "Sandwich poulet moutarde",
-  "categorie": "sauce",
+  "categorie": "poulet",
   "poids_g": 286.0,
   "kcal": 581.0,
   "prot": 27.2,
@@ -62813,6 +62836,7 @@ export const PRODUITS = [
   "prot": 14.0,
   "gluc": 162.0,
   "lip": 89.0,
+  "lot": true,
   "allergenes": [
    "arachide"
   ]
@@ -62865,6 +62889,7 @@ export const PRODUITS = [
   "prot": 114.5,
   "gluc": 8.9,
   "lip": 50.8,
+  "lot": true,
   "allergenes": [
    "gluten"
   ]
@@ -62907,6 +62932,7 @@ export const PRODUITS = [
   "prot": 75.3,
   "gluc": 1.5,
   "lip": 40.8,
+  "lot": true,
   "allergenes": [
    "celeri",
    "gluten",
@@ -63038,6 +63064,7 @@ export const PRODUITS = [
   "prot": 67.9,
   "gluc": 24.0,
   "lip": 68.6,
+  "lot": true,
   "allergenes": [
    "celeri",
    "gluten",
@@ -63055,6 +63082,7 @@ export const PRODUITS = [
   "prot": 44.1,
   "gluc": 49.5,
   "lip": 27.9,
+  "lot": true,
   "allergenes": [
    "celeri",
    "gluten",
@@ -63366,6 +63394,7 @@ export const PRODUITS = [
   "prot": 70.8,
   "gluc": 51.2,
   "lip": 82.1,
+  "lot": true,
   "allergenes": [
    "celeri",
    "gluten",
@@ -63383,6 +63412,7 @@ export const PRODUITS = [
   "prot": 61.9,
   "gluc": 44.8,
   "lip": 71.9,
+  "lot": true,
   "allergenes": [
    "celeri",
    "gluten",
@@ -64030,6 +64060,7 @@ export const PRODUITS = [
   "prot": 60.5,
   "gluc": 46.5,
   "lip": 96.4,
+  "lot": true,
   "allergenes": [
    "celeri",
    "gluten",
@@ -64047,6 +64078,7 @@ export const PRODUITS = [
   "prot": 60.5,
   "gluc": 46.5,
   "lip": 96.4,
+  "lot": true,
   "allergenes": [
    "celeri",
    "gluten",
@@ -64497,6 +64529,7 @@ export const PRODUITS = [
   "prot": 30.2,
   "gluc": 51.0,
   "lip": 38.6,
+  "lot": true,
   "allergenes": [
    "arachide",
    "celeri",
@@ -64583,7 +64616,7 @@ export const PRODUITS = [
   "id": "kfc-the-wrapper-orinal",
   "enseigne": "kfc",
   "nom": "The Wrapper Orinal",
-  "categorie": "boisson",
+  "categorie": "sandwich",
   "poids_g": 357.0,
   "kcal": 981.0,
   "prot": 43.0,
@@ -64911,6 +64944,7 @@ export const PRODUITS = [
   "prot": 63.4,
   "gluc": 117.6,
   "lip": 97.0,
+  "lot": true,
   "allergenes": [
    "celeri",
    "gluten",
@@ -65096,6 +65130,7 @@ export const PRODUITS = [
   "prot": 21.6,
   "gluc": 62.8,
   "lip": 37.0,
+  "lot": true,
   "allergenes": [
    "celeri",
    "gluten",
@@ -65150,6 +65185,7 @@ export const PRODUITS = [
   "prot": 17.3,
   "gluc": 57.2,
   "lip": 25.4,
+  "lot": true,
   "allergenes": [
    "crustaces",
    "gluten",
@@ -65206,6 +65242,7 @@ export const PRODUITS = [
   "prot": 16.6,
   "gluc": 53.1,
   "lip": 29.2,
+  "lot": true,
   "allergenes": [
    "celeri",
    "gluten",
@@ -65240,6 +65277,7 @@ export const PRODUITS = [
   "prot": 20.0,
   "gluc": 67.8,
   "lip": 38.6,
+  "lot": true,
   "allergenes": [
    "celeri",
    "gluten",
@@ -65292,6 +65330,7 @@ export const PRODUITS = [
   "prot": 11.1,
   "gluc": 40.4,
   "lip": 19.4,
+  "lot": true,
   "allergenes": [
    "gluten",
    "lait",
@@ -65342,6 +65381,7 @@ export const PRODUITS = [
   "prot": 14.9,
   "gluc": 56.0,
   "lip": 28.6,
+  "lot": true,
   "allergenes": [
    "gluten",
    "lait"
@@ -65368,7 +65408,7 @@ export const PRODUITS = [
   "id": "kfc-kentucky-fries-sauce-creamy",
   "enseigne": "kfc",
   "nom": "Kentucky Fries Sauce Creamy",
-  "categorie": "sauce",
+  "categorie": "accompagnement",
   "poids_g": 182.0,
   "kcal": 501.0,
   "prot": 12.6,
@@ -65812,7 +65852,7 @@ export const PRODUITS = [
   "id": "kfc-muffin-choco-noisette",
   "enseigne": "kfc",
   "nom": "Muffin Choco Noisette",
-  "categorie": "boisson",
+  "categorie": "dessert",
   "poids_g": 110.0,
   "kcal": 437.8,
   "prot": 5.7,
@@ -65828,7 +65868,7 @@ export const PRODUITS = [
   "id": "kfc-sundae-chocolat-noisette",
   "enseigne": "kfc",
   "nom": "Sundae Chocolat-Noisette",
-  "categorie": "boisson",
+  "categorie": "dessert",
   "poids_g": 122.0,
   "kcal": 275.7,
   "prot": 3.5,
@@ -65895,7 +65935,7 @@ export const PRODUITS = [
   "id": "kfc-mini-sundae-chocolat-noisette",
   "enseigne": "kfc",
   "nom": "Mini Sundae Chocolat noisette",
-  "categorie": "boisson",
+  "categorie": "dessert",
   "poids_g": 61.0,
   "kcal": 137.9,
   "prot": 1.7,
@@ -66116,7 +66156,7 @@ export const PRODUITS = [
   "id": "kfc-sundae-oasis-tropical",
   "enseigne": "kfc",
   "nom": "Sundae Oasis Tropical",
-  "categorie": "boisson",
+  "categorie": "dessert",
   "poids_g": 122.0,
   "kcal": 210.7,
   "prot": 2.1,
@@ -66130,7 +66170,7 @@ export const PRODUITS = [
   "id": "kfc-mini-sundae-oasis",
   "enseigne": "kfc",
   "nom": "Mini Sundae Oasis",
-  "categorie": "boisson",
+  "categorie": "dessert",
   "poids_g": 74.0,
   "kcal": 135.5,
   "prot": 1.3,
@@ -67984,6 +68024,7 @@ export const PRODUITS = [
   "prot": 44.2,
   "gluc": 219.0,
   "lip": 51.3,
+  "lot": true,
   "allergenes": [
    "gluten",
    "lait",
@@ -68001,6 +68042,7 @@ export const PRODUITS = [
   "prot": 30.2,
   "gluc": 150.9,
   "lip": 35.3,
+  "lot": true,
   "allergenes": [
    "gluten",
    "lait",
@@ -68083,6 +68125,7 @@ export const PRODUITS = [
   "prot": 42.8,
   "gluc": 225.6,
   "lip": 57.9,
+  "lot": true,
   "allergenes": [
    "gluten",
    "lait",
@@ -68488,6 +68531,7 @@ export const PRODUITS = [
   "prot": 36.2,
   "gluc": 261.2,
   "lip": 126.2,
+  "lot": true,
   "allergenes": [
    "gluten",
    "lait",
@@ -68554,6 +68598,7 @@ export const PRODUITS = [
   "prot": 7.3,
   "gluc": 50.0,
   "lip": 27.6,
+  "lot": true,
   "allergenes": [
    "gluten",
    "lait",
@@ -68676,6 +68721,7 @@ export const PRODUITS = [
   "prot": 23.3,
   "gluc": 229.5,
   "lip": 61.9,
+  "lot": true,
   "allergenes": [
    "gluten",
    "lait",
@@ -68711,6 +68757,7 @@ export const PRODUITS = [
   "prot": 28.4,
   "gluc": 239.2,
   "lip": 94.8,
+  "lot": true,
   "allergenes": [
    "gluten",
    "lait",
@@ -68745,6 +68792,7 @@ export const PRODUITS = [
   "prot": 60.3,
   "gluc": 265.5,
   "lip": 310.5,
+  "lot": true,
   "allergenes": [
    "fruits-a-coque",
    "gluten",
@@ -68762,6 +68810,7 @@ export const PRODUITS = [
   "prot": 28.2,
   "gluc": 126.0,
   "lip": 144.3,
+  "lot": true,
   "allergenes": [
    "fruits-a-coque",
    "gluten",
@@ -68779,6 +68828,7 @@ export const PRODUITS = [
   "prot": 44.4,
   "gluc": 194.6,
   "lip": 229.1,
+  "lot": true,
   "allergenes": [
    "fruits-a-coque",
    "gluten",
@@ -68830,6 +68880,7 @@ export const PRODUITS = [
   "prot": 45.1,
   "gluc": 396.0,
   "lip": 155.1,
+  "lot": true,
   "allergenes": [
    "gluten",
    "lait",
@@ -68882,6 +68933,7 @@ export const PRODUITS = [
   "prot": 48.6,
   "gluc": 366.1,
   "lip": 203.5,
+  "lot": true,
   "allergenes": [
    "gluten",
    "lait"
@@ -68933,6 +68985,7 @@ export const PRODUITS = [
   "prot": 36.2,
   "gluc": 195.2,
   "lip": 195.9,
+  "lot": true,
   "allergenes": [
    "fruits-a-coque",
    "gluten",
@@ -68968,6 +69021,7 @@ export const PRODUITS = [
   "prot": 32.7,
   "gluc": 199.5,
   "lip": 170.7,
+  "lot": true,
   "allergenes": [
    "fruits-a-coque",
    "gluten",
@@ -69073,6 +69127,7 @@ export const PRODUITS = [
   "prot": 8.1,
   "gluc": 84.8,
   "lip": 30.0,
+  "lot": true,
   "allergenes": [
    "gluten",
    "lait"
@@ -69105,6 +69160,7 @@ export const PRODUITS = [
   "prot": 23.8,
   "gluc": 182.7,
   "lip": 139.7,
+  "lot": true,
   "allergenes": [
    "gluten",
    "lait",
@@ -69155,6 +69211,7 @@ export const PRODUITS = [
   "prot": 4.0,
   "gluc": 32.4,
   "lip": 25.5,
+  "lot": true,
   "allergenes": [
    "fruits-a-coque",
    "gluten",
@@ -69174,6 +69231,7 @@ export const PRODUITS = [
   "prot": 17.2,
   "gluc": 127.9,
   "lip": 114.9,
+  "lot": true,
   "allergenes": [
    "gluten",
    "lait",
@@ -69206,6 +69264,7 @@ export const PRODUITS = [
   "prot": 25.1,
   "gluc": 187.7,
   "lip": 169.5,
+  "lot": true,
   "allergenes": [
    "gluten",
    "lait",
@@ -69222,6 +69281,7 @@ export const PRODUITS = [
   "prot": 24.3,
   "gluc": 170.1,
   "lip": 189.7,
+  "lot": true,
   "allergenes": [
    "gluten",
    "lait",
@@ -69323,6 +69383,7 @@ export const PRODUITS = [
   "prot": 21.3,
   "gluc": 200.9,
   "lip": 251.7,
+  "lot": true,
   "allergenes": [
    "fruits-a-coque",
    "gluten",
@@ -69461,6 +69522,7 @@ export const PRODUITS = [
   "prot": 9.8,
   "gluc": 12.8,
   "lip": 4.2,
+  "lot": true,
   "allergenes": [
    "lait"
   ],
@@ -69531,6 +69593,7 @@ export const PRODUITS = [
   "prot": 160.4,
   "gluc": 74.9,
   "lip": 161.7,
+  "lot": true,
   "allergenes": [
    "fruits-a-coque",
    "gluten",
@@ -69795,6 +69858,7 @@ export const PRODUITS = [
   "prot": 2.9,
   "gluc": 6.8,
   "lip": 2.3,
+  "lot": true,
   "allergenes": [
    "gluten",
    "lait"
@@ -69906,6 +69970,7 @@ export const PRODUITS = [
   "prot": 53.6,
   "gluc": 130.3,
   "lip": 47.1,
+  "lot": true,
   "allergenes": [
    "gluten",
    "lait",
@@ -69923,6 +69988,7 @@ export const PRODUITS = [
   "prot": 23.3,
   "gluc": 23.9,
   "lip": 35.4,
+  "lot": true,
   "allergenes": [
    "gluten",
    "lait",
@@ -69940,6 +70006,7 @@ export const PRODUITS = [
   "prot": 11.6,
   "gluc": 31.1,
   "lip": 8.6,
+  "lot": true,
   "allergenes": [
    "gluten",
    "lait",
@@ -70027,6 +70094,7 @@ export const PRODUITS = [
   "prot": 2.6,
   "gluc": 6.2,
   "lip": 2.7,
+  "lot": true,
   "allergenes": [
    "gluten",
    "lait"
@@ -70079,6 +70147,7 @@ export const PRODUITS = [
   "prot": 3.0,
   "gluc": 6.0,
   "lip": 3.7,
+  "lot": true,
   "allergenes": [
    "gluten",
    "lait"
@@ -70095,6 +70164,7 @@ export const PRODUITS = [
   "prot": 40.6,
   "gluc": 45.3,
   "lip": 66.4,
+  "lot": true,
   "allergenes": [
    "gluten",
    "lait",
@@ -70144,6 +70214,7 @@ export const PRODUITS = [
   "prot": 13.4,
   "gluc": 35.5,
   "lip": 12.9,
+  "lot": true,
   "allergenes": [
    "gluten",
    "lait"
@@ -70175,6 +70246,7 @@ export const PRODUITS = [
   "prot": 4.4,
   "gluc": 11.8,
   "lip": 4.2,
+  "lot": true,
   "allergenes": [
    "gluten",
    "lait",
@@ -70212,6 +70284,7 @@ export const PRODUITS = [
   "prot": 11.0,
   "gluc": 33.5,
   "lip": 9.0,
+  "lot": true,
   "allergenes": [
    "gluten",
    "lait",
@@ -70230,6 +70303,7 @@ export const PRODUITS = [
   "prot": 50.0,
   "gluc": 78.1,
   "lip": 74.2,
+  "lot": true,
   "allergenes": [
    "gluten",
    "lait",
@@ -70332,6 +70406,7 @@ export const PRODUITS = [
   "prot": 7.5,
   "gluc": 30.4,
   "lip": 3.4,
+  "lot": true,
   "allergenes": [
    "gluten",
    "lait"
@@ -70395,6 +70470,7 @@ export const PRODUITS = [
   "prot": 38.6,
   "gluc": 68.7,
   "lip": 58.6,
+  "lot": true,
   "allergenes": [
    "gluten",
    "lait",
@@ -70452,6 +70528,7 @@ export const PRODUITS = [
   "prot": 6.4,
   "gluc": 17.6,
   "lip": 7.0,
+  "lot": true,
   "allergenes": [
    "fruits-a-coque",
    "gluten",
@@ -70507,6 +70584,7 @@ export const PRODUITS = [
   "prot": 6.3,
   "gluc": 18.6,
   "lip": 6.5,
+  "lot": true,
   "allergenes": [
    "fruits-a-coque",
    "gluten",
@@ -70628,6 +70706,7 @@ export const PRODUITS = [
   "prot": 4.3,
   "gluc": 13.0,
   "lip": 4.8,
+  "lot": true,
   "allergenes": [
    "gluten",
    "lait",
@@ -70851,6 +70930,7 @@ export const PRODUITS = [
   "prot": 5.9,
   "gluc": 18.2,
   "lip": 7.9,
+  "lot": true,
   "allergenes": [
    "fruits-a-coque",
    "gluten",
@@ -71088,6 +71168,7 @@ export const PRODUITS = [
   "prot": 7.3,
   "gluc": 21.5,
   "lip": 11.8,
+  "lot": true,
   "allergenes": [
    "gluten",
    "lait",
@@ -71123,6 +71204,7 @@ export const PRODUITS = [
   "prot": 7.6,
   "gluc": 27.3,
   "lip": 9.5,
+  "lot": true,
   "allergenes": [
    "gluten",
    "lait",
@@ -71157,6 +71239,7 @@ export const PRODUITS = [
   "prot": 42.4,
   "gluc": 113.9,
   "lip": 73.6,
+  "lot": true,
   "allergenes": [
    "gluten",
    "lait",
@@ -71192,6 +71275,7 @@ export const PRODUITS = [
   "prot": 112.3,
   "gluc": 594.9,
   "lip": 58.3,
+  "lot": true,
   "allergenes": [
    "gluten",
    "sesame",
@@ -71227,6 +71311,7 @@ export const PRODUITS = [
   "prot": 41.6,
   "gluc": 73.7,
   "lip": 89.1,
+  "lot": true,
   "allergenes": [
    "gluten",
    "lait",
@@ -71360,6 +71445,7 @@ export const PRODUITS = [
   "prot": 94.7,
   "gluc": 606.7,
   "lip": 9.7,
+  "lot": true,
   "allergenes": [
    "gluten"
   ],
@@ -71375,6 +71461,7 @@ export const PRODUITS = [
   "prot": 74.9,
   "gluc": 231.2,
   "lip": 121.5,
+  "lot": true,
   "allergenes": [
    "gluten",
    "lait"
@@ -71422,6 +71509,7 @@ export const PRODUITS = [
   "prot": 11.6,
   "gluc": 45.7,
   "lip": 14.2,
+  "lot": true,
   "allergenes": [
    "gluten",
    "lait",
@@ -71540,6 +71628,7 @@ export const PRODUITS = [
   "prot": 2.3,
   "gluc": 8.3,
   "lip": 3.5,
+  "lot": true,
   "allergenes": [
    "fruits-a-coque",
    "gluten",
@@ -71587,6 +71676,7 @@ export const PRODUITS = [
   "prot": 29.4,
   "gluc": 89.5,
   "lip": 54.8,
+  "lot": true,
   "allergenes": [
    "gluten",
    "lait",
@@ -71606,6 +71696,7 @@ export const PRODUITS = [
   "prot": 4.3,
   "gluc": 10.8,
   "lip": 9.1,
+  "lot": true,
   "allergenes": [
    "gluten",
    "lait",
@@ -71622,6 +71713,7 @@ export const PRODUITS = [
   "prot": 3.7,
   "gluc": 21.1,
   "lip": 1.9,
+  "lot": true,
   "allergenes": [
    "fruits-a-coque",
    "gluten",
@@ -71745,6 +71837,7 @@ export const PRODUITS = [
   "prot": 4.7,
   "gluc": 18.2,
   "lip": 8.1,
+  "lot": true,
   "allergenes": [
    "gluten",
    "lait",
@@ -71798,6 +71891,7 @@ export const PRODUITS = [
   "prot": 4.6,
   "gluc": 18.4,
   "lip": 7.9,
+  "lot": true,
   "allergenes": [
    "gluten",
    "lait",
@@ -71836,6 +71930,7 @@ export const PRODUITS = [
   "prot": 3.8,
   "gluc": 11.0,
   "lip": 8.5,
+  "lot": true,
   "allergenes": [
    "gluten",
    "lait",
@@ -71979,6 +72074,7 @@ export const PRODUITS = [
   "prot": 5.7,
   "gluc": 29.4,
   "lip": 8.7,
+  "lot": true,
   "allergenes": [
    "gluten",
    "lait",
@@ -72095,6 +72191,7 @@ export const PRODUITS = [
   "prot": 39.7,
   "gluc": 220.1,
   "lip": 59.6,
+  "lot": true,
   "allergenes": [
    "gluten",
    "lait",
@@ -72162,6 +72259,7 @@ export const PRODUITS = [
   "prot": 9.2,
   "gluc": 32.1,
   "lip": 23.1,
+  "lot": true,
   "allergenes": [
    "gluten",
    "lait",
@@ -72179,6 +72277,7 @@ export const PRODUITS = [
   "prot": 9.0,
   "gluc": 27.4,
   "lip": 24.4,
+  "lot": true,
   "allergenes": [
    "gluten",
    "lait",
@@ -72340,6 +72439,7 @@ export const PRODUITS = [
   "prot": 64.9,
   "gluc": 351.6,
   "lip": 128.9,
+  "lot": true,
   "allergenes": [
    "gluten",
    "lait",
@@ -72368,6 +72468,7 @@ export const PRODUITS = [
   "prot": 1.4,
   "gluc": 8.7,
   "lip": 2.6,
+  "lot": true,
   "allergenes": [
    "fruits-a-coque",
    "gluten",
@@ -72423,6 +72524,7 @@ export const PRODUITS = [
   "prot": 9.2,
   "gluc": 36.3,
   "lip": 26.3,
+  "lot": true,
   "allergenes": [
    "fruits-a-coque",
    "gluten",
@@ -72604,6 +72706,7 @@ export const PRODUITS = [
   "prot": 9.3,
   "gluc": 59.0,
   "lip": 20.0,
+  "lot": true,
   "allergenes": [
    "gluten",
    "lait",
@@ -72672,6 +72775,7 @@ export const PRODUITS = [
   "prot": 42.3,
   "gluc": 224.1,
   "lip": 113.6,
+  "lot": true,
   "allergenes": [
    "gluten",
    "lait",
@@ -72723,6 +72827,7 @@ export const PRODUITS = [
   "prot": 1.9,
   "gluc": 12.3,
   "lip": 4.4,
+  "lot": true,
   "allergenes": [
    "gluten",
    "lait",
@@ -72740,6 +72845,7 @@ export const PRODUITS = [
   "prot": 32.7,
   "gluc": 188.3,
   "lip": 86.1,
+  "lot": true,
   "allergenes": [
    "gluten",
    "lait",
@@ -72757,6 +72863,7 @@ export const PRODUITS = [
   "prot": 64.7,
   "gluc": 357.2,
   "lip": 176.4,
+  "lot": true,
   "allergenes": [
    "gluten",
    "lait",
@@ -72774,6 +72881,7 @@ export const PRODUITS = [
   "prot": 6.7,
   "gluc": 44.1,
   "lip": 15.4,
+  "lot": true,
   "allergenes": [
    "gluten",
    "lait",
@@ -72825,6 +72933,7 @@ export const PRODUITS = [
   "prot": 46.3,
   "gluc": 298.2,
   "lip": 112.7,
+  "lot": true,
   "allergenes": [
    "gluten",
    "lait",
@@ -72842,6 +72951,7 @@ export const PRODUITS = [
   "prot": 1.9,
   "gluc": 12.3,
   "lip": 4.7,
+  "lot": true,
   "allergenes": [
    "gluten",
    "lait",
@@ -72860,6 +72970,7 @@ export const PRODUITS = [
   "prot": 66.0,
   "gluc": 378.1,
   "lip": 182.4,
+  "lot": true,
   "allergenes": [
    "gluten",
    "lait",
@@ -73039,7 +73150,7 @@ export const PRODUITS = [
   "id": "paul-le-sable-chocolat-au-lait-et-noisette",
   "enseigne": "paul",
   "nom": "Le sablé chocolat au lait et noisette",
-  "categorie": "boisson",
+  "categorie": "dessert",
   "poids_g": 78.0,
   "kcal": 445.3,
   "prot": 8.2,
@@ -73093,6 +73204,7 @@ export const PRODUITS = [
   "prot": 48.8,
   "gluc": 318.2,
   "lip": 131.3,
+  "lot": true,
   "allergenes": [
    "gluten",
    "lait",
@@ -73110,6 +73222,7 @@ export const PRODUITS = [
   "prot": 1.4,
   "gluc": 9.6,
   "lip": 3.6,
+  "lot": true,
   "allergenes": [
    "gluten",
    "lait",
@@ -73196,6 +73309,7 @@ export const PRODUITS = [
   "prot": 7.5,
   "gluc": 39.0,
   "lip": 25.4,
+  "lot": true,
   "allergenes": [
    "fruits-a-coque",
    "gluten",
@@ -73248,6 +73362,7 @@ export const PRODUITS = [
   "prot": 2.2,
   "gluc": 14.6,
   "lip": 6.3,
+  "lot": true,
   "allergenes": [
    "fruits-a-coque",
    "gluten",
@@ -73267,6 +73382,7 @@ export const PRODUITS = [
   "prot": 8.2,
   "gluc": 77.6,
   "lip": 13.4,
+  "lot": true,
   "allergenes": [
    "gluten",
    "lait",
@@ -73316,6 +73432,7 @@ export const PRODUITS = [
   "prot": 3.2,
   "gluc": 20.2,
   "lip": 9.7,
+  "lot": true,
   "allergenes": [
    "gluten",
    "oeuf"
@@ -73331,6 +73448,7 @@ export const PRODUITS = [
   "prot": 43.0,
   "gluc": 282.3,
   "lip": 126.8,
+  "lot": true,
   "allergenes": [
    "gluten",
    "lait",
@@ -73441,7 +73559,7 @@ export const PRODUITS = [
   "id": "paul-le-croissant-choco-noisettes",
   "enseigne": "paul",
   "nom": "Le croissant choco-noisettes",
-  "categorie": "boisson",
+  "categorie": "petit-dejeuner",
   "poids_g": 82.0,
   "kcal": 394.4,
   "prot": 6.7,
@@ -73514,6 +73632,7 @@ export const PRODUITS = [
   "prot": 4.3,
   "gluc": 31.1,
   "lip": 12.1,
+  "lot": true,
   "allergenes": [
    "gluten",
    "lait",
@@ -73638,6 +73757,7 @@ export const PRODUITS = [
   "prot": 37.2,
   "gluc": 246.2,
   "lip": 122.3,
+  "lot": true,
   "allergenes": [
    "gluten",
    "lait",
@@ -73670,6 +73790,7 @@ export const PRODUITS = [
   "prot": 4.6,
   "gluc": 42.5,
   "lip": 9.8,
+  "lot": true,
   "allergenes": [
    "gluten",
    "lait",
@@ -73869,6 +73990,7 @@ export const PRODUITS = [
   "prot": 9.9,
   "gluc": 50.0,
   "lip": 42.0,
+  "lot": true,
   "allergenes": [
    "fruits-a-coque",
    "gluten",
@@ -73942,6 +74064,7 @@ export const PRODUITS = [
   "prot": 7.3,
   "gluc": 60.2,
   "lip": 21.0,
+  "lot": true,
   "allergenes": [
    "gluten",
    "oeuf"
@@ -74035,6 +74158,7 @@ export const PRODUITS = [
   "prot": 46.3,
   "gluc": 390.5,
   "lip": 142.0,
+  "lot": true,
   "allergenes": [
    "fruits-a-coque",
    "gluten",
@@ -74054,6 +74178,7 @@ export const PRODUITS = [
   "prot": 8.6,
   "gluc": 72.3,
   "lip": 25.6,
+  "lot": true,
   "allergenes": [
    "gluten",
    "lait",
@@ -74136,6 +74261,7 @@ export const PRODUITS = [
   "prot": 7.7,
   "gluc": 78.7,
   "lip": 18.8,
+  "lot": true,
   "allergenes": [
    "gluten",
    "lait",
@@ -74153,6 +74279,7 @@ export const PRODUITS = [
   "prot": 6.4,
   "gluc": 46.4,
   "lip": 24.1,
+  "lot": true,
   "allergenes": [
    "fruits-a-coque",
    "gluten",
@@ -74174,6 +74301,7 @@ export const PRODUITS = [
   "prot": 3.1,
   "gluc": 23.8,
   "lip": 11.3,
+  "lot": true,
   "allergenes": [
    "fruits-a-coque",
    "gluten",
@@ -74320,6 +74448,7 @@ export const PRODUITS = [
   "prot": 8.2,
   "gluc": 76.7,
   "lip": 26.8,
+  "lot": true,
   "allergenes": [
    "fruits-a-coque",
    "gluten",
@@ -74338,6 +74467,7 @@ export const PRODUITS = [
   "prot": 5.4,
   "gluc": 55.6,
   "lip": 15.4,
+  "lot": true,
   "allergenes": [
    "gluten",
    "lait",
@@ -74386,6 +74516,7 @@ export const PRODUITS = [
   "prot": 3.0,
   "gluc": 23.0,
   "lip": 12.5,
+  "lot": true,
   "allergenes": [
    "gluten",
    "lait",
@@ -74418,6 +74549,7 @@ export const PRODUITS = [
   "prot": 5.6,
   "gluc": 48.6,
   "lip": 21.8,
+  "lot": true,
   "allergenes": [
    "fruits-a-coque",
    "gluten",
@@ -74519,6 +74651,7 @@ export const PRODUITS = [
   "prot": 7.2,
   "gluc": 85.7,
   "lip": 19.9,
+  "lot": true,
   "allergenes": [
    "gluten",
    "lait",
@@ -74572,6 +74705,7 @@ export const PRODUITS = [
   "prot": 3.0,
   "gluc": 27.4,
   "lip": 12.9,
+  "lot": true,
   "allergenes": [
    "fruits-a-coque",
    "gluten",
@@ -74642,6 +74776,7 @@ export const PRODUITS = [
   "prot": 7.4,
   "gluc": 68.6,
   "lip": 32.2,
+  "lot": true,
   "allergenes": [
    "fruits-a-coque",
    "gluten",
@@ -74711,6 +74846,7 @@ export const PRODUITS = [
   "prot": 4.5,
   "gluc": 52.5,
   "lip": 15.6,
+  "lot": true,
   "allergenes": [
    "gluten",
    "lait",
@@ -74728,6 +74864,7 @@ export const PRODUITS = [
   "prot": 4.1,
   "gluc": 42.3,
   "lip": 16.4,
+  "lot": true,
   "allergenes": [
    "fruits-a-coque",
    "gluten",
@@ -74747,6 +74884,7 @@ export const PRODUITS = [
   "prot": 3.8,
   "gluc": 37.9,
   "lip": 16.1,
+  "lot": true,
   "allergenes": [
    "gluten",
    "lait",
@@ -74834,6 +74972,7 @@ export const PRODUITS = [
   "prot": 4.0,
   "gluc": 19.8,
   "lip": 27.6,
+  "lot": true,
   "allergenes": [
    "gluten",
    "lait",
@@ -74871,6 +75010,7 @@ export const PRODUITS = [
   "prot": 6.3,
   "gluc": 51.5,
   "lip": 33.8,
+  "lot": true,
   "allergenes": [
    "fruits-a-coque",
    "gluten",
@@ -74925,6 +75065,7 @@ export const PRODUITS = [
   "prot": 4.1,
   "gluc": 21.8,
   "lip": 27.9,
+  "lot": true,
   "allergenes": [
    "gluten",
    "lait",
@@ -75011,6 +75152,7 @@ export const PRODUITS = [
   "prot": 4.5,
   "gluc": 28.5,
   "lip": 32.7,
+  "lot": true,
   "allergenes": [
    "gluten",
    "lait",
@@ -75145,6 +75287,7 @@ export const PRODUITS = [
   "prot": 4.8,
   "gluc": 80.9,
   "lip": 33.4,
+  "lot": true,
   "allergenes": [
    "fruits-a-coque",
    "lait",
@@ -76481,7 +76624,7 @@ export const PRODUITS = [
   "id": "pomm-beignet-chocolat-noisette",
   "enseigne": "pommedepain",
   "nom": "Beignet chocolat noisette",
-  "categorie": "boisson",
+  "categorie": "dessert",
   "poids_g": 130.0,
   "kcal": 518.0,
   "prot": 7.0,
@@ -77841,7 +77984,7 @@ export const PRODUITS = [
   "id": "pret-toasted-marshmallow-lait-chocolate-glace",
   "enseigne": "pret",
   "nom": "Toasted Marshmallow Lait Chocolaté Glacé",
-  "categorie": "boisson",
+  "categorie": "dessert",
   "poids_g": null,
   "kcal": 479.0,
   "prot": 12.1,
@@ -79857,7 +80000,7 @@ export const PRODUITS = [
   "id": "quic-milkshake-parfum-vanille",
   "enseigne": "quick",
   "nom": "Milkshake parfum Vanille",
-  "categorie": "burger",
+  "categorie": "boisson",
   "poids_g": 172.0,
   "kcal": 199.0,
   "prot": 5.0,
@@ -79882,7 +80025,7 @@ export const PRODUITS = [
   "id": "quic-milkshake-parfum-fraise",
   "enseigne": "quick",
   "nom": "Milkshake parfum Fraise",
-  "categorie": "burger",
+  "categorie": "boisson",
   "poids_g": 171.0,
   "kcal": 214.0,
   "prot": 5.0,
@@ -79910,7 +80053,7 @@ export const PRODUITS = [
   "id": "quic-milkshake-parfum-caramel-sale",
   "enseigne": "quick",
   "nom": "Milkshake parfum Caramel salé",
-  "categorie": "burger",
+  "categorie": "boisson",
   "poids_g": 172.0,
   "kcal": 224.0,
   "prot": 5.0,
@@ -79924,7 +80067,7 @@ export const PRODUITS = [
   "id": "quic-milkshake-parfum-chocolat",
   "enseigne": "quick",
   "nom": "Milkshake parfum Chocolat",
-  "categorie": "burger",
+  "categorie": "boisson",
   "poids_g": 172.0,
   "kcal": 224.0,
   "prot": 5.0,
@@ -79938,7 +80081,7 @@ export const PRODUITS = [
   "id": "quic-milkshake-parfum-mangue-fruit-du-dragon",
   "enseigne": "quick",
   "nom": "Milkshake parfum Mangue Fruit du Dragon",
-  "categorie": "burger",
+  "categorie": "boisson",
   "poids_g": 172.0,
   "kcal": 225.0,
   "prot": 5.0,
@@ -80130,7 +80273,7 @@ export const PRODUITS = [
   "id": "quic-milkshake-gourmand-parfum-vanille",
   "enseigne": "quick",
   "nom": "MilkShake Gourmand parfum Vanille",
-  "categorie": "burger",
+  "categorie": "boisson",
   "poids_g": 219.0,
   "kcal": 364.0,
   "prot": 6.0,
@@ -80163,7 +80306,7 @@ export const PRODUITS = [
   "id": "quic-milkshake-gourmand-parfum-milkshake-fraise-nappa",
   "enseigne": "quick",
   "nom": "MilkShake Gourmand parfum (Milkshake fraise + nappage fraise +crème fouettée +",
-  "categorie": "burger",
+  "categorie": "boisson",
   "poids_g": 219.0,
   "kcal": 372.0,
   "prot": 6.0,
@@ -80185,7 +80328,7 @@ export const PRODUITS = [
   "id": "quic-milkshake-gourmand-parfum-mangue-fruit-du-dragon",
   "enseigne": "quick",
   "nom": "MilkShake Gourmand parfum Mangue Fruit du Dragon",
-  "categorie": "burger",
+  "categorie": "boisson",
   "poids_g": 218.0,
   "kcal": 382.0,
   "prot": 6.0,
@@ -80196,7 +80339,7 @@ export const PRODUITS = [
   "id": "quic-milkshake-gourmand-parfum-caramel-milkshake-cara",
   "enseigne": "quick",
   "nom": "Milkshake Gourmand parfum Caramel (Milkshake caramel + nappage caramel +crème",
-  "categorie": "burger",
+  "categorie": "boisson",
   "poids_g": 219.0,
   "kcal": 385.0,
   "prot": 6.0,
@@ -80207,7 +80350,7 @@ export const PRODUITS = [
   "id": "quic-milkshake-gourmand-parfum-chocolat",
   "enseigne": "quick",
   "nom": "Milkshake Gourmand parfum Chocolat",
-  "categorie": "burger",
+  "categorie": "boisson",
   "poids_g": 219.0,
   "kcal": 389.0,
   "prot": 6.0,
@@ -80707,7 +80850,7 @@ export const PRODUITS = [
   "id": "quic-quick-n-toast-lesieur-squeeze",
   "enseigne": "quick",
   "nom": "Quick'n Toast Lesieur SQUEEZE",
-  "categorie": "sauce",
+  "categorie": "sandwich",
   "poids_g": 220.0,
   "kcal": 935.0,
   "prot": 3.0,
@@ -80723,7 +80866,7 @@ export const PRODUITS = [
   "id": "quic-supreme-squeeze",
   "enseigne": "quick",
   "nom": "Suprême SQUEEZE",
-  "categorie": "sauce",
+  "categorie": "accompagnement",
   "poids_g": 220.0,
   "kcal": 944.0,
   "prot": 3.0,
@@ -80750,7 +80893,7 @@ export const PRODUITS = [
   "id": "quic-giant-lesieur-squeeze",
   "enseigne": "quick",
   "nom": "Giant Lesieur SQUEEZE",
-  "categorie": "sauce",
+  "categorie": "accompagnement",
   "poids_g": 220.0,
   "kcal": 1485.0,
   "prot": 2.0,
@@ -83178,7 +83321,7 @@ export const PRODUITS = [
   "id": "star-confiture-de-fraise",
   "enseigne": "starbucks",
   "nom": "Confiture de fraise",
-  "categorie": "sauce",
+  "categorie": "accompagnement",
   "poids_g": 15.0,
   "kcal": 39.0,
   "prot": 0.1,
@@ -83189,7 +83332,7 @@ export const PRODUITS = [
   "id": "star-confiture-d-abricot",
   "enseigne": "starbucks",
   "nom": "Confiture d abricot",
-  "categorie": "sauce",
+  "categorie": "accompagnement",
   "poids_g": 15.0,
   "kcal": 39.0,
   "prot": 0.1,
@@ -83211,7 +83354,7 @@ export const PRODUITS = [
   "id": "star-miel",
   "enseigne": "starbucks",
   "nom": "Miel",
-  "categorie": "sauce",
+  "categorie": "accompagnement",
   "poids_g": 15.0,
   "kcal": 48.0,
   "prot": 0.1,
@@ -83327,7 +83470,7 @@ export const PRODUITS = [
   "id": "star-sirop-d-erable",
   "enseigne": "starbucks",
   "nom": "Sirop d erable",
-  "categorie": "sauce",
+  "categorie": "accompagnement",
   "poids_g": 20.0,
   "kcal": 53.0,
   "prot": 0.0,
@@ -85416,6 +85559,7 @@ export const PRODUITS = [
   "prot": 23.2,
   "gluc": 38.8,
   "lip": 17.1,
+  "lot": true,
   "allergenes": [
    "celeri",
    "gluten",
@@ -92739,6 +92883,7 @@ export const PRODUITS = [
   "prot": 24.0,
   "gluc": 67.2,
   "lip": 26.6,
+  "lot": true,
   "allergenes": [
    "gluten",
    "lait",
@@ -94513,6 +94658,7 @@ export const PRODUITS = [
   "prot": 31.3,
   "gluc": 64.8,
   "lip": 54.0,
+  "lot": true,
   "allergenes": [
    "crustaces",
    "gluten",
@@ -95380,6 +95526,7 @@ export const PRODUITS = [
   "prot": 21.8,
   "gluc": 57.6,
   "lip": 32.0,
+  "lot": true,
   "allergenes": [
    "gluten",
    "lait",
@@ -95521,6 +95668,7 @@ export const PRODUITS = [
   "prot": 21.4,
   "gluc": 73.6,
   "lip": 26.2,
+  "lot": true,
   "allergenes": [
    "gluten",
    "lait",
@@ -96212,6 +96360,7 @@ export const PRODUITS = [
   "prot": 21.4,
   "gluc": 55.4,
   "lip": 37.8,
+  "lot": true,
   "allergenes": [
    "gluten",
    "lait",
@@ -96919,6 +97068,7 @@ export const PRODUITS = [
   "prot": 19.5,
   "gluc": 57.6,
   "lip": 32.0,
+  "lot": true,
   "niveau": "fabricant",
   "marque": "Mix Buffet",
   "code": "3700009282311"
@@ -99123,6 +99273,7 @@ export const PRODUITS = [
   "prot": 18.2,
   "gluc": 64.0,
   "lip": 35.2,
+  "lot": true,
   "allergenes": [
    "fruits-a-coque",
    "gluten",
@@ -99146,6 +99297,7 @@ export const PRODUITS = [
   "prot": 19.0,
   "gluc": 74.8,
   "lip": 34.0,
+  "lot": true,
   "allergenes": [
    "gluten",
    "soja"
@@ -99275,6 +99427,7 @@ export const PRODUITS = [
   "prot": 17.3,
   "gluc": 60.8,
   "lip": 35.2,
+  "lot": true,
   "niveau": "fabricant",
   "marque": "Mix, Mix buffet",
   "code": "3700009269114"
@@ -100741,6 +100894,7 @@ export const PRODUITS = [
   "prot": 12.1,
   "gluc": 91.8,
   "lip": 11.7,
+  "lot": true,
   "allergenes": [
    "gluten",
    "lait",
@@ -100965,6 +101119,7 @@ export const PRODUITS = [
   "prot": 14.1,
   "gluc": 70.4,
   "lip": 31.7,
+  "lot": true,
   "allergenes": [
    "fruits-a-coque",
    "gluten",
