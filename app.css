@@ -680,3 +680,62 @@ input[type="search"]:focus, input[type="number"]:focus, select:focus {
   line-height: 1.3; margin-top: 1px;
   overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
 }
+
+/* ── Autour de toi : les enseignes, puis le plateau ───────────────────────
+   « Tout ce que je souhaitais, c'était que l'application me dise : autour de
+   chez toi il y a des Burger King, des KFC, des McDo, et on peut te faire
+   plusieurs combos. » Donc on ouvre, on voit, on touche, c'est composé.
+   ──────────────────────────────────────────────────────────────────── */
+
+.ens-ligne { align-items: center; }
+.ens-go {
+  flex: 0 0 auto; align-self: center;
+  font-size: 12.5px; font-weight: 700; color: var(--accent-deep);
+  background: var(--accent-soft); border-radius: 999px;
+  padding: 7px 11px; white-space: nowrap;
+}
+
+.retour {
+  display: inline-flex; align-items: center; gap: 4px;
+  font-size: 13px; font-weight: 700; color: var(--muted);
+  background: none; border: 0; padding: 0 0 12px; cursor: pointer;
+}
+.retour:active { color: var(--text); }
+
+.plateau-tete {
+  display: flex; align-items: center; gap: 12px; margin-bottom: 18px;
+}
+.plateau-corps { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.plateau-nom {
+  font-family: var(--font-display);
+  font-size: 22px; font-weight: 700; letter-spacing: -0.02em; color: var(--text);
+  line-height: 1.15;
+}
+.plateau-q {
+  font-size: 14px; font-weight: 700; color: var(--text-soft); margin: 0 0 9px;
+}
+
+.formats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 7px; margin-bottom: 16px; }
+.format {
+  display: flex; flex-direction: column; align-items: center; gap: 2px;
+  padding: 11px 4px;
+  background: var(--card); border: 1px solid var(--border);
+  border-radius: var(--radius-lg); cursor: pointer;
+  transition: transform .12s ease, border-color .12s ease, background .12s ease;
+}
+.format:active { transform: scale(0.96); }
+.format.actif {
+  background: var(--accent-soft); border-color: var(--accent);
+  box-shadow: inset 0 0 0 1px var(--accent);
+}
+.format-nom { font-size: 12.5px; font-weight: 700; color: var(--text); line-height: 1.2; }
+.format.actif .format-nom { color: var(--accent-deep); }
+.format-n { font-size: 10.5px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.format.actif .format-n { color: var(--accent-deep); opacity: .8; }
+
+/* Les envies ont quitté l'accueil : elles filtrent le catalogue, là où on
+   cherche vraiment un produit précis. */
+.envies-filtre { margin: 12px 0 14px; }
+.envies-filtre .envie { padding: 10px 5px 8px; }
+.envies-filtre .envie-emo { font-size: 20px; }
+.envies-filtre .envie-nom { font-size: 11.5px; }

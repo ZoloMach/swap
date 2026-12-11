@@ -49,59 +49,37 @@
 <!-- ═══════════════ 1. AUTOUR ═══════════════ -->
 <section class="vue" id="vue-autour">
 
-  <!-- Quand on a faim, la premiere chose qu'on sait c'est l'envie. Elle
-       passe donc avant les chiffres, et elle est la seule chose a l'ecran
-       tant qu'on n'a pas repondu. -->
-  <div class="bloc bloc-envie">
-    <h2 class="envie-titre">T'as envie de quoi&nbsp;?</h2>
-    <div class="envies" id="envies"></div>
-  </div>
-
-  <!-- Les chiffres ensuite, une fois l'envie dite. -->
-  <div class="bloc bloc-demande" id="bloc-demande" hidden>
-    <p class="demande-phrase">
-      Je veux manger jusqu'à
-      <span class="trou"><input id="in-kcal" type="number" inputmode="numeric" min="50" max="2500" step="10" aria-label="Calories maximum"><i>kcal</i></span>,
-      avec au moins
-      <span class="trou"><input id="in-prot" type="number" inputmode="numeric" min="0" max="150" step="5" aria-label="Protéines minimum"><i>g de protéines</i></span>,
-      à moins de
-      <span class="trou"><input id="in-min" type="number" inputmode="numeric" min="1" max="90" step="1" aria-label="Minutes à pied"><i>min à pied</i></span>.
-    </p>
-    <div class="bascule" id="bascule"></div>
-    <p class="demande-aide" id="demande-aide"></p>
-    <div class="demande-actions">
-      <button class="demande-raz" id="btn-raz" type="button" hidden>Repartir de ce qu'il me reste</button>
-    </div>
-    <details class="reglages" id="reglages">
-      <summary>Affiner</summary>
-      <div class="budget-ligne">
-        <span class="budget-lab">Moment</span>
-        <div class="chips chips-moment" id="moments"></div>
-      </div>
-    </details>
-  </div>
-
-  <!-- La position reste au-dessus : sans elle, la distance ne compte pas.
-       La carte, elle, passe sous la liste : on repond d'abord, on montre ou
-       c'est ensuite. -->
-  <div class="bloc" id="bloc-geo" hidden>
+  <!-- Rien a remplir. On ouvre l'app, on voit ce qu'il y a autour, on tape
+       l'enseigne ou on va manger, et Swap compose le plateau. Avant, il
+       fallait repondre a trois questions avant de voir quoi que ce soit. -->
+  <div class="bloc" id="bloc-geo">
     <div id="geo"></div>
     <div id="horsligne" class="horsligne" hidden></div>
   </div>
 
-  <div class="bloc" id="bloc-resultats" hidden>
-    <h2 class="bloc-titre" id="autour-titre">À côté de toi</h2>
-    <p class="bloc-sous" id="autour-sous">—</p>
-    <div id="autour" class="liste"></div>
-    <div id="autour-plus" class="plus"></div>
+  <div class="bloc" id="bloc-tour">
+    <h2 class="bloc-titre" id="tour-titre">Autour de toi</h2>
+    <p class="bloc-sous" id="tour-sous">—</p>
+    <div id="tour" class="liste"></div>
+    <div id="tour-plus" class="plus"></div>
   </div>
 
-  <div class="bloc" id="bloc-carte" hidden>
+  <!-- Une enseigne choisie : le plateau. -->
+  <div class="bloc" id="bloc-plateaux" hidden>
+    <button class="retour" id="btn-retour" type="button">← Autour de toi</button>
+    <div class="plateau-tete" id="plateau-tete"></div>
+    <p class="plateau-q">Tu manges combien&nbsp;?</p>
+    <div class="formats" id="formats"></div>
+    <p class="bloc-sous" id="plateau-sous">—</p>
+    <div id="plateaux" class="liste"></div>
+    <div class="plus" id="plateaux-plus"></div>
+  </div>
+
+  <div class="bloc" id="bloc-carte">
     <h2 class="bloc-titre">Sur la carte</h2>
     <div id="carte" class="carte"></div>
     <p class="carte-note" id="carte-note" hidden></p>
   </div>
-
 </section>
 
 <!-- ═══════════════ 2. REMPLACER ═══════════════ -->
@@ -128,6 +106,7 @@
     <h2 class="bloc-titre" id="produits-titre">Les enseignes</h2>
     <p class="bloc-sous" id="produits-sous">—</p>
     <input type="search" id="recherche-produits" placeholder="Chercher un produit…" autocomplete="off" />
+    <div class="envies envies-filtre" id="envies"></div>
     <div id="enseignes-grille" class="grille-ens"></div>
     <div class="chips chips-enseignes" id="enseignes" hidden></div>
     <div class="chips" id="filtres"></div>

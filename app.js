@@ -73,6 +73,22 @@ let moment   = momentDuJour();
 let momentFige = false;
 let budget   = 'auto';          // auto | leger | normal | copieux | reste
 let envie    = charger('swap.envie', null);   // la cle d'une ENVIE, ou rien
+let ouQuoi   = null;                          // l'enseigne dont on compose le plateau
+let format   = charger('swap.format', 'normal');
+
+// Personne n'ouvre une app de bouffe en pensant « 780 kcal ». On pense
+// « je mange leger » ou « je me lache ». Trois boutons, un geste, et le
+// chiffre est quand meme ecrit dessus pour ceux qui comptent.
+const FORMATS = [
+  { cle: 'leger',  nom: 'Léger',      kcal: 500 },
+  { cle: 'normal', nom: 'Normal',     kcal: 800 },
+  { cle: 'gros',   nom: 'Gros repas', kcal: 1200 },
+];
+function cibleRepas() {
+  if (format === 'perso' && kcalMax) return kcalMax;
+  const f = FORMATS.find((x) => x.cle === format);
+  return f ? f.kcal : 800;
+}
 // Les trois nombres de la phrase d'accueil. Tant qu'ils valent null,
 // Swap en propose un : la part du repas si « Moi » est rempli, la
 // fourchette du moment sinon. Des que Michel ecrit un chiffre, c'est le
@@ -519,11 +535,6 @@ function retirer(i) {
 
 /* ══════════════ ONGLET 1 : AUTOUR ══════════════ */
 
-function rendreMoments() {
-  $('moments').innerHTML = MOMENTS.map((m) =>
-    `<button class="chip ${m.cle === moment ? 'actif' : ''}" data-moment="${m.cle}" type="button">${m.nom}</button>`
-  ).join('');
-}
 
 function rendreEnvies() {
   const base = PRODUITS.filter(mangeable).filter(commandable).filter(aimé);
@@ -569,95 +580,7 @@ function famille(nom) {
 
 /* ── la correspondance : une note sur 100, jamais un couperet ─────── */
 
-// Avant, un seul critere decidait - les proteines par calorie - et le meilleur
-// McDo de la liste arrivait 107e : il n'etait pas exclu, il etait enterre.
-// Maintenant chaque produit recoit une note qui dit a quel point il repond a
-// CE QU'ON A DEMANDE, sur trois criteres : les calories ecrites, les proteines
-// ecrites, la distance a pied. Rien ne disparait, tout se classe.
-function noteCorrespondance(p, lieu, metres) {
-  const kc = cibleKcal();
-  const pr = cibleProt();
 
-  // Les calories. Ce qui rentre vaut plein tarif ; ce qui est trop petit pour
-  // etre un repas redescend ; ce qui depasse tombe vite.
-  let nK;
-  if (p.kcal <= kc) nK = 100 * Math.max(0.4, Math.min(1, p.kcal / (kc * 0.55)));
-  else nK = Math.max(0, 100 - ((p.kcal - kc) / kc) * 200);
-
-  // Les proteines. Non publiees, on ne punit pas : on ne sait pas.
-  let nP;
-  if (!complet(p)) nP = 45;
-  else if (pr <= 0) nP = Math.min(100, densite(p) * 10);
-  else nP = p.prot >= pr ? 100 : Math.max(0, 100 * Math.pow(p.prot / pr, 1.4));
-
-  // La distance. Sans position, tout le monde est a egalite. Avec, elle
-  // compte en continu : avant, tout ce qui tombait dans le rayon marquait
-  // 100, et un McDo a 2 minutes se retrouvait derriere un Quick a 3.
-  const situe = (metres !== null && metres !== undefined);
-  let nD = 65;
-  if (situe) {
-    const mn = minutesAPied(metres);
-    nD = mn <= minutesMax
-      ? 100 - 40 * (mn / minutesMax)
-      : Math.max(0, 60 - (mn - minutesMax) * 8);
-  }
-
-  // Et a demande egale, ce qui en donne le plus pour le prix calorique passe
-  // devant : sans ca, tout ce qui rentre dans la demande afficherait la meme
-  // note, et la liste ne departagerait plus rien.
-  const nQ = complet(p) ? Math.min(100, densite(p) * 9) : 40;
-
-  // Quand on sait ou tu es, « c'est a deux pas » pese autant que « ca rentre
-  // dans tes calories » : c'est ce qui fait la difference entre une liste et
-  // un conseil. Sans position, ce poids-la retourne aux chiffres.
-  let n = situe
-    ? 0.29 * nK + 0.24 * nP + 0.32 * nD + 0.15 * nQ
-    : 0.36 * nK + 0.30 * nP + 0.18 * nD + 0.16 * nQ;
-  if (lieu && ouvertMaintenant(lieu) === false) n -= 12;
-  if (etatAllergenes(p) === 'inconnu') n -= 3;
-  return Math.max(0, Math.min(100, Math.round(n)));
-}
-
-function propositions() {
-  const lieux = {};
-  if (position) {
-    Object.keys(ADRESSES).forEach((cle) => { lieux[cle] = plusProche(cle); });
-  }
-
-  const tous = [];
-  candidatsDuMoment().forEach((p) => {
-    const pr = lieux[p.enseigne];
-    if (position && !pr) return;          // enseigne sans adresse connue
-    if (etatAllergenes(p) === 'dedans') return;   // il a dit qu'il ne peut pas
-    const lieu = pr ? pr.ad : null;
-    const m = pr ? pr.m : null;
-    tous.push({ p, lieu, m, note: noteCorrespondance(p, lieu, m) });
-  });
-  tous.sort((a, b) => b.note - a.note || a.p.kcal - b.p.kcal);
-
-  // Une meme recette vendue en trois tailles ne prend pas trois lignes.
-  const vus = new Set();
-  const propres = tous.filter((x) => {
-    const f = `${x.p.enseigne}|${famille(x.p.nom)}`;
-    if (vus.has(f)) return false;
-    vus.add(f);
-    return true;
-  });
-
-  // Douze fois le meme comptoir, ce n'est pas « autour de moi ». On ne coupe
-  // plus personne a trois produits : chaque produit suivant d'une enseigne
-  // deja servie redescend un peu, et jamais de plus de quinze points. Un tres
-  // bon deuxieme choix chez la meme enseigne reste donc devant un mauvais
-  // premier choix d'ailleurs.
-  const compte = {};
-  const classees = propres.map((x) => {
-    const n = compte[x.p.enseigne] || 0;
-    compte[x.p.enseigne] = n + 1;
-    return Object.assign({}, x, { rang: x.note - Math.min(12, n * 4) });
-  });
-  classees.sort((a, b) => b.rang - a.rang || a.p.kcal - b.p.kcal);
-  return classees;
-}
 
 /* ── composer un menu ────────────────────────────────── */
 
@@ -679,118 +602,15 @@ function roleDe(p) {
   return 'principal';
 }
 
-function menus() {
-  // Si tu as demande un burger, le plat du menu est un burger. Sinon Swap
-  // te composait « Country wings + Danonino » en reponse a « Burger ».
-  const env = E(envie);
-  const cats = (env && env.cats) ? env.cats : M(moment).cats;
-  const lieux = {};
-  if (position) Object.keys(ADRESSES).forEach((c) => { lieux[c] = plusProche(c); });
-
-  const parEnseigne = {};
-  PRODUITS.filter(mangeable).filter(commandable).filter(aimé).forEach((p) => {
-    if (etatAllergenes(p) === 'dedans') return;
-    if (position && !lieux[p.enseigne]) return;
-    const e = (parEnseigne[p.enseigne] = parEnseigne[p.enseigne]
-      || { principal: [], cote: [], boire: [], finir: [] });
-    e[roleDe(p)].push(p);
-  });
-
-  // On ne teste pas tout : les quinze plats qui collent le mieux seuls, et
-  // pour le reste ce qui pese le moins plus le plus proteine du rayon - c'est
-  // la que se jouent les menus qui tiennent dans un budget.
-  const garde = (liste, combien) => {
-    const legers = [...liste].sort((a, b) => a.kcal - b.kcal).slice(0, combien);
-    const proteines = liste.filter(complet)
-      .sort((a, b) => densite(b) - densite(a)).slice(0, 2);
-    return [...new Set([...legers, ...proteines])];
-  };
-
-  const sortis = [];
-  Object.keys(parEnseigne).forEach((cle) => {
-    const e = parEnseigne[cle];
-    const pr = lieux[cle];
-    const lieu = pr ? pr.ad : null;
-    const metres = pr ? pr.m : null;
-
-    const plats = (env && env.cats
-        ? e.principal.filter((p) => env.cats.includes(p.categorie))
-        : e.principal)
-      .map((p) => ({ p, n: noteCorrespondance(p, lieu, metres) }))
-      .sort((a, b) => b.n - a.n).slice(0, 15).map((x) => x.p);
-    if (!plats.length) return;
-    const cotes  = [null, ...garde(e.cote, 8)];
-    const boires = [null, ...garde(e.boire, 6)];
-    const finirs = [null, ...garde(e.finir, 6)];
-
-    const vus = new Set();
-    const duLieu = [];
-    plats.forEach((plat) => {
-      cotes.forEach((cote) => boires.forEach((boire) => finirs.forEach((finir) => {
-        const articles = [plat, cote, boire, finir].filter(Boolean);
-        if (articles.length < 2) return;
-        // Un menu doit contenir quelque chose qui se mange a ce moment-la :
-        // des frites et un soda ne sont pas un diner.
-        if (!articles.some((a) => cats.includes(a.categorie))) return;
-
-        const kcal = articles.reduce((t, a) => t + a.kcal, 0);
-        const tout = articles.every(complet);
-        const prot = tout ? articles.reduce((t, a) => t + a.prot, 0) : null;
-        // Les allergenes du menu ne sont connus que si CHAQUE article les
-        // publie : un seul silence et le total est un « on ne sait pas ».
-        const tousAl = articles.every((a) => a.allergenes);
-        const faux = {
-          enseigne: cle, kcal, prot, categorie: plat.categorie,
-          allergenes: tousAl ? [...new Set(articles.flatMap((a) => a.allergenes))] : null,
-        };
-        const note = noteCorrespondance(faux, lieu, metres);
-        if (note < 45) return;
-
-        const signature = articles.map((a) => famille(a.nom)).sort().join('|');
-        if (vus.has(signature)) return;
-        vus.add(signature);
-        duLieu.push({ enseigne: cle, articles, kcal, prot, lieu, m: metres, note,
-                      allergenes: faux.allergenes });
-      })));
-    });
-    // Un menu a deux articles note presque toujours mieux qu'un menu a
-    // quatre : chaque article en plus coute des calories. Si on gardait les
-    // six meilleurs, on ne montrerait jamais le menu entier, qui est pourtant
-    // ce qu'on prend vraiment au comptoir. On garde donc les deux meilleurs
-    // de CHAQUE taille, et la liste repond aux deux questions a la fois.
-    duLieu.sort((a, b) => b.note - a.note || a.kcal - b.kcal);
-    [2, 3, 4].forEach((taille) => {
-      // Deux menus qui ne different que par la taille du the, ce sont deux
-      // lignes pour une seule idee : un plat ne revient pas deux fois.
-      const platsVus = new Set();
-      const propres = duLieu.filter((x) => {
-        if (x.articles.length !== taille) return false;
-        const f = famille(x.articles[0].nom);
-        if (platsVus.has(f)) return false;
-        platsVus.add(f);
-        return true;
-      });
-      sortis.push(...propres.slice(0, 2));
-    });
-  });
-
-  sortis.sort((a, b) => b.note - a.note || a.kcal - b.kcal);
-  const compte = {};
-  const classes = sortis.map((x) => {
-    const n = compte[x.enseigne] || 0;
-    compte[x.enseigne] = n + 1;
-    return Object.assign({}, x, { rang: x.note - Math.min(12, n * 6) });
-  });
-  classes.sort((a, b) => b.rang - a.rang || a.kcal - b.kcal);
-  return classes;
-}
 
 // « 3 articles » ne dit rien. « Plat + a cote + boisson », si : c'est la
 // forme du menu, et c'est ce qu'on va poser sur le plateau.
 const MOT_ROLE = { principal: 'Plat', cote: '\u00e0 c\u00f4t\u00e9', boire: 'boisson',
                    finir: 'dessert' };
 
-function carteMenu(x) {
+// `chezSoi` : on est deja sur l'ecran de l'enseigne, inutile de repeter son
+// nom, sa distance et son adresse sur chacun des six plateaux.
+function carteMenu(x, chezSoi) {
   const e = ENSEIGNES[x.enseigne] || {};
   const nom = x.lieu && x.lieu.marque ? x.lieu.marque : (e.nom || x.enseigne);
   const bouts = [`<span class="prod-ens">${echappe(nom)}</span>`];
@@ -817,15 +637,15 @@ function carteMenu(x) {
         complet(a) ? ` · <b class="n-prot">${fmt1(a.prot)} g</b>` : ''}</span>
     </button>`).join('');
 
+  const titre = x.articles.map((a) => MOT_ROLE[roleDe(a)]).join(' + ');
   return `<div class="prod prod-menu">
     ${logo(x.enseigne)}
     <span class="prod-corps">
-      <span class="prod-nom">${x.articles.map((a) => MOT_ROLE[roleDe(a)]).join(' + ')}
-        chez ${echappe(nom)}</span>
-      <span class="prod-meta">${bouts.join('')}</span>
-      ${x.lieu && x.lieu.adresse
+      <span class="prod-nom">${titre}${chezSoi ? '' : ` chez ${echappe(nom)}`}</span>
+      ${chezSoi ? '' : `<span class="prod-meta">${bouts.join('')}</span>`}
+      ${!chezSoi && x.lieu && x.lieu.adresse
         ? `<span class="prod-adresse">${echappe(x.lieu.adresse)}</span>` : ''}
-      ${marques.length ? `<span class="prod-verdict">${marques.join('')}</span>` : ''}
+      ${marques.length && !chezSoi ? `<span class="prod-verdict">${marques.join('')}</span>` : ''}
     </span>
     <span class="ajout" data-menu="${x.articles.map((a) => a.id).join(',')}"
           role="button" tabindex="0" aria-label="J'ai pris ce menu">+</span>
@@ -842,29 +662,6 @@ function carteMenu(x) {
   </div>`;
 }
 
-function rendreMenus() {
-  const liste = menus();
-  if (!liste.length) {
-    $('autour-sous').textContent = 'Aucune enseigne autour ne publie de quoi'
-      + ' composer un menu entier à ces chiffres. Monte les calories, ou reviens'
-      + ' à un plat seul.';
-    $('autour').innerHTML = '';
-    $('autour-plus').innerHTML = '';
-    rendreCarte([]);
-    return;
-  }
-  const vus = liste.slice(0, montres);
-  $('autour-sous').innerHTML = `<b>${fmt(liste.length)}</b> façons de composer`
-    + ` un menu entier qui tient dans ce que tu demandes. Chaque ligne est un`
-    + ` article publié par l'enseigne ; le total est leur somme, rien de plus.`;
-  $('autour').innerHTML = vus.map(carteMenu).join('');
-  const restent = liste.length - vus.length;
-  $('autour-plus').innerHTML = restent > 0
-    ? `<button class="plus-btn" id="btn-plus" type="button">Voir plus`
-      + ` <span>${fmt(restent)} restent</span></button>`
-    : '';
-  rendreCarte(vus.map((x) => ({ p: x.articles[0], lieu: x.lieu })));
-}
 
 // Prendre un menu, c'est une seule action : on inscrit les articles d'un coup
 // et on ne redessine qu'une fois.
@@ -886,83 +683,228 @@ function jAiPrisLeMenu(ids, depuis) {
   if (vue === 'autour') rendreAutour();
 }
 
-function rendreBascule() {
-  const b = $('bascule');
-  if (!b) return;
-  b.innerHTML = [['plat', 'Un plat'], ['menu', 'Un menu entier']].map(([c, n]) =>
-    `<button class="bascule-b ${forme === c ? 'actif' : ''}" data-forme="${c}"`
-    + ` type="button">${n}</button>`).join('');
-}
 
-function rendreDemande() {
-  const k = $('in-kcal'), p = $('in-prot'), m = $('in-min');
-  if (document.activeElement !== k) k.value = cibleKcal();
-  if (document.activeElement !== p) p.value = cibleProt();
-  if (document.activeElement !== m) m.value = minutesMax;
 
-  const r = reste();
-  let aide;
-  if (kcalMax === null && r) {
-    aide = `Pré-rempli avec ta part du ${M(moment).nom.toLowerCase()} :`
-      + ` il te reste <b>${fmt(Math.max(0, r.kcal))} kcal</b> aujourd'hui.`
-      + ` Écris tes chiffres, ils prennent le dessus.`;
-  } else if (kcalMax === null) {
-    aide = `Chiffres proposés pour un ${M(moment).nom.toLowerCase()}.`
-      + ` Écris les tiens, ou remplis tes objectifs dans « Moi »`
-      + ` et ils viendront de ta journée.`;
-  } else {
-    aide = 'Tes chiffres.';
-  }
-  if (!position) aide += ' Autorise ta position pour que la distance compte.';
-  $('demande-aide').innerHTML = aide;
-  $('btn-raz').hidden = (kcalMax === null && protMin === null);
-}
+// Combien de produits publies par enseigne : ca dit lesquelles valent la
+// peine d'etre proposees, et ca se calcule une fois pour toutes.
+const COMPTE_ENS = {};
+PRODUITS.filter(mangeable).forEach((p) => {
+  COMPTE_ENS[p.enseigne] = (COMPTE_ENS[p.enseigne] || 0) + 1;
+});
 
 function rendreAutour() {
-  rendreMoments();
-  rendreEnvies();
-  // Tant que l'envie n'est pas dite, il n'y a rien a montrer : une liste de
-  // 1 737 choses posee avant la question ne repond a personne.
-  const dite = envie !== null;
-  $('bloc-demande').hidden = !dite;
-  $('bloc-geo').hidden = !dite;
-  $('bloc-resultats').hidden = !dite;
-  $('bloc-carte').hidden = !dite;
-  if (!dite) { $('autour').innerHTML = ''; $('autour-plus').innerHTML = ''; return; }
-  rendreDemande();
-  rendreBascule();
   blocGeo();
   $('bloc-geo').hidden = !$('geo').innerHTML && $('horsligne').hidden;
-  if (forme === 'menu') { rendreMenus(); return; }
-  const liste = propositions();
+  const dedans = ouQuoi !== null;
+  $('bloc-tour').hidden = dedans;
+  $('bloc-plateaux').hidden = !dedans;
+  if (dedans) rendrePlateaux();
+  else rendreTour();
+}
 
+/* ── ce qu'il y a autour, sans rien demander ──────────────────────────── */
+
+function rendreTour() {
+  const lignes = Object.keys(ENSEIGNES)
+    .filter((c) => COMPTE_ENS[c])
+    .map((c) => {
+      const pr = position ? plusProche(c) : null;
+      return { cle: c, lieu: pr ? pr.ad : null, m: pr ? pr.m : null,
+               n: COMPTE_ENS[c] };
+    });
+  // Avec la position, c'est la distance qui decide. Sans elle, on montre
+  // d'abord celles dont on connait le mieux la carte.
+  if (position) lignes.sort((a, b) =>
+    (a.m === null) - (b.m === null) || (a.m - b.m));
+  else lignes.sort((a, b) => b.n - a.n);
+
+  const prochesM = lignes.filter((x) => x.m !== null && x.m <= 1800).length;
+  $('tour-titre').textContent = position ? 'Autour de toi' : 'Les enseignes';
+  $('tour-sous').innerHTML = position
+    ? `<b>${fmt(prochesM)}</b> enseignes à moins de ${minutesAPied(1800)} min`
+      + ` à pied. Touche celle où tu vas manger, je te compose le plateau.`
+    : `<b>${Object.keys(ENSEIGNES).length}</b> enseignes, `
+      + `<b>${fmt(PRODUITS.length)}</b> produits. Touche celle où tu vas`
+      + ` manger, je te compose le plateau.`;
+
+  const vus = lignes.slice(0, montres);
+  $('tour').innerHTML = vus.map(ligneEnseigne).join('');
+  const reste = lignes.length - vus.length;
+  $('tour-plus').innerHTML = reste > 0
+    ? `<button class="plus-btn" id="btn-plus" type="button">Voir plus`
+      + ` <span>${fmt(reste)} restent</span></button>` : '';
+  rendreCarte([]);
+}
+
+function ligneEnseigne(x) {
+  const e = ENSEIGNES[x.cle] || {};
+  const nom = x.lieu && x.lieu.marque ? x.lieu.marque : (e.nom || x.cle);
+  const bouts = [];
+  if (x.m !== null) {
+    bouts.push(`<b class="prod-marche">${minutesAPied(x.m)} min à pied</b>`);
+    bouts.push(`<span class="prod-dist">(${distanceCourte(x.m)})</span>`);
+  } else {
+    bouts.push(`<span class="prod-dist">${fmt(x.n)} produits publiés</span>`);
+  }
+  if (x.lieu) {
+    const o = ouvertMaintenant(x.lieu);
+    if (o === true) {
+      const f = ferme_a(x.lieu);
+      bouts.push(`<span class="badge badge-ouvert">ouvert${f ? ` jusqu'à ${f}` : ''}</span>`);
+    } else if (o === false) bouts.push('<span class="badge badge-ferme">fermé</span>');
+  }
+  return `<button class="prod ens-ligne" data-tour="${x.cle}" type="button">
+    ${logo(x.cle)}
+    <span class="prod-corps">
+      <span class="prod-nom">${echappe(nom)}</span>
+      <span class="prod-meta">${bouts.join('')}</span>
+      ${x.lieu && x.lieu.adresse
+        ? `<span class="prod-adresse">${echappe(x.lieu.adresse)}</span>` : ''}
+    </span>
+    <span class="ens-go">Composer →</span>
+  </button>`;
+}
+
+/* ── le plateau : la raison d'etre de l'app ───────────────────────────── */
+
+function rendrePlateaux() {
+  const e = ENSEIGNES[ouQuoi] || {};
+  const pr = position ? plusProche(ouQuoi) : null;
+  const lieu = pr ? pr.ad : null;
+  const nom = lieu && lieu.marque ? lieu.marque : (e.nom || ouQuoi);
+
+  const bouts = [];
+  if (pr) {
+    bouts.push(`<b class="prod-marche">${minutesAPied(pr.m)} min à pied</b>`);
+    bouts.push(`<span class="prod-dist">(${distanceCourte(pr.m)})</span>`);
+  }
+  if (lieu) {
+    const o = ouvertMaintenant(lieu);
+    if (o === true) {
+      const f = ferme_a(lieu);
+      bouts.push(`<span class="badge badge-ouvert">ouvert${f ? ` jusqu'à ${f}` : ''}</span>`);
+    } else if (o === false) bouts.push('<span class="badge badge-ferme">fermé</span>');
+  }
+  $('plateau-tete').innerHTML = `${logo(ouQuoi, 44)}
+    <span class="plateau-corps">
+      <span class="plateau-nom">${echappe(nom)}</span>
+      <span class="prod-meta">${bouts.join('')}</span>
+      ${lieu && lieu.adresse
+        ? `<span class="prod-adresse">${echappe(lieu.adresse)}</span>` : ''}
+    </span>`;
+
+  $('formats').innerHTML = FORMATS.map((f) =>
+    `<button class="format ${f.cle === format ? 'actif' : ''}" data-format="${f.cle}" type="button">`
+    + `<span class="format-nom">${f.nom}</span>`
+    + `<span class="format-n">${f.kcal} kcal</span></button>`).join('')
+    + `<button class="format ${format === 'perso' ? 'actif' : ''}" data-format="perso" type="button">`
+    + `<span class="format-nom">Je dis</span>`
+    + `<span class="format-n">${format === 'perso' && kcalMax ? kcalMax + ' kcal' : 'combien'}</span></button>`;
+
+  const cible = cibleRepas();
+  const liste = plateauxDe(ouQuoi, cible);
   if (!liste.length) {
-    $('autour-sous').textContent = 'Rien ne correspond. Monte les calories, ou'
-      + ' remets des catégories et des enseignes dans « Moi ».';
-    $('autour').innerHTML = '';
-    $('autour-plus').innerHTML = '';
-    rendreCarte([]);
+    $('plateau-sous').innerHTML = `Rien ne tient dans <b>${fmt(cible)} kcal</b>`
+      + ` chez ${echappe(nom)}. Monte d’un cran.`;
+    $('plateaux').innerHTML = '';
+    $('plateaux-plus').innerHTML = boutonCarte(nom);
     return;
   }
+  $('plateau-sous').innerHTML = `<b>${liste.length}</b> plateaux qui tiennent`
+    + ` dans <b>${fmt(cible)} kcal</b>. Chaque ligne est un article publié par`
+    + ` l’enseigne ; le total est leur somme, rien de plus.`;
+  $('plateaux').innerHTML = liste.map((x) => carteMenu(x, true)).join('');
+  $('plateaux-plus').innerHTML = boutonCarte(nom);
+  rendreCarte([]);
+}
 
-  const vus = liste.slice(0, montres);
-  // Sans position, « a cote de toi » serait un mensonge : c'est tout Paris.
-  $('autour-titre').textContent = position
-    ? 'À côté de toi' : 'Ce que tu peux manger';
-  $('autour-sous').innerHTML = position
-    ? `<b>${fmt(liste.length)}</b> choses autour de toi, les plus près`
-      + ` et les plus proches de ta demande en premier.`
-    : `<b>${fmt(liste.length)}</b> choses dans le catalogue, les plus proches`
-      + ` de ta demande en premier. <b>Je ne sais pas encore ce qui est près`
-      + ` de toi</b> : autorise ta position et la liste se range par distance.`;
-  $('autour').innerHTML = vus.map((x) =>
-    carteProduit(x.p, { lieu: x.lieu, metres: x.m })).join('');
-  const reste_ = liste.length - vus.length;
-  $('autour-plus').innerHTML = reste_ > 0
-    ? `<button class="plus-btn" id="btn-plus" type="button">Voir plus`
-      + ` <span>${fmt(reste_)} restent</span></button>`
-    : '';
-  rendreCarte(vus);
+function boutonCarte(nom) {
+  return `<button class="plus-btn" id="btn-carte-ens" type="button">`
+    + `Voir toute la carte de ${echappe(nom)}</button>`;
+}
+
+// On compose vraiment : un plat, et ce qu'on pose a cote. Le budget est un
+// plafond qu'on cherche a remplir, pas un couperet a eviter de loin : un
+// plateau a 430 kcal quand on en a 800 ne sert a personne.
+function plateauxDe(cle, cible) {
+  const pr = position ? plusProche(cle) : null;
+  const lieu = pr ? pr.ad : null;
+  const metres = pr ? pr.m : null;
+
+  const parRole = { principal: [], cote: [], boire: [], finir: [] };
+  PRODUITS.filter((p) => p.enseigne === cle)
+    .filter(mangeable).filter(commandable).filter(aimé)
+    .forEach((p) => {
+      if (etatAllergenes(p) === 'dedans') return;
+      if (p.kcal > cible) return;
+      parRole[roleDe(p)].push(p);
+    });
+
+  // On ne teste pas tout le catalogue : les plats qui remplissent le mieux
+  // le budget a eux seuls, et pour le reste les plus legers plus les plus
+  // proteines - c'est la que se jouent les plateaux qui tiennent.
+  const choix = (liste, combien) => {
+    const legers = [...liste].sort((a, b) => a.kcal - b.kcal).slice(0, combien);
+    const forts = liste.filter(complet)
+      .sort((a, b) => densite(b) - densite(a)).slice(0, 2);
+    return [...new Set([...legers, ...forts])];
+  };
+  const plats = [...parRole.principal]
+    .sort((a, b) => Math.abs(b.kcal - cible * 0.62) - Math.abs(a.kcal - cible * 0.62))
+    .slice(-22);
+  if (!plats.length) return [];
+  const cotes  = [null, ...choix(parRole.cote, 8)];
+  const boires = [null, ...choix(parRole.boire, 8)];
+  const finirs = [null, ...choix(parRole.finir, 6)];
+
+  const sortis = [];
+  const vus = new Set();
+  plats.forEach((plat) => {
+    cotes.forEach((cote) => boires.forEach((boire) => finirs.forEach((finir) => {
+      const articles = [plat, cote, boire, finir].filter(Boolean);
+      const kcal = articles.reduce((t, a) => t + a.kcal, 0);
+      if (kcal > cible) return;
+      const tout = articles.every(complet);
+      const prot = tout ? articles.reduce((t, a) => t + a.prot, 0) : null;
+      // Remplir le budget d'abord, les proteines ensuite, et un plateau a
+      // plusieurs articles avant un plat tout seul : c'est ce qu'on pose
+      // vraiment sur le plateau.
+      let note = 100 - ((cible - kcal) / cible) * 170;
+      if (prot !== null) note += Math.min(20, prot / 2.6);
+      note += (articles.length - 1) * 7;
+      if (lieu && ouvertMaintenant(lieu) === false) note -= 10;
+      const signature = articles.map((a) => famille(a.nom)).sort().join('|');
+      if (vus.has(signature)) return;
+      vus.add(signature);
+      const tousAl = articles.every((a) => a.allergenes);
+      sortis.push({ enseigne: cle, articles, kcal, prot, lieu, m: metres, note,
+                    allergenes: tousAl
+                      ? [...new Set(articles.flatMap((a) => a.allergenes))] : null });
+    })));
+  });
+
+  // Six propositions, six plats differents : « ca avec des frites, ca avec
+  // autre chose ». Deux plateaux batis sur le meme burger, c'est une idee.
+  // Et on passe deux fois : d'abord ceux dont RIEN n'a deja servi, pour ne
+  // pas sortir six plateaux qui ont tous le meme cappuccino a cote.
+  sortis.sort((a, b) => b.note - a.note);
+  const platsVus = new Set();
+  const dejaVus = new Set();
+  const gardes = [];
+  const passe = (neuf) => {
+    sortis.forEach((x) => {
+      if (gardes.length >= 6) return;
+      const fams = x.articles.map((a) => famille(a.nom));
+      if (platsVus.has(fams[0])) return;
+      if (neuf && fams.some((f) => dejaVus.has(f))) return;
+      platsVus.add(fams[0]);
+      fams.forEach((f) => dejaVus.add(f));
+      gardes.push(x);
+    });
+  };
+  passe(true);
+  passe(false);
+  return gardes;
 }
 
 /* ── carte et geolocalisation ─────────────────────────────────────────── */
@@ -976,7 +918,7 @@ function blocGeo() {
   const textes = {
     // Dire la verite complete : la position sert a calculer les distances dans
     // le telephone, et elle ne part ailleurs que si on demande un itineraire.
-    repos: ['Pour savoir ce qui est à deux pas, j’ai besoin de ta position. Elle reste dans ton téléphone : elle ne part que si tu demandes un itinéraire, et seulement au calculateur de trajets d’OpenStreetMap.', 'Me localiser'],
+    repos: ['Dis-moi où tu es, et je te montre ce qu’il y a autour de toi\u00a0: les enseignes, de la plus proche à la plus loin. Ta position reste dans ton téléphone — elle ne part que si tu demandes un itinéraire, et seulement au calculateur de trajets d’OpenStreetMap.', 'Montre-moi ce qu’il y a autour'],
     cherche: ['Je cherche où tu es…', null],
     refuse: ['Tu as refusé la position. Tu peux la réautoriser dans les réglages de ton navigateur.', 'Réessayer'],
     echec: ['Je n’ai pas réussi à te localiser.', 'Réessayer'],
@@ -1384,6 +1326,8 @@ function rendreFiltres() {
 function rendreClassement() {
   let liste = PRODUITS.filter(mangeable);
   if (ou !== 'toutes') liste = liste.filter((p) => p.enseigne === ou);
+  const env = E(envie);
+  if (env && env.cats) liste = liste.filter((p) => env.cats.includes(p.categorie));
   if (filtre !== 'tout') liste = liste.filter((p) => p.categorie === filtre);
   if (qProduits.length >= 2) {
     const t = sansAccent(qProduits);
@@ -1399,7 +1343,7 @@ function rendreClassement() {
   $('produits-sous').innerHTML = e
     ? `<b>${fmt(liste.length)}</b> produits publiés par ${echappe(e.nom)}, `
       + `du meilleur rapport protéines au moins bon.`
-    : (qProduits.length >= 2 || filtre !== 'tout'
+    : (qProduits.length >= 2 || filtre !== 'tout' || envie
       ? `<b>${fmt(liste.length)}</b> produits trouvés sur ${fmt(PRODUITS.length)}.`
       : `<b>${fmt(PRODUITS.length)}</b> produits, <b>${Object.keys(ENSEIGNES).length}</b> enseignes. `
         + `Touche une enseigne pour voir sa carte entière.`);
@@ -1588,7 +1532,7 @@ function allerA(nom) {
   });
   if (nom === 'autour') rendreAutour();
   if (nom === 'remplacer') rendreSwap();
-  if (nom === 'produits') { rendreEnseignes(); rendreFiltres(); rendreClassement(); }
+  if (nom === 'produits') { rendreEnvies(); rendreEnseignes(); rendreFiltres(); rendreClassement(); }
   if (nom === 'moi') { rendreJournal(); rendreGouts(); rendreSources(); remplirFormulaire(); }
   window.scrollTo({ top: 0 });
 }
@@ -1665,20 +1609,45 @@ document.addEventListener('click', (ev) => {
   const mo = t.closest('[data-moment]');
   if (mo) { moment = mo.dataset.moment; momentFige = true; rendreAutour(); return; }
 
+  const tr = t.closest('[data-tour]');
+  if (tr) {
+    ouQuoi = tr.dataset.tour;
+    montres = 40;
+    rendreAutour();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+    return;
+  }
+  if (t.closest('#btn-retour')) {
+    ouQuoi = null; rendreAutour();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+    return;
+  }
+  const fm = t.closest('[data-format]');
+  if (fm) {
+    format = fm.dataset.format;
+    sauver('swap.format', format);
+    if (format === 'perso') {
+      const dit = window.prompt('Tu manges combien de calories ?',
+                                String(kcalMax || cibleRepas()));
+      const n = Number(String(dit || '').replace(',', '.'));
+      if (!dit || !Number.isFinite(n) || n < 100 || n > 3000) {
+        format = 'normal'; sauver('swap.format', format);
+      } else { kcalMax = Math.round(n); sauver('swap.kcalmax', kcalMax); }
+    }
+    rendreAutour();
+    return;
+  }
+  if (t.closest('#btn-carte-ens')) {
+    ou = ouQuoi; montresProduits = 60; allerA('produits');
+    return;
+  }
   const nv = t.closest('[data-envie]');
   if (nv) {
     const neuve = nv.dataset.envie;
     envie = (envie === neuve) ? null : neuve;   // retaper dessus, c'est revenir
     sauver('swap.envie', envie);
-    montres = 40;
-    rendreAutour();
-    if (envie) {
-      // Le bandeau du jour est colle en haut : sans cette marge, le defilement
-      // depose la phrase a moitie dessous et on atterrit sur « min a pied ».
-      const cible = $('bloc-demande');
-      if (cible) window.scrollTo({ top: Math.max(0, cible.offsetTop - 132),
-                                   behavior: 'smooth' });
-    }
+    montresProduits = 60;
+    rendreEnvies(); rendreClassement();
     return;
   }
 
@@ -1746,24 +1715,6 @@ function repondre() {
   clearTimeout(minuteur);
   minuteur = setTimeout(rendreAutour, 160);
 }
-
-$('in-kcal').addEventListener('input', (e) => {
-  kcalMax = litChamp(e.target, 50, 2500);
-  sauver('swap.kcalmax', kcalMax); repondre();
-});
-$('in-prot').addEventListener('input', (e) => {
-  protMin = litChamp(e.target, 0, 150);
-  sauver('swap.protmin', protMin); repondre();
-});
-$('in-min').addEventListener('input', (e) => {
-  minutesMax = litChamp(e.target, 1, 90) || 15;
-  sauver('swap.minutes', minutesMax); repondre();
-});
-$('btn-raz').addEventListener('click', () => {
-  kcalMax = null; protMin = null;
-  sauver('swap.kcalmax', null); sauver('swap.protmin', null);
-  montres = 40; rendreAutour();
-});
 
 $('recherche').addEventListener('input', rendreTrouves);
 $('recherche').addEventListener('focus', rendreTrouves);
